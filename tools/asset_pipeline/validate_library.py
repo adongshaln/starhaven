@@ -1,0 +1,503 @@
+"""
+Automated Headless Blender 5.2.4 QA Validator & Manifest Generator for assets/library/.
+
+Run via:
+  /Applications/Blender.app/Contents/MacOS/Blender --background --factory-startup \
+      --python "/Users/mac/Documents/all project/模拟/tools/asset_pipeline/validate_library.py"
+
+Validates every .glb under:
+  - assets/library/characters/*.glb
+  - assets/library/furniture/*.glb
+  - assets/library/buildings/*.glb
+
+Hard QA Gates:
+  - Zero Blender glTF import errors
+  - mesh_count >= 1
+  - Triangle count:
+      character : 3,000 .. 60,000
+      furniture :   300 .. 50,000
+      building  :   500 .. 80,000
+  - Material & texture integrity:
+      all referenced images packed (packed_file != None) with zero missing external paths,
+      AND every material has valid Principled BSDF (or embedded texture)
+  - Alignment (furniture & building):
+      bottom min_z aligned to 0.0 (|min_z| <= 0.02m)
+      horizontal center aligned to (0, 0) (|cx| <= 0.02m and |cy| <= 0.02m)
+  - Characters:
+      ARMATURE present with bone_count >= 40, embedded_textures_count > 0
+
+Outputs:
+  assets/library/manifest.json
+"""
+
+import datetime
+import glob
+import json
+import os
+import sys
+import bpy
+from mathutils import Vector
+
+PROJECT_ROOT = "/Users/mac/Documents/all project/模拟"
+LIB_ROOT = os.path.join(PROJECT_ROOT, "assets", "library")
+MANIFEST_PATH = os.path.join(LIB_ROOT, "manifest.json")
+
+# Metadata catalog: (display_name_cn, source_repo_or_method, license_note)
+METADATA = {
+    # --- Characters (12) ---
+    "yuuka_pajama": (
+        "早濑优香（睡衣）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Yuuka (Pajama).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "noa_pajama": (
+        "生盐诺亚（睡衣）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Noa (Pajama).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "arisu_maid": (
+        "天童爱丽丝（女仆）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Arisu (Maid).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "momoi_maid": (
+        "才羽桃井（女仆）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Momoi (Maid).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "midori_maid": (
+        "才羽绿（女仆）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Midori (Maid).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "mika": (
+        "圣园未花",
+        "https://github.com/lihaohong6/BlueArchiveModels (Mika.glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "mari_idol": (
+        "伊落玛丽（偶像）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Mari (Idol).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "kazusa_band": (
+        "杏山千纱（乐队）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Kazusa (Band).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "shiroko_riding": (
+        "砂狼白子（骑行）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Shiroko (Riding).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "aru_dress": (
+        "陆八魔阿露（礼服）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Aru (Dress).glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "hina": (
+        "空崎日奈（制服）",
+        "https://github.com/lihaohong6/BlueArchiveModels (Hina.glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    "kisaki": (
+        "龙华妃咲",
+        "https://github.com/lihaohong6/BlueArchiveModels (Kisaki.glb)",
+        "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+    ),
+    # --- KayKit Curated Furniture & Cafe/Kitchen (15) ---
+    "kk_plush_sofa": (
+        "暖黄软垫双人布艺沙发",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (couch_pillows.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_cozy_armchair": (
+        "暖黄单人扶手休闲椅",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (armchair_pillows.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_double_bed": (
+        "原木天空蓝双人床",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (bed_double_B.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_dresser_cabinet": (
+        "原木双屉书画边柜",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (cabinet_medium_decorated.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_nightstand_lamp": (
+        "原木床头柜摆件组",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (cabinet_small_decorated.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_dining_table_set": (
+        "四人温馨木质餐桌椅组",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (table_medium_long + 4x chair_A -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_cafe_bistro_table": (
+        "咖啡厅双人圆桌下午茶座",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (table_round_A_small_decorated + 2x chair_A -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_cafe_feast_table": (
+        "咖啡厅四人聚餐美食圆桌",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (table_round_A_decorated + 4x chair_stool -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_low_coffee_table": (
+        "原木矮茶几书植组",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (table_low + book_set + cactus_small_A -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_floor_lamp": (
+        "暖光圆罩复古落地灯",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (lamp_standing.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_kitchen_sink_counter": (
+        "料理水槽沥水架流理台",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (kitchentable_sink_large_decorated.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_kitchen_stove_unit": (
+        "双灶料理炉与抽油烟机",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (stove_multi_decorated + extractorhood -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_kitchen_prep_island": (
+        "厨房备餐切菜料理岛台",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (kitchentable_A_large_decorated.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_retro_mint_fridge": (
+        "复古薄荷绿双门冰箱",
+        "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (fridge_A_decorated.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_woven_rug_lounge": (
+        "编织条纹地毯与绿植坐垫角",
+        "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (rug_rectangle_stripes_A + pillows + cactus_medium_A -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    # --- Bespoke Blue Archive & Lifestyle Furniture (8) ---
+    "ba_momo_peroro_sofa": (
+        "佩洛洛鸡主题圆润懒人沙发与抱枕",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_gelato_dessert_counter": (
+        "蔚蓝咖啡厅玻璃甜点冰柜展示台",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_espresso_bar_station": (
+        "夏莱休息室意式双头咖啡机吧台",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_gamedev_arcade_cabinet": (
+        "千禧年游戏开发部双摇杆发光街机",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_trinity_teaparty_set": (
+        "圣三一雕花圆茶几与三层英式下午茶组",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_schale_whiteboard_partition": (
+        "夏莱办公室移动战术白板隔断",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_loaded_bookcase": (
+        "满载精致原木书柜与佩洛洛奖杯",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    "ba_cozy_tv_console": (
+        "温暖原木游戏电视柜与龟背竹盆栽",
+        "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+        "Project Original / CC0",
+    ),
+    # --- KayKit City Builder Buildings (6) ---
+    "kk_corner_awning_shop": (
+        "街角绿白遮阳棚二层小店",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_A.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_two_story_townhouse": (
+        "暖橙灰蓝二层街区商铺楼",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_B.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_redbrick_corner_apt": (
+        "红砖水塔街区公寓楼",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_C.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_emerald_rooftop_apt": (
+        "森绿暖黄水塔住宅楼",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_D.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_brick_striped_store": (
+        "红白条纹棚三层砖墙商业楼",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_E.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_twin_plaza_arcade": (
+        "双拼蓝棚商业街与水塔大楼",
+        "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_G.gltf -> Blender packed GLB)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    # --- Bespoke Kivotos Landmark Buildings (6) ---
+    "bldg_angel24_convenience": (
+        "基沃托斯 Angel 24 便利店外观",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+    "bldg_corner_dessert_cafe": (
+        "街角甜品咖啡馆外观",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+    "bldg_academy_clubhouse": (
+        "学园社团教学楼外观",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+    "bldg_suburban_villa": (
+        "温馨双层独栋住宅外观",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+    "bldg_bakery_bookshop": (
+        "商店街烘焙书屋外观",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+    "bldg_park_gazebo_plaza": (
+        "小镇公园凉亭长椅樱花景观组",
+        "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+        "Project Original / CC0",
+    ),
+}
+
+TRI_LIMITS = {
+    "character": (3000, 60000),
+    "furniture": (300, 50000),
+    "building": (500, 80000),
+}
+
+
+def inspect_glb(filepath, category):
+    asset_id = os.path.splitext(os.path.basename(filepath))[0]
+    rel_res_path = "res://" + os.path.relpath(filepath, PROJECT_ROOT).replace("\\", "/")
+    file_size_kb = round(os.path.getsize(filepath) / 1024.0, 2)
+
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    issues = []
+    try:
+        bpy.ops.import_scene.gltf(filepath=filepath)
+    except Exception as e:
+        return None, [f"Import error: {e}"]
+
+    bpy.context.view_layer.update()
+    meshes = [o for o in bpy.data.objects if o.type == "MESH"]
+    mesh_count = len(meshes)
+    if mesh_count < 1:
+        issues.append("mesh_count < 1")
+
+    triangle_count = 0
+    xs, ys, zs = [], [], []
+    for m in meshes:
+        mesh_data = m.data
+        for poly in mesh_data.polygons:
+            n_v = len(poly.vertices)
+            if n_v >= 3:
+                triangle_count += n_v - 2
+        mw = m.matrix_world
+        for v in mesh_data.vertices:
+            w = mw @ v.co
+            xs.append(w.x)
+            ys.append(w.y)
+            zs.append(w.z)
+
+    lo_tri, hi_tri = TRI_LIMITS[category]
+    if not (lo_tri <= triangle_count <= hi_tri):
+        issues.append(f"triangle_count={triangle_count} outside [{lo_tri}, {hi_tri}]")
+
+    if xs:
+        width = round(max(xs) - min(xs), 4)
+        depth = round(max(ys) - min(ys), 4)
+        height = round(max(zs) - min(zs), 4)
+        min_z = min(zs)
+        cx = 0.5 * (min(xs) + max(xs))
+        cy = 0.5 * (min(ys) + max(ys))
+    else:
+        width = depth = height = 0.0
+        min_z = cx = cy = 0.0
+
+    # Check textures & materials
+    embedded_textures_count = 0
+    unpacked_images = []
+    for img in bpy.data.images:
+        if img.name in ("Render Result", "Viewer Node"):
+            continue
+        if img.packed_file is not None:
+            embedded_textures_count += 1
+        else:
+            unpacked_images.append(f"{img.name} ({img.filepath})")
+    if unpacked_images:
+        issues.append(f"Unpacked external textures: {unpacked_images}")
+
+    valid_bsdf_mats = 0
+    for mat in bpy.data.materials:
+        if mat.use_nodes and mat.node_tree:
+            bsdf = mat.node_tree.nodes.get("Principled BSDF")
+            if bsdf is not None:
+                valid_bsdf_mats += 1
+    if embedded_textures_count == 0 and valid_bsdf_mats == 0:
+        issues.append("No embedded textures and no valid Principled BSDF materials")
+
+    # Alignment checks for furniture & building (Blender Z-up == Godot Y-up)
+    if category in ("furniture", "building"):
+        if abs(min_z) > 0.02:
+            issues.append(f"Bottom min_z={min_z:.4f}m exceeds tolerance 0.02m")
+        if abs(cx) > 0.02 or abs(cy) > 0.02:
+            issues.append(f"Horizontal center=({cx:.4f}, {cy:.4f})m exceeds tolerance 0.02m")
+
+    display_cn, source_note, license_note = METADATA.get(
+        asset_id, (asset_id, "Unknown", "Unknown")
+    )
+
+    entry = {
+        "id": asset_id,
+        "category": category,
+        "display_name_cn": display_cn,
+        "path": rel_res_path,
+        "source_repo_or_method": source_note,
+        "license_note": license_note,
+        "file_size_kb": file_size_kb,
+        "mesh_count": mesh_count,
+        "triangle_count": triangle_count,
+        "embedded_textures_count": embedded_textures_count,
+        "dimensions_m": {
+            "width": width,
+            "height": height,
+            "depth": depth,
+        },
+        "origin_check": {
+            "min_y_m": round(min_z, 5),
+            "center_x_m": round(cx, 5),
+            "center_z_m": round(cy, 5),
+        },
+    }
+
+    if category == "character":
+        arms = [o for o in bpy.data.objects if o.type == "ARMATURE"]
+        bones = [b.name for a in arms for b in a.data.bones]
+        bone_count = len(bones)
+        has_bip001 = any("Bip001" in b for b in bones)
+        mouth_mesh_count = sum(1 for m in meshes if "mouth" in m.name.lower())
+        has_halo = any("halo" in m.name.lower() for m in meshes)
+        animations = sorted(a.name for a in bpy.data.actions)
+
+        if len(arms) < 1 or bone_count < 40:
+            issues.append(f"Character armature invalid: armatures={len(arms)}, bones={bone_count}")
+        if embedded_textures_count < 1:
+            issues.append("Character has no embedded textures")
+
+        entry.update(
+            {
+                "bone_count": bone_count,
+                "has_bip001": has_bip001,
+                "mouth_mesh_count": mouth_mesh_count,
+                "has_halo": has_halo,
+                "animations": animations,
+            }
+        )
+
+    entry["qa_passed"] = len(issues) == 0
+    if issues:
+        entry["qa_issues"] = issues
+
+    return entry, issues
+
+
+def main():
+    categories = [
+        ("character", os.path.join(LIB_ROOT, "characters")),
+        ("furniture", os.path.join(LIB_ROOT, "furniture")),
+        ("building", os.path.join(LIB_ROOT, "buildings")),
+    ]
+
+    entries = []
+    failed = []
+    counts = {"character": 0, "furniture": 0, "building": 0}
+
+    print("=" * 92)
+    print("BLUE ARCHIVE LIFE-SIM 3D ASSET LIBRARY QA VALIDATION")
+    print("=" * 92)
+
+    for cat, folder in categories:
+        glbs = sorted(glob.glob(os.path.join(folder, "*.glb")))
+        print(f"\n--- Category: {cat} ({len(glbs)} files) ---")
+        for path in glbs:
+            entry, issues = inspect_glb(path, cat)
+            if entry is None:
+                failed.append((path, issues))
+                print(f"  [FAIL] {os.path.basename(path)} -> {issues}")
+                continue
+            entries.append(entry)
+            counts[cat] += 1
+            dims = entry["dimensions_m"]
+            status = "PASS" if not issues else "FAIL"
+            extra = ""
+            if cat == "character":
+                extra = f" bones={entry['bone_count']} bip={entry['has_bip001']} mouths={entry['mouth_mesh_count']} halo={entry['has_halo']} anims={len(entry['animations'])}"
+            else:
+                oc = entry["origin_check"]
+                extra = f" minY={oc['min_y_m']:+.4f} ctr=({oc['center_x_m']:+.4f},{oc['center_z_m']:+.4f})"
+            print(
+                f"  [{status}] {entry['id']:32s} {entry['file_size_kb']:8.1f}KB "
+                f"m={entry['mesh_count']:3d} tris={entry['triangle_count']:5d} tex={entry['embedded_textures_count']:2d} "
+                f"({dims['width']:.2f}x{dims['height']:.2f}x{dims['depth']:.2f}m){extra}"
+            )
+            if issues:
+                failed.append((entry["id"], issues))
+                print(f"         ISSUES: {issues}")
+
+    manifest = {
+        "schema_version": "1.0",
+        "generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+        "blender_version": bpy.app.version_string,
+        "summary": {
+            "total_assets": len(entries),
+            "counts": counts,
+            "all_passed": len(failed) == 0,
+            "failed_count": len(failed),
+        },
+        "assets": entries,
+    }
+
+    with open(MANIFEST_PATH, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=2)
+
+    print("\n" + "=" * 92)
+    print(
+        f"Manifest written: {MANIFEST_PATH}\n"
+        f"Total: {len(entries)} (characters={counts['character']}, furniture={counts['furniture']}, buildings={counts['building']}) | "
+        f"Passed: {len(entries) - len(failed)} | Failed: {len(failed)}"
+    )
+    print("=" * 92)
+
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,29 @@
+# Godot regenerates its cache on import. Keep the .import and .uid sidecars.
+/.godot/
+/.import/
+export_credentials.cfg
+
+# Local builds and past macOS playtest packages
+/试玩版/
+/*.app/
+/*.pck
+
+# Player data and machine-specific credentials
+llm_config.cfg
+life_sim_save.json*
+starhaven_*.json*
+.env
+.env.*
+!.env.example
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Editor, Blender and Python backups
+.DS_Store
+._*
+*.blend[0-9]*
+__pycache__/
+*.pyc
+*.pyo

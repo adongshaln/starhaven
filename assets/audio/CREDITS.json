@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "mastering_notes": "All assets mastered to 16-bit signed PCM stereo WAV @ 32000 Hz with equal-power cos/sin seamless loop crossfade, 0 clipping.",
+  "tracks": [
+    {
+      "file": "bgm_town_day.wav",
+      "track_id": "town_day",
+      "title": "Apple Cider",
+      "composer": "Zane Little Music",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/apple-cider",
+      "source_file": "https://opengameart.org/sites/default/files/apple_cider.wav",
+      "style": "Sunny acoustic cozy town instrumental",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 56.0,
+        "rms_dbfs": -15.21,
+        "peak_dbfs": -2.71,
+        "seam_jump_abs": 0.0,
+        "clipped_samples": 0,
+        "crossfade_sec": 3.0
+      }
+    },
+    {
+      "file": "bgm_room_cozy.wav",
+      "track_id": "room_cozy",
+      "title": "Hot Springs Town",
+      "composer": "Kistol",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/hot-springs-town",
+      "source_file": "https://opengameart.org/sites/default/files/hot_spring_town.mp3",
+      "style": "Warm cozy indoor chamber acoustic",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 54.0,
+        "rms_dbfs": -15.5,
+        "peak_dbfs": -1.76,
+        "seam_jump_abs": 0.0,
+        "clipped_samples": 0,
+        "crossfade_sec": 3.0
+      }
+    },
+    {
+      "file": "bgm_rainy_cafe.wav",
+      "track_id": "rainy_cafe",
+      "title": "Chill lofi inspired",
+      "composer": "omfgdude",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/chill-lofi-inspired",
+      "source_file": "https://opengameart.org/sites/default/files/ChillLofiR_0.mp3",
+      "style": "Warm rainy-day lo-fi jazz piano (Yamaha CVP-701)",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 56.0,
+        "rms_dbfs": -15.3,
+        "peak_dbfs": -2.71,
+        "seam_jump_abs": 0.0,
+        "clipped_samples": 0,
+        "crossfade_sec": 3.0
+      }
+    },
+    {
+      "file": "bgm_night_starry.wav",
+      "track_id": "night_starry",
+      "title": "Yoiyami Core Theme - Deep Blue Ambient Piano",
+      "composer": "Yoiyami",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/yoiyami-core-theme-%E2%80%93-deep-blue-ambient-piano",
+      "source_file": "https://opengameart.org/sites/default/files/yoiyami_core_theme_0.wav",
+      "style": "Serene starry-night soft piano ambient",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 58.0,
+        "rms_dbfs": -15.84,
+        "peak_dbfs": -1.97,
+        "seam_jump_abs": 0.01119,
+        "clipped_samples": 0,
+        "crossfade_sec": 3.2
+      }
+    },
+    {
+      "file": "amb_rain_soft.wav",
+      "track_id": "rain",
+      "title": "Rain (loopable) #2",
+      "composer": "Ylmir",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/rain-loopable",
+      "source_file": "https://opengameart.org/sites/default/files/Rain%20MP3.zip",
+      "style": "Natural window rainfall field recording",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 20.0,
+        "rms_dbfs": -19.5,
+        "peak_dbfs": -4.96,
+        "seam_jump_abs": 0.0,
+        "clipped_samples": 0,
+        "crossfade_sec": 2.8
+      }
+    },
+    {
+      "file": "amb_breeze_soft.wav",
+      "track_id": "breeze",
+      "title": "Park Ambiences - Wind",
+      "composer": "Thimras",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "source_page": "https://opengameart.org/content/park-ambiences",
+      "source_file": "https://opengameart.org/sites/default/files/park_ambience_wind.wav",
+      "style": "Natural park trees & soft breeze field recording",
+      "metrics": {
+        "sample_rate_hz": 32000,
+        "channels": 2,
+        "bit_depth": 16,
+        "duration_sec": 20.0,
+        "rms_dbfs": -20.5,
+        "peak_dbfs": -2.26,
+        "seam_jump_abs": 0.00585,
+        "clipped_samples": 0,
+        "crossfade_sec": 2.8
+      }
+    }
+  ]
+}

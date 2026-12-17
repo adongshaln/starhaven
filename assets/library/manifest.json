@@ -1,0 +1,2085 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-25T23:58:06.102021+00:00",
+  "blender_version": "5.2.4 LTS",
+  "summary": {
+    "total_assets": 70,
+    "counts": {
+      "character": 12,
+      "furniture": 46,
+      "building": 12
+    },
+    "all_passed": true,
+    "failed_count": 0
+  },
+  "assets": [
+    {
+      "id": "arisu_maid",
+      "category": "character",
+      "display_name_cn": "天童爱丽丝（女仆）",
+      "path": "res://assets/library/characters/arisu_maid.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Arisu (Maid).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 10340.19,
+      "mesh_count": 22,
+      "triangle_count": 16108,
+      "embedded_textures_count": 22,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.0304,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 184,
+      "has_bip001": true,
+      "mouth_mesh_count": 15,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Exs_Rootmotion",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Callsign_Random",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Normal_Reload_Random",
+        "Public01",
+        "ST_Attack_Ing",
+        "ST_Death",
+        "ST_Idle",
+        "ST_Move_Ing",
+        "Victory_End",
+        "Victory_End_Random",
+        "Victory_Start",
+        "Victory_Start_Random",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "aru_dress",
+      "category": "character",
+      "display_name_cn": "陆八魔阿露（礼服）",
+      "path": "res://assets/library/characters/aru_dress.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Aru (Dress).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 7566.19,
+      "mesh_count": 21,
+      "triangle_count": 14333,
+      "embedded_textures_count": 20,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.1212,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 157,
+      "has_bip001": true,
+      "mouth_mesh_count": 11,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Callsign_Random",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "hina",
+      "category": "character",
+      "display_name_cn": "空崎日奈（制服）",
+      "path": "res://assets/library/characters/hina.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Hina.glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 6554.7,
+      "mesh_count": 12,
+      "triangle_count": 16464,
+      "embedded_textures_count": 14,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.218,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 119,
+      "has_bip001": true,
+      "mouth_mesh_count": 8,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Move_Callsign",
+        "Move_End_Normal",
+        "Move_End_Stand",
+        "Move_Ing",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "Stand_Attack_Delay",
+        "Stand_Attack_End",
+        "Stand_Attack_Ing",
+        "Stand_Attack_Start",
+        "Stand_Callsign",
+        "Stand_Idle",
+        "Stand_Reload",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "kazusa_band",
+      "category": "character",
+      "display_name_cn": "杏山千纱（乐队）",
+      "path": "res://assets/library/characters/kazusa_band.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Kazusa (Band).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 8435.62,
+      "mesh_count": 31,
+      "triangle_count": 23028,
+      "embedded_textures_count": 27,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.1272,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 149,
+      "has_bip001": true,
+      "mouth_mesh_count": 19,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Move_End_Normal",
+        "Move_Ing",
+        "NonWeapon_Bass",
+        "NonWeapon_DessertTable",
+        "NonWeapon_Idle",
+        "NonWeapon_Stretching",
+        "NonWeapon_Study",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Callsign_Random",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "kisaki",
+      "category": "character",
+      "display_name_cn": "龙华妃咲",
+      "path": "res://assets/library/characters/kisaki.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Kisaki.glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 5325.26,
+      "mesh_count": 14,
+      "triangle_count": 20036,
+      "embedded_textures_count": 12,
+      "dimensions_m": {
+        "width": 2.5891,
+        "height": 2.0395,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.34351,
+        "center_z_m": 0.0
+      },
+      "bone_count": 155,
+      "has_bip001": true,
+      "mouth_mesh_count": 3,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs01",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Tactical_Start",
+        "Tactical_Start_Random"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "mari_idol",
+      "category": "character",
+      "display_name_cn": "伊落玛丽（偶像）",
+      "path": "res://assets/library/characters/mari_idol.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Mari (Idol).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 7466.56,
+      "mesh_count": 16,
+      "triangle_count": 16396,
+      "embedded_textures_count": 18,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.1266,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 142,
+      "has_bip001": true,
+      "mouth_mesh_count": 12,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin_01",
+        "Exs_Cutin_02",
+        "Exs_Cutin_03",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Callsign_Random",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "midori_maid",
+      "category": "character",
+      "display_name_cn": "才羽绿（女仆）",
+      "path": "res://assets/library/characters/midori_maid.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Midori (Maid).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 5726.46,
+      "mesh_count": 15,
+      "triangle_count": 12564,
+      "embedded_textures_count": 16,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.0527,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 152,
+      "has_bip001": true,
+      "mouth_mesh_count": 9,
+      "has_halo": true,
+      "animations": [
+        "CH0201_Exs_Cutin",
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Mafia_Genryumon_AR_Ani",
+        "Mafia_Genryumon_HG_Ani",
+        "Mafia_Genryumon_MG_Ani",
+        "Midori_Maid_Exs_Cutin05",
+        "Midori_Maid_Exs_Cutin05.001",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "ST_Attack_Ing",
+        "ST_Death",
+        "ST_Idle",
+        "ST_Move_Ing",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "mika",
+      "category": "character",
+      "display_name_cn": "圣园未花",
+      "path": "res://assets/library/characters/mika.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Mika.glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 8168.78,
+      "mesh_count": 17,
+      "triangle_count": 11849,
+      "embedded_textures_count": 17,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.1457,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 146,
+      "has_bip001": true,
+      "mouth_mesh_count": 10,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Normal_Reload_Random",
+        "Public01",
+        "Victory_End",
+        "Victory_End_Random",
+        "Victory_Start",
+        "Victory_Start_Random",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "momoi_maid",
+      "category": "character",
+      "display_name_cn": "才羽桃井（女仆）",
+      "path": "res://assets/library/characters/momoi_maid.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Momoi (Maid).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 5783.62,
+      "mesh_count": 20,
+      "triangle_count": 13910,
+      "embedded_textures_count": 21,
+      "dimensions_m": {
+        "width": 2.024,
+        "height": 2.0962,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.06096,
+        "center_z_m": 0.0
+      },
+      "bone_count": 154,
+      "has_bip001": true,
+      "mouth_mesh_count": 13,
+      "has_halo": true,
+      "animations": [
+        "CH0202_Exs_Cutin",
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Mafia_Genryumon_AR_Ani",
+        "Mafia_Genryumon_HG_Ani",
+        "Mafia_Genryumon_MG_Ani",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsigh",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "ST_Attack_Ing",
+        "ST_Death",
+        "ST_Idle",
+        "ST_Move_Ing",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "noa_pajama",
+      "category": "character",
+      "display_name_cn": "生盐诺亚（睡衣）",
+      "path": "res://assets/library/characters/noa_pajama.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Noa (Pajama).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 8026.26,
+      "mesh_count": 10,
+      "triangle_count": 16174,
+      "embedded_textures_count": 12,
+      "dimensions_m": {
+        "width": 2.314,
+        "height": 2.133,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.20595,
+        "center_z_m": 0.0
+      },
+      "bone_count": 155,
+      "has_bip001": true,
+      "mouth_mesh_count": 5,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs_01",
+        "Exs_02",
+        "Exs_Cutin_01",
+        "Exs_Cutin_02",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public01",
+        "Public02",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "shiroko_riding",
+      "category": "character",
+      "display_name_cn": "砂狼白子（骑行）",
+      "path": "res://assets/library/characters/shiroko_riding.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Shiroko (Riding).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 4543.91,
+      "mesh_count": 8,
+      "triangle_count": 18880,
+      "embedded_textures_count": 9,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.0916,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "bone_count": 75,
+      "has_bip001": true,
+      "mouth_mesh_count": 2,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_End_Stand",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Original_Stand_Idle",
+        "Public01",
+        "Stand_Attack_Delay",
+        "Stand_Attack_End",
+        "Stand_Attack_Ing",
+        "Stand_Attack_Start",
+        "Stand_Reload",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "yuuka_pajama",
+      "category": "character",
+      "display_name_cn": "早濑优香（睡衣）",
+      "path": "res://assets/library/characters/yuuka_pajama.glb",
+      "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Yuuka (Pajama).glb)",
+      "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
+      "file_size_kb": 7716.3,
+      "mesh_count": 21,
+      "triangle_count": 29442,
+      "embedded_textures_count": 21,
+      "dimensions_m": {
+        "width": 2.6959,
+        "height": 2.116,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.39687,
+        "center_z_m": 0.0
+      },
+      "bone_count": 124,
+      "has_bip001": true,
+      "mouth_mesh_count": 14,
+      "has_halo": true,
+      "animations": [
+        "Cafe_Idle",
+        "Cafe_Reaction",
+        "Cafe_Walk",
+        "Exs",
+        "Exs_Cutin_01",
+        "Exs_Cutin_02",
+        "Exs_Cutin_03",
+        "Exs_Cutin_04",
+        "Exs_Cutin_05",
+        "Formation_Idle",
+        "Formation_Pickup",
+        "Kneel_Attack_Delay",
+        "Kneel_Attack_End",
+        "Kneel_Attack_Ing",
+        "Kneel_Attack_Start",
+        "Kneel_Idle",
+        "Kneel_Reload",
+        "Move_End_Kneel",
+        "Move_End_Normal",
+        "Move_Ing",
+        "Move_Jump",
+        "Normal_Attack_Delay",
+        "Normal_Attack_End",
+        "Normal_Attack_Ing",
+        "Normal_Attack_Start",
+        "Normal_Callsign",
+        "Normal_Idle",
+        "Normal_Reload",
+        "Public",
+        "Victory_End",
+        "Victory_Start",
+        "Vital_Death",
+        "Vital_Dying_Ing",
+        "Vital_Panic",
+        "Vital_Retreat"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "ba_cozy_tv_console",
+      "category": "furniture",
+      "display_name_cn": "温暖原木游戏电视柜与龟背竹盆栽",
+      "path": "res://assets/library/furniture/ba_cozy_tv_console.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 274.68,
+      "mesh_count": 42,
+      "triangle_count": 7472,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.835,
+        "height": 1.13,
+        "depth": 0.5632
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_espresso_bar_station",
+      "category": "furniture",
+      "display_name_cn": "夏莱休息室意式双头咖啡机吧台",
+      "path": "res://assets/library/furniture/ba_espresso_bar_station.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 310.76,
+      "mesh_count": 42,
+      "triangle_count": 7664,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.66,
+        "height": 1.1855,
+        "depth": 0.74
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_gamedev_arcade_cabinet",
+      "category": "furniture",
+      "display_name_cn": "千禧年游戏开发部双摇杆发光街机",
+      "path": "res://assets/library/furniture/ba_gamedev_arcade_cabinet.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 247.0,
+      "mesh_count": 34,
+      "triangle_count": 6336,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 0.78,
+        "height": 1.61,
+        "depth": 0.7918
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_gelato_dessert_counter",
+      "category": "furniture",
+      "display_name_cn": "蔚蓝咖啡厅玻璃甜点冰柜展示台",
+      "path": "res://assets/library/furniture/ba_gelato_dessert_counter.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 696.09,
+      "mesh_count": 88,
+      "triangle_count": 22644,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.7,
+        "height": 1.3904,
+        "depth": 0.76
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_loaded_bookcase",
+      "category": "furniture",
+      "display_name_cn": "满载精致原木书柜与佩洛洛奖杯",
+      "path": "res://assets/library/furniture/ba_loaded_bookcase.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 406.05,
+      "mesh_count": 59,
+      "triangle_count": 10600,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.08,
+        "height": 1.6796,
+        "depth": 0.37
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_momo_peroro_sofa",
+      "category": "furniture",
+      "display_name_cn": "佩洛洛鸡主题圆润懒人沙发与抱枕",
+      "path": "res://assets/library/furniture/ba_momo_peroro_sofa.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 534.58,
+      "mesh_count": 31,
+      "triangle_count": 19964,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.8048,
+        "height": 0.8594,
+        "depth": 0.8689
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_schale_whiteboard_partition",
+      "category": "furniture",
+      "display_name_cn": "夏莱办公室移动战术白板隔断",
+      "path": "res://assets/library/furniture/ba_schale_whiteboard_partition.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 155.41,
+      "mesh_count": 35,
+      "triangle_count": 3140,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.36,
+        "height": 1.5625,
+        "depth": 0.52
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_trinity_teaparty_set",
+      "category": "furniture",
+      "display_name_cn": "圣三一雕花圆茶几与三层英式下午茶组",
+      "path": "res://assets/library/furniture/ba_trinity_teaparty_set.glb",
+      "source_repo_or_method": "Blender 5.2.4 Procedural Subsurf/Bevel (tools/asset_pipeline/generate_ba_furniture.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 678.93,
+      "mesh_count": 53,
+      "triangle_count": 24472,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.182,
+        "height": 1.204,
+        "depth": 1.182
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_cafe_bistro_table",
+      "category": "furniture",
+      "display_name_cn": "咖啡厅双人圆桌下午茶座",
+      "path": "res://assets/library/furniture/kk_cafe_bistro_table.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (table_round_A_small_decorated + 2x chair_A -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 84.4,
+      "mesh_count": 3,
+      "triangle_count": 1612,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.2218,
+        "height": 1.332,
+        "depth": 1.11
+      },
+      "origin_check": {
+        "min_y_m": -0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_cafe_feast_table",
+      "category": "furniture",
+      "display_name_cn": "咖啡厅四人聚餐美食圆桌",
+      "path": "res://assets/library/furniture/kk_cafe_feast_table.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (table_round_A_decorated + 4x chair_stool -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 233.28,
+      "mesh_count": 5,
+      "triangle_count": 5510,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.916,
+        "height": 1.3372,
+        "depth": 2.916
+      },
+      "origin_check": {
+        "min_y_m": -0.0,
+        "center_x_m": 0.0,
+        "center_z_m": -0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_cozy_armchair",
+      "category": "furniture",
+      "display_name_cn": "暖黄单人扶手休闲椅",
+      "path": "res://assets/library/furniture/kk_cozy_armchair.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (armchair_pillows.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 36.73,
+      "mesh_count": 1,
+      "triangle_count": 614,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.152,
+        "height": 0.7834,
+        "depth": 1.024
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_dining_table_set",
+      "category": "furniture",
+      "display_name_cn": "四人温馨木质餐桌椅组",
+      "path": "res://assets/library/furniture/kk_dining_table_set.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (table_medium_long + 4x chair_A -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 92.47,
+      "mesh_count": 5,
+      "triangle_count": 1400,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.22,
+        "height": 0.9312,
+        "depth": 2.6494
+      },
+      "origin_check": {
+        "min_y_m": -0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_double_bed",
+      "category": "furniture",
+      "display_name_cn": "原木天空蓝双人床",
+      "path": "res://assets/library/furniture/kk_double_bed.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (bed_double_B.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 43.99,
+      "mesh_count": 1,
+      "triangle_count": 600,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.984,
+        "height": 0.64,
+        "depth": 1.92
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": -0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_dresser_cabinet",
+      "category": "furniture",
+      "display_name_cn": "原木双屉书画边柜",
+      "path": "res://assets/library/furniture/kk_dresser_cabinet.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (cabinet_medium_decorated.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 65.24,
+      "mesh_count": 1,
+      "triangle_count": 1018,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.5108,
+        "height": 1.352,
+        "depth": 0.7412
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_floor_lamp",
+      "category": "furniture",
+      "display_name_cn": "暖光圆罩复古落地灯",
+      "path": "res://assets/library/furniture/kk_floor_lamp.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (lamp_standing.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 28.0,
+      "mesh_count": 1,
+      "triangle_count": 320,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 0.64,
+        "height": 1.6128,
+        "depth": 0.64
+      },
+      "origin_check": {
+        "min_y_m": -0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_kitchen_prep_island",
+      "category": "furniture",
+      "display_name_cn": "厨房备餐切菜料理岛台",
+      "path": "res://assets/library/furniture/kk_kitchen_prep_island.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (kitchentable_A_large_decorated.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 98.71,
+      "mesh_count": 1,
+      "triangle_count": 1996,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.04,
+        "height": 1.311,
+        "depth": 1.36
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_kitchen_sink_counter",
+      "category": "furniture",
+      "display_name_cn": "料理水槽沥水架流理台",
+      "path": "res://assets/library/furniture/kk_kitchen_sink_counter.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (kitchentable_sink_large_decorated.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 126.01,
+      "mesh_count": 1,
+      "triangle_count": 2589,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.04,
+        "height": 1.3238,
+        "depth": 1.36
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_kitchen_stove_unit",
+      "category": "furniture",
+      "display_name_cn": "双灶料理炉与抽油烟机",
+      "path": "res://assets/library/furniture/kk_kitchen_stove_unit.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (stove_multi_decorated + extractorhood -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 136.29,
+      "mesh_count": 2,
+      "triangle_count": 2474,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.496,
+        "height": 2.176,
+        "depth": 1.5557
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_low_coffee_table",
+      "category": "furniture",
+      "display_name_cn": "原木矮茶几书植组",
+      "path": "res://assets/library/furniture/kk_low_coffee_table.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (table_low + book_set + cactus_small_A -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 51.34,
+      "mesh_count": 3,
+      "triangle_count": 724,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.776,
+        "height": 0.7578,
+        "depth": 1.11
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_nightstand_lamp",
+      "category": "furniture",
+      "display_name_cn": "原木床头柜摆件组",
+      "path": "res://assets/library/furniture/kk_nightstand_lamp.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (cabinet_small_decorated.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 43.68,
+      "mesh_count": 1,
+      "triangle_count": 464,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 0.7124,
+        "height": 1.0999,
+        "depth": 0.7506
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_plush_sofa",
+      "category": "furniture",
+      "display_name_cn": "暖黄软垫双人布艺沙发",
+      "path": "res://assets/library/furniture/kk_plush_sofa.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (couch_pillows.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 43.99,
+      "mesh_count": 1,
+      "triangle_count": 808,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.92,
+        "height": 0.7834,
+        "depth": 1.024
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_retro_mint_fridge",
+      "category": "furniture",
+      "display_name_cn": "复古薄荷绿双门冰箱",
+      "path": "res://assets/library/furniture/kk_retro_mint_fridge.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Restaurant-Bits-1.0 (fridge_A_decorated.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 110.79,
+      "mesh_count": 3,
+      "triangle_count": 2398,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.3,
+        "height": 1.625,
+        "depth": 1.456
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_woven_rug_lounge",
+      "category": "furniture",
+      "display_name_cn": "编织条纹地毯与绿植坐垫角",
+      "path": "res://assets/library/furniture/kk_woven_rug_lounge.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0 (rug_rectangle_stripes_A + pillows + cactus_medium_A -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 44.42,
+      "mesh_count": 4,
+      "triangle_count": 688,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.22,
+        "height": 0.6862,
+        "depth": 1.48
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_academy_clubhouse",
+      "category": "building",
+      "display_name_cn": "学园社团教学楼外观",
+      "path": "res://assets/library/buildings/bldg_academy_clubhouse.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 310.06,
+      "mesh_count": 81,
+      "triangle_count": 5644,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 7.4,
+        "height": 6.77,
+        "depth": 5.055
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_angel24_convenience",
+      "category": "building",
+      "display_name_cn": "基沃托斯 Angel 24 便利店外观",
+      "path": "res://assets/library/buildings/bldg_angel24_convenience.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 271.44,
+      "mesh_count": 79,
+      "triangle_count": 4364,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 6.2,
+        "height": 3.84,
+        "depth": 4.8
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_bakery_bookshop",
+      "category": "building",
+      "display_name_cn": "商店街烘焙书屋外观",
+      "path": "res://assets/library/buildings/bldg_bakery_bookshop.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 395.93,
+      "mesh_count": 87,
+      "triangle_count": 10380,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 6.08,
+        "height": 5.85,
+        "depth": 5.0
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_corner_dessert_cafe",
+      "category": "building",
+      "display_name_cn": "街角甜品咖啡馆外观",
+      "path": "res://assets/library/buildings/bldg_corner_dessert_cafe.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 463.78,
+      "mesh_count": 113,
+      "triangle_count": 10760,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 6.0,
+        "height": 6.1,
+        "depth": 5.76
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_park_gazebo_plaza",
+      "category": "building",
+      "display_name_cn": "小镇公园凉亭长椅樱花景观组",
+      "path": "res://assets/library/buildings/bldg_park_gazebo_plaza.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 370.36,
+      "mesh_count": 79,
+      "triangle_count": 9352,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 6.22,
+        "height": 3.81,
+        "depth": 5.4
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": -0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "bldg_suburban_villa",
+      "category": "building",
+      "display_name_cn": "温馨双层独栋住宅外观",
+      "path": "res://assets/library/buildings/bldg_suburban_villa.glb",
+      "source_repo_or_method": "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 301.44,
+      "mesh_count": 72,
+      "triangle_count": 6580,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 6.2,
+        "height": 6.26,
+        "depth": 5.53
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_brick_striped_store",
+      "category": "building",
+      "display_name_cn": "红白条纹棚三层砖墙商业楼",
+      "path": "res://assets/library/buildings/kk_brick_striped_store.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_E.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 103.85,
+      "mesh_count": 1,
+      "triangle_count": 1356,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.9165,
+        "height": 5.7575,
+        "depth": 4.9
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_corner_awning_shop",
+      "category": "building",
+      "display_name_cn": "街角绿白遮阳棚二层小店",
+      "path": "res://assets/library/buildings/kk_corner_awning_shop.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_A.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 69.32,
+      "mesh_count": 1,
+      "triangle_count": 828,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.8,
+        "height": 3.96,
+        "depth": 4.8
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_emerald_rooftop_apt",
+      "category": "building",
+      "display_name_cn": "森绿暖黄水塔住宅楼",
+      "path": "res://assets/library/buildings/kk_emerald_rooftop_apt.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_D.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 89.3,
+      "mesh_count": 1,
+      "triangle_count": 1118,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.5,
+        "height": 6.6825,
+        "depth": 4.5459
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_redbrick_corner_apt",
+      "category": "building",
+      "display_name_cn": "红砖水塔街区公寓楼",
+      "path": "res://assets/library/buildings/kk_redbrick_corner_apt.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_C.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 81.29,
+      "mesh_count": 1,
+      "triangle_count": 1020,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.5,
+        "height": 6.6974,
+        "depth": 4.5
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_twin_plaza_arcade",
+      "category": "building",
+      "display_name_cn": "双拼蓝棚商业街与水塔大楼",
+      "path": "res://assets/library/buildings/kk_twin_plaza_arcade.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_G.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 122.71,
+      "mesh_count": 1,
+      "triangle_count": 1711,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.6155,
+        "height": 6.8456,
+        "depth": 4.6
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kk_two_story_townhouse",
+      "category": "building",
+      "display_name_cn": "暖橙灰蓝二层街区商铺楼",
+      "path": "res://assets/library/buildings/kk_two_story_townhouse.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0 (building_B.gltf -> Blender packed GLB)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 84.93,
+      "mesh_count": 1,
+      "triangle_count": 1082,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.8,
+        "height": 3.96,
+        "depth": 4.8
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_checkout",
+      "category": "furniture",
+      "display_name_cn": "Angel 24 热食收银台",
+      "path": "res://assets/library/furniture/ba_angel24_checkout.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 298.56,
+      "mesh_count": 55,
+      "triangle_count": 10978,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.95,
+        "height": 1.1455,
+        "depth": 0.784
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_gondola",
+      "category": "furniture",
+      "display_name_cn": "Angel 24 便当零食货架",
+      "path": "res://assets/library/furniture/ba_angel24_gondola.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 431.59,
+      "mesh_count": 103,
+      "triangle_count": 10052,
+      "embedded_textures_count": 7,
+      "dimensions_m": {
+        "width": 1.85,
+        "height": 1.65,
+        "depth": 0.68
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_window_bar",
+      "category": "furniture",
+      "display_name_cn": "Angel 24 临窗热食吧台",
+      "path": "res://assets/library/furniture/ba_angel24_window_bar.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 236.14,
+      "mesh_count": 62,
+      "triangle_count": 7606,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.8,
+        "height": 1.0512,
+        "depth": 0.6284
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_aru_boss_desk",
+      "category": "furniture",
+      "display_name_cn": "便利屋 68 社长大班台",
+      "path": "res://assets/library/furniture/ba_aru_boss_desk.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 366.25,
+      "mesh_count": 99,
+      "triangle_count": 12554,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.8436,
+        "height": 1.4205,
+        "depth": 0.9322
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_bookshop_bakery_rack",
+      "category": "furniture",
+      "display_name_cn": "烘焙书屋藤篮面包架",
+      "path": "res://assets/library/furniture/ba_bookshop_bakery_rack.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 447.05,
+      "mesh_count": 98,
+      "triangle_count": 17802,
+      "embedded_textures_count": 3,
+      "dimensions_m": {
+        "width": 1.72,
+        "height": 1.65,
+        "depth": 0.6248
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_bookshop_library_wall",
+      "category": "furniture",
+      "display_name_cn": "烘焙书屋顶天立地文学书墙",
+      "path": "res://assets/library/furniture/ba_bookshop_library_wall.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 640.14,
+      "mesh_count": 106,
+      "triangle_count": 13720,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 2.15,
+        "height": 2.02,
+        "depth": 0.6826
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_cafe_bistro_booth",
+      "category": "furniture",
+      "display_name_cn": "草莓松饼双人藤编雅座",
+      "path": "res://assets/library/furniture/ba_cafe_bistro_booth.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 408.73,
+      "mesh_count": 89,
+      "triangle_count": 17788,
+      "embedded_textures_count": 3,
+      "dimensions_m": {
+        "width": 1.886,
+        "height": 0.9895,
+        "depth": 0.9
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_cafe_service_counter",
+      "category": "furniture",
+      "display_name_cn": "法式浓缩咖啡与蛋糕主吧台",
+      "path": "res://assets/library/furniture/ba_cafe_service_counter.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 523.17,
+      "mesh_count": 94,
+      "triangle_count": 17192,
+      "embedded_textures_count": 5,
+      "dimensions_m": {
+        "width": 2.25,
+        "height": 1.3135,
+        "depth": 0.862
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_gamedev_dev_cluster",
+      "category": "furniture",
+      "display_name_cn": "游戏开发部双人工位",
+      "path": "res://assets/library/furniture/ba_gamedev_dev_cluster.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 491.26,
+      "mesh_count": 98,
+      "triangle_count": 14656,
+      "embedded_textures_count": 5,
+      "dimensions_m": {
+        "width": 2.1,
+        "height": 1.377,
+        "depth": 0.8308
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_hina_upright_piano",
+      "category": "furniture",
+      "display_name_cn": "日奈的立式钢琴",
+      "path": "res://assets/library/furniture/ba_hina_upright_piano.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 434.98,
+      "mesh_count": 60,
+      "triangle_count": 10336,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.48,
+        "height": 1.2422,
+        "depth": 0.8736
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_hoshino_whale_daybed",
+      "category": "furniture",
+      "display_name_cn": "星野的鲸鱼软榻",
+      "path": "res://assets/library/furniture/ba_hoshino_whale_daybed.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 263.83,
+      "mesh_count": 37,
+      "triangle_count": 10788,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.95,
+        "height": 0.8747,
+        "depth": 1.1938
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kazusa_guitar_corner",
+      "category": "furniture",
+      "display_name_cn": "千纱的电贝斯练习角",
+      "path": "res://assets/library/furniture/ba_kazusa_guitar_corner.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 263.79,
+      "mesh_count": 79,
+      "triangle_count": 6900,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.4744,
+        "height": 1.3453,
+        "depth": 0.6935
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_antique_shelf",
+      "category": "furniture",
+      "display_name_cn": "山海经朱漆博古架",
+      "path": "res://assets/library/furniture/ba_kisaki_antique_shelf.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 371.22,
+      "mesh_count": 101,
+      "triangle_count": 13222,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.431,
+        "height": 1.808,
+        "depth": 0.4466
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_lacquer_bed",
+      "category": "furniture",
+      "display_name_cn": "妃咲的朱漆罗汉床",
+      "path": "res://assets/library/furniture/ba_kisaki_lacquer_bed.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 408.53,
+      "mesh_count": 104,
+      "triangle_count": 14480,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 2.05,
+        "height": 1.8775,
+        "depth": 1.3704
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_oriental_tea_pavilion",
+      "category": "furniture",
+      "display_name_cn": "山海经紫檀功夫茶案",
+      "path": "res://assets/library/furniture/ba_kisaki_oriental_tea_pavilion.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 466.34,
+      "mesh_count": 105,
+      "triangle_count": 14012,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.8408,
+        "height": 1.622,
+        "depth": 1.0752
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_mari_chapel_nook",
+      "category": "furniture",
+      "display_name_cn": "玛丽的彩玻赞美诗案",
+      "path": "res://assets/library/furniture/ba_mari_chapel_nook.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 396.57,
+      "mesh_count": 105,
+      "triangle_count": 15362,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.42,
+        "height": 1.527,
+        "depth": 0.761
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_midori_art_easel",
+      "category": "furniture",
+      "display_name_cn": "绿的原木画架",
+      "path": "res://assets/library/furniture/ba_midori_art_easel.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 212.53,
+      "mesh_count": 81,
+      "triangle_count": 5786,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.2906,
+        "height": 1.5486,
+        "depth": 0.8024
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_mika_canopy_bed",
+      "category": "furniture",
+      "display_name_cn": "未花的星纱四柱床",
+      "path": "res://assets/library/furniture/ba_mika_canopy_bed.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 519.79,
+      "mesh_count": 91,
+      "triangle_count": 18720,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.92,
+        "height": 1.981,
+        "depth": 1.375
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_mika_princess_vanity",
+      "category": "furniture",
+      "display_name_cn": "未花的蝴蝶结梳妆台",
+      "path": "res://assets/library/furniture/ba_mika_princess_vanity.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 478.47,
+      "mesh_count": 107,
+      "triangle_count": 18400,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.36,
+        "height": 1.5435,
+        "depth": 0.7976
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_prefect_archive_wall",
+      "category": "furniture",
+      "display_name_cn": "风纪委员会档案墙",
+      "path": "res://assets/library/furniture/ba_prefect_archive_wall.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 461.07,
+      "mesh_count": 102,
+      "triangle_count": 10818,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.8784,
+        "height": 1.92,
+        "depth": 0.5046
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_prefect_command_desk",
+      "category": "furniture",
+      "display_name_cn": "风纪委员会红木指挥台",
+      "path": "res://assets/library/furniture/ba_prefect_command_desk.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 359.34,
+      "mesh_count": 77,
+      "triangle_count": 9591,
+      "embedded_textures_count": 6,
+      "dimensions_m": {
+        "width": 2.05,
+        "height": 1.3031,
+        "depth": 1.0086
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_shiroko_road_bike_rack",
+      "category": "furniture",
+      "display_name_cn": "白子的公路车养护架",
+      "path": "res://assets/library/furniture/ba_shiroko_road_bike_rack.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 341.1,
+      "mesh_count": 88,
+      "triangle_count": 14834,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.642,
+        "height": 1.431,
+        "depth": 0.65
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_yuuka_accounting_station",
+      "category": "furniture",
+      "display_name_cn": "优香的财务工作台与拉伸角",
+      "path": "res://assets/library/furniture/ba_yuuka_accounting_station.glb",
+      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
+      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
+      "file_size_kb": 428.58,
+      "mesh_count": 95,
+      "triangle_count": 10304,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.9106,
+        "height": 1.295,
+        "depth": 0.8606
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    }
+  ]
+}
