@@ -48,8 +48,13 @@ static func room(t) -> String:
 	if t.active("dorm"):return "dorm"
 	return ""
 
+static func preferred_activity(who:String) -> String:
+	if who in LOANS:return LOANS[who][0]
+	var keys:Array=NIGHTS.keys()
+	return str(keys[posmod(who.hash(),keys.size())])
+
 static func supports(who:String,activity:String) -> bool:
-	return who in LOANS and LOANS[who][0]==activity
+	return preferred_activity(who)==activity
 
 func room_issue(t) -> String:
 	if t.eligible_teacher()!="":return t.eligible_teacher()
@@ -65,7 +70,7 @@ func opening(t) -> String:
 	return ""
 
 func decline(t,id:String) -> String:
-	if id not in t.staff.roster or id not in LOANS:return "还没来镇上"
+	if id not in t.staff.roster or not C.is_student(id):return "还没来镇上"
 	if S.Care.at_sea(t,id):return "仍在船上"
 	if t.staff.is_busy(id) and t.staff.active_job(id).get("job","")!="rest":return "还没收工"
 	var person=t.resident(id)
@@ -81,7 +86,7 @@ func together(t,activity:String,crew:Array) -> String:
 	if crew.size()<2 or crew.size()>4:return "请邀请两至四位同学。"
 	var present:={}
 	for who in crew:
-		if not who is String or who not in LOANS:return "名单里有没到场的同学。"
+		if not who is String or not C.is_student(who):return "名单里有没到场的同学。"
 		if who in present:return "每位同学只有一个座位。"
 		present[who]=true
 		var reason:=decline(t,who)
@@ -119,7 +124,7 @@ func invitation(t) -> Dictionary:
 		if supports(id,activity):
 			speaker=id
 			break
-	if not supports(speaker,activity):activity=LOANS[speaker][0]
+	if not supports(speaker,activity):activity=preferred_activity(speaker)
 	# The starter camp occupies the upgradable hall slot in the layout.
 	var venue:=room(t)
 	return {"leader":speaker,"venue":venue,"site":"hall" if venue=="camp" else venue,
@@ -131,7 +136,7 @@ func quiet(t) -> Dictionary:
 	return t.done("club_quiet","已收起今晚的提醒，按 U 仍可去活动室。")
 
 func ready(t,id:String) -> bool:
-	return id in t.staff.roster and (visits.get(id,0)>=2 or t.staff.pupils[id].outing>0)
+	return id in LOANS and id in t.staff.roster and (visits.get(id,0)>=2 or t.staff.pupils[id].outing>0)
 
 func costs(id:String) -> Dictionary:
 	if id not in LOANS or id in furniture:return {}
@@ -215,8 +220,10 @@ func restore(d:Dictionary) -> void:
 	displayed.clear()
 	best.clear()
 	records.clear()
+	for raw_id in d.get("visits",{}):
+		var sid:String=str(raw_id)
+		if C.is_student(sid):visits[sid]=C.clean_int(d.visits[raw_id])
 	for id in LOANS:
-		if d.get("visits",{}).has(id):visits[id]=C.clean_int(d.visits[id])
 		if d.get("furniture",{}).has(id):furniture[id]=C.clean_int(d.furniture[id])
 	for activity in NIGHTS:
 		var id:String=d.get("displayed",{}).get(activity,"")

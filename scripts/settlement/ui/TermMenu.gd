@@ -156,7 +156,7 @@ func _load(id:String) -> void:
 		score.text="进度不可用"
 		instruction.text="这一章没有读完，请换一章或回标题。"
 		return
-	simulation.valley_active=true
+
 	var t:=simulation.township
 	if t==null or int(t.day)!=Terms.LIST[id].time[0] or int(t.minute)!=Terms.LIST[id].time[1]:
 		score.text="进度与章节不符"

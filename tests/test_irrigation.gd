@@ -167,77 +167,52 @@ func forecast_and_live():
 	planned.sort()
 	check(f.plots.plot1.ready and f.plots.plot4.ready and actual==planned,"exact dawn water destinations "+str(actual)+" vs "+str(planned))
 
-func row_watering():
+func hand_watering():
 	open_land()
 	var f:=t.farm
 	var source:=f.members("n0")
-	check(t.row_items("glass0")==["glass0","glass1"] and t.row_items("glass3")==["glass2","glass3"],"indoor beds")
-	check(t.row_items("plot1")==["plot0","plot1","plot2"],"starting row")
-	t.copper_can=true
 	for turn in 4:
 		for dense in [false,true]:
-			for i in 16:
+			for i in source.size():
 				t.layout.pieces[source[i]]=Town.Cropland.north_site(0,i,turn,dense)
 				f.plots[source[i]].wet=false
 			t.layout.reindex()
-			var lines:=t.field_rows("n0")
-			check(lines.size()==4,"four rows after rotation")
-			for k in 4:
-				var expected:=[]
-				for j in 4:expected.append(source[j*4+k if turn%2 else k*4+j])
-				for id in expected:
-					check(t.row_items(id)==expected,"row "+str(turn)+" / "+id)
-					check(t.bottle_quote("n0",id).ids==expected,"stored water "+id)
-				check(t.manual_quote(expected.slice(0,3),"water").minutes==10,"copper can saves 5 minutes")
-				expected.reverse()
-				check(t.manual_quote(expected,"water").minutes==15,"can sweep backwards")
-			check(t.manual_quote(t.water_order("n0",source),"water").minutes==60,"full field efficient both orientations")
-	t.copper_can=false
-	check(t.manual_quote(t.water_order("n0",source),"water").minutes==80,"full field with basic can")
-	t.copper_can=true
-	var row:=t.row_items("n0_5")
-	check(row==["n0_1","n0_5","n0_9","n0_13"],"column on real ground")
+			var before:=t.save()
+			bad(t.manual(source,"water"),"reject multi-bed input")
+			bad(t.manual_quote(source,"water"),"no row discount")
+			check(t.save()==before,"rejected input costs nothing")
+			t.copper_can=dense
+			for id:String in source:
+				check(t.manual_quote([id],"water").minutes==(4 if dense else 5),"cost per bed "+id)
+				check(t.bottle_one_quote("n0",id).ids==[id],"single target "+id)
+			var stamp:=t.minute
+			good(t.manual_one("n0_5","water"))
+			check(t.minute-stamp==(4 if dense else 5),"actual minutes")
+			for id:String in source:check(f.plots[id].wet==(id=="n0_5"),"rotation keeps target "+id)
 	f.plots.n0_9.crop="wheat"
 	f.plots.n0_9.days=2
 	var stock:int=t.items.water
 	var snapshot:=t.save()
-	var plan:=t.bottle_quote("n0")
-	check(plan.ids==row and t.save()==snapshot,"prioritise thirsty crops ahead of empty soil")
+	check(t.bottle_one_quote("n0").ids==["n0_9"] and t.save()==snapshot,"prioritize the dry crop without applying")
 	t.staff.orders.temporary={"started":true,"plots":["n0_9"]}
-	bad(t.bottled_water("n0","n0_5",row),"assignment changed while reviewing")
-	check(t.items.water==stock and not f.plots.n0_1.wet,"no spend on stale quote")
-	var target:=["n0_1","n0_5","n0_13"]
-	check(t.bottle_quote("n0","n0_5").ids==target,"working pupil skipped")
-	good(t.bottled_water("n0","n0_5",target))
+	bad(t.bottled_water_one("n0","n0_9"),"student took the bed")
+	check(t.items.water==stock and not f.plots.n0_9.wet,"no spend on stale quote")
 	t.staff.orders.erase("temporary")
-	check(t.items.water==stock-1,"one unit")
-	for id:String in source:check(f.plots[id].wet==(id in target),"only selected and available "+id)
-	bad(t.bottled_water("n0","n0_5",target),"double submit")
-	check(t.items.water==stock-1,"do not charge twice")
-	open_land()
-	t.copper_can=true
-	var barrier:=B.bounds(t.layout.pieces.n0_0)
-	var loc:=Vector2i(barrier.end.x,barrier.position.y+1)
-	t.layout.set_piece("gap",B.make("fence","north",loc))
-	check(t.row_items("n0_0")==["n0_0"],"fence blocks the channel")
-	t.layout.set_piece("gap",B.make("tile","north",loc))
-	check(t.row_items("n0_0").size()==4,"flat walkway is passable")
-	t.layout.set_piece("gap",{})
+	good(t.bottled_water_one("n0","n0_9"))
+	bad(t.bottled_water_one("n0","n0_9"),"double submit")
+	check(t.items.water==stock-1,"one unit for one bed")
+	for id:String in source:check(f.plots[id].wet==(id in ["n0_5","n0_9"]),"only chosen beds "+id)
 	good(t.remove("n0_1"))
-	check(t.row_items("n0_0")==["n0_0"] and t.row_items("n0_3")==["n0_2","n0_3"],"removed bed breaks row")
-	check(t.manual_quote(["n0_0","n0_2","n0_3"],"water").minutes==15,"no long-distance copper bonus")
+	bad(t.manual_one("n0_1","water"),"stored bed unavailable")
 	good(t.move("n0_1",t.layout.stored.n0_1))
-	check(t.row_items("n0_1").size()==4,"restoration rejoins the row")
 	save_load()
-	check(t.row_items("n0_1").size()==4,"row reconstructed on load")
 	jump(19)
-	var now:=t.bottle_quote("n0","n0_2")
-	good(t.bottled_water("n0","n0_2",now.ids))
-	for id:String in t.farm.members("n0"):check(t.farm.plots[id].prewater==(id in now.ids),"overnight water "+id)
+	good(t.bottled_water_one("n0","n0_2"))
+	for id:String in t.farm.members("n0"):check(t.farm.plots[id].prewater==(id=="n0_2"),"overnight water "+id)
 
 func run():
 	SLOT="user://qa_irrigation_slot.json"
-	row_watering()
+	hand_watering()
 	forecast_and_live()
 	shared_water()
 	install_and_upgrade()

@@ -5,7 +5,7 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const F=preload("res://scripts/settlement/Fields.gd")
 const Meals=preload("res://scripts/settlement/Meals.gd")
 const OPS:={"smart":"随手","water":"浇水","sow":"播种","harvest":"收获","fertilize":"施肥","look":"查看","edit":"整地"}
-const KEYS:=["farms","pantry","altar","sale","kitchen","seeds","tools","batch","field","irrigation"]
+const KEYS:=["farms","pantry","altar","sale","kitchen","seeds","tools","field","irrigation"]
 const Desk=preload("res://scripts/settlement/ui/Desk.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 var pantry_pages:=preload("res://scripts/settlement/ui/Storeroom.gd").new()
@@ -32,7 +32,6 @@ func render(desk,key:String,args:Dictionary) -> void:
 		"tools":tools()
 		"farms":directory.open(h,args)
 		"field":plots(args)
-		"batch":batch(args)
 		"irrigation":irrigation(args)
 
 func stock(args:Dictionary) -> void:
@@ -82,11 +81,6 @@ func _equip(tool:String) -> void:
 	h.action_kind=tool
 	h.close()
 	h.toast("工具 · "+OPS[tool]+"　按 1 切回随手")
-
-func batch(args:Dictionary) -> void:
-	fields.confirm(h,args)
-
-
 
 func plots(args:Dictionary) -> void:
 	fields.open(h,args)

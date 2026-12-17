@@ -28,7 +28,7 @@ func render(desk,which:String) -> void:
 		h.section("调整音量")
 		_slider("master","总音量",sound.get_master_volume())
 		for key in CAPTION:_slider(key,CAPTION[key],sound.trims[key])
-		h.paragraph("总音量和静音在街区与小镇共用。下面四项只影响四季篇。设置自动保存在本机。")
+		h.paragraph("总音量和静音适用于整个游戏。设置自动保存在本机。")
 		h.footer("试听浇水",sound.play_ui_chime.bind("watering"),U.SOFT)
 		h.footer("恢复默认",_reset,U.SOFT)
 	else:

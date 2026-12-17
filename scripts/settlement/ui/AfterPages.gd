@@ -85,7 +85,7 @@ func _attend() -> void:
 		var name_row:=U.row(detail)
 		U.label(name_row,C.name_of(who),16,U.IRIS,true)
 		if Club.supports(who,choice):U.tag(name_row,"喜欢这项",U.SUN,U.CINNAMON)
-		var favorite:String=Club.NIGHTS[Club.LOANS[who][0]][0]
+		var favorite:String=Club.NIGHTS[Club.preferred_activity(who)][0]
 		var label:String="喜欢"+favorite+"  ·  来过 %d 次"%social.visits.get(who,0)
 		U.label(detail,reason if reason!="" else label,14,U.CINNAMON if reason!="" else U.MUTED)
 		var action:=U.button(card,"已选" if selected else "邀请",_select.bind(who),U.IRIS if selected else U.PAPER,75,38)

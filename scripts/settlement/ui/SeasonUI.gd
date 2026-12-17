@@ -32,8 +32,13 @@ var journal_pages:=JournalPages.new()
 const SeaPages=preload("res://scripts/settlement/ui/SeaPages.gd")
 var voyages:=SeaPages.new()
 var mines:=preload("res://scripts/settlement/ui/MinePages.gd").new()
+var recruit_pages:=preload("res://scripts/settlement/ui/RecruitPages.gd").new()
 
 func make_page(which:String,args:Dictionary) -> void:
+	if which=="recruit":
+		recruit_pages.render(self,args)
+		return
+	recruit_pages.stop_bgm(false)
 	if which=="term":
 		_term_page()
 		return
@@ -218,7 +223,16 @@ func tick(delta:float) -> void:
 	if land.zone=="mine" and mode=="":mines.refresh(delta)
 	elif land.zone in ["map","aboard","island"] and mode=="":voyages.tick()
 
+func close() -> void:
+	recruit_pages.cleanup_all(false)
+	super()
+
+func _exit_tree() -> void:
+	recruit_pages.cleanup_all(true)
+
 func _unhandled_input(e:InputEvent) -> void:
+	if recruit_pages._active_stage!=null and is_instance_valid(recruit_pages._active_stage):
+		return
 	if land!=null and land.zone=="mine" and mode=="":
 		mines.input(e)
 		return

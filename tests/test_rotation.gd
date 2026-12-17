@@ -93,10 +93,10 @@ func relocation():
 	prepare()
 	good(t.rotation.set_plan(t,["garden","n0"],["wheat","carrot"]))
 	good(t.rotation.set_plan(t,["n1"],["bean"]))
-	good(t.manual(["n0_0","plot3","plot4","n0_6"],"sow","wheat"))
-	good(t.manual(["n0_0","plot3","plot4","n0_6"],"water"))
+	good(Hands.play(t,["n0_0","plot3","plot4","n0_6"],"sow","wheat"))
+	good(Hands.play(t,["n0_0","plot3","plot4","n0_6"],"water"))
 	jump(6)
-	good(t.manual(["n0_0","plot3","plot4","n0_6"],"harvest"))
+	good(Hands.play(t,["n0_0","plot3","plot4","n0_6"],"harvest"))
 	var loc:Dictionary=t.layout.pieces.n0_0.duplicate()
 	good(t.remove("n0_0"))
 	save_load()
@@ -144,10 +144,10 @@ func office_rows():
 	# share their field, while the one available driver only takes a valid run.
 	var beds:=t.farm.members("n0")
 	var half:=beds.slice(8)
-	good(t.manual(half,"sow","wheat"))
-	good(t.manual(half,"water"))
+	good(Hands.play(t,half,"sow","wheat"))
+	good(Hands.play(t,half,"water"))
 	jump(6)
-	good(t.manual(half,"harvest"))
+	good(Hands.play(t,half,"harvest"))
 	check(progress(beds[0])==0 and progress(half[0])==1,"two seed requirements")
 	var offers:=t.rotation.eligible(t,"n0")
 	check(offers.wheat==beds.slice(0,8) and offers.bean==half,"eligible by bed")
@@ -212,12 +212,12 @@ func simulation(tended:=true):
 		var opening_balance:=t.points
 		var region:=t.farm.members("n0")
 		var ripe:=region.filter(func(id):return t.farm.plots[id].ready)
-		if ripe:good(t.manual(ripe,"harvest"))
+		if ripe:good(Hands.play(t,ripe,"harvest"))
 		var batches:=t.rotation.eligible(t,"n0")
-		for crop:String in batches:good(t.manual(batches[crop],"sow",crop))
+		for crop:String in batches:good(Hands.play(t,batches[crop],"sow",crop))
 		var dry:=region.filter(func(id):return t.farm.plots[id].crop!="" and not t.farm.plots[id].wet)
 		irrigation+=dry.size()
-		if tended and dry:good(t.manual(dry,"water"))
+		if tended and dry:good(Hands.play(t,dry,"water"))
 		harvest_total+=t.farm.count()
 		var money:=0
 		for crop:String in C.CROPS:
@@ -267,25 +267,27 @@ func forecast_cases():
 	for line:Dictionary in open.tended.days:
 		if line.date>open.tended.through:check(line.weather=="","unknown weather never shown")
 
-func mixed_seed_batch():
+func mixed_seed_clicks():
 	prepare(1)
 	var beds:=t.farm.members("n0")
 	var first:=beds.slice(0,8)
 	good(t.rotation.set_plan(t,["n0"],["wheat","bean",R.REST]))
 	check(t.smart_for(first[0])=="calendar","default tool follows plan")
-	good(t.manual(first,"calendar","carrot"))
-	good(t.manual(first,"water"))
+	good(Hands.play(t,first,"calendar","carrot"))
+	good(Hands.play(t,first,"water"))
 	jump(6)
-	good(t.manual(first,"harvest"))
-	var quote:=t.manual_quote(beds,"calendar","carrot")
-	check(quote.varieties=={"wheat":8,"bean":8} and quote.cost==48 and quote.minutes==80,"mixed cost and time")
+	good(Hands.play(t,first,"harvest"))
 	var balance:=t.points
-	t.points=12
-	var subset:=t.manual_quote(beds,"calendar")
-	check(subset.cost==12 and subset.ids.size()==10 and subset.varieties.wheat==8,"free units still accessible")
+	bad(t.manual_quote(beds,"calendar"),"one quote per selected bed")
+	for id:String in beds:
+		var quote:=t.manual_quote([id],"calendar","carrot")
+		check(quote.ok and quote.minutes==5 and quote.cost==(6 if first.has(id) else 0),"separate quotes for each rotation")
+	t.points=0
+	bad(t.manual_one(first.front(),"calendar"),"bean seed requires funds")
+	check(t.manual_quote([beds.back()],"calendar").ok,"free seed remains accessible")
 	t.points=balance
 	var old_time:=t.minute
-	good(t.manual(beds,"calendar","carrot"))
+	good(Hands.play(t,beds,"calendar","carrot"))
 	check(t.minute==old_time+80. and balance-t.points==48,"real mixed planting")
 	for id in beds:
 		check(t.farm.plots[id].crop==("bean" if first.has(id) else "wheat"),"distinct seeds")
@@ -293,18 +295,18 @@ func mixed_seed_batch():
 	prepare(1)
 	good(t.rotation.set_plan(t,["n0"],[R.REST,"wheat"]))
 	check(t.smart_for("n0_0")=="inspect","fallow protected")
-	bad(t.manual(t.farm.members("n0"),"calendar"),"no schedule available")
+	bad(Hands.play(t,t.farm.members("n0"),"calendar"),"no schedule available")
 	good(t.manual(["n0_0"],"sow","wheat"),"manual tool remains an explicit override")
 	check(R.state(t.rotation.plans.n0,"n0_0").planted==0,"rest not consumed")
 	prepare(1)
 	good(t.rotation.set_plan(t,["n0"],["bean"]))
 	assign(2,"sow",0,{"group":"n0","crop":"wheat"})
 	var previous:=t.points
-	var user:=t.manual(beds,"calendar")
+	var user:=Hands.play(t,beds,"calendar")
 	good(user)
 	var duty:=t.staff.active_job(DRIVER)
 	var worker:=t.staff.active_job(t.staff.roster[2])
-	check(worker.plots.size()==4 and user.count==12 and t.points==previous-12*6,"claim during batch protected")
+	check(worker.plots.size()==4 and user.count==12 and t.points==previous-12*6,"claim between clicks protected")
 	check(user.ids.filter(func(id):return id in worker.plots).is_empty(),"no overlap with staff")
 	check(duty.job=="rest","no extra worker")
 
@@ -340,7 +342,7 @@ func run():
 	simulation()
 	simulation(false)
 	forecast_cases()
-	mixed_seed_batch()
+	mixed_seed_clicks()
 	validation()
 	if is_instance_valid(sim):sim.free()
 	print("PASS" if not errors else "FAIL"," rotation ",tests-errors,"/",tests)

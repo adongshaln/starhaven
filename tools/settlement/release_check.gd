@@ -101,6 +101,7 @@ func book_tour(t,h) -> void:
 	if h.mode!="satchel" or h.satchel.section!=1:fail("school bag switching");return
 	await capture("pack_satchel")
 	await click("种子名录")
+	await click("全部 20 种")
 	await click("南瓜")
 	if h.mode!="seeds" or not h.farm_pages.picker.accept.disabled:fail("seed eligibility");return
 	await click("胡萝卜")
@@ -116,7 +117,7 @@ func book_tour(t,h) -> void:
 	if not h.river.lens.active or h.river.lens.sites.size()!=6:fail("field lens");return
 	await capture("pack_lens")
 	await click("田区一览")
-	if h.mode!="farms" or h.farm_pages.directory.counts!=[1,1,0,1,1]:fail("field filters");return
+	if h.mode!="farms" or h.farm_pages.directory.counts!=[1,1,0,1,1,1]:fail("field filters");return
 	await click("缺水")
 	await capture("pack_areas")
 	await click("喷灌")
@@ -129,14 +130,11 @@ func book_tour(t,h) -> void:
 	await click("田况本")
 	if h.mode!="field" or h.current_plot!="plot2":fail("field pin to dry plot");return
 	await capture("pack_field")
-	await key(KEY_SPACE)
-	await click("只选缺水")
-	await click("浇水 1 畦")
-	if h.mode!="batch":fail("dry selection count");return
-	await capture("pack_batch")
+	await click("缺水")
+	if h.mode!="field" or h.current_plot!="plot2":fail("find a single dry bed");return
 	await click("关闭")
 	await key(KEY_6)
-	if h.river.lens.active or t.farm.plots.plot2.wet:fail("checking the batch watered a plot");return
+	if h.river.lens.active or t.farm.plots.plot2.wet:fail("inspection watered a bed");return
 	await key(KEY_F)
 	await click("木石与加工品")
 	await click("铜锭")
@@ -190,6 +188,50 @@ func book_tour(t,h) -> void:
 		fail("browsing changed time, farm or shifts")
 		return
 	print("PASS navigation and inventory previews")
+
+func recruitment(t,h) -> void:
+	const Registry=preload("res://scripts/settlement/StudentRegistry.gd")
+	const Ceremony=preload("res://scripts/settlement/ui/GachaStage.gd")
+	var embedded:=0
+	for id:String in Registry.get_all_ids():
+		var path:String=Registry.get_entry(id).glb_path
+		if path.contains("/characters_all/"):
+			var file:=FileAccess.open(path,FileAccess.READ)
+			if not file or file.get_32()!=0x46546c67:fail("unreadable GLB "+id);return
+			embedded+=1
+		elif not ResourceLoader.exists(path):fail("missing scene "+id);return
+	if Registry.count()<281 or embedded<265:fail("incomplete student catalog");return
+	print("CHECK catalog ",Registry.count()," including ",embedded," embedded GLBs")
+	var old:Array=t.staff.roster.duplicate()
+	var before:int=t.gacha.pyroxene
+	await key(KEY_F2)
+	var ui=h.recruit_pages
+	if h.mode!="recruit" or not is_instance_valid(ui._bgm_player) or not ui._bgm_player.playing:fail("recruit music");return
+	await capture("pack_recruit")
+	await click("✦ 十连招募")
+	var stage=ui._active_stage
+	if not is_instance_valid(stage):fail("ceremony");return
+	for art:String in [Ceremony.ART_BG_BLUE,Ceremony.ART_BG_PINK,Ceremony.ART_GUIDE_BLUE,Ceremony.ART_GUIDE_PINK]:
+		if stage._load_art(art)==null:fail("missing art "+art);return
+	await tree.create_timer(.65).timeout
+	await capture("pack_invitation")
+	await click("跳过演出")
+	await tree.create_timer(1.7).timeout
+	if t.gacha.total_pulls!=10 or t.gacha.pyroxene!=before-1200 or t.staff.roster!=old:fail("pull changed the roster or price");return
+	await capture("pack_draws")
+	await click("查看待邀请")
+	if ui.opts.get("filter")!="waiting":fail("pending filter");return
+	await capture("pack_waiting")
+	await click("邀请入镇")
+	if t.staff.roster.size()!=old.size()+1 or t.staff_limit()!=4:fail("admission limits");return
+	var admitted:String=t.staff.roster.back()
+	if not t.gacha.has_owned(admitted) or t.resident(admitted)==null:fail("missing resident");return
+	await capture("pack_student")
+	await click("关闭")
+	var actor=h.land.students.get(admitted)
+	if not is_instance_valid(actor) or actor.loaded_mesh_count<1:fail("missing town model "+admitted);return
+	print("CHECK admitted ",admitted," meshes ",actor.loaded_mesh_count)
+	await capture("pack_enrolled")
 
 func journey() -> void:
 	if not await arrive(Shelf.TITLE):fail("title");return
@@ -251,7 +293,7 @@ func journey() -> void:
 			if advice.is_empty() or h.mode!="":fail("guide interrupted");return
 			await click(advice.title)
 			match advice.action:
-				"batch":await click("确认")
+				"field_action":await click("照料这一畦")
 				"sale":
 					await capture("pack_sacrifice")
 					await click("确认献祭")
@@ -279,16 +321,18 @@ func journey() -> void:
 			if h.mode!="" and h.mode!="morning":await click("关闭")
 			if i==5:await capture("pack_home")
 		await capture("pack_dawn")
-	if town.day!=2 or town.points!=48 or town.farm.ready_count()!=6 or town.joy!=43 or not town.active("kitchen"):
+	if town.day!=2 or town.points!=48 or town.farm.ready_count()!=4 or town.joy!=43 or not town.active("kitchen"):
 		fail("unexpected farm "+str([town.day,town.points,town.farm.ready_count(),town.joy]));return
 	if h.mode!="":await click("关闭")
 	if phase=="new":
+		await recruitment(town,h)
+		if issues>0:return
 		await key(KEY_B)
 		await click("建造农田")
 		await click("原地改造")
 		await click("确认改造")
 		await tree.create_timer(.67).timeout
-		if not town.layout.pieces.plot0.get("earth",false) or town.items.loam!=12 or town.farm.ready_count()!=6:fail("retrofit kept neither crops nor soil");return
+		if not town.layout.pieces.plot0.get("earth",false) or town.items.loam!=12 or town.farm.ready_count()!=4:fail("retrofit kept neither crops nor soil");return
 		if h.land.farm_gates.leaves.is_empty():fail("missing gates");return
 		await capture("pack_earth")
 		await click("菜单")
@@ -300,6 +344,9 @@ func journey() -> void:
 		await capture("pack_slots")
 	else:
 		if not town.layout.pieces.plot0.get("earth",false) or town.items.loam!=12 or h.land.farm_gates.leaves.is_empty():fail("earth, gates or loam missing on relaunch");return
+		if town.gacha.total_pulls!=10 or town.staff.roster.size()!=5:fail("recruit save lost");return
+		var id:String=town.staff.roster.back()
+		if not town.gacha.has_owned(id) or town.resident(id)==null:fail("lost admitted student");return
 		await capture("pack_resume")
 		await click("菜单")
 		await click("经营手册")
@@ -317,7 +364,7 @@ func journey() -> void:
 		if issues==0:await evening_farm(town,h)
 	if issues==0:
 		var f:=FileAccess.open(out.path_join(phase+".ok"),FileAccess.WRITE)
-		f.store_string("PASS "+phase+" · 2 days, 48 points, joy 43, 6 ripe plots")
+		f.store_string("PASS "+phase+" · 2 days, 48 points, joy 43, 4 ripe plots")
 		f.close()
 		print("PASS ",phase)
 	if phase=="new":
@@ -701,9 +748,7 @@ func northern_fields(t,h) -> void:
 	if h.mode!="field" or h.farm_pages.fields.current!=plots[9]:fail("3D bed address");return
 	await capture("pack_selected_field")
 	await key(KEY_R)
-	if not h.farm_pages.fields.choosing or h.farm_pages.fields.marked!=t.row_items(plots[9]) or h.farm_pages.fields.marked.size()!=4:fail("plot to physical row");return
-	await capture("pack_selected_row")
-	await key(KEY_ESCAPE)
+	if h.mode!="field" or h.farm_pages.fields.current!=plots[9]:fail("field remains on one bed");return
 	await key(KEY_ESCAPE)
 	if h.mode!="lot" or h.works_pages.atlas.details.chosen!=plots[9]:fail("back to selected 3D bed");return
 	await click("关闭")

@@ -139,7 +139,7 @@ func _options(lead:bool) -> Array:
 		var order:=0 if _present(id) else 100
 		if qualified!="":order+=1000
 		order+=-grade if lead else grade
-		if C.STUDENTS[id][1]==subject:order-=1
+		if C.student_interest(id)==subject:order-=1
 		list.append([order,id])
 	list.sort_custom(func(a,b):return a[0]<b[0])
 	return list.map(func(row):return row[1])

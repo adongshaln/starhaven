@@ -30,10 +30,10 @@ func render(desk,args:Dictionary) -> void:
 	var top:=U.col(card,5,true)
 	top.size_flags_vertical=Control.SIZE_SHRINK_CENTER
 	var status:=S.state_of(t.resident(id))
-	U.label(top,C.name_of(id)+"　·　"+C.STUDENTS[id][1]+"兴趣",18,U.IRIS,true)
+	U.label(top,C.name_of(id)+"　·　"+C.student_interest(id)+"兴趣",18,U.IRIS,true)
 	U.label(top,"精力 %d　心情 %d　压力 %d　谈心 %d 次"%[status.x,status.y,status.z,p.talks],15,U.INK)
 	if p.warn or p.stop:U.wrap(top,S.Care.concerns(t,id)[0].reason,14,U.CINNAMON)
-	else:U.wrap(top,"想"+C.STUDENTS[id][2]+"。",15,U.INK)
+	else:U.wrap(top,"想"+C.student_dream(id)+"。",15,U.INK)
 	if tab_index==0:free_time()
 	elif tab_index==1:study()
 	else:steward()
@@ -50,15 +50,16 @@ func free_time() -> void:
 		var options:=U.row(h.body,7)
 		for topic in t.conversation_topics(id):
 			U.grow(U.button(options,T.TOPICS[topic],_chat.bind(topic),U.IRIS,0,43,16))
-	h.section("只属于她的半小时")
-	var details:Array=Side.MOMENTS[id]
-	var label:String=details[0]
-	var time_range:="%s 至 %s　·　信任达到 5"%[C.clock(details[3]),C.clock(details[4])]
-	var issue:=t.personal_issue(id)
-	var msg:=time_range+("\n"+issue if issue!="" else "\n现在有空，一起去吧。")
-	var line=h.inline_item(h.body,label,msg,ICON[C.STUDENTS[id][1]],U.SOFT,71)
-	if p.outing>0:U.button(line,"回忆",h.read_event.bind("activity/"+id),U.MINT,94)
-	else:U.button(line,"一起去",_outing,U.IRIS,94).disabled=issue!=""
+	if C.is_student(id):
+		h.section("只属于她的半小时")
+		var details:Array=Side.moment_of(id)
+		var label:String=details[0]
+		var time_range:="%s 至 %s　·　信任达到 5"%[C.clock(details[3]),C.clock(details[4])]
+		var issue:=t.personal_issue(id)
+		var msg:=time_range+("\n"+issue if issue!="" else "\n现在有空，一起去吧。")
+		var line=h.inline_item(h.body,label,msg,ICON[C.student_interest(id)],U.SOFT,71)
+		if p.outing>0:U.button(line,"回忆",h.read_event.bind("activity/"+id),U.MINT,94)
+		else:U.button(line,"一起去",_outing,U.IRIS,94).disabled=issue!=""
 	if "W03" in t.tasks.accepted and t.tasks.accepted.W03.who==id:
 		U.button(h.body,"放学后　·　去教室赴约",h.visit_ui.bind("request",{"code":"W03"}),U.SUN)
 	if id in t.staff.requests:U.button(h.body,"她想换一班　·　听听原因",h.visit_ui.bind("updates"),U.BLUSH)

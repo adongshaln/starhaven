@@ -52,7 +52,7 @@ func _tag_status(id:String) -> String:
 	if p.cert and p.pilot:return "持双证"
 	if p.cert:return "驾驶员"
 	if p.pilot:return "领航员"
-	return C.STUDENTS[id][1]+"兴趣"
+	return C.student_interest(id)+"兴趣"
 
 func _class_name(order:Dictionary) -> String:
 	var title:=S.job_name(order.job)
@@ -466,7 +466,7 @@ func student(args:Dictionary) -> void:
 	var info:=U.col(hero,6,true)
 	info.size_flags_vertical=Control.SIZE_SHRINK_CENTER
 	U.label(info,_tag_status(id)+"　·　出勤 %d 班"%data.worked,17,U.IRIS,true)
-	U.wrap(info,"想"+C.STUDENTS[id][2]+"。",15,U.INK)
+	U.wrap(info,"想"+C.student_dream(id)+"。",15,U.INK)
 	var now:=S.state_of(t.resident(id))
 	U.label(info,"精力 %d      心情 %d      压力 %d"%[now.x,now.y,now.z],15,U.INK)
 	var holder:=U.col(hero,7)
@@ -562,7 +562,7 @@ func academy(args:Dictionary) -> void:
 	h.inline_item(h.body,"农机排程课","机械 1 级后报名一次模拟练习，需 120 点。实考三题答对两题即通过，可免费补考，或安排一班老师辅导。","tractor",U.MINT,88)
 	if not t.active("shed"):
 		U.button(h.body,"先建农机棚，开放机械课程",h.visit_ui.bind("blueprint",{"id":"shed"}),U.SUN)
-	elif not t.tractor:U.button(h.body,"先取得证照也可以　·　购置拖拉机 900 点",_tractor,U.SUN)
+	elif not t.tractor:U.button(h.body,"先考证也可以　·　去冶炼房制造农机",h.visit_ui.bind("mines",{"tab":1}),U.SUN)
 	for id:String in s.roster:
 		if selected!="" and selected!=id:continue
 		var p:Dictionary=s.pupils[id]
@@ -573,7 +573,7 @@ func academy(args:Dictionary) -> void:
 		info.size_flags_vertical=Control.SIZE_SHRINK_CENTER
 		U.label(info,C.name_of(id)+"     机械 %d 级　航务 %d 级　水利 %d 级"%[grade,s.level(id,"航务"),s.level(id,"水利")],16,U.IRIS,true)
 		var step:String="上两班机械基础课，累计 2 点经验"
-		if p.cert:step="驾驶证已登记"+(" · 可独立作业" if t.tractor else " · 等待购入农机")
+		if p.cert:step="驾驶证已登记"+(" · 可独立作业" if t.tractor else " · 等待造好农机")
 		elif p.pending:step="三张排程表等老师批阅"
 		elif p.mistake!="":step="上次错题 · "+p.mistake+"，补考免费"
 		elif p.practice:step="模拟练习完成 · 可以考试"
@@ -600,9 +600,6 @@ func academy(args:Dictionary) -> void:
 	h.footer("水利课",h.visit_ui.bind("staff",{"job":"hydro"}),U.SOFT)
 	h.footer("航务课",h.visit_ui.bind("staff",{"job":"pilot"}),U.SOFT)
 	h.footer("查看班表",h.visit_ui.bind("staff"))
-
-func _tractor() -> void:
-	if h.handle(t.buy_tractor()):h.redraw()
 
 func _course(id:String,job:String) -> void:
 	var next:=S.next_slot(t)

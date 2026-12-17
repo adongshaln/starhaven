@@ -36,7 +36,7 @@ def prepare(src, template):
     # Explicit list keeps .godot, user settings, production credentials,
     # draft stories and the authors' working files outside all exports.
     src.mkdir()
-    for directory in ["scripts", "assets", "scenes"]:
+    for directory in ["scripts", "assets", "scenes", "addons"]:
         shutil.copytree(ROOT / directory, src / directory, ignore=shutil.ignore_patterns(".DS_Store", "*.tmp", ".*.swp"))
     presets = (ROOT / "export_presets.cfg").read_text()
     if template:
@@ -87,7 +87,7 @@ def verify(godot, src, config, root, logs):
             if stamp.exists():
                 raise FileExistsError(stamp)
             checked([exe, "--windowed", "--audio-driver", "Dummy", "--resolution", "1280x800",
-                     "--quit-after", "4800", "--log-file", logs / (phase + ".engine")],
+                     "--quit-after", "12000", "--log-file", logs / (phase + ".engine")],
                     logs / (phase + ".log"), root, {"STARHAVEN_CHECK_OUT": str(logs), "STARHAVEN_PHASE": phase},
                     timeout=210)
             print(stamp.read_text(), flush=True)

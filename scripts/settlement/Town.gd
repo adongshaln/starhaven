@@ -10,7 +10,7 @@ const DATA:=["items","flags","built","projects","modules","investments","ledger"
 	"papers","mine","seen_ore","stored_fields","repaid_days"]
 const LISTS:=["reports","notes","pending_retire","crew_aftercare"]
 
-func new_game(sim,world_seed:int,town_name:="星穗镇",legacy:=false) -> void:
+func new_game(sim,world_seed:int,town_name:="星穗镇") -> void:
 	engine=sim
 	day=sim.current_day
 	minute=sim.game_minutes
@@ -19,51 +19,15 @@ func new_game(sim,world_seed:int,town_name:="星穗镇",legacy:=false) -> void:
 	star_name=town_name.strip_edges().left(12)
 	if star_name=="":star_name="星穗镇"
 	weather=forecast(day)
-	if legacy:
-		_from_valley(sim.valley)
-		dining.synchronize(self)
-	else:book.opening(day)
+	book.opening(day)
 	ledger=fresh_page()
 	farm.new_prices(self)
 	if minute>=360 and weather=="rainy":farm.wet_by_rain()
+	gacha.last_daily_day=day
+	gacha.sync_with_roster(staff.roster)
 	tasks.check(self)
 
-func _from_valley(old) -> void:
-	book.legacy_arrival(day)
-	flags.legacy=true
-	first_bell=minute>480
-	points=old.points
-	joy=old.joy
-	harvests=old.harvests
-	meals=old.meals
-	if old.meal_day==day:pots=1;fed=true
-	if old.total_offered>0 or not old.built.is_empty():flags.offered=day
-	if harvests>0:flags.wheat=day
-	for key:String in old.stock:farm.deposit(key,old.stock[key])
-	for key:String in old.built:
-		if not key in C.PROJECTS:continue
-		layout.set_piece(key,layout.candidate(key))
-		built[key]=day
-		investments[key]={"cost":old.PLANS[key].cost}
-		score+=int(C.PROJECTS[key].get("score",0))
-	if active("glasshouse"):farm.unlock("glass")
-	for i in 9:
-		var k:="plot"+str(i)
-		var p:=Fields.empty("garden",i,i>=old.plot_count())
-		if not p.locked:layout.pieces[k].kind="soil"
-		if i<old.plots.size() and not old.plots[i].is_empty():
-			var before:Dictionary=old.plots[i]
-			p.crop=before.crop
-			p.wet=before.wet
-			p.ready=old.stage(i)==3
-			p.trial_duration=float(old.CROPS[p.crop].minutes)/old.growth_rate()
-			p.trial=0.0 if p.ready else maxf(.01,p.trial_duration-float(before.age)/old.growth_rate())
-		farm.plots[k]=p
-	layout.reindex()
-	farm.selected=old.selected_seed if old.selected_seed in C.CROPS else "wheat"
-	book.note("legacy",day,"从旧农园带来的行李","小镇点数、作物、建筑和街区关系已带过来。田里这一茬按剩余时间成熟，下一次播种起按天生长。井边能接水，喷灌需要另装设备。")
-
-func street_weather() -> String:
+func audio_weather() -> String:
 	return "cloudy" if weather in ["wind","snow"] else weather
 
 func next_bell() -> int:
@@ -108,6 +72,8 @@ func pass_time(end_minute:float) -> void:
 			360:
 				staff.wake(self)
 				districts.dawn(self)
+				var daily_pyro:int=gacha.on_new_day(day)
+				if daily_pyro>0:ledger.affairs.append("晨间招募福利 · 青辉石 +%d"%daily_pyro)
 				var prewet:=_wet()
 				if weather=="rainy":
 					farm.wet_by_rain()
@@ -241,6 +207,7 @@ func team_results(actions:Array,half:int) -> void:
 			ledger.affairs.append(guidance)
 			remember(other.who,guidance)
 	if not actions.is_empty():
+		gacha.grant_pyroxene(30,"收工奖励")
 		var msg:="上午收工" if half==0 else "下午收工"
 		notify(msg+" · %d 人完成工作"%actions.size())
 	tasks.check(self)
@@ -249,7 +216,7 @@ func save() -> Dictionary:
 	var data:={"version":VERSION,"name":star_name,"weather":weather,"last_crop":last_crop,
 		"layout":layout.save(),"farm":farm.save(),"staff":staff.save(),"sea":sea.save(),"office":office.save(),"orchard":orchard.save(),"preserves":preserves.save(),"market":market.save(),"districts":districts.save(),
 		"club":club.save(),"lessons":lessons.save(),"counter":counter.save(),"rotation":rotation.save(),
-		"tasks":tasks.save(),"book":book.save(),"fairs":fairs.save(),"dining":dining.save()}
+		"tasks":tasks.save(),"book":book.save(),"fairs":fairs.save(),"dining":dining.save(),"gacha":gacha.save()}
 	for key in NUMBERS+SWITCHES:data[key]=get(key)
 	for key in DATA+LISTS:data[key]=get(key).duplicate(true)
 	return data
@@ -283,6 +250,7 @@ func restore(sim,data:Dictionary) -> void:
 	districts.restore(C.copy_data(data.get("districts"),{}))
 	club.restore(C.copy_data(data.get("club"),{}))
 	staff.restore(data.staff)
+	gacha.restore(self,C.copy_data(data.get("gacha"),{}))
 	lessons.restore(C.copy_data(data.get("lessons"),{}))
 	counter.restore(C.copy_data(data.get("counter"),{}))
 	for ticket:Dictionary in staff.orders.values():

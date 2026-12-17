@@ -8,6 +8,7 @@ static func music() -> String:
 	var lines:=PackedStringArray(["四季篇配乐",""])
 	for key in Sound.TITLES:lines.append(Sound.TITLES[key]+"    /    "+key)
 	lines.append("\n动作音效    /    "+str(Sound.SOUNDS.size())+" 种")
+	lines.append("\n招募大厅    /    Connected Sky")
 	lines.append("\n原项目收录的配乐和环境声")
 	var path:="res://assets/audio/CREDITS.json"
 	if not FileAccess.file_exists(path):return "\n".join(lines)
@@ -53,6 +54,8 @@ static func read(tab:int) -> String:
 
 模型清单中记录的部分角色素材来源
 https://github.com/lihaohong6/BlueArchiveModels
+https://github.com/kotonbu/BlueArchiveModels
+招募图鉴资料    /    SchaleDB 中文数据
 
 清单将这些模型标为同人提取素材，供非商业同人项目参考。公开下载不代表开放授权。请勿将试玩包作为素材授权凭证。
 

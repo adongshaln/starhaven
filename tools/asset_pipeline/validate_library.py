@@ -284,12 +284,279 @@ METADATA = {
         "Blender 5.2.4 Architectural Diorama (tools/asset_pipeline/generate_town_buildings.py)",
         "Project Original / CC0",
     ),
+    # --- P-Group CC0 Cozy Furniture (TinyTreats & Quaternius, 10) ---
+    "tt_charming_kitchen_sink": (
+        "蜜木流理水槽料理台",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Charming-Kitchen-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_charming_hearth_stove": (
+        "薄荷双灶暖锅料理炉",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Charming-Kitchen-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_bakery_display_table": (
+        "草莓蛋糕烘焙甜品台",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Baked-Goods-1.0 + Charming-Kitchen + Pleasant-Picnic (convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_picnic_lounge_set": (
+        "阳光房格子布野餐茶席",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pleasant-Picnic-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_homely_bench_nook": (
+        "晴空蓝木长椅与雨靴玄关组",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 + Pleasant-Picnic (convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_bubbly_bath_vanity": (
+        "晴空蓝圆镜洗漱梳妆台",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Bubbly-Bathroom-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_park_bird_bench": (
+        "暖木小鸟花盆长椅",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 + Bubbly-Bathroom (convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "qt_cozy_wood_bed": (
+        "田园暖木双人床与龟背竹",
+        "https://quaternius.com (house_interior_pack Bed_King + Houseplant_1 -> convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_cozy_bookshelf_nook": (
+        "蜜木杂货收藏架与虎皮兰",
+        "https://quaternius.com (house_interior_pack) + TinyTreats CC0 props (convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius & Isa Lousberg",
+    ),
+    "qt_cozy_study_table": (
+        "椭圆原木阅读书桌与台灯",
+        "https://quaternius.com (house_interior_pack) + TinyTreats CC0 props (convert_tinytreats_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius & Isa Lousberg",
+    ),
+    # --- S-Group CC0 Wildlife & Aquatic Fauna (11) ---
+    "tt_park_bird": (
+        "公园圆滚小黄鸟",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (bird.gltf -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "qt_wild_deer": (
+        "林地梅花鹿（带骨骼动画）",
+        "https://quaternius.com (animals_pack Deer.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_wild_fox": (
+        "北原红狐狸（带骨骼动画）",
+        "https://quaternius.com (animals_pack Fox.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_town_shiba": (
+        "街区暖棕柴犬（带骨骼动画）",
+        "https://quaternius.com (animals_pack ShibaInu.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_farm_alpaca": (
+        "牧场毛绒羊驼（带骨骼动画）",
+        "https://quaternius.com (animals_pack Alpaca.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_koi": (
+        "河湾红白锦鲤（带游动动画）",
+        "https://quaternius.com (cute_fish_pack Koi.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_goldfish": (
+        "圆眼小金鱼（带游动动画）",
+        "https://quaternius.com (cute_fish_pack Goldfish.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_clownfish": (
+        "外岛小丑鱼（带游动动画）",
+        "https://quaternius.com (cute_fish_pack Clownfish.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_mandarin": (
+        "青橙麒麟鱼（带游动动画）",
+        "https://quaternius.com (cute_fish_pack MandarinFish.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_butterfly": (
+        "暖黄蝴蝶鱼（带游动动画）",
+        "https://quaternius.com (cute_fish_pack ButterflyFish.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    "qt_fish_red_snapper": (
+        "海湾红鲷鱼（带游动动画）",
+        "https://quaternius.com (cute_fish_pack RedSnapper.glb -> convert_cc0_wildlife.py)",
+        "CC0 1.0 Universal (Public Domain) - Quaternius",
+    ),
+    # --- Q-Group CC0 Park, Foliage & Seasonal World Props (10) ---
+    "tt_park_fountain": (
+        "公园石雕花瓣喷泉",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (fountain.gltf -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_park_tree_summer": (
+        "夏日公园圆冠乔木与花丛",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (tree_large + bush + flowers -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_homely_yard_fence": (
+        "田园木质庭院围栏段",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 (fence_straight + foliage_A -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "tt_homely_cottage": (
+        "田园赤陶瓦屋与小信箱",
+        "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 (house + mailbox + doormat -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+    ),
+    "kk_autumn_pine_orange": (
+        "秋枫赤橙松树与小南瓜",
+        "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (tree_pine_orange_large + pumpkin -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_autumn_pine_gold": (
+        "金秋暖黄松树与小金瓜",
+        "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (tree_pine_yellow_large + pumpkin -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_autumn_harvest_pumpkins": (
+        "丰收季南瓜堆与铁艺提灯",
+        "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (pumpkins + lantern_standing -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_hex_rock_cluster": (
+        "河岸圆润岩堆与水草",
+        "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (rock_single_A/B/C + waterplant_A -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kn_winter_snowman_scene": (
+        "冬庆高帽雪人礼盒与雪橇",
+        "https://kenney.nl/assets/holiday-kit (via https://github.com/shorepine/kenney -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_winter_snow_tree": (
+        "冬日星顶挂饰雪松与礼盒",
+        "https://kenney.nl/assets/holiday-kit (via https://github.com/shorepine/kenney -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    # --- R-Group CC0 Market, Resource Depots, Camp, Island & Village Props (12) ---
+    "kn_market_stall_fruit": (
+        "红篷河湾果蔬集市货摊",
+        "https://kenney.nl/assets (fantasy-town + mini-market via shorepine/kenney -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_market_stall_bakery": (
+        "绿篷河湾烘焙集市货摊",
+        "https://kenney.nl/assets (fantasy-town + mini-market via shorepine/kenney -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_market_handcart": (
+        "满载丰收木质手推车与木桶",
+        "https://kenney.nl/assets (fantasy-town + survival via shorepine/kenney -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_resource_wood_pile": (
+        "工地原木与板材建材堆",
+        "https://kenney.nl/assets/survival-kit (resource-planks + resource-wood -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_resource_stone_pile": (
+        "矿站开采石料矿堆",
+        "https://kenney.nl/assets/survival-kit (resource-stone-large + resource-stone -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_camp_fishing_hearth": (
+        "河岸帆布露营帐篷与垂钓篝火",
+        "https://kenney.nl/assets/survival-kit (tent-canvas + campfire-pit + campfire-fishing-stand + barrel -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_smithy_workbench": (
+        "工坊铁砧锻造工作台组",
+        "https://kenney.nl/assets/survival-kit (workbench-anvil + box + barrel -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_island_rowboat": (
+        "外岛木质双桨补给小划艇",
+        "https://kenney.nl/assets/pirate-kit (boat-row-large + crate + barrel -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kn_island_dock_palm": (
+        "外岛木栈码头与海风椰树",
+        "https://kenney.nl/assets/pirate-kit (structure-platform-dock + palm-detailed-bend + cargo -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kenney",
+    ),
+    "kk_hex_red_cottage": (
+        "北原赤陶瓦村舍与绿树",
+        "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_home_A_red + tree -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_hex_red_market": (
+        "北原赤陶红棚集市商铺组",
+        "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_market_red -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    "kk_hex_red_watermill": (
+        "北原河畔水车磨坊与睡莲",
+        "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_watermill_red + waterlily -> convert_cc0_world_assets.py)",
+        "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+    ),
+    # --- U-Group Bespoke Stargrain Valley Originals (9 in furniture/props + 2 upgraded in settlement/) ---
+    "sh_stargrain_bed": (
+        "星穗原木星徽床与床尾箱",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_stargrain_desk": (
+        "星穗原木护眼灯手账书桌",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_mailbox_post": (
+        "星穗青绿拱顶邮筒（含可动小红旗）",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_harvest_arch": (
+        "星穗丰收祭花环暖灯拱门",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_planter_spring": (
+        "河湾四季长花箱 · 春樱雏菊",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_planter_summer": (
+        "河湾四季长花箱 · 夏葵绣球",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_planter_autumn": (
+        "河湾四季长花箱 · 秋穗南瓜",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_planter_winter": (
+        "河湾四季长花箱 · 冬雪暖灯",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
+    "sh_club_bulletin_lamp": (
+        "牧羊人曲臂花篮街灯",
+        "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+        "Project Original / CC0",
+    ),
 }
 
 TRI_LIMITS = {
     "character": (3000, 60000),
     "furniture": (300, 50000),
     "building": (500, 80000),
+    "wildlife": (300, 15000),
+    "prop": (300, 35000),
 }
 
 
@@ -363,12 +630,17 @@ def inspect_glb(filepath, category):
     if embedded_textures_count == 0 and valid_bsdf_mats == 0:
         issues.append("No embedded textures and no valid Principled BSDF materials")
 
-    # Alignment checks for furniture & building (Blender Z-up == Godot Y-up)
+    # Alignment checks for furniture, building, and world props (Blender Z-up == Godot Y-up)
     if category in ("furniture", "building"):
         if abs(min_z) > 0.02:
             issues.append(f"Bottom min_z={min_z:.4f}m exceeds tolerance 0.02m")
         if abs(cx) > 0.02 or abs(cy) > 0.02:
             issues.append(f"Horizontal center=({cx:.4f}, {cy:.4f})m exceeds tolerance 0.02m")
+    elif category == "prop":
+        if abs(min_z) > 0.02:
+            issues.append(f"Bottom min_z={min_z:.4f}m exceeds tolerance 0.02m")
+        if abs(cx) > 0.12 or abs(cy) > 0.12:
+            issues.append(f"Prop horizontal pivot=({cx:.4f}, {cy:.4f})m exceeds tolerance 0.12m")
 
     display_cn, source_note, license_note = METADATA.get(
         asset_id, (asset_id, "Unknown", "Unknown")
@@ -421,6 +693,11 @@ def inspect_glb(filepath, category):
             }
         )
 
+    if category == "wildlife":
+        animations = sorted(a.name for a in bpy.data.actions)
+        if animations:
+            entry["animations"] = animations
+
     entry["qa_passed"] = len(issues) == 0
     if issues:
         entry["qa_issues"] = issues
@@ -433,11 +710,13 @@ def main():
         ("character", os.path.join(LIB_ROOT, "characters")),
         ("furniture", os.path.join(LIB_ROOT, "furniture")),
         ("building", os.path.join(LIB_ROOT, "buildings")),
+        ("wildlife", os.path.join(LIB_ROOT, "wildlife")),
+        ("prop", os.path.join(LIB_ROOT, "props")),
     ]
 
     entries = []
     failed = []
-    counts = {"character": 0, "furniture": 0, "building": 0}
+    counts = {"character": 0, "furniture": 0, "building": 0, "wildlife": 0, "prop": 0}
 
     print("=" * 92)
     print("BLUE ARCHIVE LIFE-SIM 3D ASSET LIBRARY QA VALIDATION")
@@ -490,7 +769,7 @@ def main():
     print("\n" + "=" * 92)
     print(
         f"Manifest written: {MANIFEST_PATH}\n"
-        f"Total: {len(entries)} (characters={counts['character']}, furniture={counts['furniture']}, buildings={counts['building']}) | "
+        f"Total: {len(entries)} (characters={counts['character']}, furniture={counts['furniture']}, buildings={counts['building']}, wildlife={counts['wildlife']}, props={counts['prop']}) | "
         f"Passed: {len(entries) - len(failed)} | Failed: {len(failed)}"
     )
     print("=" * 92)

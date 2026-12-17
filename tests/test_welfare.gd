@@ -117,7 +117,8 @@ func handoffs():
 	start()
 	unlock()
 	build_now("shed")
-	good(t.buy_tractor())
+	build_now("smeltery")
+	good(t.make_tractor())
 	t.staff.pupils.arisu_maid.cert=true
 	var id:String=PAIR[0]
 	assign(0,"plant",0,{"group":"n0","crop":"wheat"})

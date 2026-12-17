@@ -38,7 +38,7 @@ func begin() -> void:
 	root.add_child(sim)
 	sim.begin_four_seasons(91731,"混合地面改造测试")
 	t=sim.township
-	sim.valley_active=true
+
 	t.book.unread.clear()
 	t.book.current.clear()
 	t.flags.term_hide=true

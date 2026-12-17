@@ -6,12 +6,12 @@ config_version=5
 [application]
 
 config/name="星穗镇"
-config/version="0.17.0"
+config/version="0.18.0"
 config/icon="res://assets/branding/mark.png"
 boot_splash/image="res://assets/branding/launch.png"
 boot_splash/bg_color=Color(0.0901961, 0.215686, 0.203922, 1)
 boot_splash/fullsize=false
-; Keep the original location of saves, preferences and the old garden.
+; Preserve the existing player save and preference directory.
 config/use_custom_user_dir=true
 config/custom_user_dir_name="Godot/app_userdata/2.5D 微缩盒景 Q版小人 AI 模拟生活 Demo (V2)"
 config/custom_user_dir_name.linux="godot/app_userdata/2.5D 微缩盒景 Q版小人 AI 模拟生活 Demo (V2)"
@@ -43,3 +43,7 @@ anti_aliasing/quality/msaa_3d=2
 lights_and_shadows/directional_shadow/size=4096
 lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
 lights_and_shadows/positional_shadow/soft_shadow_filter_quality=2
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/student_models/plugin.cfg")

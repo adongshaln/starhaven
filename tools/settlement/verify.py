@@ -57,7 +57,7 @@ def main():
         env = {k: v for k, v in os.environ.items() if not k.startswith(("LLM_", "OPENAI_", "STARHAVEN_"))}
         if args.worlds is not None:
             env["STARHAVEN_WORLDS"] = str(args.worlds)
-        for directory in ("assets", "scripts", "scenes", "tests"):
+        for directory in ("assets", "scripts", "scenes", "tests", "addons"):
             shutil.copytree(ROOT / directory, root / directory, ignore=shutil.ignore_patterns(".DS_Store", "*.tmp"))
         if args.capture_terms:
             shutil.copy2(ROOT / "tools/settlement/capture_terms.gd", root / "tests/capture_terms.gd")

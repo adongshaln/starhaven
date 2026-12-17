@@ -81,7 +81,6 @@ func toggle() -> void:
 	h._area_buttons()
 	h._clear_hover()
 	h._tap=""
-	h._batch.clear()
 	h.land.highlight([])
 	h._measured=""
 	h.refresh()

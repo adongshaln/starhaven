@@ -150,13 +150,13 @@ func restore(data:Dictionary,classic:Dictionary,islands:Dictionary) -> void:
 		if not id is String or not islands.has(id):continue
 		var row:Variant=raw[id]
 		if not row is Dictionary or not row.get("isle") is String or row.isle!=id:continue
-		if not row.get("who") is String or row.who not in C.STUDENTS:continue
+		if not row.get("who") is String or not C.is_student(row.who):continue
 		var interval:=C.clean_int(row.get("period"),2)
 		if interval!=1 and interval not in INTERVALS:continue
 		var line:={"isle":id,"who":row.who,"next":maxi(1,C.clean_int(row.get("next"),1)),
 			"minimum":maxi(1,C.clean_int(row.get("minimum"),1,120)),"period":interval,
 			"last":C.clean_int(row.get("last")),"priority":"materials" if str(row.get("priority",""))=="materials" else "crops"}
-		if row.get("reserve") is String and row.reserve!=row.who and row.reserve in C.STUDENTS:
+		if row.get("reserve") is String and row.reserve!=row.who and C.is_student(row.reserve):
 			line.reserve=row.reserve
 		if row.get("status") is String:
 			line.status=row.status.left(160)
@@ -169,7 +169,7 @@ func restore(data:Dictionary,classic:Dictionary,islands:Dictionary) -> void:
 		for rec in data.records:
 			if records.size()>=72:break
 			if not rec is Dictionary or not rec.get("id") is String or rec.id not in islands:continue
-			if not rec.get("who") is String or rec.who not in C.STUDENTS or not rec.get("msg") is String:continue
+			if not rec.get("who") is String or not C.is_student(rec.who) or not rec.get("msg") is String:continue
 			records.append({"id":rec.id,"who":rec.who,"msg":rec.msg.left(160),"day":maxi(1,C.clean_int(rec.get("day"))),"ok":rec.get("ok") is bool and rec.ok})
 	if data.get("departures") is Dictionary:
 		for key in data.departures:

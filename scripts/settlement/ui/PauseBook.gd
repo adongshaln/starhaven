@@ -4,8 +4,8 @@ const U=preload("res://scripts/settlement/ui/Breeze.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const T=preload("res://scripts/settlement/Town.gd")
 const GUIDE:=[
-	["田间与镜头",[["左键","点一畦作业，拖过多畦可批量操作"],["右键","点开详情，按住拖动镜头"],["WASD","或用方向键移动镜头，滚轮缩放"],["Q","E","转动视角"],["R","回到全景"],["1 – 5","随手、浇水、播种、收获、查看"]]],
-	["管理与时间",[["Tab","老师的书包，Q 和 E 翻页"],["空格","暂停或继续"],["X","快进到下个时段"],["B","M","建设图纸、实景地图"],["F","L","祭坛和仓库、小镇账本"],["H","J","委托、镇志"],["F1","经营手册，按斜杠键查找"]]],
+	["田间与镜头",[["左键","点一畦作业，批量耕作请排班"],["右键","点开详情，按住拖动镜头"],["WASD","或用方向键移动镜头，滚轮缩放"],["Q","E","转动视角"],["R","回到全景"],["1 – 5","随手、浇水、播种、收获、查看"]]],
+	["管理与时间",[["Tab","老师的书包，Q 和 E 翻页"],["空格","暂停或继续"],["X","快进到下个时段"],["B","M","建设图纸、实景地图"],["F","L","祭坛和仓库、小镇账本"],["H","J","委托、镇志"],["F1","经营手册，按斜杠键查找"],["F2","招募、图鉴与邀请"]]],
 	["同学与农务",[["T","G","班表、同学录"],["U","I","放学活动、公开课"],["Y","跟随一位同学，左右键换人"],["C","K","种植历、农务共管"],["O","V","果园、河湾集市"],["N","北原六站"],["P","取景留影"]]],
 	["选址和阅读",[["R","G","选址旋转、切换地质"],["方向键","逐格调整落点"],["N","选址预览夜景"],["L","剧情回顾，滚轮向上也能打开"],["A","H","自动播放、隐藏台词"],["Esc","返回上一页或离开当前剧情"]]]
 ]
@@ -66,7 +66,7 @@ func _switches() -> void:
 		["工作标签","在同学上方显示正在做的工作。","ui_students",t.signs,h._switch_life.bind("signs")]]
 	var app=h.get_parent()
 	if app!=null and "audio_manager" in app:
-		controls.append(["声音","全局静音会同时影响小镇和街区。","ui_music",not app.audio_manager.is_muted(),h._toggle_music])
+		controls.append(["声音","同时关闭背景音乐、环境声和音效。","ui_music",not app.audio_manager.is_muted(),h._toggle_music])
 	for entry in controls:
 		var on:bool=entry[3]
 		var row:HBoxContainer=h.inline_item(h.body,entry[0],entry[1],entry[2],U.SOFT,54)

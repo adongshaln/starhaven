@@ -1,5 +1,6 @@
-extends "res://scripts/world/ValleyWorld.gd"
+extends "res://scripts/settlement/view/RiverScene.gd"
 
+const Profiles=preload("res://scripts/settlement/StudentRegistry.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const Board=preload("res://scripts/settlement/SiteBoard.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
@@ -47,6 +48,10 @@ var _all_lights:Array=[]
 var _clocks:Array=[]
 var _campus:Array=[]
 var _signals:Array=[]
+const Trellis=preload("res://scripts/settlement/Trellis.gd")
+var _walk_map:RefCounted
+var _trellis_cells:Array=[]
+var _trellis_root:Node3D
 var _field_rev:=-1
 var _sprinklers:Array=[]
 var _boat_base:=Vector3.ZERO
@@ -221,7 +226,11 @@ func _actor(parent:Node,id:String,at:Vector3,height:=1.27) -> ChibiAgent:
 	var agent:=FarmActor.new()
 	agent.art=art
 	agent.agent_id=id
-	agent.character_profile=sim.profiles[id].duplicate()
+	# Visiting the catalog must never add residents or change relationships.
+	if sim.profiles.has(id):
+		agent.character_profile=sim.profiles[id].duplicate()
+	else:
+		agent.character_profile=Profiles.build_profile(id)
 	agent.character_profile.target_body_height=height
 	agent.position=at
 	agent.rotation.y=-.08
@@ -463,6 +472,8 @@ func _illuminate(parent:Node,at:Vector3,color:Color,reach:float,energy:float,ani
 func _draw_layout() -> void:
 	grove.reset()
 	_clear(structures)
+	_trellis_root=null
+	_trellis_cells.clear()
 	_clear(decor)
 	invitation_stand=null
 	sites.clear()
@@ -551,6 +562,16 @@ func _draw_crops() -> void:
 			plant.scale.y*=.59
 			plant.create_tween().tween_property(plant,"scale",size,.38)
 
+	_sync_trellises()
+
+func _sync_trellises() -> void:
+	var cells:=Trellis.cells(town.layout,town.farm.plots,zone)
+	if cells==_trellis_cells:return
+	_trellis_cells=cells
+	if is_instance_valid(_trellis_root):_replace(_trellis_root)
+	_trellis_root=Trellis.build(structures,cells) if not cells.is_empty() else null
+	_rebuild_navigation()
+
 func _draw_tools() -> void:
 	events.reset_sprays()
 	_clear(gear)
@@ -616,7 +637,7 @@ func update_layout() -> void:
 		_draw_tools()
 
 func _walkable(p:Vector2i) -> bool:
-	return town.layout.access(zone).reachable(p)
+	return _walk_map.reachable(p) if _walk_map!=null else town.layout.access(zone).reachable(p)
 
 func path_point(start:Vector3) -> Vector3:
 	var p:=Board.cell(start)
@@ -636,7 +657,8 @@ func path_point(start:Vector3) -> Vector3:
 	return Board.world(town.layout.access(zone).root_cell)
 
 func _rebuild_navigation() -> void:
-	var region_map:=town.layout.access(zone)
+	var region_map:=Trellis.walk(town.layout,zone,_trellis_cells)
+	_walk_map=region_map
 	var nav:=lanes.mesh(region_map,zone)
 	region.navigation_mesh=nav
 	for agent:FarmActor in students.values():

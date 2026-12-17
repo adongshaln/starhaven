@@ -64,7 +64,7 @@ func request(args:Dictionary) -> void:
 	var height:=457+mini(3,maxi(0,data.cost.size()-1))*56+int(data.has("plan") or data.has("activity"))*87
 	h.panel_page(data.title,Pin.when(data,t),803,height)
 	var row:=U.row(U.box(h.body,U.BLUSH if timed else U.LILAC,15,10,22),15)
-	if data.who in C.STUDENTS:h.portraits.add_card(row,data.who,84)
+	if C.is_student(str(data.who)):h.portraits.add_card(row,data.who,84)
 	else:row.add_child(h.miniatures.card(Board.art(data),83,true))
 	var about:=U.col(row,4,true)
 	about.size_flags_vertical=Control.SIZE_SHRINK_CENTER

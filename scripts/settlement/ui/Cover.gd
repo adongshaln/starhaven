@@ -103,7 +103,6 @@ func main() -> void:
 	U.place(menu,.5,.0,-240,496 if h.saves.is_empty() else 531,480,104)
 	if h.saves.is_empty():
 		_primary("开始新学期",h._new_game)
-		if not h.classic.is_empty():_quick(menu,"从旧农园迁入","ui_boat",h._new_game.bind(true),74)
 		if not h.damaged.is_empty():_quick(menu,"检查存档","ui_journal",h._slots,65)
 	else:
 		_primary("继续经营",h._play.bind(h.saves[0]))
@@ -115,7 +114,6 @@ func main() -> void:
 		_quick(menu,"选择存档" if h.damaged.is_empty() else "检查存档","ui_journal",h._slots)
 		_quick(menu,"开一座新镇","ui_cottage",h._new_game)
 	_quick(menu,"四季选章","ui_album",h._terms)
-	_quick(menu,"轻松农园","ui_basket",h._classic)
 	var links:=U.row(h.menu,9)
 	U.place(links,1.,.0,-294,19,264,80)
 	links.alignment=BoxContainer.ALIGNMENT_END

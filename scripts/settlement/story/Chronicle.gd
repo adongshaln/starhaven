@@ -70,10 +70,6 @@ func opening(day: int) -> void:
 			pages.append(page_data)
 	log_scene("ST01",day,pages,TEXT.ST01.recap)
 
-func legacy_arrival(day: int) -> void:
-	var summary: String = TEXT.ST01.missing_context.text
-	log_scene("ST01",day,[_line("letter",summary)],summary,"ST01",{},false)
-
 func _voice(key: String, id: String, fallback: String) -> String:
 	return SPOKEN[key].get(id,fallback)
 

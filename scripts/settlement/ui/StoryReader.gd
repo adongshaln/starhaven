@@ -132,7 +132,7 @@ func _role(id:String,role:String) -> void:
 	_place_role()
 	var accent:=U.IRIS
 	if id=="teacher":accent=U.SUN
-	elif id not in C.STUDENTS:accent=U.TIDE
+	elif not C.is_student(id):accent=U.TIDE
 	var face:Color=U.DARK if id=="teacher" else U.PAPER
 	var nameplate:=U.shape(label_strip,accent,22,U.CLOUD,4)
 	U.place(nameplate,.0,.0,48,-24,maxf(124.,role.length()*19.+54.),45)
@@ -140,7 +140,7 @@ func _role(id:String,role:String) -> void:
 	nameplate.rotation_degrees=-3.
 	var plate:=U.centered(nameplate,role,18,face)
 	plate.offset_left=9
-	if id in C.STUDENTS and gallery!=null:
+	if C.is_student(id) and gallery!=null:
 		var ring:=U.shape(label_strip,U.PAPER,45,U.CLOUD,5)
 		U.place(ring,.0,.0,-20,-52,86,86)
 		var portrait:TextureRect=gallery.add_card(label_strip,id,79)

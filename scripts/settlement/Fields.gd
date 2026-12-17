@@ -2,6 +2,7 @@ extends RefCounted
 
 const Water=preload("res://scripts/settlement/WaterGrid.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
+const Trellis=preload("res://scripts/settlement/Trellis.gd")
 const Board=preload("res://scripts/settlement/SiteBoard.gd")
 const HOME:="garden"
 const GLASS:="glass"
@@ -163,14 +164,17 @@ func unlocked(c,id:String) -> bool:
 		"pumpkin":return c.achieved("barn")
 		"radish":return c.day>=43
 		"corn":return c.day>=15
-	return id in C.CROPS
+	return id in C.CROPS and c.day>=int(C.CROPS[id].get("first_day",1))
 
 func seed_issue(c,crop:String,group:String) -> String:
 	if not C.CROPS.has(crop):return "没有这种种子"
 	if not unlocked(c,crop):
+		if C.CROPS[crop].has("first_day"):return "从首年%s开放"%C.date(int(C.CROPS[crop].first_day))
 		return {"tomato":"先建暖光温室","pumpkin":"先建红瓦谷仓","corn":"夏季获得","spinach":"春 8 日获得","radish":"冬季获得"}.get(crop,"尚未解锁")
 	if group=="loan" and c._count_permanent()>0:return "已恢复自有田，借田本茬后归还"
 	if group=="loan" and crop!="wheat":return "借田只种免费小麦"
+	if C.CROPS[crop].get("trellis",false) and group in [GLASS,"coast"]:
+		return "架作物只在河湾与北原露地，便于给田埂留通道"
 	if group!=GLASS and C.season(c.day) not in C.CROPS[crop]["in"]:
 		return "露天适种%s季，温室可以跨季播种"%seasons(crop)
 	return ""
@@ -224,7 +228,7 @@ func _site_name(_id:String) -> String:
 	return ""
 
 func _soil_bonus(p:Dictionary,crop:String) -> bool:
-	return p.group.begins_with("n") and Board.lot_type(int(p.group.substr(1)))==2 and crop in ["carrot","pumpkin"]
+	return p.group.begins_with("n") and Board.lot_type(int(p.group.substr(1)))==2 and (crop in ["carrot","pumpkin"] or C.CROPS[crop].get("light_soil",false))
 
 func issue(c,id:String,job:String,seed:String="",auto:=false,prepaid:=false) -> String:
 	if not plots.has(id):return "这块田已退耕"
@@ -237,6 +241,8 @@ func issue(c,id:String,job:String,seed:String="",auto:=false,prepaid:=false) -> 
 			if p.crop!="":return "这块田已经种上了"
 			var reason:=seed_issue(c,seed,p.group)
 			if reason!="":return reason
+			if C.CROPS[seed].get("trellis",false) and not Trellis.can_sow(c.layout,plots,id):
+				return "搭架会堵住通路，请给田埂留出一侧"
 			if not prepaid and c.points<int(C.CROPS[seed].seed):return "点数不足，小麦免费留种"
 		"water":
 			if p.prewater or (p.wet and (c.minute<1080 or auto)):return "这一畦已经浇过水了"
@@ -330,13 +336,14 @@ func apply_job(c,id:String,job:String,seed:String,worker:="",auto:=false,prepaid
 			p.ready=false
 			p.age=0
 			p.eligible=false
-			if crop=="tomato" and not p.second and (p.group==GLASS or C.season(c.day)==1):
-				p.days=2
+			var regrow:=int(spec.get("regrow",0))
+			if regrow>0 and not p.second and (p.group==GLASS or C.season(c.day) in spec["in"]):
+				p.days=regrow
 				p.second=true
-				info.message+="　·　再过两天可二采"
+				info.message+=("　·　再过两天可二采" if regrow==2 else "　·　再过 %d 天可二采"%regrow)
 			else:
 				if p.trial<0:
-					if crop=="bean":p.fertility=mini(3,int(p.fertility)+1)
+					if spec.type=="legume":p.fertility=mini(3,int(p.fertility)+1)
 					else:p.fertility=maxi(0,int(p.fertility)-1-int(p.last==spec.type))
 					p.last=spec.type
 					_return_stalk(c)

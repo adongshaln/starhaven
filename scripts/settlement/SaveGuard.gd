@@ -33,7 +33,8 @@ static func rows(list:Variant,keys:Array=[]) -> bool:
 static func file(d:Variant) -> bool:
 	if not d is Dictionary or not integer(d.get("current_day"),1) or not number(d.get("game_minutes")):return false
 	if d.game_minutes<0 or d.game_minutes>=1440:return false
-	for key in ["registered_spaces","residents","profiles","rel_graph"]:
+	if not d.get("registered_spaces",{}) is Dictionary:return false
+	for key in ["residents","profiles","rel_graph"]:
 		if not d.get(key) is Dictionary:return false
 	for id:String in d.residents:
 		if id in ["","player"] or not d.residents[id] is Dictionary or not d.profiles.get(id) is Dictionary:return false
@@ -62,8 +63,7 @@ static func file(d:Variant) -> bool:
 		for value in party.get("furniture",{}).values():
 			if value>d.current_day:return false
 		return true
-	# A v3 document with a missing campaign must not turn into a classic farm.
-	return integer(d.get("version",2),1,2) and d.get("valley",{}) is Dictionary
+	return false
 
 static func town(d:Variant) -> bool:
 	if not d is Dictionary or not integer(d.get("version"),3,3):return false
@@ -84,8 +84,9 @@ static func town(d:Variant) -> bool:
 	for id:String in d.get("districts",{}):
 		if id not in C.STATIONS:return false
 		var row:Variant=d.districts[id]
-		if not row is Dictionary or not row.get("who") in C.STUDENTS or not row.get("last") in C.STUDENTS:return false
+		if not row is Dictionary or not C.is_student(str(row.get("who",""))) or not C.is_student(str(row.get("last",""))):return false
 		if not integer(row.get("count"),1) or not integer(row.get("day"),1) or not integer(row.get("latest"),int(row.day)):return false
+	if not gacha_ok(d.get("gacha",{})):return false
 	if not layout_ok(d.layout) or not field_ok(d.farm) or not school_ok(d.staff) or not sea_ok(d.sea):return false
 	if not rotations_ok(d.get("rotation",{}),d.farm.plots,d.get("stored_fields",{})):return false
 	if not counter_ok(d.get("counter",{}),d.staff,int(d.sea.seed)):return false
@@ -131,7 +132,7 @@ static func club_ok(data:Variant) -> bool:
 		for key in data[field]:
 			if field=="best":
 				if not key in Club.NIGHTS or not integer(data.best[key],1,3):return false
-			elif key not in C.STUDENTS:return false
+			elif not C.is_student(str(key)):return false
 	if data.count>data.day or (data.count==0)!=(data.day==0) or data.best.size()>data.count:return false
 	var visits:=0
 	for n in data.visits.values():
@@ -160,7 +161,7 @@ static func club_ok(data:Variant) -> bool:
 		if not row.change is Dictionary or not row.unlocked is Array:return false
 		var attended:={}
 		for who in row.crew:
-			if who not in C.STUDENTS or who in attended or not row.change.get(who) is Dictionary:return false
+			if not C.is_student(str(who)) or who in attended or not row.change.get(who) is Dictionary:return false
 			attended[who]=true
 			observed[who]=int(observed.get(who,0))+1
 			if observed[who]>data.visits.get(who,0):return false
@@ -345,7 +346,7 @@ static func school_ok(staff:Dictionary) -> bool:
 	if not staff.get("roster") is Array or not staff.get("pupils") is Dictionary or not staff.get("orders",{}) is Dictionary:return false
 	var visited:={}
 	for id in staff.roster:
-		if not id in C.STUDENTS or not staff.pupils.get(id) is Dictionary or visited.has(id):return false
+		if not C.is_student(str(id)) or not staff.pupils.get(id) is Dictionary or visited.has(id):return false
 		visited[id]=true
 		var row:Dictionary=staff.pupils[id]
 		if not counts(row.get("xp",{})) or not rows(row.get("diary",[])):return false
@@ -481,11 +482,23 @@ static func market_tickets(data:Variant) -> bool:
 		if not integer(row.code,0,4) or row.code<=previous or not integer(row.at) or row.at!=Exchange.BELLS[int(row.code)]:return false
 		if not integer(row.day,1) or not integer(row.serial,1) or not row.message is String:return false
 		previous=int(row.code)
-		if not row.who is String or row.who!="" and row.who not in C.STUDENTS:return false
+		if not row.who is String or row.who!="" and not C.is_student(row.who):return false
 		if not row.ok is bool or not row.served is bool:return false
 		if row.ok:
 			if not row.get("id") is String or not Exchange.food(row.id) and row.id not in Exchange.VALUE:return false
 			if not integer(row.get("slot"),0,3) or not integer(row.get("n"),1,8):return false
 			if not integer(row.get("grade"),0,2) or not integer(row.get("tier"),0,2):return false
 			if not row.get("match") is bool or not integer(row.get("amount"),0):return false
+	return true
+
+static func gacha_ok(data:Variant) -> bool:
+	if not data is Dictionary:return false
+	if data.is_empty():return true
+	for k in ["pyroxene","eligma","spark","pity_3star","total_pulls"]:
+		if not integer(data.get(k,0),0):return false
+	if data.has("owned"):
+		if not data.owned is Dictionary:return false
+		for raw_id in data.owned:
+			if not C.is_student(str(raw_id)) or not integer(data.owned[raw_id],1):return false
+	if data.has("history") and not data.history is Array:return false
 	return true

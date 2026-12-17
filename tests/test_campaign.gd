@@ -2,6 +2,7 @@ extends SceneTree
 
 ## Cross-module checks use the real calendar and player commands, with isolated
 ## fixtures only for unlocking later chapters. No dependency on scene rendering.
+const Hands=preload("res://tests/Hands.gd")
 const Sim=preload("res://scripts/sim/LifeSimEngine.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
@@ -32,7 +33,7 @@ func start(skip:=true):
 	sim=Sim.new()
 	root.add_child(sim)
 	sim.begin_four_seasons(7482,"春田")
-	sim.valley_active=true
+
 	t=sim.township
 	if skip:
 		t.book.begin()
@@ -115,13 +116,13 @@ func intro_and_meals():
 	check(t.points==9 and t.joy==38 and t.score==10,"first service")
 	good(t.manual(["plot2"],"water"))
 	jump(9)
-	good(t.manual(["plot1","plot2"],"harvest"))
+	good(Hands.play(t,["plot1","plot2"],"harvest"))
 	good(t.tasks.accept(t,"W01"))
 	good(t.tasks.contribute(t,"W01"))
 	bad(t.tasks.contribute(t,"W01"),"one delivery per order")
 	good(t.cook("carrot"))
 	good(t.offer("wheat",3))
-	good(t.manual(t.farm.members("garden"),"sow","wheat"))
+	good(Hands.play(t,t.farm.members("garden"),"sow","wheat"))
 	assign(1,"water",1)
 	jump(14)
 	save_load()
@@ -131,7 +132,7 @@ func intro_and_meals():
 	check(t.farm.ready_count()==6 and t.points==48 and t.joy==43,"first spring projection")
 	check(t.staff.xp("hina_dress","水利")==1,"manual water only once")
 	check(t.reports[0].student==3 and t.reports[0].income==78,"daily statistics")
-	good(t.manual(t.farm.members("garden"),"harvest"))
+	good(Hands.play(t,t.farm.members("garden"),"harvest"))
 	good(t.reserve("wheat",2))
 	bad(t.offer("wheat",17),"cannot sell reserved stock")
 	var sale:=t.offer("wheat",16)
@@ -245,7 +246,8 @@ func certification():
 	start()
 	unlock()
 	build_now("shed")
-	good(t.buy_tractor())
+	build_now("smeltery")
+	good(t.make_tractor())
 	bad(t.staff.assign(t,"arisu_maid",1,0,{"job":"plant","group":"n0"}),"nobody is certified yet")
 	assign(0,"lesson",0)
 	assign(0,"lesson",1)
@@ -264,7 +266,7 @@ func certification():
 	answer([0,1,2])
 	check(t.points==p-120 and t.staff.drivers==["arisu_maid"] and t.book.has("ST06/arisu_maid/pass_retake"),"free retake")
 	bad(t.staff.assign(t,"hina_dress",3,1,{"job":"plant","group":"n0"}),"individual license")
-	good(t.manual(t.farm.members("n0"),"water"))
+	good(Hands.play(t,t.farm.members("n0"),"water"))
 	assign(0,"plant",1,{"group":"n0","crop":"wheat"})
 	jump(14)
 	check(t.points==p-144 and t.staff.field_locked("n0_0"),"machine lease")
@@ -344,7 +346,7 @@ func equivalent_time():
 	var a:=[t.day,t.points,t.joy,t.staff.xp("hina_dress","水利"),t.items.stone,t.farm.ready_count(),t.staff.state_of(t.resident("arisu_maid"))]
 	check(sim.load_from_file(SLOT),"restore again")
 	t=sim.township
-	sim.step(11*60,0,{},true)
+	sim.step(11*60)
 	var b:=[t.day,t.points,t.joy,t.staff.xp("hina_dress","水利"),t.items.stone,t.farm.ready_count(),t.staff.state_of(t.resident("arisu_maid"))]
 	check(a==b,"tick versus jump "+str(a)+" / "+str(b))
 	check(is_equal_approx(t.minute,360.0),"step aligned")
@@ -352,20 +354,22 @@ func equivalent_time():
 	check(t.day==57 and C.season(t.day)==0 and t.reports.size()==56,"year loop")
 	save_load()
 
-func legacy():
+func reject_foreign_save():
 	start()
-	sim.township=null
-	sim.valley.points=120
-	sim.valley.joy=59
-	sim.valley.built=["kitchen","well"]
-	sim.valley.stock.wheat=17
-	check(sim.save_to_file(SLOT),"classic file")
-	check(sim.load_from_file(SLOT),"load classic")
-	sim.begin_four_seasons(9934,"复刻",true)
-	t=sim.township
-	check(t.active("well") and t.score==22 and t.joy==59 and t.farm.quantity("wheat")==17 and t.points==120,"classic conversion")
-	save_load()
-	check(t.book.unread.is_empty() and t.flags.legacy,"legacy arrival letter")
+	const archive=preload("res://scripts/settlement/SaveArchive.gd")
+	check(sim.save_to_file(SLOT),"save a town")
+	var record:Dictionary=archive.read(SLOT)
+	check(not record.has("valley") and not record.has("registered_spaces"),"only main game data")
+	record.erase("seasons")
+	record.version=2
+	record.valley={}
+	check(not archive.Guard.file(record),"reject unrelated game data")
+	var other:=SLOT+".other"
+	var file:=FileAccess.open(other,FileAccess.WRITE)
+	file.store_string(JSON.stringify(record))
+	file.close()
+	check(not sim.load_from_file(other) and sim.township==t,"invalid data leaves current town intact")
+	DirAccess.remove_absolute(other)
 
 func run():
 	intro_and_meals()
@@ -375,7 +379,7 @@ func run():
 	routes()
 	overwork()
 	equivalent_time()
-	legacy()
+	reject_foreign_save()
 	sim.free()
 	for path in [SLOT,SLOT+".previous",SLOT+".writing"]:
 		if FileAccess.file_exists(path):DirAccess.remove_absolute(path)

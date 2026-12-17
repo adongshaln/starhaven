@@ -3,7 +3,6 @@ extends RefCounted
 ## independent towns, so inspecting an older season never rolls back a slot.
 const C=preload("res://scripts/settlement/Charter.gd")
 const Archive=preload("res://scripts/settlement/SaveArchive.gd")
-const CLASSIC:="user://life_sim_save.json"
 const TITLE:="res://scenes/Welcome.tscn"
 const MAIN:="res://scenes/Main.tscn"
 const PREFIX:="starhaven_"
@@ -13,18 +12,16 @@ static func entry(path:String,suffix:String) -> Dictionary:
 	var filename:=path+suffix
 	var data:=Archive.read(filename)
 	if data.is_empty():return {}
-	var seasonal:=data.has("seasons")
-	if seasonal==(path==CLASSIC):return {}
-	var info:Dictionary=data.seasons if seasonal else data.get("valley",{})
+	var info:Dictionary=data.seasons
 	var stamp:=FileAccess.get_modified_time(filename)*1000
 	if Archive.Guard.integer(data.get("saved_msec"),0,9007199254740991):stamp=int(data.saved_msec)
-	return {"path":path,"load":filename,"type":"seasons" if seasonal else "classic",
+	return {"path":path,"load":filename,"type":"seasons",
 		"previous":suffix!="","temporary":suffix==Archive.TEMP,"daily":suffix in Archive.DAYS,
-		"name":str(info.get("name","轻松农园")).left(12),
+		"name":str(info.get("name","星穗镇")).left(12),
 		"day":C.clean_int(data.current_day,1),"clock":float(data.game_minutes),
 		"stamp":stamp,"score":C.clean_int(info.get("score")),
 		"joy":C.clean_int(info.get("joy"),32),"points":C.clean_int(info.get("points")),
-		"seed":C.clean_int(info.sea.seed,1,2147483647) if seasonal else 0}
+		"seed":C.clean_int(info.sea.seed,1,2147483647)}
 
 static func read_slot(path:String) -> Dictionary:
 	for suffix:String in Archive.SUFFIXES:
@@ -66,8 +63,8 @@ static func new_file() -> String:
 	while Archive.exists(stem+"_"+str(id)+".json"):id+=1
 	return stem+"_"+str(id)+".json"
 
-static func start(name:String,seed_value:int,copy_source:="") -> Dictionary:
-	return {"path":new_file(),"type":"copy" if copy_source!="" else "new","name":name,"seed":seed_value,"load":copy_source}
+static func start(name:String,seed_value:int) -> Dictionary:
+	return {"path":new_file(),"type":"new","name":name,"seed":seed_value,"load":""}
 
 static func fork(slot:Dictionary,label:String) -> Dictionary:
 	var chosen:=label.strip_edges().left(12)

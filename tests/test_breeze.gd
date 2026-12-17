@@ -85,7 +85,7 @@ func begin(chapter:="") -> void:
 	if chapter.is_empty():sim.begin_four_seasons(838293,"海风轻轻吹过的河湾小镇")
 	else:verify(sim.load_from_file(Terms.file(chapter)),"sample "+chapter)
 	t=sim.township
-	sim.valley_active=true
+
 	t.book.unread.clear()
 	t.book.current.clear()
 	t.flags.term_hide=true
@@ -180,12 +180,32 @@ func new_garden() -> void:
 	await page("farmland",{"step":"buy"})
 	await page("farms")
 	var listing:=h.farm_pages.directory
-	verify(listing.counts==[1,1,0,1,1] and listing.active[0].dry_id=="plot2","new farm filters")
+	verify(listing.counts==[1,1,0,1,1,1] and listing.active[0].dry_id=="plot2","new farm filters")
 	listing.key(KEY_RIGHT)
 	listing.key(KEY_RIGHT)
 	await frame()
 	validate("no northern beds yet")
 	verify(listing.active.is_empty(),"north stays empty until unlocked")
+	await page("farms",{"tab":5,"group":"garden"})
+	verify(listing.active.size()==1,"empty filter finds the starting garden")
+	if not listing.active.is_empty():
+		var entry:Dictionary=listing.active[0]
+		var id:String=entry.empty_id
+		verify(entry.sowable>0 and id in t.farm.plots,"empty filter has a valid target")
+		if id in t.farm.plots:
+			verify(t.farm.plots[id].crop=="" and not t.farm.plots[id].locked and not t.staff.field_locked(id),"target is an available empty bed")
+		var field_button:Button
+		for node in h.body.find_children("*","Button",true,false):
+			if node.text=="田况":
+				field_button=node
+				break
+		verify(is_instance_valid(field_button),"empty-filter card exposes field details")
+		if is_instance_valid(field_button):
+			field_button.pressed.emit()
+			await frame()
+			validate("field details from the empty filter")
+			verify(h.farm_pages.fields.current==id,"field details prefer an empty bed to a dry crop")
+	verify([t.day,t.minute,t.points,t.items,t.farm.save(),t.layout.save(),t.staff.orders]==before,"empty filter and navigation leave the town untouched")
 	await page("irrigation")
 	var supply:=h.farm_pages.supply
 	verify(supply.hand==["plot2"] and supply.labels.plot1=="待收" and supply.labels.plot4=="空畦","water forecast distinguishes trials, empty beds and actual jobs")
@@ -210,21 +230,11 @@ func new_garden() -> void:
 	await page("field",{"priority":"dry"})
 	var book:=h.farm_pages.fields
 	verify(book.current=="plot2","lead with a planted dry bed")
-	book.key(KEY_SPACE)
-	book.key(KEY_DOWN)
-	book.key(KEY_SPACE)
-	await frame()
-	verify(book.marked==["plot2","plot5"] and book.actions.water.text.contains("2"),"multiselect and quote")
 	book._preset("只选缺水")
-	verify(book.marked==["plot2"] and book.actions.water.text.contains("1"),"exclude dry empty frames")
-	book.actions.water.pressed.emit()
 	await frame()
-	validate("check water quote")
-	verify(h.mode=="batch","bulk quote before any work")
-	h.back()
-	await frame()
-	verify(book.choosing and book.marked==["plot2"],"retained selection after backing out")
-	verify(book.key(KEY_ESCAPE) and not book.choosing,"leave selecting before closing the field")
+	validate("jump to one dry bed")
+	verify(book.current=="plot2" and not t.farm.plots.plot2.wet,"inspection stays on a single bed and spends no water")
+	verify(not book.key(KEY_SPACE) and not book.key(KEY_R),"removed group commands cannot start work")
 	await page("duty",{"tab":1})
 	h.duty._all(false)
 	verify(h.duty.approve.disabled and h.duty.report.text.contains("0 班"),"empty suggestion cannot be submitted")
@@ -353,8 +363,13 @@ func run() -> void:
 	h.farm_pages.picker.key(KEY_5)
 	verify(h.mode=="" and h.action_kind=="look","key 5 means inspect everywhere")
 	await page("seeds")
-	h.farm_pages.picker.tray.choose("pumpkin")
-	verify(h.farm_pages.picker.accept.disabled,"unavailable seed remains inspectable")
+	var picker:=h.farm_pages.picker
+	verify("pumpkin" not in picker.tray.ids,"default list shows suitable seeds")
+	picker._toggle_seeds(true)
+	await frame()
+	verify("pumpkin" in picker.tray.ids,"catalog also offers a complete list")
+	picker.tray.choose("pumpkin")
+	verify(picker.tray.current=="pumpkin" and picker.accept.disabled,"unavailable seed remains inspectable")
 	await page("build")
 	verify(h.works_pages.catalogue.primary.disabled,"no construction before first offering")
 	await page("pupils")
@@ -454,11 +469,7 @@ func walk(chapter:String) -> void:
 		validate("from sample to form")
 		verify(h.farm_pages.fields.current=="n0_10","form follows physical selection")
 		var sheet:=h.farm_pages.fields
-		sheet.key(KEY_R)
-		await frame()
-		validate("select linked beds")
-		verify(sheet.marked==t.row_items("n0_10") and sheet.marked.size()==4,"physical selection uses land records")
-		sheet.key(KEY_ESCAPE)
+		verify(not sheet.key(KEY_R) and sheet.current=="n0_10","field UI preserves the bed, without row work")
 		h.back()
 		await frame()
 		validate("back to the rotated model")

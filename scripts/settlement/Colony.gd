@@ -163,40 +163,32 @@ func fields_for(op:String,t,seed:="") -> Array:
 
 func labor(t,ids:Array,op:String,seed:="") -> Dictionary:
 	if present(t)!="":return C.fail(present(t))
-	if op not in ["sow","water","harvest","fertilize"] or ids.is_empty():return C.fail("没有需要这种操作的田畦。")
-	var checked:={}
+	if ids.size()!=1 or not ids[0] is String:return C.fail("老师一次只能照料一畦田")
+	if op not in ["sow","water","harvest","fertilize"]:return C.fail("没有这种田间操作。")
+	var id:String=ids[0]
+	var issue:=farm.issue(t,id,op,seed)
+	if issue!="":return C.fail(issue)
 	var incoming:=0
-	for id:String in ids:
-		if id in checked:return C.fail("一畦只需操作一次。")
-		var issue:=farm.issue(t,id,op,seed)
-		if issue!="":return C.fail(issue)
-		checked[id]=true
-		if op=="harvest":
-			var crop:String=farm.plots[id].crop
-			incoming+=C.CROPS[crop]["yield"]+int(crop=="wheat" and t.has_perk("harvest"))
-	var price:int=C.CROPS[seed].seed*ids.size() if op=="sow" else 0
-	if price>t.points:return C.fail("种子需要 %d 点，也可以种免费小麦。"%price)
-	if op=="fertilize" and farm.materials.get("humus",0)<ids.size():return C.fail("驻点堆肥不足。")
-	if incoming>0 and farm.count()+incoming>capacity():return C.fail("收成有 %d 件，田边存放处只剩 %d 位。先把作物装船。"%[incoming,maxi(0,capacity()-farm.count())])
-	var per:=3 if op=="water" and "well" in layout.pieces else 5
-	var duration:=per*ids.size()
+	if op=="harvest":
+		var crop:String=farm.plots[id].crop
+		incoming=C.CROPS[crop]["yield"]+int(crop=="wheat" and t.has_perk("harvest"))
+		if farm.count()+incoming>capacity():return C.fail("收成有 %d 件，田边只剩 %d 位。先把作物装船。"%[incoming,maxi(0,capacity()-farm.count())])
+	var price:int=C.CROPS[seed].seed if op=="sow" else 0
+	var duration:=5
+	if op=="water":duration=3 if "well" in layout.pieces else (4 if t.copper_can else 5)
 	var time:=deadline(t,duration)
 	if time!="":return C.fail(time)
-	return {"ok":true,"minutes":duration,"cost":price,"op":op,"ids":ids,"n":incoming,"seed":seed}
+	return {"ok":true,"minutes":duration,"cost":price,"op":op,"ids":[id],"n":incoming,"seed":seed}
 
 func hand(t,ids:Array,op:String,seed:="") -> Dictionary:
 	var order:=labor(t,ids,op,seed)
 	if not order.ok:return order
-	var detail:={}
-	for id in ids:
-		var item:=farm.apply_job(t,id,op,seed)
-		if op=="sow":planted+=1
-		if op=="harvest":
-			detail[item.crop]=int(detail.get(item.crop,0))+item.n
-			grown+=item.n
-	var msg:String={"sow":"播下"+C.name_of(seed),"water":"浇水","harvest":"采收","fertilize":"施肥"}[op]
-	if not detail.is_empty():msg=C.pretty(detail)+" 已存放在田边"
-	else:msg+=" %d 畦"%ids.size()
+	var item:=farm.apply_job(t,ids[0],op,seed)
+	if not item.ok:return item
+	if op=="sow":planted+=1
+	if op=="harvest":grown+=item.n
+	var msg:String=item.message
+	if op=="harvest":msg=C.pretty({item.crop:item.n})+" 已存放在田边"
 	revision+=1
 	t.engine.jump_to_hour((t.minute+order.minutes)/60.)
 	return t.done("isle_work",msg+"　·　%d 分钟"%order.minutes,order)

@@ -209,7 +209,7 @@ func _stamp(parent:Node,data:Dictionary,i:int) -> void:
 	var who:String=data.get("who","")
 	var approved:bool=data.get("code","") in jobs.accepted
 	var stamp:TextureRect
-	if who in C.STUDENTS:stamp=h.portraits.portrait(btn,who,68)
+	if C.is_student(who):stamp=h.portraits.portrait(btn,who,68)
 	else:
 		stamp=h.miniatures.card(art(data),63,true)
 		btn.add_child(stamp)
@@ -247,7 +247,7 @@ func _read(i:int) -> void:
 	var who:String=data.get("who","")
 	showcase=Stage.new()
 	showcase.mount(row,149,151)
-	if who in C.STUDENTS:showcase.portrait(h.land,who,"happy" if tab==4 else "normal")
+	if C.is_student(who):showcase.portrait(h.land,who,"happy" if tab==4 else "normal")
 	else:showcase.present(art(data))
 	var about:=U.col(row,6,true)
 	about.size_flags_vertical=Control.SIZE_SHRINK_CENTER

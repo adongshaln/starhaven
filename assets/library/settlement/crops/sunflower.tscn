@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/library/settlement/crops/sample_sunflower.tscn" id="Crop"]
+
+[node name="CropDisplay" type="Node3D"]
+
+[node name="Crop0" parent="." instance=ExtResource("Crop")]
+position = Vector3(-0.8600, 0.0000, -0.5300)
+rotation = Vector3(0.0000, 0.0000, 0.0000)
+scale = Vector3(0.9100, 0.9100, 0.9100)
+
+[node name="Crop1" parent="." instance=ExtResource("Crop")]
+position = Vector3(0.0000, 0.0000, -0.5600)
+rotation = Vector3(0.0000, 0.7300, 0.0000)
+scale = Vector3(0.9800, 0.9800, 0.9800)
+
+[node name="Crop2" parent="." instance=ExtResource("Crop")]
+position = Vector3(0.8600, 0.0000, -0.5000)
+rotation = Vector3(0.0000, 1.4600, 0.0000)
+scale = Vector3(1.0500, 1.0500, 1.0500)
+
+[node name="Crop3" parent="." instance=ExtResource("Crop")]
+position = Vector3(-0.8600, 0.0000, 0.5200)
+rotation = Vector3(0.0000, 2.1900, 0.0000)
+scale = Vector3(0.9100, 0.9100, 0.9100)
+
+[node name="Crop4" parent="." instance=ExtResource("Crop")]
+position = Vector3(0.0000, 0.0000, 0.4800)
+rotation = Vector3(0.0000, 2.9200, 0.0000)
+scale = Vector3(0.9800, 0.9800, 0.9800)
+
+[node name="Crop5" parent="." instance=ExtResource("Crop")]
+position = Vector3(0.8600, 0.0000, 0.5300)
+rotation = Vector3(0.0000, 3.6500, 0.0000)
+scale = Vector3(1.0500, 1.0500, 1.0500)

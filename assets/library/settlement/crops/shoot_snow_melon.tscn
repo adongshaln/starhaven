@@ -1,0 +1,93 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="Color0"]
+albedo_color = Color(0.32941, 0.53333, 0.46667, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Color1"]
+albedo_color = Color(0.50588, 0.66275, 0.58039, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Color2"]
+albedo_color = Color(0.76078, 0.89020, 0.81176, 1)
+roughness = 0.88
+
+[sub_resource type="StandardMaterial3D" id="Color3"]
+albedo_color = Color(0.52941, 0.71373, 0.65490, 1)
+roughness = 0.88
+
+[sub_resource type="SphereMesh" id="Organic"]
+radial_segments = 10
+rings = 5
+
+[node name="Shoot" type="Node3D"]
+
+[node name="PlantPart00" type="MeshInstance3D" parent="."]
+position = Vector3(0.0800, 0.0710, 0.0000)
+rotation = Vector3(0.0000, 0.0000, -0.2000)
+scale = Vector3(0.0600, 0.1492, 0.0600)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart01" type="MeshInstance3D" parent="."]
+position = Vector3(0.1900, 0.1274, 0.0000)
+rotation = Vector3(0.1900, -0.0000, -0.1800)
+scale = Vector3(0.1716, 0.0850, 0.0936)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart02" type="MeshInstance3D" parent="."]
+position = Vector3(0.0247, 0.0710, 0.0761)
+rotation = Vector3(0.1902, 0.0000, -0.0618)
+scale = Vector3(0.0600, 0.1492, 0.0600)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart03" type="MeshInstance3D" parent="."]
+position = Vector3(0.0587, 0.1274, 0.1807)
+rotation = Vector3(0.1900, -1.2566, -0.1800)
+scale = Vector3(0.1716, 0.0850, 0.0936)
+mesh = SubResource("Organic")
+material_override = SubResource("Color1")
+
+[node name="PlantPart04" type="MeshInstance3D" parent="."]
+position = Vector3(-0.0647, 0.0710, 0.0470)
+rotation = Vector3(0.1176, 0.0000, 0.1618)
+scale = Vector3(0.0600, 0.1492, 0.0600)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart05" type="MeshInstance3D" parent="."]
+position = Vector3(-0.1537, 0.1274, 0.1117)
+rotation = Vector3(0.1900, -2.5133, -0.1800)
+scale = Vector3(0.1716, 0.0850, 0.0936)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart06" type="MeshInstance3D" parent="."]
+position = Vector3(-0.0647, 0.0710, -0.0470)
+rotation = Vector3(-0.1176, 0.0000, 0.1618)
+scale = Vector3(0.0600, 0.1492, 0.0600)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart07" type="MeshInstance3D" parent="."]
+position = Vector3(-0.1537, 0.1274, -0.1117)
+rotation = Vector3(0.1900, -3.7699, -0.1800)
+scale = Vector3(0.1716, 0.0850, 0.0936)
+mesh = SubResource("Organic")
+material_override = SubResource("Color1")
+
+[node name="PlantPart08" type="MeshInstance3D" parent="."]
+position = Vector3(0.0247, 0.0710, -0.0761)
+rotation = Vector3(-0.1902, 0.0000, -0.0618)
+scale = Vector3(0.0600, 0.1492, 0.0600)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")
+
+[node name="PlantPart09" type="MeshInstance3D" parent="."]
+position = Vector3(0.0587, 0.1274, -0.1807)
+rotation = Vector3(0.1900, -5.0265, -0.1800)
+scale = Vector3(0.1716, 0.0850, 0.0936)
+mesh = SubResource("Organic")
+material_override = SubResource("Color0")

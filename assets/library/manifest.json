@@ -1,13 +1,15 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-25T23:58:06.102021+00:00",
+  "generated_at": "2026-12-17T14:00:16.530617+00:00",
   "blender_version": "5.2.4 LTS",
   "summary": {
-    "total_assets": 70,
+    "total_assets": 122,
     "counts": {
       "character": 12,
-      "furniture": 46,
-      "building": 12
+      "furniture": 58,
+      "building": 12,
+      "wildlife": 11,
+      "prop": 29
     },
     "all_passed": true,
     "failed_count": 0
@@ -20,10 +22,10 @@
       "path": "res://assets/library/characters/arisu_maid.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Arisu (Maid).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 10340.19,
-      "mesh_count": 22,
-      "triangle_count": 16108,
-      "embedded_textures_count": 22,
+      "file_size_kb": 11632.26,
+      "mesh_count": 71,
+      "triangle_count": 17676,
+      "embedded_textures_count": 71,
       "dimensions_m": {
         "width": 1.9021,
         "height": 2.0304,
@@ -36,7 +38,7 @@
       },
       "bone_count": 184,
       "has_bip001": true,
-      "mouth_mesh_count": 15,
+      "mouth_mesh_count": 64,
       "has_halo": true,
       "animations": [
         "Cafe_Idle",
@@ -81,10 +83,10 @@
       "path": "res://assets/library/characters/aru_dress.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Aru (Dress).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 7566.19,
-      "mesh_count": 21,
-      "triangle_count": 14333,
-      "embedded_textures_count": 20,
+      "file_size_kb": 9744.25,
+      "mesh_count": 75,
+      "triangle_count": 16169,
+      "embedded_textures_count": 74,
       "dimensions_m": {
         "width": 1.9021,
         "height": 2.1212,
@@ -97,7 +99,7 @@
       },
       "bone_count": 157,
       "has_bip001": true,
-      "mouth_mesh_count": 11,
+      "mouth_mesh_count": 65,
       "has_halo": true,
       "animations": [
         "Cafe_Idle",
@@ -141,7 +143,7 @@
       "path": "res://assets/library/characters/hina.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Hina.glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 6554.7,
+      "file_size_kb": 9594.94,
       "mesh_count": 12,
       "triangle_count": 16464,
       "embedded_textures_count": 14,
@@ -165,6 +167,12 @@
         "Cafe_Walk",
         "Exs",
         "Exs_Cutin",
+        "Field_Cafe_833_common_bookshelf_01_End",
+        "Field_Cafe_833_common_bookshelf_01_Ing",
+        "Field_Cafe_833_common_bookshelf_01_Start",
+        "Field_Cafe_Field_05_piano_01",
+        "Field_Cafe_Reaction",
+        "Field_Normal_Callsign",
         "Formation_Idle",
         "Formation_Pickup",
         "Move_Callsign",
@@ -202,7 +210,7 @@
       "path": "res://assets/library/characters/kazusa_band.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Kazusa (Band).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 8435.62,
+      "file_size_kb": 11191.89,
       "mesh_count": 31,
       "triangle_count": 23028,
       "embedded_textures_count": 27,
@@ -225,6 +233,8 @@
         "Cafe_Reaction",
         "Cafe_Walk",
         "Exs",
+        "Exs_Cutin01",
+        "Exs_Cutin02",
         "Formation_Idle",
         "Formation_Pickup",
         "Move_End_Normal",
@@ -244,7 +254,9 @@
         "Normal_Reload",
         "Public01",
         "Victory_End",
+        "Victory_End_Interaction",
         "Victory_Start",
+        "Victory_Start_Interaction",
         "Vital_Death",
         "Vital_Dying_Ing",
         "Vital_Panic",
@@ -259,10 +271,10 @@
       "path": "res://assets/library/characters/kisaki.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Kisaki.glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 5325.26,
-      "mesh_count": 14,
-      "triangle_count": 20036,
-      "embedded_textures_count": 12,
+      "file_size_kb": 8253.65,
+      "mesh_count": 75,
+      "triangle_count": 21988,
+      "embedded_textures_count": 73,
       "dimensions_m": {
         "width": 2.5891,
         "height": 2.0395,
@@ -275,7 +287,7 @@
       },
       "bone_count": 155,
       "has_bip001": true,
-      "mouth_mesh_count": 3,
+      "mouth_mesh_count": 64,
       "has_halo": true,
       "animations": [
         "Cafe_Idle",
@@ -297,10 +309,10 @@
       "path": "res://assets/library/characters/mari_idol.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Mari (Idol).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 7466.56,
-      "mesh_count": 16,
-      "triangle_count": 16396,
-      "embedded_textures_count": 18,
+      "file_size_kb": 9272.13,
+      "mesh_count": 68,
+      "triangle_count": 18060,
+      "embedded_textures_count": 70,
       "dimensions_m": {
         "width": 1.9021,
         "height": 2.1266,
@@ -313,7 +325,7 @@
       },
       "bone_count": 142,
       "has_bip001": true,
-      "mouth_mesh_count": 12,
+      "mouth_mesh_count": 64,
       "has_halo": true,
       "animations": [
         "Cafe_Idle",
@@ -345,7 +357,9 @@
         "Normal_Reload",
         "Public01",
         "Victory_End",
+        "Victory_End_Interaction",
         "Victory_Start",
+        "Victory_Start_Interaction",
         "Vital_Death",
         "Vital_Dying_ing",
         "Vital_Panic",
@@ -360,10 +374,10 @@
       "path": "res://assets/library/characters/midori_maid.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Midori (Maid).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 5726.46,
-      "mesh_count": 15,
-      "triangle_count": 12564,
-      "embedded_textures_count": 16,
+      "file_size_kb": 7631.36,
+      "mesh_count": 70,
+      "triangle_count": 14324,
+      "embedded_textures_count": 71,
       "dimensions_m": {
         "width": 1.9021,
         "height": 2.0527,
@@ -376,7 +390,7 @@
       },
       "bone_count": 152,
       "has_bip001": true,
-      "mouth_mesh_count": 9,
+      "mouth_mesh_count": 64,
       "has_halo": true,
       "animations": [
         "CH0201_Exs_Cutin",
@@ -415,7 +429,9 @@
         "ST_Idle",
         "ST_Move_Ing",
         "Victory_End",
+        "Victory_End_Interaction",
         "Victory_Start",
+        "Victory_Start_Interaction",
         "Vital_Death",
         "Vital_Dying_Ing",
         "Vital_Panic",
@@ -430,7 +446,7 @@
       "path": "res://assets/library/characters/mika.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Mika.glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 8168.78,
+      "file_size_kb": 9397.6,
       "mesh_count": 17,
       "triangle_count": 11849,
       "embedded_textures_count": 17,
@@ -492,10 +508,10 @@
       "path": "res://assets/library/characters/momoi_maid.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Momoi (Maid).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 5783.62,
-      "mesh_count": 20,
-      "triangle_count": 13910,
-      "embedded_textures_count": 21,
+      "file_size_kb": 7653.42,
+      "mesh_count": 71,
+      "triangle_count": 15542,
+      "embedded_textures_count": 72,
       "dimensions_m": {
         "width": 2.024,
         "height": 2.0962,
@@ -508,7 +524,7 @@
       },
       "bone_count": 154,
       "has_bip001": true,
-      "mouth_mesh_count": 13,
+      "mouth_mesh_count": 64,
       "has_halo": true,
       "animations": [
         "CH0202_Exs_Cutin",
@@ -545,7 +561,9 @@
         "ST_Idle",
         "ST_Move_Ing",
         "Victory_End",
+        "Victory_End_Interaction",
         "Victory_Start",
+        "Victory_Start_Interaction",
         "Vital_Death",
         "Vital_Dying_Ing",
         "Vital_Panic",
@@ -560,7 +578,7 @@
       "path": "res://assets/library/characters/noa_pajama.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Noa (Pajama).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 8026.26,
+      "file_size_kb": 8784.34,
       "mesh_count": 10,
       "triangle_count": 16174,
       "embedded_textures_count": 12,
@@ -623,7 +641,7 @@
       "path": "res://assets/library/characters/shiroko_riding.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Shiroko (Riding).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 4543.91,
+      "file_size_kb": 5792.26,
       "mesh_count": 8,
       "triangle_count": 18880,
       "embedded_textures_count": 9,
@@ -690,7 +708,7 @@
       "path": "res://assets/library/characters/yuuka_pajama.glb",
       "source_repo_or_method": "https://github.com/lihaohong6/BlueArchiveModels (Yuuka (Pajama).glb)",
       "license_note": "Fan-extracted Blue Archive 3D model (non-commercial / fan-project reference)",
-      "file_size_kb": 7716.3,
+      "file_size_kb": 8705.38,
       "mesh_count": 21,
       "triangle_count": 29442,
       "embedded_textures_count": 21,
@@ -745,6 +763,190 @@
         "Vital_Panic",
         "Vital_Retreat"
       ],
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_checkout",
+      "category": "furniture",
+      "display_name_cn": "ba_angel24_checkout",
+      "path": "res://assets/library/furniture/ba_angel24_checkout.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 298.56,
+      "mesh_count": 55,
+      "triangle_count": 10978,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.95,
+        "height": 1.1455,
+        "depth": 0.784
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_gondola",
+      "category": "furniture",
+      "display_name_cn": "ba_angel24_gondola",
+      "path": "res://assets/library/furniture/ba_angel24_gondola.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 431.59,
+      "mesh_count": 103,
+      "triangle_count": 10052,
+      "embedded_textures_count": 7,
+      "dimensions_m": {
+        "width": 1.85,
+        "height": 1.65,
+        "depth": 0.68
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_angel24_window_bar",
+      "category": "furniture",
+      "display_name_cn": "ba_angel24_window_bar",
+      "path": "res://assets/library/furniture/ba_angel24_window_bar.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 236.14,
+      "mesh_count": 62,
+      "triangle_count": 7606,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.8,
+        "height": 1.0512,
+        "depth": 0.6285
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_aru_boss_desk",
+      "category": "furniture",
+      "display_name_cn": "ba_aru_boss_desk",
+      "path": "res://assets/library/furniture/ba_aru_boss_desk.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 366.25,
+      "mesh_count": 99,
+      "triangle_count": 12554,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.8435,
+        "height": 1.4205,
+        "depth": 0.9322
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_bookshop_bakery_rack",
+      "category": "furniture",
+      "display_name_cn": "ba_bookshop_bakery_rack",
+      "path": "res://assets/library/furniture/ba_bookshop_bakery_rack.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 447.05,
+      "mesh_count": 98,
+      "triangle_count": 17802,
+      "embedded_textures_count": 3,
+      "dimensions_m": {
+        "width": 1.72,
+        "height": 1.65,
+        "depth": 0.6248
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_bookshop_library_wall",
+      "category": "furniture",
+      "display_name_cn": "ba_bookshop_library_wall",
+      "path": "res://assets/library/furniture/ba_bookshop_library_wall.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 640.14,
+      "mesh_count": 106,
+      "triangle_count": 13720,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 2.15,
+        "height": 2.02,
+        "depth": 0.6825
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_cafe_bistro_booth",
+      "category": "furniture",
+      "display_name_cn": "ba_cafe_bistro_booth",
+      "path": "res://assets/library/furniture/ba_cafe_bistro_booth.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 408.73,
+      "mesh_count": 89,
+      "triangle_count": 17788,
+      "embedded_textures_count": 3,
+      "dimensions_m": {
+        "width": 1.886,
+        "height": 0.9895,
+        "depth": 0.9
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_cafe_service_counter",
+      "category": "furniture",
+      "display_name_cn": "ba_cafe_service_counter",
+      "path": "res://assets/library/furniture/ba_cafe_service_counter.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 523.17,
+      "mesh_count": 94,
+      "triangle_count": 17192,
+      "embedded_textures_count": 5,
+      "dimensions_m": {
+        "width": 2.25,
+        "height": 1.3135,
+        "depth": 0.862
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
       "qa_passed": true
     },
     {
@@ -817,6 +1019,29 @@
       "qa_passed": true
     },
     {
+      "id": "ba_gamedev_dev_cluster",
+      "category": "furniture",
+      "display_name_cn": "ba_gamedev_dev_cluster",
+      "path": "res://assets/library/furniture/ba_gamedev_dev_cluster.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 491.26,
+      "mesh_count": 98,
+      "triangle_count": 14656,
+      "embedded_textures_count": 5,
+      "dimensions_m": {
+        "width": 2.1,
+        "height": 1.377,
+        "depth": 0.8308
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
       "id": "ba_gelato_dessert_counter",
       "category": "furniture",
       "display_name_cn": "蔚蓝咖啡厅玻璃甜点冰柜展示台",
@@ -831,6 +1056,144 @@
         "width": 1.7,
         "height": 1.3904,
         "depth": 0.76
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_hina_upright_piano",
+      "category": "furniture",
+      "display_name_cn": "ba_hina_upright_piano",
+      "path": "res://assets/library/furniture/ba_hina_upright_piano.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 434.98,
+      "mesh_count": 60,
+      "triangle_count": 10336,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.48,
+        "height": 1.2422,
+        "depth": 0.8736
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_hoshino_whale_daybed",
+      "category": "furniture",
+      "display_name_cn": "ba_hoshino_whale_daybed",
+      "path": "res://assets/library/furniture/ba_hoshino_whale_daybed.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 263.83,
+      "mesh_count": 37,
+      "triangle_count": 10788,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.95,
+        "height": 0.8747,
+        "depth": 1.1937
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kazusa_guitar_corner",
+      "category": "furniture",
+      "display_name_cn": "ba_kazusa_guitar_corner",
+      "path": "res://assets/library/furniture/ba_kazusa_guitar_corner.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 263.79,
+      "mesh_count": 79,
+      "triangle_count": 6900,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.4744,
+        "height": 1.3453,
+        "depth": 0.6935
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_antique_shelf",
+      "category": "furniture",
+      "display_name_cn": "ba_kisaki_antique_shelf",
+      "path": "res://assets/library/furniture/ba_kisaki_antique_shelf.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 371.22,
+      "mesh_count": 101,
+      "triangle_count": 13222,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.431,
+        "height": 1.808,
+        "depth": 0.4465
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_lacquer_bed",
+      "category": "furniture",
+      "display_name_cn": "ba_kisaki_lacquer_bed",
+      "path": "res://assets/library/furniture/ba_kisaki_lacquer_bed.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 408.53,
+      "mesh_count": 104,
+      "triangle_count": 14480,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 2.05,
+        "height": 1.8775,
+        "depth": 1.3704
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_kisaki_oriental_tea_pavilion",
+      "category": "furniture",
+      "display_name_cn": "ba_kisaki_oriental_tea_pavilion",
+      "path": "res://assets/library/furniture/ba_kisaki_oriental_tea_pavilion.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 466.34,
+      "mesh_count": 105,
+      "triangle_count": 14012,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.8408,
+        "height": 1.622,
+        "depth": 1.0751
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -863,6 +1226,98 @@
       "qa_passed": true
     },
     {
+      "id": "ba_mari_chapel_nook",
+      "category": "furniture",
+      "display_name_cn": "ba_mari_chapel_nook",
+      "path": "res://assets/library/furniture/ba_mari_chapel_nook.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 396.57,
+      "mesh_count": 105,
+      "triangle_count": 15362,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.42,
+        "height": 1.527,
+        "depth": 0.7609
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_midori_art_easel",
+      "category": "furniture",
+      "display_name_cn": "ba_midori_art_easel",
+      "path": "res://assets/library/furniture/ba_midori_art_easel.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 212.53,
+      "mesh_count": 81,
+      "triangle_count": 5786,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.2905,
+        "height": 1.5486,
+        "depth": 0.8025
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_mika_canopy_bed",
+      "category": "furniture",
+      "display_name_cn": "ba_mika_canopy_bed",
+      "path": "res://assets/library/furniture/ba_mika_canopy_bed.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 519.79,
+      "mesh_count": 91,
+      "triangle_count": 18720,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.92,
+        "height": 1.981,
+        "depth": 1.375
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_mika_princess_vanity",
+      "category": "furniture",
+      "display_name_cn": "ba_mika_princess_vanity",
+      "path": "res://assets/library/furniture/ba_mika_princess_vanity.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 478.47,
+      "mesh_count": 107,
+      "triangle_count": 18400,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.36,
+        "height": 1.5435,
+        "depth": 0.7975
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
       "id": "ba_momo_peroro_sofa",
       "category": "furniture",
       "display_name_cn": "佩洛洛鸡主题圆润懒人沙发与抱枕",
@@ -877,6 +1332,52 @@
         "width": 1.8048,
         "height": 0.8594,
         "depth": 0.8689
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_prefect_archive_wall",
+      "category": "furniture",
+      "display_name_cn": "ba_prefect_archive_wall",
+      "path": "res://assets/library/furniture/ba_prefect_archive_wall.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 461.07,
+      "mesh_count": 102,
+      "triangle_count": 10818,
+      "embedded_textures_count": 4,
+      "dimensions_m": {
+        "width": 1.8785,
+        "height": 1.92,
+        "depth": 0.5047
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_prefect_command_desk",
+      "category": "furniture",
+      "display_name_cn": "ba_prefect_command_desk",
+      "path": "res://assets/library/furniture/ba_prefect_command_desk.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 359.34,
+      "mesh_count": 77,
+      "triangle_count": 9591,
+      "embedded_textures_count": 6,
+      "dimensions_m": {
+        "width": 2.05,
+        "height": 1.3031,
+        "depth": 1.0085
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -909,6 +1410,29 @@
       "qa_passed": true
     },
     {
+      "id": "ba_shiroko_road_bike_rack",
+      "category": "furniture",
+      "display_name_cn": "ba_shiroko_road_bike_rack",
+      "path": "res://assets/library/furniture/ba_shiroko_road_bike_rack.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 341.1,
+      "mesh_count": 88,
+      "triangle_count": 14834,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.642,
+        "height": 1.431,
+        "depth": 0.65
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
       "id": "ba_trinity_teaparty_set",
       "category": "furniture",
       "display_name_cn": "圣三一雕花圆茶几与三层英式下午茶组",
@@ -923,6 +1447,29 @@
         "width": 1.182,
         "height": 1.204,
         "depth": 1.182
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "ba_yuuka_accounting_station",
+      "category": "furniture",
+      "display_name_cn": "ba_yuuka_accounting_station",
+      "path": "res://assets/library/furniture/ba_yuuka_accounting_station.glb",
+      "source_repo_or_method": "Unknown",
+      "license_note": "Unknown",
+      "file_size_kb": 428.58,
+      "mesh_count": 95,
+      "triangle_count": 10304,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.9105,
+        "height": 1.295,
+        "depth": 0.8607
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1277,6 +1824,282 @@
       "qa_passed": true
     },
     {
+      "id": "qt_cozy_bookshelf_nook",
+      "category": "furniture",
+      "display_name_cn": "蜜木杂货收藏架与虎皮兰",
+      "path": "res://assets/library/furniture/qt_cozy_bookshelf_nook.glb",
+      "source_repo_or_method": "https://quaternius.com (house_interior_pack) + TinyTreats CC0 props (convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius & Isa Lousberg",
+      "file_size_kb": 222.41,
+      "mesh_count": 14,
+      "triangle_count": 4816,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.1055,
+        "height": 1.7098,
+        "depth": 0.2653
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "qt_cozy_study_table",
+      "category": "furniture",
+      "display_name_cn": "椭圆原木阅读书桌与台灯",
+      "path": "res://assets/library/furniture/qt_cozy_study_table.glb",
+      "source_repo_or_method": "https://quaternius.com (house_interior_pack) + TinyTreats CC0 props (convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius & Isa Lousberg",
+      "file_size_kb": 122.81,
+      "mesh_count": 5,
+      "triangle_count": 2016,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.4378,
+        "height": 0.7993,
+        "depth": 1.1576
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "qt_cozy_wood_bed",
+      "category": "furniture",
+      "display_name_cn": "田园暖木双人床与龟背竹",
+      "path": "res://assets/library/furniture/qt_cozy_wood_bed.glb",
+      "source_repo_or_method": "https://quaternius.com (house_interior_pack Bed_King + Houseplant_1 -> convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 32.83,
+      "mesh_count": 2,
+      "triangle_count": 921,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 1.8878,
+        "height": 0.583,
+        "depth": 1.8974
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_stargrain_bed",
+      "category": "furniture",
+      "display_name_cn": "星穗原木星徽床与床尾箱",
+      "path": "res://assets/library/furniture/sh_stargrain_bed.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 66.46,
+      "mesh_count": 1,
+      "triangle_count": 2268,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 1.396,
+        "height": 1.026,
+        "depth": 2.053
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_stargrain_desk",
+      "category": "furniture",
+      "display_name_cn": "星穗原木护眼灯手账书桌",
+      "path": "res://assets/library/furniture/sh_stargrain_desk.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 66.3,
+      "mesh_count": 1,
+      "triangle_count": 2184,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 1.42,
+        "height": 1.157,
+        "depth": 0.99
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_bakery_display_table",
+      "category": "furniture",
+      "display_name_cn": "草莓蛋糕烘焙甜品台",
+      "path": "res://assets/library/furniture/tt_bakery_display_table.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Baked-Goods-1.0 + Charming-Kitchen + Pleasant-Picnic (convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 338.93,
+      "mesh_count": 13,
+      "triangle_count": 9324,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.36,
+        "height": 0.93,
+        "depth": 1.0209
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_bubbly_bath_vanity",
+      "category": "furniture",
+      "display_name_cn": "晴空蓝圆镜洗漱梳妆台",
+      "path": "res://assets/library/furniture/tt_bubbly_bath_vanity.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Bubbly-Bathroom-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 184.6,
+      "mesh_count": 8,
+      "triangle_count": 4226,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.8217,
+        "height": 1.6295,
+        "depth": 1.1584
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_charming_hearth_stove",
+      "category": "furniture",
+      "display_name_cn": "薄荷双灶暖锅料理炉",
+      "path": "res://assets/library/furniture/tt_charming_hearth_stove.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Charming-Kitchen-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 177.94,
+      "mesh_count": 8,
+      "triangle_count": 4273,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.3724,
+        "height": 1.0649,
+        "depth": 1.1398
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_charming_kitchen_sink",
+      "category": "furniture",
+      "display_name_cn": "蜜木流理水槽料理台",
+      "path": "res://assets/library/furniture/tt_charming_kitchen_sink.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Charming-Kitchen-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 168.18,
+      "mesh_count": 7,
+      "triangle_count": 3877,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.36,
+        "height": 1.1954,
+        "depth": 1.0209
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_homely_bench_nook",
+      "category": "furniture",
+      "display_name_cn": "晴空蓝木长椅与雨靴玄关组",
+      "path": "res://assets/library/furniture/tt_homely_bench_nook.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 + Pleasant-Picnic (convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 109.2,
+      "mesh_count": 5,
+      "triangle_count": 1872,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 1.7759,
+        "height": 0.8154,
+        "depth": 1.0386
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_park_bird_bench",
+      "category": "furniture",
+      "display_name_cn": "暖木小鸟花盆长椅",
+      "path": "res://assets/library/furniture/tt_park_bird_bench.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 + Bubbly-Bathroom (convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 95.43,
+      "mesh_count": 4,
+      "triangle_count": 1864,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.8329,
+        "height": 0.9671,
+        "depth": 0.7637
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_picnic_lounge_set",
+      "category": "furniture",
+      "display_name_cn": "阳光房格子布野餐茶席",
+      "path": "res://assets/library/furniture/tt_picnic_lounge_set.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pleasant-Picnic-1.0 (tools/asset_pipeline/convert_tinytreats_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 200.36,
+      "mesh_count": 14,
+      "triangle_count": 5090,
+      "embedded_textures_count": 3,
+      "dimensions_m": {
+        "width": 1.4,
+        "height": 0.2414,
+        "depth": 1.12
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
       "id": "bldg_academy_clubhouse",
       "category": "building",
       "display_name_cn": "学园社团教学楼外观",
@@ -1553,227 +2376,356 @@
       "qa_passed": true
     },
     {
-      "id": "ba_angel24_checkout",
-      "category": "furniture",
-      "display_name_cn": "Angel 24 热食收银台",
-      "path": "res://assets/library/furniture/ba_angel24_checkout.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 298.56,
-      "mesh_count": 55,
-      "triangle_count": 10978,
-      "embedded_textures_count": 4,
+      "id": "qt_farm_alpaca",
+      "category": "wildlife",
+      "display_name_cn": "牧场毛绒羊驼（带骨骼动画）",
+      "path": "res://assets/library/wildlife/qt_farm_alpaca.glb",
+      "source_repo_or_method": "https://quaternius.com (animals_pack Alpaca.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 816.65,
+      "mesh_count": 2,
+      "triangle_count": 2140,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.95,
-        "height": 1.1455,
-        "depth": 0.784
+        "width": 1.9021,
+        "height": 2.28,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "AnimalArmature|Attack_Headbutt",
+        "AnimalArmature|Attack_Kick",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_Headlow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_toIdle",
+        "AnimalArmature|Walk"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_angel24_gondola",
-      "category": "furniture",
-      "display_name_cn": "Angel 24 便当零食货架",
-      "path": "res://assets/library/furniture/ba_angel24_gondola.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 431.59,
-      "mesh_count": 103,
-      "triangle_count": 10052,
-      "embedded_textures_count": 7,
+      "id": "qt_fish_butterfly",
+      "category": "wildlife",
+      "display_name_cn": "暖黄蝴蝶鱼（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_butterfly.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack ButterflyFish.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 152.59,
+      "mesh_count": 2,
+      "triangle_count": 1454,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.85,
-        "height": 1.65,
-        "depth": 0.68
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_angel24_window_bar",
-      "category": "furniture",
-      "display_name_cn": "Angel 24 临窗热食吧台",
-      "path": "res://assets/library/furniture/ba_angel24_window_bar.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 236.14,
-      "mesh_count": 62,
-      "triangle_count": 7606,
-      "embedded_textures_count": 4,
+      "id": "qt_fish_clownfish",
+      "category": "wildlife",
+      "display_name_cn": "外岛小丑鱼（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_clownfish.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack Clownfish.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 166.19,
+      "mesh_count": 2,
+      "triangle_count": 1610,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.8,
-        "height": 1.0512,
-        "depth": 0.6284
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_aru_boss_desk",
-      "category": "furniture",
-      "display_name_cn": "便利屋 68 社长大班台",
-      "path": "res://assets/library/furniture/ba_aru_boss_desk.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 366.25,
-      "mesh_count": 99,
-      "triangle_count": 12554,
-      "embedded_textures_count": 2,
+      "id": "qt_fish_goldfish",
+      "category": "wildlife",
+      "display_name_cn": "圆眼小金鱼（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_goldfish.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack Goldfish.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 173.95,
+      "mesh_count": 3,
+      "triangle_count": 1670,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.8436,
-        "height": 1.4205,
-        "depth": 0.9322
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_bookshop_bakery_rack",
-      "category": "furniture",
-      "display_name_cn": "烘焙书屋藤篮面包架",
-      "path": "res://assets/library/furniture/ba_bookshop_bakery_rack.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 447.05,
-      "mesh_count": 98,
-      "triangle_count": 17802,
-      "embedded_textures_count": 3,
+      "id": "qt_fish_koi",
+      "category": "wildlife",
+      "display_name_cn": "河湾红白锦鲤（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_koi.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack Koi.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 163.17,
+      "mesh_count": 2,
+      "triangle_count": 1574,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.72,
-        "height": 1.65,
-        "depth": 0.6248
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_bookshop_library_wall",
-      "category": "furniture",
-      "display_name_cn": "烘焙书屋顶天立地文学书墙",
-      "path": "res://assets/library/furniture/ba_bookshop_library_wall.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 640.14,
-      "mesh_count": 106,
-      "triangle_count": 13720,
-      "embedded_textures_count": 4,
+      "id": "qt_fish_mandarin",
+      "category": "wildlife",
+      "display_name_cn": "青橙麒麟鱼（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_mandarin.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack MandarinFish.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 180.12,
+      "mesh_count": 2,
+      "triangle_count": 1458,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 2.15,
-        "height": 2.02,
-        "depth": 0.6826
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_cafe_bistro_booth",
-      "category": "furniture",
-      "display_name_cn": "草莓松饼双人藤编雅座",
-      "path": "res://assets/library/furniture/ba_cafe_bistro_booth.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 408.73,
-      "mesh_count": 89,
-      "triangle_count": 17788,
-      "embedded_textures_count": 3,
+      "id": "qt_fish_red_snapper",
+      "category": "wildlife",
+      "display_name_cn": "海湾红鲷鱼（带游动动画）",
+      "path": "res://assets/library/wildlife/qt_fish_red_snapper.glb",
+      "source_repo_or_method": "https://quaternius.com (cute_fish_pack RedSnapper.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 154.99,
+      "mesh_count": 2,
+      "triangle_count": 1496,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 1.886,
-        "height": 0.9895,
-        "depth": 0.9
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "Fish_Armature|Attack",
+        "Fish_Armature|Death",
+        "Fish_Armature|Out_Of_Water",
+        "Fish_Armature|Swimming_Fast",
+        "Fish_Armature|Swimming_Impulse",
+        "Fish_Armature|Swimming_Normal"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_cafe_service_counter",
-      "category": "furniture",
-      "display_name_cn": "法式浓缩咖啡与蛋糕主吧台",
-      "path": "res://assets/library/furniture/ba_cafe_service_counter.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 523.17,
-      "mesh_count": 94,
-      "triangle_count": 17192,
-      "embedded_textures_count": 5,
+      "id": "qt_town_shiba",
+      "category": "wildlife",
+      "display_name_cn": "街区暖棕柴犬（带骨骼动画）",
+      "path": "res://assets/library/wildlife/qt_town_shiba.glb",
+      "source_repo_or_method": "https://quaternius.com (animals_pack ShibaInu.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 703.66,
+      "mesh_count": 2,
+      "triangle_count": 2030,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 2.25,
-        "height": 1.3135,
-        "depth": 0.862
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "AnimalArmature|Attack",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_2_HeadLow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_ToIdle",
+        "AnimalArmature|Walk"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_gamedev_dev_cluster",
-      "category": "furniture",
-      "display_name_cn": "游戏开发部双人工位",
-      "path": "res://assets/library/furniture/ba_gamedev_dev_cluster.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 491.26,
-      "mesh_count": 98,
-      "triangle_count": 14656,
-      "embedded_textures_count": 5,
+      "id": "qt_wild_deer",
+      "category": "wildlife",
+      "display_name_cn": "林地梅花鹿（带骨骼动画）",
+      "path": "res://assets/library/wildlife/qt_wild_deer.glb",
+      "source_repo_or_method": "https://quaternius.com (animals_pack Deer.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 846.8,
+      "mesh_count": 2,
+      "triangle_count": 2176,
+      "embedded_textures_count": 0,
       "dimensions_m": {
-        "width": 2.1,
-        "height": 1.377,
-        "depth": 0.8308
+        "width": 1.9021,
+        "height": 2.26,
+        "depth": 2.0
       },
       "origin_check": {
-        "min_y_m": 0.0,
+        "min_y_m": -1.0,
         "center_x_m": 0.0,
         "center_z_m": 0.0
       },
+      "animations": [
+        "AnimalArmature|Attack_Headbutt",
+        "AnimalArmature|Attack_Kick",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_Headlow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_toIdle",
+        "AnimalArmature|Walk"
+      ],
       "qa_passed": true
     },
     {
-      "id": "ba_hina_upright_piano",
-      "category": "furniture",
-      "display_name_cn": "日奈的立式钢琴",
-      "path": "res://assets/library/furniture/ba_hina_upright_piano.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 434.98,
-      "mesh_count": 60,
-      "triangle_count": 10336,
+      "id": "qt_wild_fox",
+      "category": "wildlife",
+      "display_name_cn": "北原红狐狸（带骨骼动画）",
+      "path": "res://assets/library/wildlife/qt_wild_fox.glb",
+      "source_repo_or_method": "https://quaternius.com (animals_pack Fox.glb -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Quaternius",
+      "file_size_kb": 772.82,
+      "mesh_count": 2,
+      "triangle_count": 1928,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 1.9021,
+        "height": 2.0,
+        "depth": 2.0
+      },
+      "origin_check": {
+        "min_y_m": -1.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "animations": [
+        "AnimalArmature|Attack",
+        "AnimalArmature|Death",
+        "AnimalArmature|Eating",
+        "AnimalArmature|Gallop",
+        "AnimalArmature|Gallop_Jump",
+        "AnimalArmature|Idle",
+        "AnimalArmature|Idle_2",
+        "AnimalArmature|Idle_2_HeadLow",
+        "AnimalArmature|Idle_HitReact_Left",
+        "AnimalArmature|Idle_HitReact_Right",
+        "AnimalArmature|Jump_ToIdle",
+        "AnimalArmature|Walk"
+      ],
+      "qa_passed": true
+    },
+    {
+      "id": "tt_park_bird",
+      "category": "wildlife",
+      "display_name_cn": "公园圆滚小黄鸟",
+      "path": "res://assets/library/wildlife/tt_park_bird.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (bird.gltf -> convert_cc0_wildlife.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 39.12,
+      "mesh_count": 1,
+      "triangle_count": 652,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.48,
-        "height": 1.2422,
-        "depth": 0.8736
+        "width": 0.2209,
+        "height": 0.22,
+        "depth": 0.2748
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1783,43 +2735,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_hoshino_whale_daybed",
-      "category": "furniture",
-      "display_name_cn": "星野的鲸鱼软榻",
-      "path": "res://assets/library/furniture/ba_hoshino_whale_daybed.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 263.83,
-      "mesh_count": 37,
-      "triangle_count": 10788,
-      "embedded_textures_count": 2,
-      "dimensions_m": {
-        "width": 1.95,
-        "height": 0.8747,
-        "depth": 1.1938
-      },
-      "origin_check": {
-        "min_y_m": 0.0,
-        "center_x_m": 0.0,
-        "center_z_m": 0.0
-      },
-      "qa_passed": true
-    },
-    {
-      "id": "ba_kazusa_guitar_corner",
-      "category": "furniture",
-      "display_name_cn": "千纱的电贝斯练习角",
-      "path": "res://assets/library/furniture/ba_kazusa_guitar_corner.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 263.79,
-      "mesh_count": 79,
-      "triangle_count": 6900,
+      "id": "kk_autumn_harvest_pumpkins",
+      "category": "prop",
+      "display_name_cn": "丰收季南瓜堆与铁艺提灯",
+      "path": "res://assets/library/props/kk_autumn_harvest_pumpkins.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (pumpkins + lantern_standing -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 57.9,
+      "mesh_count": 4,
+      "triangle_count": 1198,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.4744,
-        "height": 1.3453,
-        "depth": 0.6935
+        "width": 1.8087,
+        "height": 0.95,
+        "depth": 1.2443
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1829,20 +2758,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_kisaki_antique_shelf",
-      "category": "furniture",
-      "display_name_cn": "山海经朱漆博古架",
-      "path": "res://assets/library/furniture/ba_kisaki_antique_shelf.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 371.22,
-      "mesh_count": 101,
-      "triangle_count": 13222,
+      "id": "kk_autumn_pine_gold",
+      "category": "prop",
+      "display_name_cn": "金秋暖黄松树与小金瓜",
+      "path": "res://assets/library/props/kk_autumn_pine_gold.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (tree_pine_yellow_large + pumpkin -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 43.51,
+      "mesh_count": 2,
+      "triangle_count": 640,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.431,
-        "height": 1.808,
-        "depth": 0.4466
+        "width": 2.2539,
+        "height": 3.75,
+        "depth": 2.3158
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1852,89 +2781,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_kisaki_lacquer_bed",
-      "category": "furniture",
-      "display_name_cn": "妃咲的朱漆罗汉床",
-      "path": "res://assets/library/furniture/ba_kisaki_lacquer_bed.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 408.53,
-      "mesh_count": 104,
-      "triangle_count": 14480,
-      "embedded_textures_count": 2,
-      "dimensions_m": {
-        "width": 2.05,
-        "height": 1.8775,
-        "depth": 1.3704
-      },
-      "origin_check": {
-        "min_y_m": 0.0,
-        "center_x_m": 0.0,
-        "center_z_m": 0.0
-      },
-      "qa_passed": true
-    },
-    {
-      "id": "ba_kisaki_oriental_tea_pavilion",
-      "category": "furniture",
-      "display_name_cn": "山海经紫檀功夫茶案",
-      "path": "res://assets/library/furniture/ba_kisaki_oriental_tea_pavilion.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 466.34,
-      "mesh_count": 105,
-      "triangle_count": 14012,
-      "embedded_textures_count": 2,
-      "dimensions_m": {
-        "width": 1.8408,
-        "height": 1.622,
-        "depth": 1.0752
-      },
-      "origin_check": {
-        "min_y_m": 0.0,
-        "center_x_m": 0.0,
-        "center_z_m": 0.0
-      },
-      "qa_passed": true
-    },
-    {
-      "id": "ba_mari_chapel_nook",
-      "category": "furniture",
-      "display_name_cn": "玛丽的彩玻赞美诗案",
-      "path": "res://assets/library/furniture/ba_mari_chapel_nook.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 396.57,
-      "mesh_count": 105,
-      "triangle_count": 15362,
-      "embedded_textures_count": 2,
-      "dimensions_m": {
-        "width": 1.42,
-        "height": 1.527,
-        "depth": 0.761
-      },
-      "origin_check": {
-        "min_y_m": 0.0,
-        "center_x_m": 0.0,
-        "center_z_m": 0.0
-      },
-      "qa_passed": true
-    },
-    {
-      "id": "ba_midori_art_easel",
-      "category": "furniture",
-      "display_name_cn": "绿的原木画架",
-      "path": "res://assets/library/furniture/ba_midori_art_easel.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 212.53,
-      "mesh_count": 81,
-      "triangle_count": 5786,
+      "id": "kk_autumn_pine_orange",
+      "category": "prop",
+      "display_name_cn": "秋枫赤橙松树与小南瓜",
+      "path": "res://assets/library/props/kk_autumn_pine_orange.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Halloween-Bits-1.0 (tree_pine_orange_large + pumpkin -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 43.58,
+      "mesh_count": 2,
+      "triangle_count": 640,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.2906,
-        "height": 1.5486,
-        "depth": 0.8024
+        "width": 2.4816,
+        "height": 3.95,
+        "depth": 2.3594
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1944,20 +2804,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_mika_canopy_bed",
-      "category": "furniture",
-      "display_name_cn": "未花的星纱四柱床",
-      "path": "res://assets/library/furniture/ba_mika_canopy_bed.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 519.79,
-      "mesh_count": 91,
-      "triangle_count": 18720,
+      "id": "kk_hex_red_cottage",
+      "category": "prop",
+      "display_name_cn": "北原赤陶瓦村舍与绿树",
+      "path": "res://assets/library/props/kk_hex_red_cottage.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_home_A_red + tree -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 76.05,
+      "mesh_count": 2,
+      "triangle_count": 1061,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.92,
-        "height": 1.981,
-        "depth": 1.375
+        "width": 4.1905,
+        "height": 3.4,
+        "depth": 3.1718
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1967,20 +2827,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_mika_princess_vanity",
-      "category": "furniture",
-      "display_name_cn": "未花的蝴蝶结梳妆台",
-      "path": "res://assets/library/furniture/ba_mika_princess_vanity.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 478.47,
-      "mesh_count": 107,
-      "triangle_count": 18400,
+      "id": "kk_hex_red_market",
+      "category": "prop",
+      "display_name_cn": "北原赤陶红棚集市商铺组",
+      "path": "res://assets/library/props/kk_hex_red_market.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_market_red -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 166.2,
+      "mesh_count": 1,
+      "triangle_count": 3125,
       "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.36,
-        "height": 1.5435,
-        "depth": 0.7976
+        "width": 5.2242,
+        "height": 2.85,
+        "depth": 3.8196
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -1990,20 +2850,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_prefect_archive_wall",
-      "category": "furniture",
-      "display_name_cn": "风纪委员会档案墙",
-      "path": "res://assets/library/furniture/ba_prefect_archive_wall.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 461.07,
-      "mesh_count": 102,
-      "triangle_count": 10818,
-      "embedded_textures_count": 4,
+      "id": "kk_hex_red_watermill",
+      "category": "prop",
+      "display_name_cn": "北原河畔水车磨坊与睡莲",
+      "path": "res://assets/library/props/kk_hex_red_watermill.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (building_watermill_red + waterlily -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 131.93,
+      "mesh_count": 3,
+      "triangle_count": 1989,
+      "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 1.8784,
-        "height": 1.92,
-        "depth": 0.5046
+        "width": 2.9618,
+        "height": 3.8,
+        "depth": 2.9953
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -2013,20 +2873,20 @@
       "qa_passed": true
     },
     {
-      "id": "ba_prefect_command_desk",
-      "category": "furniture",
-      "display_name_cn": "风纪委员会红木指挥台",
-      "path": "res://assets/library/furniture/ba_prefect_command_desk.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_venue_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 359.34,
-      "mesh_count": 77,
-      "triangle_count": 9591,
-      "embedded_textures_count": 6,
+      "id": "kk_hex_rock_cluster",
+      "category": "prop",
+      "display_name_cn": "河岸圆润岩堆与水草",
+      "path": "res://assets/library/props/kk_hex_rock_cluster.glb",
+      "source_repo_or_method": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0 (rock_single_A/B/C + waterplant_A -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kay Lousberg",
+      "file_size_kb": 39.78,
+      "mesh_count": 8,
+      "triangle_count": 348,
+      "embedded_textures_count": 1,
       "dimensions_m": {
-        "width": 2.05,
-        "height": 1.3031,
-        "depth": 1.0086
+        "width": 1.75,
+        "height": 0.6273,
+        "depth": 1.336
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -2036,20 +2896,89 @@
       "qa_passed": true
     },
     {
-      "id": "ba_shiroko_road_bike_rack",
-      "category": "furniture",
-      "display_name_cn": "白子的公路车养护架",
-      "path": "res://assets/library/furniture/ba_shiroko_road_bike_rack.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 341.1,
-      "mesh_count": 88,
-      "triangle_count": 14834,
+      "id": "kn_camp_fishing_hearth",
+      "category": "prop",
+      "display_name_cn": "河岸帆布露营帐篷与垂钓篝火",
+      "path": "res://assets/library/props/kn_camp_fishing_hearth.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/survival-kit (tent-canvas + campfire-pit + campfire-fishing-stand + barrel -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 66.88,
+      "mesh_count": 5,
+      "triangle_count": 965,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 4.1482,
+        "height": 1.75,
+        "depth": 2.553
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_island_dock_palm",
+      "category": "prop",
+      "display_name_cn": "外岛木栈码头与海风椰树",
+      "path": "res://assets/library/props/kn_island_dock_palm.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/pirate-kit (structure-platform-dock + palm-detailed-bend + cargo -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 82.46,
+      "mesh_count": 4,
+      "triangle_count": 1030,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 3.3673,
+        "height": 3.45,
+        "depth": 2.9971
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_island_rowboat",
+      "category": "prop",
+      "display_name_cn": "外岛木质双桨补给小划艇",
+      "path": "res://assets/library/props/kn_island_rowboat.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/pirate-kit (boat-row-large + crate + barrel -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 36.69,
+      "mesh_count": 4,
+      "triangle_count": 398,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 3.0838,
+        "height": 0.9511,
+        "depth": 3.2
+      },
+      "origin_check": {
+        "min_y_m": -0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_market_handcart",
+      "category": "prop",
+      "display_name_cn": "满载丰收木质手推车与木桶",
+      "path": "res://assets/library/props/kn_market_handcart.glb",
+      "source_repo_or_method": "https://kenney.nl/assets (fantasy-town + survival via shorepine/kenney -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 111.18,
+      "mesh_count": 5,
+      "triangle_count": 1564,
       "embedded_textures_count": 2,
       "dimensions_m": {
-        "width": 1.642,
-        "height": 1.431,
-        "depth": 0.65
+        "width": 2.219,
+        "height": 1.28,
+        "depth": 2.0676
       },
       "origin_check": {
         "min_y_m": 0.0,
@@ -2059,20 +2988,411 @@
       "qa_passed": true
     },
     {
-      "id": "ba_yuuka_accounting_station",
-      "category": "furniture",
-      "display_name_cn": "优香的财务工作台与拉伸角",
-      "path": "res://assets/library/furniture/ba_yuuka_accounting_station.glb",
-      "source_repo_or_method": "Procedural Blender model (tools/asset_pipeline/generate_ba_character_furniture.py)",
-      "license_note": "Original procedural fan-project furniture inspired by Blue Archive",
-      "file_size_kb": 428.58,
-      "mesh_count": 95,
-      "triangle_count": 10304,
+      "id": "kn_market_stall_bakery",
+      "category": "prop",
+      "display_name_cn": "绿篷河湾烘焙集市货摊",
+      "path": "res://assets/library/props/kn_market_stall_bakery.glb",
+      "source_repo_or_method": "https://kenney.nl/assets (fantasy-town + mini-market via shorepine/kenney -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 96.9,
+      "mesh_count": 6,
+      "triangle_count": 1260,
       "embedded_textures_count": 2,
       "dimensions_m": {
-        "width": 1.9106,
-        "height": 1.295,
-        "depth": 0.8606
+        "width": 2.3554,
+        "height": 2.35,
+        "depth": 2.7661
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_market_stall_fruit",
+      "category": "prop",
+      "display_name_cn": "红篷河湾果蔬集市货摊",
+      "path": "res://assets/library/props/kn_market_stall_fruit.glb",
+      "source_repo_or_method": "https://kenney.nl/assets (fantasy-town + mini-market via shorepine/kenney -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 111.7,
+      "mesh_count": 4,
+      "triangle_count": 1496,
+      "embedded_textures_count": 2,
+      "dimensions_m": {
+        "width": 2.3555,
+        "height": 2.35,
+        "depth": 2.7661
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_resource_stone_pile",
+      "category": "prop",
+      "display_name_cn": "矿站开采石料矿堆",
+      "path": "res://assets/library/props/kn_resource_stone_pile.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/survival-kit (resource-stone-large + resource-stone -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 36.25,
+      "mesh_count": 6,
+      "triangle_count": 440,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.4,
+        "height": 0.5705,
+        "depth": 1.079
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_resource_wood_pile",
+      "category": "prop",
+      "display_name_cn": "工地原木与板材建材堆",
+      "path": "res://assets/library/props/kn_resource_wood_pile.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/survival-kit (resource-planks + resource-wood -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 39.53,
+      "mesh_count": 6,
+      "triangle_count": 424,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.45,
+        "height": 0.4798,
+        "depth": 1.3086
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_smithy_workbench",
+      "category": "prop",
+      "display_name_cn": "工坊铁砧锻造工作台组",
+      "path": "res://assets/library/props/kn_smithy_workbench.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/survival-kit (workbench-anvil + box + barrel -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 59.85,
+      "mesh_count": 4,
+      "triangle_count": 834,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 2.4495,
+        "height": 1.08,
+        "depth": 0.951
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_winter_snow_tree",
+      "category": "prop",
+      "display_name_cn": "冬日星顶挂饰雪松与礼盒",
+      "path": "res://assets/library/props/kn_winter_snow_tree.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/holiday-kit (via https://github.com/shorepine/kenney -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 98.67,
+      "mesh_count": 5,
+      "triangle_count": 1286,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.7782,
+        "height": 3.2,
+        "depth": 1.7696
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "kn_winter_snowman_scene",
+      "category": "prop",
+      "display_name_cn": "冬庆高帽雪人礼盒与雪橇",
+      "path": "res://assets/library/props/kn_winter_snowman_scene.glb",
+      "source_repo_or_method": "https://kenney.nl/assets/holiday-kit (via https://github.com/shorepine/kenney -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Kenney",
+      "file_size_kb": 94.64,
+      "mesh_count": 6,
+      "triangle_count": 1267,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.8674,
+        "height": 1.35,
+        "depth": 1.3654
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_club_bulletin_lamp",
+      "category": "prop",
+      "display_name_cn": "牧羊人曲臂花篮街灯",
+      "path": "res://assets/library/props/sh_club_bulletin_lamp.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 73.04,
+      "mesh_count": 1,
+      "triangle_count": 2360,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.44,
+        "height": 2.5002,
+        "depth": 0.745
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": -0.0325
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_harvest_arch",
+      "category": "prop",
+      "display_name_cn": "星穗丰收祭花环暖灯拱门",
+      "path": "res://assets/library/props/sh_harvest_arch.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 252.45,
+      "mesh_count": 1,
+      "triangle_count": 8712,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 3.52,
+        "height": 3.29,
+        "depth": 0.72
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": -0.08
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_mailbox_post",
+      "category": "prop",
+      "display_name_cn": "星穗青绿拱顶邮筒（含可动小红旗）",
+      "path": "res://assets/library/props/sh_mailbox_post.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 84.04,
+      "mesh_count": 2,
+      "triangle_count": 2760,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.48,
+        "height": 1.329,
+        "depth": 0.511
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.005,
+        "center_z_m": -0.0365
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_planter_autumn",
+      "category": "prop",
+      "display_name_cn": "河湾四季长花箱 · 秋穗南瓜",
+      "path": "res://assets/library/props/sh_planter_autumn.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 183.25,
+      "mesh_count": 1,
+      "triangle_count": 6364,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 0.6998,
+        "depth": 0.46
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_planter_spring",
+      "category": "prop",
+      "display_name_cn": "河湾四季长花箱 · 春樱雏菊",
+      "path": "res://assets/library/props/sh_planter_spring.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 102.37,
+      "mesh_count": 1,
+      "triangle_count": 3488,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 0.7306,
+        "depth": 0.46
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_planter_summer",
+      "category": "prop",
+      "display_name_cn": "河湾四季长花箱 · 夏葵绣球",
+      "path": "res://assets/library/props/sh_planter_summer.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 134.68,
+      "mesh_count": 1,
+      "triangle_count": 4616,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 0.7789,
+        "depth": 0.46
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "sh_planter_winter",
+      "category": "prop",
+      "display_name_cn": "河湾四季长花箱 · 冬雪暖灯",
+      "path": "res://assets/library/props/sh_planter_winter.glb",
+      "source_repo_or_method": "Blender 5.2.4 Original Stargrain Valley Asset (模型交付/U/source/build_u_stargrain_originals.py)",
+      "license_note": "Project Original / CC0",
+      "file_size_kb": 52.59,
+      "mesh_count": 1,
+      "triangle_count": 1672,
+      "embedded_textures_count": 0,
+      "dimensions_m": {
+        "width": 0.9,
+        "height": 0.672,
+        "depth": 0.46
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_homely_cottage",
+      "category": "prop",
+      "display_name_cn": "田园赤陶瓦屋与小信箱",
+      "path": "res://assets/library/props/tt_homely_cottage.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 (house + mailbox + doormat -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 264.63,
+      "mesh_count": 9,
+      "triangle_count": 4837,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 3.4634,
+        "height": 3.85,
+        "depth": 3.8404
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_homely_yard_fence",
+      "category": "prop",
+      "display_name_cn": "田园木质庭院围栏段",
+      "path": "res://assets/library/props/tt_homely_yard_fence.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Homely-House-1.0 (fence_straight + foliage_A -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 38.45,
+      "mesh_count": 2,
+      "triangle_count": 404,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.0249,
+        "height": 0.67,
+        "depth": 0.247
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_park_fountain",
+      "category": "prop",
+      "display_name_cn": "公园石雕花瓣喷泉",
+      "path": "res://assets/library/props/tt_park_fountain.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (fountain.gltf -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 84.99,
+      "mesh_count": 3,
+      "triangle_count": 1646,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 3.875,
+        "height": 1.55,
+        "depth": 3.875
+      },
+      "origin_check": {
+        "min_y_m": 0.0,
+        "center_x_m": 0.0,
+        "center_z_m": 0.0
+      },
+      "qa_passed": true
+    },
+    {
+      "id": "tt_park_tree_summer",
+      "category": "prop",
+      "display_name_cn": "夏日公园圆冠乔木与花丛",
+      "path": "res://assets/library/props/tt_park_tree_summer.glb",
+      "source_repo_or_method": "https://github.com/TinyTreats-Game-Assets/Tiny-Treats-Pretty-Park-1.0 (tree_large + bush + flowers -> convert_cc0_world_assets.py)",
+      "license_note": "CC0 1.0 Universal (Public Domain) - Isa Lousberg (TinyTreats)",
+      "file_size_kb": 59.34,
+      "mesh_count": 4,
+      "triangle_count": 1038,
+      "embedded_textures_count": 1,
+      "dimensions_m": {
+        "width": 1.9807,
+        "height": 3.6,
+        "depth": 1.9913
       },
       "origin_check": {
         "min_y_m": 0.0,

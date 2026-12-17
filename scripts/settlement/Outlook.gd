@@ -12,14 +12,13 @@ static func fork(t:Town) -> Sim:
 	var clock:=Sim.new()
 	clock.game_minutes=t.minute
 	clock.current_day=t.day
-	clock.valley_active=true
+
 	clock.rel_graph.from_dict(t.engine.rel_graph.to_dict())
 	for who:String in t.staff.roster:
 		var person:Resident=t.resident(who)
 		if person==null:continue
 		var copy:=Resident.new()
 		copy.from_dict(person.to_dict())
-		copy.pending_negotiation={}
 		clock.residents[who]=copy
 	clock.township=Town.new()
 	clock.township.restore(clock,t.save())

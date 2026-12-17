@@ -68,7 +68,7 @@ func run() -> void:
 	sim=Sim.new()
 	root.add_child(sim)
 	sim.begin_four_seasons(9215,"星穗・备份")
-	sim.valley_active=true
+
 	sim.township.points=64
 	check(sim.save_to_file(path),"first")
 	var first:=FileAccess.get_file_as_string(path)

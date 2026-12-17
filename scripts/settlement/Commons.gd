@@ -29,6 +29,7 @@ var sea:=Isles.new()
 var tasks:=Commissions.new()
 var dining:=preload("res://scripts/settlement/Meals.gd").new()
 var fairs:=preload("res://scripts/settlement/Festivals.gd").new()
+var gacha:=preload("res://scripts/settlement/Gacha.gd").new()
 var engine
 var day:=1
 var minute:=480.0
@@ -326,14 +327,27 @@ func supper() -> void:
 func invite_capacity() -> int:
 	return 4+2*int(achieved("kitchen"))+2*int(achieved("well"))+2*int(not layout.clearings.is_empty())+2*int(tasks.wishes>0)+2*int(achieved("dorm"))
 
+func invitation_issue(id:String) -> String:
+	if not C.is_student(id):return "找不到这位同学"
+	if id in staff.roster:return "这位同学已经入镇"
+	if id not in C.STUDENTS and not gacha.has_owned(id):return "先在招募图鉴中收录这位同学"
+	if staff.roster.size()<invite_capacity():return ""
+	if not achieved("kitchen"):return "名额已满，建好食堂可增加两个名额"
+	if not achieved("well"):return "名额已满，修好引水井可增加两个名额"
+	if layout.clearings.is_empty():return "名额已满，开垦北原可增加两个名额"
+	if tasks.wishes==0:return "名额已满，完成同学心愿可增加两个名额"
+	if not achieved("dorm"):return "名额已满，建成宿舍可增加两个名额"
+	return "镇上名额已满，回信将保留在图鉴里"
+
 func invite(id:String) -> Dictionary:
-	if not id in C.STUDENTS or id in staff.roster:return C.fail("已经在同学录中")
-	if resident(id)==null:return C.fail("这位同学还没到达街区")
-	var cap:=invite_capacity()
-	if staff.roster.size()>=cap:return C.fail("建食堂、接水、开地、圆心愿或建宿舍后可再邀请两人")
+	var problem:=invitation_issue(id)
+	if problem!="":return C.fail(problem)
+	if resident(id)==null and engine!=null:engine.ensure_student_resident(id)
+	if resident(id)==null:return C.fail("这位同学的档案还没有就绪")
 	if not staff.enroll(id):return C.fail("未能登记")
+	gacha.sync_with_roster(staff.roster)
 	adjust(id,1,"收到老师的邀请")
-	book.note("enroll/"+id,day,"同学录 · "+C.name_of(id),"今天起，"+C.name_of(id)+"也会来帮忙。她想"+C.STUDENTS[id][2]+"。")
+	book.note("enroll/"+id,day,"同学录 · "+C.name_of(id),"今天起，"+C.name_of(id)+"也会来帮忙。她想"+C.student_dream(id)+"。")
 	return done("enroll",C.name_of(id)+"加入了镇上的班表")
 
 func forecast(on_day:int) -> String:

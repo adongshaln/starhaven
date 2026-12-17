@@ -60,7 +60,7 @@ func personal_issue(id:String) -> String:
 	var p:Dictionary=staff.pupils[id]
 	if p.outing>0:return "已经留在镇志里，可以回放"
 	if affinity(id)<5:return "信任达到 5 后可以邀约"
-	var info:Array=Intervals.MOMENTS[id]
+	var info:Array=Intervals.moment_of(id)
 	if id=="arisu_maid" and harvests<1:return "先收获一畦作物"
 	if id=="hina_dress" and pots<1:return "准备好晚餐后，再一起坐坐"
 	if info[1] in ["river","garden"] and weather=="rainy":return "今天有雨，等晴一点再去户外"
@@ -79,7 +79,7 @@ func share_time(id:String) -> Dictionary:
 	person.mood+=7
 	person.stress-=5
 	person.social+=9
-	var label:String=Intervals.MOMENTS[id][0]
+	var label:String=Intervals.moment_of(id)[0]
 	School.Care.record(self,id,"outing",label,before)
 	staff._pressure(self,id,false)
 	var reward:=adjust(id,4,label)

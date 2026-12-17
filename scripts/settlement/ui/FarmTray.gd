@@ -25,6 +25,7 @@ var group:String
 var confirm:Callable
 var caption:Label
 var message:Label
+var seed_scroll:ScrollContainer
 
 func seeds(host,action:Callable) -> void:
 	h=host
@@ -41,10 +42,19 @@ func seeds(host,action:Callable) -> void:
 	var row:=U.row(h.body,17)
 	var left:=U.col(row,10,true)
 	left.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	seed_scroll=ScrollContainer.new()
+	var shelf:=seed_scroll
+	shelf.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	shelf.custom_minimum_size=Vector2(515,312)
+	U.grow(shelf)
+	left.add_child(shelf)
 	tray=Grid.new()
-	tray.layout(left,4)
-	var items:=C.CROPS.keys()
-	items.sort_custom(func(a,b):return int(t.farm.seed_issue(t,a,group)!="")<int(t.farm.seed_issue(t,b,group)!=""))
+	tray.layout(shelf,4)
+	var all:=C.CROPS.keys()
+	var available:=all.filter(func(id):return t.farm.seed_issue(t,id,group)=="")
+	var show_all:bool=h.here.args.get("all_seeds",false) or available.is_empty()
+	var items:=available+all.filter(func(id):return id not in available) if show_all else available
+	U.button(top,"仅看适种" if show_all else "全部 %d 种"%all.size(),_toggle_seeds.bind(not show_all),U.SOFT,105,36,14)
 	for id:String in items:
 		var crop:Dictionary=C.CROPS[id]
 		var why:=t.farm.seed_issue(t,id,group)
@@ -66,6 +76,11 @@ func seeds(host,action:Callable) -> void:
 	tray.picked.connect(_variety)
 	var selected:String=h.here.args.get("inspect",t.farm.selected)
 	tray.choose(selected if selected in items else items[0])
+	if is_instance_valid(tray.cells.get(tray.current)):shelf.ensure_control_visible.call_deferred(tray.cells[tray.current])
+
+func _toggle_seeds(value:bool) -> void:
+	h.here.args.all_seeds=value
+	h.redraw()
 
 func _variety(id:String) -> void:
 	h.here.args.inspect=id
@@ -100,6 +115,7 @@ func _variety(id:String) -> void:
 	if id=="tomato":
 		note+=("两天后可二采。" if group=="glass" or C.season(harvest_date)==1 else "露天跨季只能采一次。") if not faster else "番茄再收时间不变。"
 	if id=="bean":note+="青豆还能养地。"
+	if C.crop_trait(id)!="":note+="\n"+C.crop_trait(id)
 	if issue!="":note=issue
 	elif fee>t.points:note+="目前点数不够，播种时需补足。"
 	U.wrap(detail,note,14,U.DANGER if issue!="" else U.TIDE)
@@ -167,4 +183,5 @@ func key(code:int) -> bool:
 	var id:String=tray.ids[posmod(tray.ids.find(tray.current)+offset,tray.ids.size())]
 	tray.choose(id)
 	tray.cells[id].grab_focus()
+	if h.mode=="seeds" and is_instance_valid(seed_scroll):seed_scroll.ensure_control_visible(tray.cells[id])
 	return true

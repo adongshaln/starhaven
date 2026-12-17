@@ -243,12 +243,23 @@ func _setup_model() -> void:
 	visual_bob_root.add_child(model_pivot)
 
 	var glb_path: String = character_profile.glb_path if character_profile != null else DEFAULT_GLB_PATH
-	var packed: PackedScene = load(glb_path) as PackedScene
-	if packed == null:
+	var inst: Node = null
+	# The catalog holds self-contained glTF files. Read via Godot so the
+	# same source works in the project and inside a signed export pack.
+	if glb_path.begins_with("res://assets/library/characters_all/"):
+		var bytes := FileAccess.get_file_as_bytes(glb_path)
+		if not bytes.is_empty():
+			var document := GLTFDocument.new()
+			var state := GLTFState.new()
+			if document.append_from_buffer(bytes, glb_path.get_base_dir(), state) == OK:
+				inst = document.generate_scene(state)
+	elif ResourceLoader.exists(glb_path):
+		var packed := load(glb_path) as PackedScene
+		if packed != null:
+			inst = packed.instantiate()
+	if inst == null:
 		push_error("Failed to load character GLB: %s" % glb_path)
 		return
-
-	var inst: Node = packed.instantiate()
 	if not (inst is Node3D):
 		push_error("Character GLB root is not Node3D: %s" % glb_path)
 		inst.free()
@@ -337,8 +348,8 @@ func _find_skeleton(root: Node) -> Skeleton3D:
 		return null
 	var best_skel: Skeleton3D = null
 	var best_score: int = -1
-	var pelvis_aliases: PackedStringArray = PackedStringArray(["Bip001 Pelvis", "Pelvis", "Hips", "J_Bip_C_Hips"])
-	var head_aliases: PackedStringArray = PackedStringArray(["Bip001 Head", "Head", "J_Bip_C_Head"])
+	var pelvis_aliases: PackedStringArray = PackedStringArray(["Bip001 Pelvis", "Bip001 Pelvis_2", "Pelvis", "Hips", "J_Bip_C_Hips"])
+	var head_aliases: PackedStringArray = PackedStringArray(["Bip001 Head", "Bip001 Head_2", "Head", "J_Bip_C_Head"])
 	var stack: Array[Node] = [root]
 	while not stack.is_empty():
 		var n: Node = stack.pop_back()
@@ -501,16 +512,70 @@ func _normalize_model_bounds() -> void:
 	if skel != null:
 		skel.force_update_all_bone_transforms()
 		var inv_bob: Transform3D = visual_bob_root.global_transform.affine_inverse()
-		var b_pel: int = _find_bone_any(skel, ["Bip001 Pelvis", "Hips", "J_Bip_C_Hips", "mixamorig:Hips", "Pelvis"])
-		var b_head: int = _find_bone_any(skel, ["Bip001 Head", "Head", "J_Bip_C_Head", "mixamorig:Head"])
-		var b_lf: int = _find_bone_any(skel, ["Bip001 L Foot", "LeftFoot", "J_Bip_L_Foot", "mixamorig:LeftFoot", "L_Foot"])
-		var b_rf: int = _find_bone_any(skel, ["Bip001 R Foot", "RightFoot", "J_Bip_R_Foot", "mixamorig:RightFoot", "R_Foot"])
+		var b_pel: int = _find_bone_any(skel, ["Bip001 Pelvis", "Bip001 Pelvis_2", "Hips", "J_Bip_C_Hips", "mixamorig:Hips", "Pelvis"])
+		var b_head: int = _find_bone_any(skel, ["Bip001 Head", "Bip001 Head_2", "Head", "J_Bip_C_Head", "mixamorig:Head"])
+		var b_lf: int = _find_bone_any(skel, ["Bip001 L Foot", "Bip001 L Foot_2", "LeftFoot", "J_Bip_L_Foot", "mixamorig:LeftFoot", "L_Foot"])
+		var b_rf: int = _find_bone_any(skel, ["Bip001 R Foot", "Bip001 R Foot_2", "RightFoot", "J_Bip_R_Foot", "mixamorig:RightFoot", "R_Foot"])
 		if b_pel >= 0 and b_head >= 0 and b_lf >= 0 and b_rf >= 0:
 			var head_p: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_head).origin)
 			var lf_p: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_lf).origin)
 			var rf_p: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_rf).origin)
+			var foot_mid: Vector3 = (lf_p + rf_p) * 0.5
+			var body_vec: Vector3 = head_p - foot_mid
+			var body_len: float = body_vec.length()
+
+			# Guard 1: Fix Z-up / sideways-exported GLBs (e.g. Rana.glb lying along -Z in both idle & walk)
+			if body_len > 0.25 and absf(body_vec.z) > absf(body_vec.y) * 2.5:
+				var also_horiz_walk: bool = true
+				if anim_player != null and not walk_anim_name.is_empty():
+					anim_player.play(walk_anim_name)
+					anim_player.advance(0.05)
+					skel.force_update_all_bone_transforms()
+					var wh: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_head).origin)
+					var wf: Vector3 = (inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_lf).origin) + inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_rf).origin)) * 0.5
+					var wv: Vector3 = wh - wf
+					also_horiz_walk = absf(wv.z) > absf(wv.y) * 2.0
+					if not idle_anim_name.is_empty():
+						anim_player.play(idle_anim_name)
+						anim_player.advance(0.05)
+						skel.force_update_all_bone_transforms()
+				if also_horiz_walk:
+					model_instance.rotation.x += PI * 0.5 if body_vec.z < 0.0 else -PI * 0.5
+					skel.force_update_all_bone_transforms()
+					head_p = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_head).origin)
+					lf_p = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_lf).origin)
+					rf_p = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_rf).origin)
+					foot_mid = (lf_p + rf_p) * 0.5
+					body_vec = head_p - foot_mid
+					body_len = body_vec.length()
+
 			var ankle_y: float = minf(lf_p.y, rf_p.y)
-			var head_span: float = maxf(head_p.y - ankle_y, 0.1)
+			var head_span: float = head_p.y - ankle_y
+
+			# Guard 2: If Cafe_Idle is crouched/hiding (e.g. Yuzu Maid), measure standing height from Walk / Formation_Idle
+			if anim_player != null and (head_span < 0.38 or (body_len > 0.15 and head_span / body_len < 0.72)):
+				var ref_clips: Array[String] = []
+				if not walk_anim_name.is_empty():
+					ref_clips.append(walk_anim_name)
+				for cand: String in ["Formation_Idle", "ST_Idle", "Cafe_Walk"]:
+					if anim_player.has_animation(cand) and not ref_clips.has(cand):
+						ref_clips.append(cand)
+				for rclip: String in ref_clips:
+					anim_player.play(rclip)
+					anim_player.advance(0.05)
+					skel.force_update_all_bone_transforms()
+					var rh: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_head).origin)
+					var rl: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_lf).origin)
+					var rr: Vector3 = inv_bob * (skel.global_transform * skel.get_bone_global_pose(b_rf).origin)
+					var rspan: float = rh.y - minf(rl.y, rr.y)
+					if rspan > head_span:
+						head_span = rspan
+				if not idle_anim_name.is_empty():
+					anim_player.play(idle_anim_name)
+					anim_player.advance(0.05)
+					skel.force_update_all_bone_transforms()
+
+			head_span = maxf(head_span, 0.1)
 			var est_body_h: float = head_span * 1.68
 			normalized_scale = _body_height / est_body_h
 			model_pivot.scale = Vector3.ONE * normalized_scale

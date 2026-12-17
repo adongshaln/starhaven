@@ -186,7 +186,7 @@ func _duty() -> void:
 			break
 		if task.is_empty() or task.job=="rest":
 			if t.staff.pupils[id].warn or t.minute>=1320:continue
-			if C.STUDENTS[id][1]=="料理":guests.push_front(id)
+			if C.student_interest(id)=="料理":guests.push_front(id)
 			else:guests.append(id)
 	if chef=="" and not guests.is_empty():chef=guests[0]
 	if chef=="":return

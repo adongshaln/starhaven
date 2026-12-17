@@ -132,7 +132,7 @@ func restore(data:Dictionary) -> void:
 	rolls.clear()
 	for id in C.STATIONS:
 		var row:Dictionary=C.copy_data(data.get(id),{})
-		if not row.get("who","") in C.STUDENTS:continue
+		if not C.is_student(str(row.get("who",""))):continue
 		var initial:=maxi(1,C.clean_int(row.get("day"),1))
 		rolls[id]={"day":initial,"who":row.who,"count":maxi(1,C.clean_int(row.get("count"),1)),
-			"last":row.last if row.get("last") in C.STUDENTS else row.who,"latest":maxi(initial,C.clean_int(row.get("latest"),initial))}
+			"last":row.last if C.is_student(str(row.get("last",""))) else row.who,"latest":maxi(initial,C.clean_int(row.get("latest"),initial))}

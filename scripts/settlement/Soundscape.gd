@@ -1,6 +1,5 @@
 extends "res://scripts/AudioManager.gd"
-## Shared transport, mute switch and custom track support with the street
-## simulator. Mixer trims are separate so a single note never silences a pour.
+## The town mixer keeps separate levels for music, weather and actions.
 const C=preload("res://scripts/settlement/Charter.gd")
 const REGION:="res://assets/audio/seasons/"
 const CONFIG:="user://starhaven_sound.cfg"
@@ -16,6 +15,7 @@ var last_at:Dictionary={}
 var _mixer_enabled:=false
 var preview:=""
 var listening:=false
+var gacha_override:=false
 var _backing:=1.
 var _memo:=0
 
@@ -31,7 +31,7 @@ func _ready() -> void:
 
 func _process(delta:float) -> void:
 	super(delta)
-	var target:=.118 if listening else 1.
+	var target:=0. if gacha_override else (.118 if listening else 1.)
 	if not is_equal_approx(_backing,target):
 		_backing=move_toward(_backing,target,delta*(3.2 if listening else 1.18))
 		_apply_all_volumes()

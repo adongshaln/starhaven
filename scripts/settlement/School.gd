@@ -56,7 +56,7 @@ func _init() -> void:
 	for id:String in C.BASE_CREW:enroll(id)
 
 func enroll(id:String) -> bool:
-	if id not in C.STUDENTS or id in roster:return false
+	if not C.is_student(id) or id in roster:return false
 	roster.append(id)
 	pupils[id]={"xp":{},"hydro":0,"pending":false,"halt_day":0,"practice":false,"cert":false,"pilot":false,"failed":0,"mistake":"",
 		"hist":[],"diary":[],"outings":[],"talks":0,"outing":0,"study":{},"graduated":{},"district":"","last_work":-200,"last_heavy":-200,"last_double":-200,"last_missed":-200,
@@ -123,7 +123,7 @@ func learn(c,id:String,skill:String,amount:=1,completed_shift:=true) -> void:
 	if not pupils.has(id) or skill not in C.SKILLS:return
 	var p:Dictionary=pupils[id]
 	var before:=level(id,skill)
-	if completed_shift and C.STUDENTS[id][1]==skill:
+	if completed_shift and C.student_interest(id)==skill:
 		p.skill_interest+=1
 		if p.skill_interest%4==0:amount+=1
 	p.xp[skill]=mini(9999,xp(id,skill)+amount)
@@ -736,7 +736,7 @@ func suggest(c,day:int,group:String,task:String,crop:String) -> Array:
 				if preview.note!="":continue
 				var next:Vector3i=preview.after
 				if next.x<16 or next.z>=72 or next.y<=32:continue
-				var fit:=level(who,skill)*10+int(C.STUDENTS[who][1]==skill)*16-int(rankings.get(who,0))*20+floori(next.y/8.)-floori(next.z/6.)
+				var fit:=level(who,skill)*10+int(C.student_interest(who)==skill)*16-int(rankings.get(who,0))*20+floori(next.y/8.)-floori(next.z/6.)
 				if fit>best_fit:
 					best_fit=fit
 					selected=order

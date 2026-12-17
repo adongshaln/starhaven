@@ -7,63 +7,6 @@ var crew_aftercare:=[]
 var exhausted_jobs:=[]
 var repaid_days:Dictionary={}
 
-## A moved plot keeps its mailing address. Water follows the actual long
-## axis of the beds. Use the same two-cell channel tolerance as perimeter
-## fences, but never pour across a wall or a building in the channel.
-func _free_channel(a:Dictionary,b:Dictionary,axis:int) -> bool:
-	var left:=Board.bounds(a)
-	var right:=Board.bounds(b)
-	for x in range(left.end[axis],right.position[axis]):
-		for y in range(left.position[1-axis],left.end[1-axis]):
-			var cell:=Vector2i(x,y) if axis==0 else Vector2i(y,x)
-			var other:=layout.item_at(a.zone,cell)
-			if other!="" and layout.pieces[other].kind!="tile":return false
-	return true
-
-func field_rows(group:String) -> Array:
-	var ids:=farm.members(group)
-	var rows:=[]
-	# Indoor plots and the borrowed bed have no movable land records.
-	if group=="glass" or group=="loan":
-		var indoor:={}
-		for id:String in ids:
-			var key:=floori(int(farm.plots[id].index)/2.)
-			if not key in indoor:indoor[key]=[]
-			indoor[key].append(id)
-		return indoor.values()
-	var sites:={}
-	for id:String in ids:
-		if id in layout.pieces:sites[id]=layout.pieces[id]
-	var graph:=Cropland.neighbors(sites)
-	var previous:={}
-	var following:={}
-	for id:String in sites:
-		var axis:=int(sites[id].turn)%2
-		var dir:=Vector2i.RIGHT if axis==0 else Vector2i.DOWN
-		var next:String=graph[id].get(dir,"")
-		if next=="" or not _free_channel(sites[id],sites[next],axis):continue
-		following[id]=next
-		previous[next]=id
-	for id:String in sites:
-		if id in previous:continue
-		var line:=[id]
-		while line.back() in following:line.append(following[line.back()])
-		rows.append(line)
-	return rows
-
-func row_items(id:String) -> Array:
-	if not id in farm.plots:return []
-	for line:Array in field_rows(farm.plots[id].group):
-		if id in line:return line
-	return []
-
-func water_order(group:String,ids:Array) -> Array:
-	var ordered:=[]
-	for row:Array in field_rows(group):
-		for id:String in row:
-			if id in ids:ordered.append(id)
-	return ordered
-
 func smart_for(id:String) -> String:
 	var suggested:=farm.suggested(self,id)
 	if suggested=="sow" and farm.plots[id].group in rotation.plans:
@@ -79,97 +22,39 @@ func direct_issue(id:String,job:String,crop:String) -> String:
 		job="sow"
 	return farm.issue(self,id,job,crop)
 
-func _contiguous(left:String,right:String,positions:Dictionary) -> bool:
-	if left not in farm.plots or right not in farm.plots:return false
-	var group:String=farm.plots[left].group
-	if group!=farm.plots[right].group:return false
-	if not positions.has(left):
-		var rows:=field_rows(group)
-		for i in rows.size():
-			for j in rows[i].size():positions[rows[i][j]]=Vector2i(i,j)
-	if left not in positions or right not in positions:return false
-	var a:Vector2i=positions[left]
-	var b:Vector2i=positions[right]
-	return a.x==b.x and absi(a.y-b.y)==1
-
+## The teacher commits to just one bed. The bell can ring during the
+## action, so _manual_end validates reservations and the rotation again.
 func manual_quote(ids:Array,job:String,crop:="") -> Dictionary:
-	if not job in ["water","harvest","sow","fertilize","calendar"]:return C.fail("没有这种操作")
+	if ids.size()!=1 or not ids[0] is String or ids[0] not in farm.plots:return C.fail("请只选一畦田")
+	if job not in ["water","harvest","sow","fertilize","calendar"]:return C.fail("没有这种操作")
+	var id:String=ids[0]
 	if crop=="":crop=farm.selected
-	var picked:=[]
-	var ends:=[]
-	var wait:=0
-	var cost:=0
-	var run:=0
-	var positions:={}
-	var by_plot:={}
-	var varieties:={}
-	var err:="未选中可操作的田畦"
-	for id:String in ids:
-		if id in picked:continue
-		var why:=direct_issue(id,job,crop)
-		if why!="":err=why;continue
-		if job in ["sow","calendar"]:
-			var chosen:=rotation.next_seed(self,id) if job=="calendar" else crop
-			if cost+C.CROPS[chosen].seed>points:
-				err="种子费不足"
-				if job=="calendar":continue
-				break
-			cost+=int(C.CROPS[chosen].seed)
-			by_plot[id]=chosen
-			varieties[chosen]=int(varieties.get(chosen,0))+1
-		if job=="fertilize" and items.humus<=picked.size():break
-		if job=="water" and copper_can and not picked.is_empty() and _contiguous(picked.back(),id,positions):run+=1
-		else:run=1
-		if run%3!=0:wait+=5
-		ends.append(wait)
-		picked.append(id)
-	if picked.is_empty():return C.fail(err)
-	if job=="calendar":crop=by_plot[picked.front()]
-	return {"ok":true,"ids":picked,"ends":ends,"crop":crop,"job":job,"by_plot":by_plot,"varieties":varieties,"cost":cost,"minutes":wait,"at":minute+wait,"message":""}
+	var issue:=direct_issue(id,job,crop)
+	if issue!="":return C.fail(issue)
+	if job=="calendar":crop=rotation.next_seed(self,id)
+	var duration:=4 if job=="water" and copper_can else 5
+	var cost:=int(C.CROPS[crop].seed) if job in ["sow","calendar"] else 0
+	return {"ok":true,"ids":[id],"job":job,"crop":crop,"cost":cost,"minutes":duration,"at":minute+duration,"message":""}
 
 func manual(ids:Array,job:String,crop:="") -> Dictionary:
+	if ids.size()!=1 or not ids[0] is String:return C.fail("老师一次只能照料一畦田")
+	return manual_one(ids[0],job,crop)
+
+func manual_one(id:String,job:String,crop:="") -> Dictionary:
 	if engine==null or not manual_order.is_empty():return C.fail("正在作业")
-	if crop=="":crop=farm.selected
-	var quote:=manual_quote(ids,job,crop)
+	var quote:=manual_quote([id],job,crop)
 	if not quote.ok:return quote
+	if not sea.trip.is_empty() and not sea.trip.at_sea and sea.trip.start==day and minute<=480 and quote.at>=480 and not sea.trip.delivery:
+		return C.fail("已经到了出航时间，请先登船")
 	var calendar:=job=="calendar"
 	if calendar:job="sow"
-	var count:=0
-	var result:Dictionary={}
-	var total:=0
-	var spent:=0
-	var reason:=""
-	var actual:=[]
-	for n in quote.ids.size():
-		var id:String=quote.ids[n]
-		if calendar:
-			crop=quote.by_plot[id]
-			if rotation.next_seed(self,id)!=crop:reason="这畦的轮作进度已经更新";continue
-		reason=direct_issue(id,job,crop)
-		if reason!="":continue
-		var duration:=int(quote.ends[n])-(int(quote.ends[n-1]) if n>0 else 0)
-		if duration>0:
-			if not sea.trip.is_empty() and not sea.trip.at_sea and sea.trip.start==day and minute<=480 and minute+duration>=480 and not sea.trip.delivery:
-				reason="已经到了出航时间，请先登船";break
-			manual_order={"id":id,"job":job,"seed":crop,"calendar":calendar,"when":total_time()+duration,"duration":duration}
-			manual_result={}
-			engine.jump_to_hour((minute+duration)/60.0)
-			if not manual_order.is_empty():_manual_end()
-			spent+=duration
-		else:
-			manual_order={"id":id,"job":job,"seed":crop,"calendar":calendar,"when":total_time(),"duration":0}
-			_manual_end()
-		if not manual_result.ok:
-			reason=manual_result.message
-			continue
-		result=manual_result
-		count+=1
-		total+=int(result.n)
-		actual.append(id)
-	if count==0:return C.fail(reason if reason!="" else "没有作业")
-	var label:String={"water":"浇水","sow":"播种","harvest":"收割","fertilize":"施肥"}[job]
-	var message:String=result.message if count==1 else ("%s %d 畦"%[label,count]+("　入仓 ×%d"%total if job=="harvest" else ""))
-	return done("manual",message+"　·　%d 分钟"%spent,{"job":job,"ids":actual,"plot":result.plot,"crop":result.crop,"minutes":spent,"n":total,"count":count})
+	manual_order={"id":id,"job":job,"seed":quote.crop,"calendar":calendar,"when":total_time()+quote.minutes,"duration":quote.minutes}
+	manual_result={}
+	engine.jump_to_hour(quote.at/60.0)
+	if not manual_order.is_empty():_manual_end()
+	var result:=manual_result
+	if not result.ok:return result
+	return done("manual",result.message+"　·　%d 分钟"%quote.minutes,{"job":job,"ids":[id],"plot":id,"crop":result.crop,"minutes":quote.minutes,"n":result.n,"count":1})
 
 func _manual_end() -> void:
 	if manual_order.is_empty():return

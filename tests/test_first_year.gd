@@ -2,6 +2,7 @@ extends SceneTree
 
 ## A real playthrough: from an empty purse to the harvest festival.
 ## No test-only grants, XP injections, weather edits or forced completion.
+const Hands=preload("res://tests/Hands.gd")
 const Sim=preload("res://scripts/sim/LifeSimEngine.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
@@ -58,14 +59,14 @@ func assign(n:int,job:String,half:int,target:="",crop:="wheat",count:=0) -> void
 	go(t.staff.assign(t,id,t.day,half,opts),"%s  %s"%[C.name_of(id),job])
 
 func plant(ids:Array,crop:="wheat"):
-	if not ids.is_empty():go(t.manual(ids,"sow",crop),"sow "+crop)
+	if not ids.is_empty():go(Hands.play(t,ids,"sow",crop),"sow "+crop)
 
 func harvest(ids:Array):
-	if not ids.is_empty():go(t.manual(ids,"harvest"),"harvest "+str(ids.size()))
+	if not ids.is_empty():go(Hands.play(t,ids,"harvest"),"harvest "+str(ids.size()))
 
 func water(ids:Array):
-	var quote:=t.manual_quote(ids,"water")
-	if quote.ok:go(t.manual(ids,"water"),"water")
+	for id:String in ids:
+		if t.manual_quote([id],"water").ok:go(t.manual_one(id,"water"),"water")
 
 func sell(crop:="wheat",keep:=0):
 	var amount:=t.farm.available(crop)-keep
@@ -223,7 +224,7 @@ func afternoon():
 	if day==8:
 		for idx in 3:go(t.answer("arisu_maid",idx))
 		go(t.grade_exam("arisu_maid"))
-		go(t.buy_tractor())
+		go(t.make_tractor())
 	if t.farm.plots.plot0.crop=="":plant(starter)
 	until(14)
 	if day in [4,7,9,14]:roundtrip()
@@ -234,7 +235,7 @@ func run():
 	sim=Sim.new()
 	root.add_child(sim)
 	sim.begin_four_seasons(838293,"星穗镇")
-	sim.valley_active=true
+
 	t=sim.township
 	finish_story()
 	starter=t.farm.members("garden")

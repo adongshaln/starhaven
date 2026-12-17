@@ -23,8 +23,6 @@ var town_name:LineEdit
 var code:LineEdit
 var saves:Array=[]
 var damaged:Array=[]
-var old_damaged:=false
-var classic:Dictionary={}
 var click_lock:=false
 var angle:=.0
 var page:="menu"
@@ -49,9 +47,6 @@ func _ready() -> void:
 	var catalog:=Shelf.scan()
 	saves=catalog.slots
 	damaged=catalog.damaged
-	classic=Shelf.read_slot(Shelf.CLASSIC)
-	old_damaged=classic.is_empty() and Shelf.Archive.exists(Shelf.CLASSIC)
-	if old_damaged:damaged.append("轻松农园")
 	_make_scenery()
 	overlay=CanvasLayer.new()
 	add_child(overlay)
@@ -82,7 +77,7 @@ func _make_scenery() -> void:
 	game=Game.new()
 	add_child(game)
 	game.begin_four_seasons(4421)
-	game.valley_active=true
+
 	var t:=game.township
 	for id:String in ["kitchen","well","glasshouse","barn","mill","hall","pier"]:
 		t.built[id]=1
@@ -142,9 +137,9 @@ func _open(title:String,subtitle:String) -> void:
 	U.appear(panel)
 	if is_instance_valid(sound):sound.play_ui_chime()
 
-func _new_game(copy:=false) -> void:
+func _new_game() -> void:
 	page="new"
-	_open("带上旧农园" if copy else "新学期","将田里的作物、小镇点数、建筑和街区关系复制进一份新档。原来的农园会完整保留。" if copy else "四名学生，两顶帐篷。河湾边的小麦已经熟了，今晚的饭还没有着落。")
+	_open("新学期","四名学生，两顶帐篷。河湾边的小麦已经熟了，今晚的饭还没有着落。")
 	U.label(form,"给小镇起个名字",15,U.IRIS,true)
 	town_name=_edit("星穗镇","填写镇名",12)
 	U.label(form,"群岛种子",15,U.IRIS,true)
@@ -152,7 +147,7 @@ func _new_game(copy:=false) -> void:
 	U.wrap(form,"相同的数字会遇见同一片群岛。每座镇独立保存，可在标题页选择继续。",14)
 	error_text=U.label(form,"",14,U.DANGER)
 	U.spacer(form)
-	U.button(form,"复制并进入" if copy else "前往河湾",_create.bind(copy),U.IRIS,0,51,17)
+	U.button(form,"前往河湾",_create,U.IRIS,0,51,17)
 
 func _edit(default_value:String,hint:String,maximum:int) -> LineEdit:
 	var value:=LineEdit.new()
@@ -171,16 +166,16 @@ func _edit(default_value:String,hint:String,maximum:int) -> LineEdit:
 	form.add_child(value)
 	return value
 
-func _create(copy:bool) -> void:
+func _create() -> void:
 	if town_name.text.strip_edges()=="":error_text.text="写一个喜欢的镇名吧。";return
 	if not code.text.is_valid_int() or int(code.text)<1:error_text.text="群岛种子需要填写 1 至 9 位正整数。";return
-	_play(Shelf.start(town_name.text,int(code.text),classic.load if copy else ""))
+	_play(Shelf.start(town_name.text,int(code.text)))
 
 func _slots() -> void:
 	page="slots"
 	_open("小镇存档","用「副本」从当前、上一次备份或最近三天的留档开始另一条经营路线。")
 	U.place(panel,0.,.5,71,-318,518,636)
-	var content:=U.col(U.scroll(form,278 if classic.is_empty() else 222),12,true)
+	var content:=U.col(U.scroll(form,278),12,true)
 	if not damaged.is_empty():
 		var alert:=U.col(U.box(content,U.BLUSH,12,8,11),6)
 		U.label(alert,"%d 份进度未能读取"%damaged.size(),16,U.DANGER,true)
@@ -196,7 +191,6 @@ func _slots() -> void:
 		U.label(item,"%d 点　幸福 %d　建设 %d"%[record.points,record.joy,record.score],14,U.MUTED)
 		U.label(item,Shelf.when(record)+"   ·   群岛 "+str(record.seed),13,U.MUTED)
 	U.spacer(form)
-	if not classic.is_empty():U.button(form,"从旧农园复制一份",_new_game.bind(true),U.SUN,0,43,15)
 	U.button(form,"打开存档目录",_show_files,U.SOFT,0,36,14)
 
 func _show_files() -> void:
@@ -231,12 +225,6 @@ func _fork_play(slot:Dictionary) -> void:
 	if next.is_empty():error_text.text="给这份副本起个名字吧。";return
 	_play(next)
 
-func _classic() -> void:
-	if old_damaged:_slots();return
-	if classic.get("daily",false):_slots();return
-	if classic.is_empty():_play({"type":"classic","path":Shelf.CLASSIC,"load":""})
-	else:_play(classic)
-
 func _settings() -> void:
 	page="display"
 	_open("画面与阅读","可以切换右下角的季节，预览四季的光线。")
@@ -254,7 +242,7 @@ func _credits() -> void:
 	U.wrap(form,"连同熟悉的几条街，老师和同学们来到了一个陌生的世界。收成可以换成小镇点数。至于为什么，或许答案就藏在海岛之间。",16,U.INK)
 	U.label(form,"大家一起完成的小镇",18,U.IRIS,true)
 	U.wrap(form,"原作同人企划与剧情样稿由项目创作者提供。主镇沿用 A 至 E 组交付的场景和建筑。反重力制作了活动室摆件、八门课教具和手账的立体物件。",14)
-	U.wrap(form,"角色和街区音乐沿用项目素材。四季篇另含八首原创配乐和田间音效，使用说明见项目文档。",14)
+	U.wrap(form,"角色与音乐沿用项目素材。四季篇另含八首原创配乐和田间音效，使用说明见项目文档。",14)
 	U.spacer(form)
 	U.button(form,"素材与许可",_notices,U.MINT,0,41,15)
 	U.button(form,"回到河湾",_front,U.IRIS,0,45,16)

@@ -123,39 +123,30 @@ func process_plan(job:String,who:String,n:int) -> Dictionary:
 	for k in recipe[1]:output[k]=int(recipe[1][k])*batches
 	return {"ok":true,"price":price,"output":output,"batches":batches,"message":C.pretty(price)+"  →  "+(C.pretty(output) if job!="can" else "铜长嘴壶")}
 
-func bottle_quote(group:String,anchor:="") -> Dictionary:
+func bottle_one_quote(group:String,anchor:="") -> Dictionary:
 	if eligible_teacher()!="":return C.fail(eligible_teacher())
 	if items.water<1:return C.fail("尚未带回储水")
 	var choices:=[]
-	var recommended:=0
-	var selected:=-1
-	var highest:=-1
-	for row:Array in field_rows(group):
-		var ids:=[]
-		var priority:=0
-		for id:String in row:
-			if direct_issue(id,"water","")!="":continue
-			ids.append(id)
-			var plot:Dictionary=farm.plots[id]
-			if plot.crop!="" and not plot.ready:priority+=1
-		if ids.is_empty():continue
-		if anchor in row:selected=choices.size()
-		if priority>highest:
-			recommended=choices.size()
-			highest=priority
-		choices.append(ids)
+	var plants:=[]
+	for id:String in farm.members(group):
+		if direct_issue(id,"water","")!="":continue
+		choices.append([id])
+		var plot:Dictionary=farm.plots[id]
+		if plot.crop!="" and not plot.ready:plants.append(id)
 	if choices.is_empty():return C.fail("这块地不缺水")
-	if selected<0:selected=recommended
+	var selected:=choices.find([anchor])
+	if selected<0:selected=choices.find([plants.front()]) if not plants.is_empty() else 0
 	return {"ok":true,"message":"","ids":choices[selected],"choices":choices,"selected":selected}
 
-func bottled_water(group:String,anchor:="",expected:Array=[]) -> Dictionary:
-	var plan:=bottle_quote(group,anchor)
-	if not plan.ok:return plan
-	var ids:Array=plan.ids
-	if not expected.is_empty() and ids!=expected:return C.fail("田垄或湿度有变化，请重新核对要浇的畦。")
+func bottled_water_one(group:String,id:String) -> Dictionary:
+	var quote:=bottle_one_quote(group,id)
+	if not quote.ok:return quote
+	if quote.ids!=[id]:return C.fail("田况有变化，请重新选择要浇的畦。")
+	var result:=farm.apply_job(self,id,"water","")
+	if not result.ok:return result
 	items.water-=1
-	for id in ids:farm.apply_job(self,id,"water","")
-	return done("water","用储水浇了 %d 畦"%ids.size(),{"ids":ids})
+	_after_plot(result)
+	return done("water","用储水浇了这一畦",{"ids":[id]})
 
 func launch(order:Dictionary) -> String:
 	var job:String=order.job

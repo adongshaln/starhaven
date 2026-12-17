@@ -160,7 +160,7 @@ func _candidate(t,order:Dictionary,seats:Array,workers:Array) -> Dictionary:
 		if projection.note!="" or projection.double or estimate.x<18 or estimate.y<=40 or estimate.z>=60:continue
 		var skill:String=S.JOBS[job][1]
 		var rank:int=t.staff.level(who,skill)
-		var size:=18*rank+int(C.STUDENTS[who][1]==skill)*11+int(t.steward(order.group)==who)*26
+		var size:=18*rank+int(C.student_interest(who)==skill)*11+int(t.steward(order.group)==who)*26
 		var recent:=maxi(0,5-(S.time_slot(t.day,order.half)-int(last_by_worker.get(who,-50))))
 		size+=floori((estimate.x+estimate.y-estimate.z)*.19)-recent*9
 		if not job in S.MACHINES and t.staff.pupils[who].cert and settings.machine:size-=7
@@ -313,7 +313,7 @@ static func valid(data:Variant) -> bool:
 		if not data.get(k) is bool:return false
 	var known:={}
 	for who in data.crew:
-		if not who in C.STUDENTS or who in known:return false
+		if not C.is_student(str(who)) or who in known:return false
 		known[who]=true
 	for group:String in data.groups:
 		if not F.Board.local_group(group) and group!="glass":

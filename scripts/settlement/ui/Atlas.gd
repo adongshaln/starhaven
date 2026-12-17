@@ -13,7 +13,6 @@ const LINKS:=[
 	["sea","码头与航图","ui_boat","选择下一座岛，安排同行和留守。"],
 	["lessons","学园公开课","ui_lessons","试答课题、准备教案和安排教学委托。"],
 	["club","放学活动室","evening_chime","看看布置好的角落，晚上一起围桌。"],
-	["street","旧街区","ui_atlas","去住宅、商业街和学园，寄明信片或送包裹。"]
 ]
 var h
 var t:Town

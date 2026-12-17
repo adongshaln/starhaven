@@ -226,7 +226,7 @@ func restore(data:Dictionary) -> void:
 	var loaded:Dictionary=C.copy_data(data.get("drivers"),{})
 	for id in loaded:
 		var value:Variant=loaded[id]
-		if id not in C.STUDENTS or not value is Dictionary or not value.get("first") is Dictionary:continue
+		if not C.is_student(str(id)) or not value is Dictionary or not value.get("first") is Dictionary:continue
 		if not value.has_all(["applied","attempts","passed","result","turns","rows","guided","last"]):continue
 		drivers[id]=value
 	if not instructor in drivers:instructor=""
@@ -234,4 +234,4 @@ func restore(data:Dictionary) -> void:
 	for tag in pairs:
 		var pair:Variant=pairs[tag]
 		if not pair is Dictionary or not pair.has_all(["a","b","first","last","times","pairs","kinds","unlocked"]):continue
-		if pair.a in C.STUDENTS and pair.b in C.STUDENTS and tag==key(pair.a,pair.b):duets[tag]=pair
+		if C.is_student(str(pair.a)) and C.is_student(str(pair.b)) and tag==key(pair.a,pair.b):duets[tag]=pair

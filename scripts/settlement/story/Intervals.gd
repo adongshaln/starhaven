@@ -32,8 +32,52 @@ const GREETING:={
 	"aru_dress":"老师，正好！今天的成果，要从哪个地方说起呢？","kisaki":"老师，喝完这一杯再走也来得及。"
 }
 
+## Named stories take precedence. Other students bring a hobby from the
+## registry or an activity linked to their preferred job. Keep the selection
+## stable so the invitation always describes the scene that opens.
+const HOBBIES:={
+	"跑":["堤岸接力","river","stretch",420,1035,"老师，桥头到这棵树刚好一百步。要试试不用表计时吗？","用脚步打拍子","在树下击掌交接","最后十步，我们踩在同一个拍子上了。","轮到老师了。我陪你跑回来。"],
+	"阅读":["缺了一页的书","class","read",540,1230,"这一页被人折成了纸船，结局只剩下半行。老师猜，船到哪里去了？","顺流入海","在桥下等人","那就画一片海，夹在最后一页。","你看，纸背上真的写着一个地址。"],
+	"音乐":["风里的节拍","parlor","music",600,1230,"我想把檐下风铃的声音记下来，偏偏风一停，就差最后一拍。","用茶匙敲一下","留一拍空白","对，就是这个音。老师再敲一次。","……听。下一阵风接上了。"],
+	"绘画":["云的底色","garden","paint",480,1050,"画纸上只剩一小角，老师，最后这一笔画什么？","画上麦穗的影子","留一块白云","看，一下就有风了。","等明天，再画它飘到哪里去了。"],
+	"茶":["两只茶杯","parlor","tea",570,1170,"同一壶茶，倒进这两只杯子里，香气好像有些不一样。","先试薄瓷杯","捧起粗陶杯","嗯，细细的，像剥开的橘子皮。","把手也暖热了。下回天冷就用这只。"]
+}
+const WORKSHOPS:={
+	"农艺":["种子信封","garden","watch",450,1050,"这几粒麦子是我从最长的穗子上挑下来的。信封上该写点什么呢？","写下收获的日子","画出田边的树","等下一季发芽，我们就能算出它睡了多久。","好，一眼就能认出它从哪儿来。"],
+	"水利":["浮叶小船","river","watch",420,1050,"两片叶子从同一个地方出发，怎么一片总在石头旁边打转？","把树枝挪开","蹲下看看水纹","开船了！这回我们跟到桥下吧。","原来水面下还有一级小台阶。画进图里吧。"],
+	"营造":["长凳的高度","garden","paint",480,1070,"图上的长凳刚好坐两个人。旁边再留一点地方，好吗？","留给装菜的篮子","留给路过的同学","对，篮子底下垫块木板，菜叶就不会沾泥了。","那就再添一截，坐三个人也不挤。"],
+	"机械":["转得最久的风车","class","read",480,1190,"两只纸风车，一只转得快，一只停得慢。老师觉得差在哪儿？","看看转轴","把两只交换位置","这里垫了颗小珠子。再找一颗，两只就都能转了。","原来门缝里也有风！这次算平手。"],
+	"矿务":["会发亮的石头","class","read",540,1190,"这块石头在河边亮得像星星，拿回来却变灰了。","在表面滴一点水","举到窗边慢慢转","又亮起来了。把这滴水也画在旁边吧。","这条细线里藏着一整片星星。老师也看见了吗？"],
+	"料理":["面包的最后一角","parlor","tea",480,1200,"最脆的一角总会剩在盘里。大家都想把它留给别人。","掰成两半","切成小块放进汤里","咔嚓。原来两个人一起咬，声音这么响。","这样每个人碗里都有一颗小星星了。"],
+	"航务":["纸上的航线","river","watch",450,1050,"老师，水面上有两座桥。一座是真的，另一座只有风停时才看得见。","把倒影也画进去","在桥下标个记号","这张留给我们看，给船上用的我再画一张。","就写「返航时，记得抬头」。我会在这里招手。"],
+	"商贸":["没有标价的摊位","class","paint",510,1160,"如果摆一个只交换故事的小摊，老师会带什么来？","第一粒小麦的来历","今天路上听到的笑话","那我把它写在招牌背面，当作开张的纪念。","等、等一下，让我笑完再记。"]
+}
+
+static func moment_of(id:String) -> Array:
+	if MOMENTS.has(id):return MOMENTS[id]
+	var hobby:String=C.Registry.get_entry(id).get("hobby","")
+	for word:String in HOBBIES:
+		if hobby.contains(word):return HOBBIES[word]
+	return WORKSHOPS[C.student_interest(id)]
+
+static func greeting(t,id:String) -> String:
+	if id in GREETING:return GREETING[id]
+	if t.staff.pupils[id].outing>0:
+		return "老师，还记得「%s」吗？那天的事我写进日记了。"%moment_of(id)[0]
+	if t.weather in ["rainy","snow"]:return "老师，进来躲一会儿吧。我刚把靠窗的椅子擦干。"
+	return {
+		"农艺":"刚翻过的土还有一点凉。老师，等会儿一起去看新芽吧。",
+		"水利":"昨晚水又涨了一指。我在桥墩上做了个记号。",
+		"营造":"老师，等大家坐齐了，咱们量一量需要多长的桌子吧。",
+		"机械":"工具箱里多了一枚小螺丝……得弄清楚它原来在哪儿。",
+		"矿务":"老师看，这两块石头敲起来，声音竟然差了这么多。",
+		"料理":"我在试着把麦子炒香。闻到了吗？",
+		"航务":"风转向了。河面上的叶子全贴着这边走呢。",
+		"商贸":"我在记大家想要的东西。老师也写一件吧。"
+	}[C.student_interest(id)]
+
 static func chat(t,id:String,how:String,bonus:int) -> void:
-	var line:String=GREETING[id]
+	var line:String=greeting(t,id)
 	var title:="歇一会儿"
 	var act:="greet"
 	if how=="thanks":
@@ -74,14 +118,14 @@ static func chat(t,id:String,how:String,bonus:int) -> void:
 	if history.size()>8:t.book.records.erase(history[1])
 
 static func outing(t,id:String) -> void:
-	var details:Array=MOMENTS[id]
+	var details:Array=moment_of(id)
 	var key:="activity/"+id
 	var question:Dictionary=t.book._choice([{"label":details[6],"id":"left","memory_tag":key+"/left"},
 		{"label":details[7],"id":"right","memory_tag":key+"/right"}],"老师的回应",
 		[t.book._line(id,details[8],"reply","greet","happy"),t.book._line(id,details[9],"reply","react","")])
 	var pages:=[t.book._line(id,details[5],"hobby","greet"),question]
 	var props:={"who":id,"setting":details[1],"title":details[0],"at":int(t.minute),"pose":details[2]}
-	t.book.log_scene("outing",t.day,pages,C.name_of(id)+"和老师一起度过了半小时。"+C.STUDENTS[id][2]+"，这件事终于做到了。",key,props)
+	t.book.log_scene("outing",t.day,pages,C.name_of(id)+"和老师一起度过了半小时，留下了「"+str(details[0])+"」的回忆。",key,props)
 
 static func after_school(t,id:String) -> void:
 	var pages:=[t.book._line("narrator","今天的下午班空着。我推开教室门，黑板边的粉笔只剩一小截。","school"),

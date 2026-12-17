@@ -1,8 +1,6 @@
 extends RefCounted
 
-## Continuous solar cycle shared by the street and the open faces of lobbies.
-## The room keeps its window-facing light rig. Camera environments prevent its
-## last exposure or weather update from leaking into the other two views.
+## Sun, sky and lamp intensity shared by the town and chapter previews.
 var day: float
 var gold: float
 var night: float
@@ -14,7 +12,7 @@ var key_power: float
 var angle: Vector3
 
 
-func sample(hour: float, weather: String, env: Environment, lobby: bool = false) -> void:
+func sample(hour: float, weather: String, env: Environment) -> void:
 	var phase := (hour - 12.0) * TAU / 24.0
 	var height := cos(phase)
 	day = smoothstep(-0.29, 0.36, height)
@@ -50,13 +48,7 @@ func sample(hour: float, weather: String, env: Environment, lobby: bool = false)
 	env.tonemap_white = 2.3
 	env.ssao_intensity = 1.7
 	env.ssao_radius = 0.78
-	if lobby:
-		env.background_color = Color("#263456").lerp(Color("#e3d5c9"), day).lerp(sky, 0.27)
-		env.ambient_light_energy += 0.08
-		env.tonemap_exposure *= 0.94
 
-
-## Shared radial light footprints. Only the sun needs a realtime shadow map.
 static func make_spill_material() -> ShaderMaterial:
 	var shader := Shader.new()
 	shader.code = """
