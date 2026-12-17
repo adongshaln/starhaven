@@ -47,6 +47,10 @@ var _all_lights:Array=[]
 var _clocks:Array=[]
 var _campus:Array=[]
 var _signals:Array=[]
+const Trellis=preload("res://scripts/settlement/Trellis.gd")
+var _walk_map:RefCounted
+var _trellis_cells:Array=[]
+var _trellis_root:Node3D
 var _field_rev:=-1
 var _sprinklers:Array=[]
 var _boat_base:=Vector3.ZERO
@@ -463,6 +467,8 @@ func _illuminate(parent:Node,at:Vector3,color:Color,reach:float,energy:float,ani
 func _draw_layout() -> void:
 	grove.reset()
 	_clear(structures)
+	_trellis_root=null
+	_trellis_cells.clear()
 	_clear(decor)
 	invitation_stand=null
 	sites.clear()
@@ -551,6 +557,16 @@ func _draw_crops() -> void:
 			plant.scale.y*=.59
 			plant.create_tween().tween_property(plant,"scale",size,.38)
 
+	_sync_trellises()
+
+func _sync_trellises() -> void:
+	var cells:=Trellis.cells(town.layout,town.farm.plots,zone)
+	if cells==_trellis_cells:return
+	_trellis_cells=cells
+	if is_instance_valid(_trellis_root):_replace(_trellis_root)
+	_trellis_root=Trellis.build(structures,cells) if not cells.is_empty() else null
+	_rebuild_navigation()
+
 func _draw_tools() -> void:
 	events.reset_sprays()
 	_clear(gear)
@@ -616,7 +632,7 @@ func update_layout() -> void:
 		_draw_tools()
 
 func _walkable(p:Vector2i) -> bool:
-	return town.layout.access(zone).reachable(p)
+	return _walk_map.reachable(p) if _walk_map!=null else town.layout.access(zone).reachable(p)
 
 func path_point(start:Vector3) -> Vector3:
 	var p:=Board.cell(start)
@@ -636,7 +652,8 @@ func path_point(start:Vector3) -> Vector3:
 	return Board.world(town.layout.access(zone).root_cell)
 
 func _rebuild_navigation() -> void:
-	var region_map:=town.layout.access(zone)
+	var region_map:=Trellis.walk(town.layout,zone,_trellis_cells)
+	_walk_map=region_map
 	var nav:=lanes.mesh(region_map,zone)
 	region.navigation_mesh=nav
 	for agent:FarmActor in students.values():

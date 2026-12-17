@@ -102,7 +102,10 @@ func season(index:int,weather:String) -> void:
 func asset_path(id:String) -> String:
 	if id not in _paths:
 		var path:=EXTENSION+id+".glb"
-		_paths[id]=path if ResourceLoader.exists(path) else BASE+id+".glb"
+		var crop_scene:=EXTENSION+"crops/"+id+".tscn"
+		if ResourceLoader.exists(path):_paths[id]=path
+		elif ResourceLoader.exists(crop_scene):_paths[id]=crop_scene
+		else:_paths[id]=BASE+id+".glb"
 	return _paths[id]
 
 func spawn(parent:Node,id:String,pos:=Vector3.ZERO,scale:=1.0) -> Node3D:

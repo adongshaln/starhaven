@@ -28,11 +28,35 @@ const CROPS := {
 	"wheat":{"name":"小麦","seed":0,"price":10,"days":1,"yield":3,"in":[0,1,2,3],"type":"grain","machine":2},
 	"carrot":{"name":"胡萝卜","seed":6,"price":18,"days":2,"yield":4,"in":[0,2],"type":"carrot","machine":1},
 	"bean":{"name":"青豆","seed":6,"price":20,"days":2,"yield":3,"in":[0,1],"type":"legume","machine":2},
-	"tomato":{"name":"番茄","seed":18,"price":22,"days":3,"yield":4,"in":[1],"type":"tomato","machine":0},
+	"tomato":{"name":"番茄","seed":18,"price":22,"days":3,"yield":4,"in":[1],"type":"tomato","machine":0,"regrow":2},
 	"corn":{"name":"玉米","seed":14,"price":32,"days":3,"yield":4,"in":[1,2],"type":"grain","machine":2},
 	"pumpkin":{"name":"南瓜","seed":20,"price":43,"days":4,"yield":4,"in":[2],"type":"gourd","machine":1},
 	"radish":{"name":"白萝卜","seed":6,"price":12,"days":1,"yield":3,"in":[3],"type":"radish","machine":1},
 	"spinach":{"name":"菠菜","seed":8,"price":19,"days":2,"yield":4,"in":[3,0],"type":"leaf","machine":0},
+	"potato":{"name":"马铃薯","seed":9,"price":23,"days":2,"yield":3,"in":[0],"type":"root","machine":1,"light_soil":true,"first_day":4,
+		"trait":"向阳台地有品质加成。可以机播，但要手收。"},
+	"blueberry":{"name":"蓝莓","seed":20,"price":26,"days":4,"yield":3,"in":[1,2],"type":"berry","machine":0,"regrow":2,"first_day":15,
+		"trait":"首采后留株，符合季节时再浇水长两天可二采；不适合农机。"},
+	"buckwheat":{"name":"荞麦","seed":12,"price":23,"days":2,"yield":4,"in":[2],"type":"grain","machine":2,"first_day":29,
+		"trait":"适合秋季接茬，持照同学可机播机收；与小麦、玉米同属谷物。"},
+	"snow_melon":{"name":"雪瓜","seed":24,"price":44,"days":5,"yield":4,"in":[3],"type":"gourd","machine":1,"first_day":43,
+		"trait":"冬季露天能播，成熟较慢。可以机播，瓜熟后逐畦手收。"},
+	"bok_choy":{"name":"小白菜","seed":7,"price":16,"days":1,"yield":3,"in":[0,2],"type":"leaf","machine":0,
+		"trait":"一年春秋都能种，一天成熟，适合填补换季前的空畦。"},
+	"snap_pea":{"name":"架豌豆","seed":16,"price":38,"days":3,"yield":3,"in":[0,1],"type":"legume","machine":0,"regrow":2,"trellis":true,"first_day":4,
+		"trait":"春夏搭架，二采后养地。占一段田埂，需从另一面留通道；不可机作。"},
+	"strawberry":{"name":"草莓","seed":16,"price":27,"days":3,"yield":3,"in":[0],"type":"berry","machine":0,"regrow":2,"first_day":6,
+		"trait":"春季留株再收一次，不需要架子，适合贴近常走的田埂。"},
+	"cucumber":{"name":"架黄瓜","seed":20,"price":45,"days":3,"yield":3,"in":[1],"type":"gourd","machine":0,"regrow":2,"trellis":true,"first_day":15,
+		"trait":"夏季架作，长得比架葡萄快，第一次收完还能留株二采。"},
+	"sunflower":{"name":"向日葵","seed":14,"price":30,"days":3,"yield":4,"in":[1,2],"type":"oilseed","machine":2,"first_day":15,
+		"trait":"夏秋都能机播机收，轮作时与谷物不是同一组。"},
+	"beet":{"name":"甜菜","seed":10,"price":24,"days":2,"yield":4,"in":[2,3],"type":"root","machine":1,"light_soil":true,"first_day":29,
+		"trait":"从秋天种到冬天，向阳台地出高品质，机播后人工收。"},
+	"table_grape":{"name":"架葡萄","seed":25,"price":56,"days":5,"yield":3,"in":[1,2],"type":"berry","machine":0,"regrow":3,"trellis":true,"first_day":22,
+		"trait":"首熟慢、单价高的夏秋架作；留好走道，二采需要三天。"},
+	"winter_leek":{"name":"冬葱","seed":8,"price":20,"days":2,"yield":4,"in":[2,3],"type":"allium","machine":2,"first_day":36,
+		"trait":"秋冬跨季，成本低、可机收，适合与根菜和瓜类换茬。"},
 }
 # Perennial fruit shares the grade inventory and altar, but is never a
 # field seed, tractor crop or staple ration.
@@ -125,6 +149,9 @@ static func name_of(id: String) -> String:
 		if table.has(id): return table[id].name
 	if id.begins_with("field:"): return id.substr(6)+"开垦"
 	return SITES.get(id,ITEMS.get(id,id))
+
+static func crop_trait(id:String) -> String:
+	return str(CROPS.get(id,{}).get("trait",""))
 
 static func packaged(id:String) -> String:
 	return ("parcel_" if id in CROPS else "sample_")+id

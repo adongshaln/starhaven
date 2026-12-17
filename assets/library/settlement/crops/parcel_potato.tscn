@@ -1,0 +1,27 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/library/settlement/crops/sample_potato.tscn" id="Crop"]
+
+[sub_resource type="StandardMaterial3D" id="Color0"]
+albedo_color = Color(0.71765, 0.55686, 0.35294, 1)
+roughness = 0.88
+
+[sub_resource type="BoxMesh" id="Crate"]
+size = Vector3(0.9, 0.16, 0.62)
+material = SubResource("Color0")
+
+[node name="CropDisplay" type="Node3D"]
+
+[node name="WoodTray" type="MeshInstance3D" parent="."]
+mesh = SubResource("Crate")
+position = Vector3(0, 0.075, 0)
+
+[node name="Crop0" parent="." instance=ExtResource("Crop")]
+position = Vector3(-0.2200, 0.1200, 0.0000)
+rotation = Vector3(0.0000, 0.0000, 0.0000)
+scale = Vector3(0.6200, 0.6200, 0.6200)
+
+[node name="Crop1" parent="." instance=ExtResource("Crop")]
+position = Vector3(0.2200, 0.1200, 0.0000)
+rotation = Vector3(0.0000, 0.7300, 0.0000)
+scale = Vector3(0.6200, 0.6200, 0.6200)

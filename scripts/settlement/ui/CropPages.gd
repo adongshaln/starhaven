@@ -132,7 +132,11 @@ func _editor() -> void:
 	U.button(control,"前移",_move.bind(-1),U.SOFT,69,34,14).disabled=focus<=0
 	U.button(control,"后移",_move.bind(1),U.SOFT,69,34,14).disabled=focus<0 or focus+1>=rule.steps.size()
 	U.button(control,"删除" if focus>=0 else "删末步",_drop,U.BLUSH,87,34,14).disabled=not rule.steps
-	var seeds:=U.row(h.body,6)
+	var seeds:=GridContainer.new()
+	seeds.columns=7
+	seeds.add_theme_constant_override("h_separation",6)
+	seeds.add_theme_constant_override("v_separation",6)
+	h.body.add_child(seeds)
 	for key:String in C.CROPS.keys()+[R.REST]:
 		var available:=key==R.REST or t.farm.seed_issue(t,key,group)==""
 		var btn:=U.button(seeds,R.title(key),_change_step.bind(key),U.MINT if available else U.SOFT,0,41,15)

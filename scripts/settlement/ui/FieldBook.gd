@@ -8,7 +8,7 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const F=preload("res://scripts/settlement/Fields.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const OPS:={"harvest":"收获","water":"浇水","sow":"播种","fertilize":"施肥","calendar":"按历播种"}
-const PREVIOUS:={"grain":"谷物","carrot":"胡萝卜","tomato":"番茄","gourd":"瓜类","leaf":"叶菜","legume":"豆类","radish":"白萝卜"}
+const PREVIOUS:={"grain":"谷物","carrot":"胡萝卜","tomato":"番茄","gourd":"瓜类","leaf":"叶菜","legume":"豆类","radish":"白萝卜","root":"根茎","berry":"浆果","oilseed":"油料","allium":"葱蒜"}
 var h
 var t:Town
 var group:=""

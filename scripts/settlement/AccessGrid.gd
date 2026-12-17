@@ -43,7 +43,7 @@ func _paint(bytes:PackedByteArray,box:Rect2i,kind:String) -> void:
 			else:bytes[idx]=WALL
 			idx+=1
 
-func setup(b,zone:String) -> void:
+func setup(b,zone:String,obstacles:Array=[]) -> void:
 	riverside=zone==b.HOME
 	region=b.district(zone)
 	root_cell=b.gateway(zone)
@@ -88,6 +88,8 @@ func setup(b,zone:String) -> void:
 			exits[id]=b.doors(site)[0]
 			yards[id]=b.apron(site)
 		elif kind in ["soil","meadow"]:sieves[id]=_sides(box)
+	for cell:Vector2i in obstacles:
+		if region.has_point(cell):ground[loc(cell)]=WALL
 	walk=ground.duplicate()
 	jetty=NO_BOAT
 	if riverside and bridge_box.size.x==0:jetty=_ferry(walk)

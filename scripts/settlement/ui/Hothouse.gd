@@ -58,8 +58,14 @@ func _build() -> void:
 	U.place(seeds,.0,.5,19,-255,198,510)
 	var options:=U.col(seeds,5)
 	U.label(options,"　四季种子",17,U.IRIS,true)
+	var seed_scroll:=ScrollContainer.new()
+	seed_scroll.horizontal_scroll_mode=ScrollContainer.SCROLL_MODE_DISABLED
+	seed_scroll.custom_minimum_size.y=325
+	U.grow(seed_scroll,true)
+	options.add_child(seed_scroll)
+	var seed_rows:=U.col(seed_scroll,5)
 	for id:String in C.CROPS:
-		var line:=U.row(options,5)
+		var line:=U.row(seed_rows,5)
 		line.add_child(h._preview("sample_"+id,41))
 		var cost:=int(C.CROPS[id].seed)
 		var button:=U.button(line,C.name_of(id)+("　%d 点"%cost if cost>0 else "　留种"),_select_seed.bind(id),U.SOFT,112,42,15)
@@ -116,7 +122,7 @@ func _redraw() -> void:
 		U.paint(b,U.SUN if key==seed else U.SOFT)
 	var c:Dictionary=C.CROPS[seed]
 	plant_info.text="种下%s，%d 天后收 %d 份。"%[c.name,c.days,c["yield"]]
-	if seed=="tomato":plant_info.text+="可二次采收。"
+	if c.get("regrow",0)>0:plant_info.text+="可二次采收。"
 	var p:Dictionary=t.farm.plots[current]
 	header.text="%02d　%s"%[p.index+1,"空畦" if p.crop=="" else C.name_of(p.crop)]
 	detail.text="肥力 %d / 3　·　%s"%[p.fertility,"已预浇" if p.prewater else ("已浇水" if p.wet else "土壤干燥")]

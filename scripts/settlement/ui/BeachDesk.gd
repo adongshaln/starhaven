@@ -148,8 +148,9 @@ func _farm() -> void:
 	tools.clear()
 	var menu:=_side(false,196,527)
 	U.label(menu,"　"+C.SEASONS[C.season(t.day)]+"　·　种子袋",17,U.IRIS,true)
+	var seed_scroll:=_scroll(menu,4)
 	for crop:String in C.CROPS:
-		var line:=U.row(menu,4)
+		var line:=U.row(seed_scroll,4)
 		line.add_child(h._preview("sample_"+crop,39))
 		var pay:int=C.CROPS[crop].seed
 		var b:=U.button(line,C.name_of(crop)+("　%d 点"%pay if pay>0 else "　留种"),_seed.bind(crop),U.SOFT,104,39,14)
