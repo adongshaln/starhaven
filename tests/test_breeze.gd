@@ -180,12 +180,32 @@ func new_garden() -> void:
 	await page("farmland",{"step":"buy"})
 	await page("farms")
 	var listing:=h.farm_pages.directory
-	verify(listing.counts==[1,1,0,1,1] and listing.active[0].dry_id=="plot2","new farm filters")
+	verify(listing.counts==[1,1,0,1,1,1] and listing.active[0].dry_id=="plot2","new farm filters")
 	listing.key(KEY_RIGHT)
 	listing.key(KEY_RIGHT)
 	await frame()
 	validate("no northern beds yet")
 	verify(listing.active.is_empty(),"north stays empty until unlocked")
+	await page("farms",{"tab":5,"group":"garden"})
+	verify(listing.active.size()==1,"empty filter finds the starting garden")
+	if not listing.active.is_empty():
+		var entry:Dictionary=listing.active[0]
+		var id:String=entry.empty_id
+		verify(entry.sowable>0 and id in t.farm.plots,"empty filter has a valid target")
+		if id in t.farm.plots:
+			verify(t.farm.plots[id].crop=="" and not t.farm.plots[id].locked and not t.staff.field_locked(id),"target is an available empty bed")
+		var field_button:Button
+		for node in h.body.find_children("*","Button",true,false):
+			if node.text=="田况":
+				field_button=node
+				break
+		verify(is_instance_valid(field_button),"empty-filter card exposes field details")
+		if is_instance_valid(field_button):
+			field_button.pressed.emit()
+			await frame()
+			validate("field details from the empty filter")
+			verify(h.farm_pages.fields.current==id,"field details prefer an empty bed to a dry crop")
+	verify([t.day,t.minute,t.points,t.items,t.farm.save(),t.layout.save(),t.staff.orders]==before,"empty filter and navigation leave the town untouched")
 	await page("irrigation")
 	var supply:=h.farm_pages.supply
 	verify(supply.hand==["plot2"] and supply.labels.plot1=="待收" and supply.labels.plot4=="空畦","water forecast distinguishes trials, empty beds and actual jobs")
