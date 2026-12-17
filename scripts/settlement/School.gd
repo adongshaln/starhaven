@@ -173,7 +173,7 @@ func projection(c,id:String,day:int,half:int,proposal:Dictionary={}) -> Dictiona
 				if not meal and "未落实的晚餐按缺餐预估" not in assume:assume.append("未落实的晚餐按缺餐预估")
 				if meal and actual and active_today:vals=_bound(vals+c.dining.projected(c,id)+Vector3i(0,int(c.amenity("firefly_lamp")),0))
 				vals=_bound(vals+impact("餐" if meal else "饿"))
-			vals=_bound(vals+impact("夜"))
+			vals=_bound(vals+impact("夜")+c.city.recovery(c,id,d-1))
 			previous=""
 			active_today=false
 			prior_ok=true
@@ -584,8 +584,9 @@ func wake(c) -> void:
 		var r=c.resident(id)
 		if r==null:continue
 		var before:=state_of(r)
-		_change(r,impact("夜"))
-		Care.record(c,id,"night","完整夜休",before)
+		var rest:Vector3i=c.city.recovery(c,id,c.day-1)
+		_change(r,impact("夜")+rest)
+		Care.record(c,id,"night","安居夜休" if rest.x>0 else "临时借宿" if rest.x<0 else "完整夜休",before)
 		pupils[id].prior=""
 		pupils[id].prior_share=1.
 		_pressure(c,id,false)

@@ -88,6 +88,7 @@ static func town(d:Variant) -> bool:
 		if not integer(row.get("count"),1) or not integer(row.get("day"),1) or not integer(row.get("latest"),int(row.day)):return false
 	if not gacha_ok(d.get("gacha",{})):return false
 	if not layout_ok(d.layout) or not field_ok(d.farm) or not school_ok(d.staff) or not sea_ok(d.sea):return false
+	if d.has("city") and not city_ok(d):return false
 	if not rotations_ok(d.get("rotation",{}),d.farm.plots,d.get("stored_fields",{})):return false
 	if not counter_ok(d.get("counter",{}),d.staff,int(d.sea.seed)):return false
 	if not open_lessons_ok(d.get("lessons",{}),d.staff):return false
@@ -121,6 +122,35 @@ static func town(d:Variant) -> bool:
 	if d.has("dining"):
 		for group in ["pantry","table"]:
 			if not rows(d.dining.get(group,[]),["id","chef","day","serial","until","crop"]):return false
+	return true
+
+static func city_ok(d:Dictionary) -> bool:
+	var data:Variant=d.city
+	if not data is Dictionary:return false
+	for key in ["preferred","visits","last"]:
+		if not data.get(key) is Dictionary:return false
+	if not integer(data.get("streak"),0,3) or not integer(data.get("founded"),0) or not integer(data.get("evening"),0):return false
+	if (data.streak==3)!=(data.founded>0):return false
+	if not data.get("order",[]) is Array:return false
+	var seen:={}
+	for who in data.get("order",[]):
+		if who not in d.staff.roster or who in seen:return false
+		seen[who]=true
+	for who in data.preferred:
+		var id:Variant=data.preferred[who]
+		if who not in d.staff.roster or not id is String:return false
+		var place:Dictionary=d.layout.pieces.get(id,d.layout.get("stored",{}).get(id,{}))
+		if place.get("kind","") not in ["cottage","apartments","dorm"]:return false
+	for who in data.visits:
+		var visit:Variant=data.visits[who]
+		if who not in d.staff.roster or not visit is Dictionary or not visit.get("attend") is bool:return false
+		if not "seats" in C.BLOCKS.get(visit.get("kind"),{}):return false
+	if not data.last.is_empty():
+		if not data.last.get("rest") is Dictionary or not data.last.get("issue") is String:return false
+		for key in ["day","housed","total","guests"]:
+			if not integer(data.last.get(key),0):return false
+		for who in data.last.rest:
+			if who not in d.staff.roster or not integer(data.last.rest[who],-1,1):return false
 	return true
 
 static func club_ok(data:Variant) -> bool:

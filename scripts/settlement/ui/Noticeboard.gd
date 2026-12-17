@@ -10,7 +10,7 @@ const Pin=preload("res://scripts/settlement/ui/RequestPin.gd")
 const Stage=preload("res://scripts/settlement/ui/Exhibit.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const PICTURES:={"P01":"sign","P02":"oven","P03":"ui_boat","P04":"outpost","R01":"ui_supper"}
-const STEPS:=["sample_wheat","kitchen","well","tractor","ui_boat","mill","hall","outpost"]
+const STEPS:=["sample_wheat","kitchen","well","tractor","ui_boat","mill","hall","outpost","cottage"]
 const EXTRA:=["ui_can","ui_copper","ui_bronze","spray4","tractor","ui_letter","ui_lessons"]
 var h
 var t:Town

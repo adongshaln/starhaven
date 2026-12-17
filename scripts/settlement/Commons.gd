@@ -15,6 +15,7 @@ signal notice(message:String,warning:bool)
 var layout:=Board.new()
 var farm:=Fields.new()
 var staff:=School.new()
+var city:=preload("res://scripts/settlement/CityLife.gd").new()
 var lessons:=preload("res://scripts/settlement/OpenLessons.gd").new()
 var club:=preload("res://scripts/settlement/AfterClass.gd").new()
 var districts:=preload("res://scripts/settlement/Districts.gd").new()
@@ -147,6 +148,7 @@ func has_perk(code:String) -> bool:
 	return sea.has_perk(code)
 
 func active(id:String) -> bool:
+	if layout.pieces.get(id,{}).get("kind","") in C.BLOCKS:return id not in projects
 	return layout.pieces.has(id) and layout.pieces[id].kind==id and (not id in C.PROJECTS or id in built) and not id in projects
 
 func achieved(id:String) -> bool:
@@ -169,7 +171,7 @@ func capacity() -> int:
 	return 120+48*int(amenity("grain_scale"))+(360*(1+int(modules.get("storage",0))) if active("barn") else 0)+(48 if active("hub") else 0)
 
 func staff_limit() -> int:
-	return mini(14,4+(2*(1+int(modules.get("beds",0))) if active("dorm") else 0))
+	return mini(14,4+2*int(city.founded_day>0)+(2*(1+int(modules.get("beds",0))) if active("dorm") else 0))
 
 func eligible_teacher() -> String:
 	if sea.away():return "老师正在海上，请等返航后再动手"

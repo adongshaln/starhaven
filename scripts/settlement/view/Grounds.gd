@@ -327,6 +327,7 @@ func _start_of(id:String,index:int) -> Vector3:
 	if zone=="north":
 		var o:=town.staff.active_job(id)
 		var site:=daily_rounds.site_for(o)
+		if o.get("job","rest")=="rest":site=town.city.site_for(town,id)
 		if o.get("job","")=="seminar" and site in town.layout.pieces:spot=daily_rounds.station_front(site,0)
 		elif site in town.layout.pieces:spot=daily_rounds._door(site,index)
 		elif not o.get("plots",[]).is_empty():spot=pos(o.plots[0])+Vector3.BACK*1.51
@@ -423,7 +424,7 @@ func _make_piece(id:String,data:Dictionary,groups:Dictionary) -> void:
 		var motion:Art.Campus=node.get_node("StationMotion")
 		_campus.append(motion)
 		motion.connect_lights(self)
-	if kind in C.PROJECTS and asset!="foundation":
+	if (kind in C.PROJECTS or kind in C.BLOCKS) and asset!="foundation":
 		if kind=="smeltery":
 			_illuminate(node,Vector3(1.03,.923,1.44),Color("#ff6931"),2.68,1.29,true,.64)
 		if kind=="pier":_illuminate(node,Vector3(-1.06,2.63,-.79),Color("#ffdd8d"),5.66,1.33)
@@ -697,7 +698,7 @@ func _on_settled(kind:String,data:Dictionary) -> void:
 		_actor_idle=0.
 		for id:String in _wander_timers:_wander_timers[id]=randf_range(.35,2.1)
 	if kind=="built":_pending_build=data.target
-	if kind in ["shift_start","shift_done","enroll","remove","meeting","day","club","club_quiet","move","renovate","built"]:daily_rounds.turn_timer=.0
+	if kind in ["shift_start","shift_done","enroll","remove","meeting","day","club","club_quiet","move","renovate","built","housing"]:daily_rounds.turn_timer=.0
 	if _stage_active or not zone in ["home","north"]:return
 	if kind=="offered" and zone=="home":
 		var goal:=TOWN_CENTER+Vector3.UP*2.061

@@ -21,6 +21,9 @@ var stored_fields:Dictionary={}
 var pending_retire:Array=[]
 
 func requirement(id:String) -> String:
+	if id in C.BLOCKS:
+		var needs:String=C.BLOCKS[id].needs
+		return "" if active(needs) else "先启用"+C.name_of(needs)
 	if id in projects:return "工程正在等待施工"
 	if id in layout.stored and layout.stored[id].kind==id:return "已收纳，可直接放回"
 	if active(id):return "已投入运行"
@@ -74,6 +77,18 @@ func build(id:String,where:Dictionary={}) -> Dictionary:
 	if eligible_teacher()!="":return C.fail(eligible_teacher())
 	var err:=requirement(id)
 	if err!="":return C.fail(err)
+	if id in C.BLOCKS:
+		var site:Dictionary=city.candidate(self,id) if where.is_empty() else where.duplicate()
+		if site.get("kind","")!=id:return C.fail("图纸与地基不符")
+		var survey:=preview("",site)
+		if not survey.ok:return C.fail(survey.message)
+		var block:Dictionary=C.BLOCKS[id]
+		var price:=C.cost(block)
+		err=missing(price)
+		if err!="":return C.fail(err)
+		var address:=layout.uid()
+		layout.set_piece(address,site)
+		return _reserve_project(address,block.name,price,block.work,{"kind":"building","old":{},"stored":{},"at":site})
 	var data:=layout.candidate(id) if where.is_empty() else where.duplicate()
 	if data.get("kind","")!=id:return C.fail("图纸与地基不符")
 	var result:=preview(id,data)
@@ -242,8 +257,9 @@ func complete_project(id:String) -> Dictionary:
 				book.note("ST04",day,"两条北路",line+"现在能从这里一直看见来时的小路。")
 		"building":
 			investments[id]=p.price.duplicate()
-			var spec:Dictionary=C.PROJECTS[id]
-			if not achieved(id):
+			var kind:String=layout.pieces[id].kind
+			var spec:Dictionary=C.BLOCKS[kind] if kind in C.BLOCKS else C.PROJECTS[id]
+			if kind not in C.BLOCKS and not achieved(id):
 				built[id]=day
 				score=mini(100,score+int(spec.get("score",0)))
 				if id=="kitchen":joy=mini(100,joy+6)
@@ -308,7 +324,7 @@ func removal_issue(id:String,clear_crop:=false) -> String:
 	if id=="market_hall" and market.stalls.has("3"):return "第四个摊位还有货品，请先收回。"
 	if id=="fruit_house" and preserves.line:return "果坊正在加工，待出炉后再搬迁。可先撤回候做批次。"
 	if id=="mine_station" and not mine.is_empty():return "矿车尚未归还"
-	if id=="dorm" and staff.workers_in(day).size()>4:return "今天的出勤人数仍需要这些床位"
+	if id=="dorm" and staff.workers_in(day).size()>4+2*int(city.founded_day>0):return "今天的出勤人数仍需要这些床位"
 	if id in orchard.trees and staff.field_locked(id):return "同学正在果园里工作，收工后才能移栽。"
 	if id=="loan":return "借田在恢复自有田后自动归还"
 	if id in farm.plots:
@@ -348,6 +364,7 @@ func occupied_lane(location:Dictionary) -> bool:
 	return location.zone==Board.NORTH and location.kind not in ["tile","canal"] and driving_path().touches(Board.bounds(location))
 
 func _reserved_by(id:String,data:Dictionary) -> String:
+	if data.kind in C.BLOCKS and data.zone==Board.NORTH and not achieved("well"):return "先修复引水井，打通北原"
 	if data.kind in C.TREES and not id in orchard.trees:
 		var blocked:=orchard.unlock_issue(self,C.TREES[data.kind])
 		if blocked!="":return blocked
@@ -550,6 +567,7 @@ func remove(id:String,store:=true,clear_crop:=false) -> Dictionary:
 		back=returns_for(id)
 		grant(back)
 		investments.erase(id)
+		city.forget(id)
 		if id=="dorm":modules.erase("beds")
 		if id=="barn":modules.erase("storage")
 		layout.set_piece(id,{})

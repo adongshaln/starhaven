@@ -12,7 +12,7 @@ const TINTS:=[U.LILAC,U.MINT,U.BLUSH,Color("#DDEFFD"),U.SOFT]
 const SHELVES:=[
 	["duty","staff","shift","academy","lessons","pupils","student","recruit","tasks","request","club","wellbeing","bond","exam","evening","meeting","cover","routine","log","updates","practicum","cooperate","term","reopen"],
 	["farms","farmland","seeds","rotation","tools","field","pantry","kitchen","irrigation","altar","sale","grove","preserves","market","market_stock","orders","north","office","lot"],
-	["build","projects","blueprint","decor","remove","stored","property","module","leveling","outline","mines","districts","festivals","stall","arrival","ledger","programs"],
+	["city","build","projects","blueprint","decor","remove","stored","property","module","leveling","outline","mines","districts","festivals","stall","arrival","ledger","programs"],
 	["map","sea","trails","hull","voyage","booking","shipping","away_log","isle_work","isles","council"],
 	["rest","help","history","memory","album","outlook","morning","calendar","options","audio","jukebox","picture","snapshot"]
 ]
@@ -24,7 +24,7 @@ const ICONS:={
 	"farms":"ui_plot","farmland":"ui_cropland","field":"ui_basket","tools":"ui_glove","seeds":"ui_seeds","rotation":"field_journal","irrigation":"ui_can",
 	"altar":"ui_altar","sale":"ui_coin","kitchen":"ui_supper","pantry":"lunch","market":"market_hall","market_stock":"parcel_carrot",
 	"orders":"parcel_wheat","office":"tractor","north":"ui_plot","lot":"ui_cropland","grove":"sample_peach","preserves":"sample_peach_jar",
-	"build":"ui_hammer","property":"ui_cottage","decor":"sky_lamp","projects":"ui_cottage","stored":"garden_box","districts":"four_winds",
+	"city":"cottage","build":"ui_hammer","property":"ui_cottage","decor":"sky_lamp","projects":"ui_cottage","stored":"garden_box","districts":"four_winds",
 	"mines":"rail_cart","festivals":"evening_chime","stall":"market_hall","ledger":"ui_coin",
 	"sea":"ui_boat","shipping":"ui_boat","council":"chart_hall","map":"ui_atlas","hull":"ui_boat","voyage":"ui_boat",
 	"calendar":"ui_almanac","morning":"ui_almanac","rest":"ui_moon","help":"ui_lens","history":"ui_journal","memory":"ui_journal",

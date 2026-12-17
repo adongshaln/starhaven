@@ -3,7 +3,7 @@ extends "res://scripts/settlement/Fellowship.gd"
 ## The life simulator owns elapsed time. This class only settles crossed
 ## calendar boundaries, identically on a rendered frame, time skip or sleep.
 const VERSION:=3
-const BELLS:=[360,480,540,600,660,720,840,880,900,920,960,1000,1020,1040,1080,1320]
+const BELLS:=[360,480,540,600,660,720,840,880,900,920,960,1000,1020,1040,1080,1200,1320]
 const NUMBERS:=["points","joy","score","harvests","meals","pots","mine_uses"]
 const SWITCHES:=["first_bell","tractor","copper_can","fed","special","pause_at_dawn","guided","manual_save","ambient_talk","signs"]
 const DATA:=["items","flags","built","projects","modules","investments","ledger","affinity_gains",
@@ -103,8 +103,10 @@ func pass_time(end_minute:float) -> void:
 				sea.local_dusk(self)
 				if ledger.missed>0:issue("%d 畦错过今天的水，生长推迟一天"%ledger.missed)
 				pulse("dusk",{"dry":ledger.missed})
+			1200:city.evening(self)
 			1320:
 				supper()
+				city.night(self)
 				tasks.evening(self)
 				pulse("dinner",ledger)
 		market.visit(self,at)
@@ -215,7 +217,7 @@ func team_results(actions:Array,half:int) -> void:
 func save() -> Dictionary:
 	var data:={"version":VERSION,"name":star_name,"weather":weather,"last_crop":last_crop,
 		"layout":layout.save(),"farm":farm.save(),"staff":staff.save(),"sea":sea.save(),"office":office.save(),"orchard":orchard.save(),"preserves":preserves.save(),"market":market.save(),"districts":districts.save(),
-		"club":club.save(),"lessons":lessons.save(),"counter":counter.save(),"rotation":rotation.save(),
+		"city":city.save(),"club":club.save(),"lessons":lessons.save(),"counter":counter.save(),"rotation":rotation.save(),
 		"tasks":tasks.save(),"book":book.save(),"fairs":fairs.save(),"dining":dining.save(),"gacha":gacha.save()}
 	for key in NUMBERS+SWITCHES:data[key]=get(key)
 	for key in DATA+LISTS:data[key]=get(key).duplicate(true)
@@ -250,6 +252,7 @@ func restore(sim,data:Dictionary) -> void:
 	districts.restore(C.copy_data(data.get("districts"),{}))
 	club.restore(C.copy_data(data.get("club"),{}))
 	staff.restore(data.staff)
+	city.restore(data.get("city",{}))
 	gacha.restore(self,C.copy_data(data.get("gacha"),{}))
 	lessons.restore(C.copy_data(data.get("lessons"),{}))
 	counter.restore(C.copy_data(data.get("counter"),{}))

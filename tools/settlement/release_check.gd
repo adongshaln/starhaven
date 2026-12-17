@@ -390,6 +390,7 @@ func journey() -> void:
 		if issues==0:await evening(town,h)
 		if issues==0:await northern_fields(town,h)
 		if issues==0:await evening_farm(town,h)
+		if issues==0:await neighbourhood(town,h)
 	if issues==0:
 		var f:=FileAccess.open(out.path_join(phase+".ok"),FileAccess.WRITE)
 		f.store_string("PASS "+phase+" · 2 days, 48 points, joy 43, 4 ripe plots")
@@ -889,6 +890,59 @@ func evening_farm(t,h) -> void:
 	await capture("pack_forge")
 	await click("关闭")
 	print("PASS next-day delegation, cancellation and ore + soil trip")
+
+func neighbourhood(t,h) -> void:
+	h.place_area("home")
+	h.speed=0.
+	t.points=2600
+	t.items.wood=60
+	t.items.stone=40
+	t.weather="sunny"
+	await frames(10)
+	await key(KEY_B)
+	await click("镇务")
+	if h.mode!="city":fail("town desk");return
+	await click("新建住宅")
+	await click("青瓦公寓")
+	await capture("pack_homes")
+	await click("选址建造")
+	if h.mode!="planning" or h._controller.confirm.disabled:fail("housing plot");return
+	await capture("pack_housing_plan")
+	await click("确认立项")
+	if h.mode!="projects":fail("housing contract");return
+	var house:String=h.here.args.focus
+	if not t.projects.has(house) or t.projects[house].at.kind!="apartments":fail("wrong site");return
+	h.close()
+	for kind in ["commons_park","cottage","bookshop"]:
+		var project:Dictionary=t.build(kind)
+		if not project.ok:fail("neighbourhood "+str(project.message));return
+	for id in t.projects.keys():
+		if t.projects[id].get("at",{}).get("kind","") not in t.C.BLOCKS:continue
+		t.projects[id].remaining=0
+		if not t.complete_project(id).ok:fail("neighbourhood handover");return
+	h.land.update_layout()
+	h.land.focus_id(house)
+	await tree.create_timer(.67).timeout
+	await key(KEY_F3)
+	if h.mode!="city" or t.city.plan(t).housed<t.staff.roster.size():fail("occupancy");return
+	await capture("pack_city")
+	await click("分配住房")
+	await capture("pack_rooms")
+	await click("看路线")
+	if h.mode!="map" or h.atlas.street.is_empty():fail("footpath trace");return
+	await capture("pack_street")
+	var quote:Dictionary=h.atlas.street
+	var balance:int=t.points
+	await click("铺设石板路")
+	if quote.price<=0 or t.points!=balance-quote.price or h.atlas.street.minutes>=quote.minutes:fail("paving or travel time");return
+	await click("返回分房")
+	await click("分房")
+	await click("搬入")
+	if t.city.plan(t).address.get(t.staff.roster[0],"")==house:fail("rehouse");return
+	await click("设施管理")
+	await capture("pack_district")
+	await click("关闭")
+	print("PASS apartments, facilities, town desk, pedestrian directions and paving")
 
 func selection(title) -> void:
 	const Terms=preload("res://scripts/settlement/Terms.gd")

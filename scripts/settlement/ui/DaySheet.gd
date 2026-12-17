@@ -170,6 +170,8 @@ func _yesterday(parent:Node) -> void:
 		U.label(line,pair[0],14,U.MUTED,false,true)
 		U.label(line,pair[1],15,U.TIDE if pair[0]!="点数变化" or gain>=0 else U.DANGER,true)
 	U.line(col)
+	if t.city.last.get("day",-1)==report.day and (t.city.last.housed>0 or t.city.last.guests>0 or -1 in t.city.last.rest.values()):
+		U.button(col,"镇务　安居 %d/%d　休闲 %d 人"%[t.city.last.housed,t.city.last.total,t.city.last.guests],h.visit_ui.bind("city"),U.MINT,0,35,14)
 	if report.supper!="":U.wrap(col,report.supper,14,U.INK)
 	if report.missed>0:U.wrap(col,"昨晚有 %d 畦漏浇，生长推迟一天。"%report.missed,14,U.DANGER)
 

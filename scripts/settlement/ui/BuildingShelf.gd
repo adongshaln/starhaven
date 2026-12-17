@@ -54,6 +54,7 @@ func open(desk,items:Array,tab:int,focus:String,place:Callable,edit:Callable) ->
 	title.add_theme_font_override("font",U.title_font())
 	U.shade_text(title,5,.85,2)
 	U.spacer(header,8,1)
+	U.button(header,"镇务",h.visit_ui.bind("city"),U.SUN,76,41)
 	for shortcut in [["farmland","建造农田"],["north","开垦北原"],["outline","地块整理"]]:
 		U.button(header,shortcut[1],h.visit_ui.bind(shortcut[0]),U.MINT if shortcut[0]=="farmland" else U.GLASS,104,41)
 	extras_button=U.button(header,"更多   ›",_toggle,U.PAPER,87,41)

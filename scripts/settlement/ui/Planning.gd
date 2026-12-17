@@ -499,7 +499,7 @@ func _reinforce() -> void:
 		h.visit_ui("projects")
 
 func summary_cost() -> Dictionary:
-	if command=="build":return C.cost(C.PROJECTS[draft.kind])
+	if command=="build":return C.cost(C.BLOCKS[draft.kind] if draft.kind in C.BLOCKS else C.PROJECTS[draft.kind])
 	if draft.kind=="cropland":return validation.price
 	if draft.kind=="soil":return {"loam":int(validation.get("loam",0))}
 	if command=="move":return {"cost":t.fee(identity,draft)}
@@ -537,9 +537,9 @@ func refresh() -> void:
 	var rule:=B.profile(draft.kind)
 	var fee:=summary_cost()
 	var price:=C.pretty(fee)
-	var days:=int(C.PROJECTS[draft.kind].work) if command=="build" else 0
+	var days:=int(C.BLOCKS[draft.kind].work if draft.kind in C.BLOCKS else C.PROJECTS[draft.kind].work) if command=="build" else 0
 	costs.text=price if price!="" else "免费调整"
-	if days>0:costs.text+="　·　%d 人班"%days
+	if days>0:costs.text+=("\n施工 %d 人班" if draft.kind in C.BLOCKS else "　·　%d 人班")%days
 	metrics.text="占地 %d × %d 格　共 %.2f ㎡\n高差 %d cm　·　邻差 %d cm"%[box.size.x,box.size.y,box.get_area()*.25,validation.rise,validation.step]
 	var place:=t.layout.geology(draft.zone,box.get_center())
 	soil.text="%s　·　承载 %d 级　要求 %d 级"%[place,validation.grade,rule.grade]
@@ -595,6 +595,9 @@ func refresh() -> void:
 		else:roads.single(t.layout,identity,draft)
 	_show_road()
 	check.text="位置合格，可以确认。" if err=="" else err
+	if validation.ok and swapping=="" and (draft.kind in C.BLOCKS or draft.kind in ["dorm","camp","hall"]):
+		var projected:=t.city.forecast(t,identity,draft)
+		metrics.text+="\n预计安居 %d/%d　·　娱乐 %d/%d"%[projected.housed,projected.total,projected.covered,projected.total]
 	if initial and err=="":check.text="位置合格，松开预览。"
 	if swapping!="" and err=="":check.text="两处均可安放，费用合并结算。"
 	check.add_theme_color_override("font_color",U.TIDE if err=="" else U.DANGER)
@@ -762,7 +765,9 @@ func submit() -> void:
 		return
 	var result:Dictionary
 	match command:
-		"build":result=t.build(identity,draft)
+		"build":
+			result=t.build(draft.kind if draft.kind in C.BLOCKS else identity,draft)
+			if result.ok:identity=result.target
 		"move":result=t.renovate(paired) if swapping!="" else t.move(identity,draft)
 		_:result=t.decorate(draft)
 	if h.handle(result):

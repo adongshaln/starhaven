@@ -7,7 +7,7 @@ const F=preload("res://scripts/settlement/Fields.gd")
 const Desk=preload("res://scripts/settlement/ui/Desk.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const Planning=preload("res://scripts/settlement/ui/Planning.gd")
-const KEYS:=["farmland","build","projects","decor","property","remove","north","lot","module","stored","leveling","blueprint","outline"]
+const KEYS:=["city","farmland","build","projects","decor","property","remove","north","lot","module","stored","leveling","blueprint","outline"]
 const TIERS:=[["kitchen","well","glasshouse","mill","barn","hall"],
 	["smeltery","mine_station","shed","compost","oven","fruit_house"],
 	["pier","dorm","hub","observatory","market_hall"]]
@@ -28,6 +28,7 @@ const EXPLANATIONS:={
 	"tile":"每片石板都可以独立收纳。",
 	"fence":"一格田边的木栅栏，旋转后可以沿另一边延伸。"
 }
+var city:=preload("res://scripts/settlement/ui/CivicPages.gd").new()
 var atlas:=preload("res://scripts/settlement/ui/NorthBook.gd").new()
 var register:=preload("res://scripts/settlement/ui/LandRegister.gd").new()
 var yard:=preload("res://scripts/settlement/ui/Farmyard.gd").new()
@@ -39,6 +40,7 @@ func render(desk,key:String,args:Dictionary) -> void:
 	h=desk
 	t=h.t
 	match key:
+		"city":city.render(h,args,_begin)
 		"farmland":yard.open(h,args,_begin)
 		"build":build(args)
 		"blueprint":blueprint(args)
@@ -117,6 +119,7 @@ func projects(args:Dictionary) -> void:
 		var plan:=t.staff.construction_plan(t,id)
 		var label:="完工 %d / %d 人班　·　在建 %d　·　预排 %d　·　"%[p.work-p.remaining,p.work,plan.active,plan.pending]+Town.School.construction_status(t,plan)
 		var icon:String=id if id in C.PROJECTS else ({"lot":"stump","base":"rock","road":"tile0"}.get(p.kind,"foundation"))
+		if p.get("at",{}).get("kind","") in C.BLOCKS:icon=p.at.kind
 		var line:=h.inline_item(h.body,p.name,label,icon,U.SOFT,66)
 		if p.remaining>=p.work and p.held==0:U.button(line,"撤销",_cancel.bind(id),U.PAPER,68)
 		U.button(line,"排施工班" if plan.open>0 else "查看班表",h.visit_ui.bind("staff",{"job":"construct","target":id}),U.IRIS if plan.open>0 else U.MINT,102)
@@ -195,6 +198,7 @@ func property(args:Dictionary) -> void:
 	var bare:bool=piece.get("earth",false)
 	h.panel_page("露地田畦" if bare else C.name_of(kind),"北原" if piece.zone=="north" else "河湾",702,535)
 	var desc:String=spec.get("effect",EXPLANATIONS.get(kind,"可以重新放置、收纳，或拆除。"))
+	if kind in C.BLOCKS:desc=city.effect(kind)
 	var size:="占地 %d × %d 格   ·   %.2f 平方米"%[dims.x,dims.y,dims.x*dims.y*.25]
 	if bare:desc="露地沿外圈设栏，搬到铺装或岩基上会改用预制田框，需要六份泥土。"
 	h.inline_item(h.body,size,desc,"field_dry" if bare else _pic(kind),U.MINT,108)
@@ -203,7 +207,16 @@ func property(args:Dictionary) -> void:
 		h.footer("献祭",h.visit_ui.bind("altar"))
 		return
 	var actions:=U.row(h.body)
-	if kind in C.TREES:
+	if kind in C.BLOCKS:
+		if id in t.projects:U.grow(U.button(actions,"查看工程",h.visit_ui.bind("projects",{"focus":id}),U.IRIS))
+		else:
+			var p:=t.city.plan(t)
+			var data:Dictionary=p.homes.get(id,p.venues.get(id,{}))
+			var names:=PackedStringArray()
+			for who:String in data.people:names.append(C.name_of(who))
+			U.grow(U.button(actions,"分配住房" if id in p.homes else "查看服务",h.visit_ui.bind("city",{"tab":2 if id in p.homes else 3}),U.IRIS))
+			h.paragraph(("入住" if id in p.homes else "今日可接待")+" %d / %d　　"%[names.size(),data.capacity]+"、".join(names))
+	elif kind in C.TREES:
 		U.grow(U.button(actions,"到树下",h.visit_tree.bind(id),U.IRIS))
 		U.grow(U.button(actions,"巡园簿",h.visit_ui.bind("grove"),U.MINT))
 		h.paragraph("移栽保留树龄、根滴管和果实。收纳时暂停生长。拆除将失去这株果树及未采下的果实。",U.CINNAMON)
@@ -236,6 +249,7 @@ func property(args:Dictionary) -> void:
 		var group:="garden" if piece.zone==B.HOME else "n"+str(B.at_lot(Vector2i(piece.x,piece.y)))
 		U.grow(U.button(actions,"查看预制田框",h.visit_ui.bind("farmland",{"group":group,"at":Vector2i(piece.x-3,piece.y-2)}),U.MINT))
 	if kind in ["hall","dorm","camp"] and not id in t.projects:
+		U.grow(U.button(actions,"分配住房",h.visit_ui.bind("city",{"tab":2}),U.MINT))
 		U.grow(U.button(actions,"放学活动室",h.visit_ui.bind("club"),U.SUN,110,42))
 	if service and kind in ["barn","dorm","well","pier"]:
 		var module:String={"barn":"storage","dorm":"beds","well":"intake","pier":"skiff" if not t.sea.outfitting else "cutter"}[kind]

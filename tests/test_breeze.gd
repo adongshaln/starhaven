@@ -344,6 +344,16 @@ func run() -> void:
 	await frame()
 	controls()
 	await new_garden()
+	h.close()
+	for who:String in C.STUDENTS:
+		if who not in t.staff.roster:
+			sim.ensure_student_resident(who)
+			t.staff.enroll(who)
+	t.layout.set_piece("dorm",t.layout.candidate("dorm"))
+	t.built.dorm=1
+	t.modules.beds=4
+	verify(t.city.plan(t).homes.dorm.people.size()==10,"full dorm")
+	await page("city",{"tab":2,"who":t.staff.roster.back()})
 	await stop()
 	begin()
 	await frame()
@@ -370,6 +380,10 @@ func run() -> void:
 	verify("pumpkin" in picker.tray.ids,"catalog also offers a complete list")
 	picker.tray.choose("pumpkin")
 	verify(picker.tray.current=="pumpkin" and picker.accept.disabled,"unavailable seed remains inspectable")
+	await page("build")
+	for tab in [0,1,2,3]:await page("city",{"tab":tab})
+	await page("city",{"tab":2,"who":t.staff.roster[0]})
+	for kind in C.BLOCKS:await page("city",{"tab":1,"kind":kind})
 	await page("build")
 	verify(h.works_pages.catalogue.primary.disabled,"no construction before first offering")
 	await page("pupils")

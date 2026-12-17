@@ -94,8 +94,8 @@ func area_for(id:String) -> String:
 	if (task.get("job","") in Town.SPRAYS or point.begins_with("field:")) and (str(task.get("group","")).begins_with("n") or point.begins_with("field:")):return "north"
 	if task.is_empty() or task.job=="rest":
 		if leader==id and invitation.get("site","") in t.layout.pieces:return t.layout.pieces[invitation.site].zone
-		if t.minute>=1320 or t.minute<360:
-			if t.active("dorm"):return t.layout.pieces.dorm.zone
+		var local:=t.city.site_for(t,id)
+		if local in t.layout.pieces:return t.layout.pieces[local].zone
 		elif t.pots>0 and t.minute>=1080 and t.active("kitchen"):return t.layout.pieces.kitchen.zone
 		elif not t.staff.strike.is_empty() and t.active("kitchen"):return t.layout.pieces.kitchen.zone
 	return "home"
@@ -152,6 +152,13 @@ func _schedule(id:String,agent:Actor,order:Dictionary) -> Dictionary:
 		site=invitation.site
 		job={"pages":"read","blooms":"paint","signal":"watch","music":"music"}.get(invitation.activity,"watch")
 		if t.weather=="rainy":job="watch"
+	elif free:
+		var local:=t.city.site_for(t,id)
+		if local in t.layout.pieces:
+			site=local
+			var kind:String=t.layout.pieces[site].kind
+			job=C.BLOCKS.get(kind,{}).get("activity","sleep" if job=="sleep" else "watch")
+			corner=(index%4-1.5)*1.12
 	if not targets.is_empty():
 		var field:String=targets[turn%targets.size()]
 		if order.get("job","")=="orchard":
@@ -319,8 +326,10 @@ func tick(delta:float,speed:float,moving:bool) -> void:
 		view._spawn_roster()
 		turn_timer=1.3
 	var phase:="night" if t.minute>=1320 or t.minute<360 else ("evening" if t.minute>=1080 else ("lunch" if t.minute>=720 and t.minute<840 else "day"))
+	if phase=="evening" and t.minute>=1200:phase="return" if t.minute>=1260 else "supper"
 	var stamp:="%s/%s/%s/%s/%d/%d"%[t.day,phase,t.pots,view.zone,t.layout.revision,t.staff.agreements]
 	stamp+="/"+leader
+	if phase in ["return","evening"]:stamp+=str(t.city.preferred.hash())
 	if stamp!=current_key:
 		since_change=.0
 		current_key=stamp
@@ -340,7 +349,7 @@ func tick(delta:float,speed:float,moving:bool) -> void:
 			actor.position_token=token
 			actor.task_turn=0
 			actor.next_wander=rng.randf_range(.0,.45) if job!="rest" else rng.randf_range(.74,5.0)
-			if phase=="evening" and (t.pots>0 or id==leader):actor.next_wander=minf(actor.next_wander,.45)
+			if phase in ["evening","supper","return"] and (t.pots>0 or id==leader or t.city.site_for(t,id)!=""):actor.next_wander=minf(actor.next_wander,.45)
 			if job=="seminar":
 				# Arrivals from another map already reached this building in
 				# simulation time. Start the local action even while inspecting

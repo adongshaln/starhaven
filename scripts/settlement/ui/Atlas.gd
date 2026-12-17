@@ -24,7 +24,7 @@ var markers:Control
 const Handbook=preload("res://scripts/settlement/ui/Handbook.gd")
 const HELP_FILE:="user://starhaven_tour.cfg"
 const SERVICES:=[
-	["field","农田作业","ui_seeds"],["grove","四季果园","ui_basket"],
+	["city","镇务与住房","cottage"],["field","农田作业","ui_seeds"],["grove","四季果园","ui_basket"],
 	["market","河湾集市","ui_coin"],["outline","地块整理","ui_plot"]
 ]
 var previous_size:=Vector2.ZERO
@@ -45,6 +45,9 @@ var region_name:Label
 var map_tab:Button
 var town_tab:Button
 var action:Button
+var street:Dictionary={}
+var pavement:Node3D
+var extent:=Rect2()
 
 func open(host) -> void:
 	h=host
@@ -81,6 +84,7 @@ func open(host) -> void:
 	header.add_child(h.miniatures.card("ui_atlas",62,true))
 	var title:=U.col(header,2)
 	title.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	if h.here.args.has("walk") and _street(title,h.here.args.walk):return
 	region_name=U.label(title,"北原地块" if zone=="north" else "河湾导览",24,U.PAPER,true)
 	U.shade_text(region_name,5,.7,2)
 	var help:String="已开垦 %d / 24　·　点地块查看详情"%t.layout.clearings.size() if zone=="north" else "点地标前往"
@@ -298,8 +302,11 @@ func _frame() -> void:
 	var span:=maxf(1.,width-385.)
 	var size:=maxf(107.,115.*height/span) if zone=="north" else maxf(24.5,31.*height/span)
 	var center:=Vector3(0,0,6.65) if zone=="north" else Vector3(1.85,.22,-.18)
+	if street:
+		size=maxf(12.3,maxf((extent.size.x+4.)*height/span,(extent.size.y+4.)*1.35))
+		center=Vector3(extent.get_center().x,.4,extent.get_center().y)
 	center.x+=size*177./height
-	w._set_shot(center,size/ratio,.82 if zone=="north" else 1.14,0.,true)
+	w._set_shot(center,size/ratio,1.22 if street else .82 if zone=="north" else 1.14,0.,true)
 	previous_size=h.root.size
 	projected=false
 
@@ -320,6 +327,9 @@ func _plot(i:int) -> void:
 	pins.append([button,at,Vector2(45,27)])
 
 func _town() -> void:
+	for id:String in t.layout.pieces:
+		var site:Dictionary=t.layout.pieces[id]
+		if site.zone==zone and site.kind in C.BLOCKS:_pin(id,C.name_of(site.kind),w.pos(id),site.kind)
 	for id:String in ["altar","hall","kitchen","well","pier","dorm","barn","mill","glasshouse","observatory","market_hall","smeltery","mine_station","hub","shed","compost","fruit_house","oven"]:
 		if not id in t.layout.pieces:continue
 		var piece:Dictionary=t.layout.pieces[id]
@@ -374,6 +384,8 @@ func project() -> void:
 
 func leave() -> void:
 	if last.is_empty():return
+	if is_instance_valid(pavement):pavement.queue_free()
+	street={}
 	if pulse and pulse.is_valid():pulse.kill()
 	if is_instance_valid(w) and w.zone==zone:w._set_shot(last[0],last[1],last[2],last[3],true)
 	if zone=="north" and w.zone==zone:w.north.tick(w.camera)
@@ -385,6 +397,9 @@ func leave() -> void:
 	step=-1
 
 func key(code:int) -> bool:
+	if street:
+		if code==KEY_M:h.back();return true
+		return false
 	match code:
 		KEY_M:h.back()
 		KEY_H:_toggle()
@@ -405,3 +420,72 @@ func key(code:int) -> bool:
 			if code<=KEY_4:_select(route)
 			else:h.visit_ui(route)
 	return true
+
+func _street(title:Node,who:String) -> bool:
+	var sites:=t.city.nearby(t,who)
+	if not sites:return false
+	var p:=t.city.plan(t)
+	var target:String=h.here.args.get("target",p.destinations.get(who,sites[0]))
+	street=t.city.street(t,who,target)
+	if street.is_empty() or street.zone!=zone:
+		street={}
+		return false
+	U.shade_text(U.label(title,C.name_of(who)+"的步行路线",23,U.PAPER,true),5,.7,2)
+	U.shade_text(U.label(title,"金色可铺路　·　青色保留现状",15,U.PAPER),4,.67,2)
+	var home:Dictionary=t.layout.pieces[street.home]
+	var place:Dictionary=t.layout.pieces[target]
+	_pin(street.home,C.name_of(home.kind),B.position(home),home.kind)
+	_pin(target,C.name_of(place.kind),B.position(place),place.kind)
+	pavement=w._group(w.level,"Footpath")
+	var keep:=[]
+	var add:=[]
+	var box:=B.bounds(home).merge(B.bounds(place))
+	for cell:Vector2i in street.route:
+		var position:=B.world(cell)+Vector3.UP*.16
+		box=box.expand(cell)
+		if cell in street.tiles:add.append(position)
+		else:keep.append(position)
+	extent=Rect2(Vector2(box.position)*.5,Vector2(box.size)*.5)
+	w._tile_layer(pavement,keep,Color("#44DEC3"),Vector3(.31,.028,.31),true)
+	w._tile_layer(pavement,add,Color("#FFD153"),Vector3(.32,.028,.32),true)
+	var side:=U.box(view,U.PAPER,21,19,28,U.CLOUD,9)
+	U.place(side,1.,.5,-352,-268,326,536)
+	var column:=U.col(side,13)
+	var first:=U.row(column)
+	U.label(first,"放学去处",22,U.INK,true,true)
+	U.label_button(first,"×","关闭",h.close,U.SOFT,39,39,24)
+	var name:=U.row(column)
+	name.add_child(h.miniatures.card(place.kind,83,true))
+	var info:=U.col(name,5,true)
+	info.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	U.label(info,C.name_of(place.kind),18,U.INK,true)
+	var venue:Dictionary=p.venues[target]
+	U.label(info,"座位 %d / %d"%[venue.people.size(),venue.capacity],15,U.MUTED)
+	if sites.size()>1:
+		var next:String=sites[(sites.find(target)+1)%sites.size()]
+		U.button(column,"下一处　›",h.visit_ui.bind("map",{"walk":who,"target":next},false),U.SOFT)
+	var summary:=U.col(U.box(column,U.MINT if street.minutes<=street.limit else U.CUSTARD,14,11,17),5)
+	U.label(summary,"步行 %d 分钟　·　限 %d 分钟"%[street.minutes,street.limit],16,U.INK,true)
+	var state:="已分到座位" if p.destinations.get(who,"")==target else "有空位" if venue.people.size()<venue.capacity else "座位已满"
+	if street.minutes>street.limit:state="超出 %d 分钟"%(street.minutes-street.limit)
+	U.wrap(summary,state,15,U.MUTED)
+	U.line(column)
+	var after:int=street.minutes-street.tiles.size()
+	var hint:="可铺 %d 格，铺后约 %d 分钟。"%[street.tiles.size(),after]
+	if after>street.limit:hint+="仍然太远，可调整住房或另选设施。"
+	elif p.destinations.get(who,"")!=target and venue.people.size()>=venue.capacity:hint+="座位已满，铺路不会增加名额。"
+	else:hint+="已有石板和不可施工的地块会保留。"
+	U.wrap(column,hint if street.tiles else "沿途已没有可铺的格子。",15,U.MUTED)
+	U.spacer(column,1,1).size_flags_vertical=Control.SIZE_EXPAND_FILL
+	U.label(column,"持有 %d 点"%t.points,15,U.MUTED)
+	U.button(column,"铺设石板路　·　%d 点"%street.price,_pave,U.IRIS,0,45,16).disabled=not street.tiles or street.price>t.points
+	U.button(column,"返回分房",h.back,U.SOFT,0,42)
+	_frame()
+	project()
+	return true
+
+func _pave() -> void:
+	if h.handle(t.city.pave(t,street)):
+		w.update_layout()
+		h.here.args.target=street.target
+		h.redraw()

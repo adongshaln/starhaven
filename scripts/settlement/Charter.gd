@@ -77,6 +77,15 @@ const ITEMS := {"wood":"木料","loam":"泥土","stone":"石料","coal":"煤","c
 # North campus follows the six types in ZONES. These are building ids, never
 # extra lots, so ordinary moves, packing, access and refunds still apply.
 const STATIONS:=["river_wheel","birch_retreat","sun_nursery","engine_yard","reed_basin","signal_house"]
+# Repeatable neighbourhood buildings. A kind identifies the drawing, each
+# placement gets an independent site id, work order and material receipt.
+const BLOCKS:={
+	"cottage":{"name":"花庭小屋","model":"bldg_suburban_villa","scale":.69,"cost":100,"wood":4,"stone":2,"work":1,"beds":2,"needs":"kitchen"},
+	"apartments":{"name":"青瓦公寓","model":"kk_emerald_rooftop_apt","scale":.82,"cost":300,"wood":8,"stone":5,"work":2,"beds":4,"needs":"well"},
+	"commons_park":{"name":"凉亭公园","model":"bldg_park_gazebo_plaza","scale":.616,"cost":110,"wood":5,"stone":2,"work":1,"seats":4,"reach":52,"mood":2,"relief":5,"activity":"stretch","needs":"kitchen"},
+	"bookshop":{"name":"街角书屋","model":"bldg_bakery_bookshop","scale":.64,"cost":260,"wood":7,"stone":3,"work":2,"seats":4,"reach":76,"mood":4,"relief":3,"activity":"read","needs":"well"},
+	"cafe":{"name":"甜点咖啡馆","model":"bldg_corner_dessert_cafe","scale":.65,"cost":420,"wood":8,"stone":5,"work":2,"seats":6,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"mill"}
+}
 const PROJECTS := {
 	"kitchen":{"name":"露天食堂","old":"fire","cost":30,"wood":0,"stone":0,"work":0,"score":10,"effect":"两份收成做饭，让同学们围桌休息。"},
 	"well":{"name":"引水井","old":"spring","cost":90,"wood":4,"stone":0,"work":1,"score":12,"effect":"缩短提水路，开放北原。喷灌另需喷头。"},
@@ -162,7 +171,7 @@ static func name_of(id: String) -> String:
 	if STUDENTS.has(id): return STUDENTS[id][0]
 	if ALIASES.has(id): return name_of(ALIASES[id])
 	if Registry.has_student(id): return Registry.display_name(id)
-	for table in [CROPS,FRUIT,PROJECTS,MODULES,MINES,TRANSFORM]:
+	for table in [CROPS,FRUIT,PROJECTS,MODULES,MINES,TRANSFORM,BLOCKS]:
 		if table.has(id): return table[id].name
 	if id.begins_with("field:"): return id.substr(6)+"开垦"
 	return SITES.get(id,ITEMS.get(id,id))

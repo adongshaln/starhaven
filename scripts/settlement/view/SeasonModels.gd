@@ -1,5 +1,6 @@
 extends "res://scripts/world/ValleyModels.gd"
 
+const Charter=preload("res://scripts/settlement/Charter.gd")
 const Campus=preload("res://scripts/settlement/view/CampusView.gd")
 const EXTENSION:="res://assets/library/settlement/"
 const NATURAL:=["riverside","bank_path","tree","sprig","tuft","undergrowth","shrub","meadow","aspen","fir","birch","rock","reed"]+preload("res://scripts/settlement/view/Wayside.gd").PLANTS
@@ -102,12 +103,21 @@ func asset_path(id:String) -> String:
 	if id not in _paths:
 		var path:=EXTENSION+id+".glb"
 		var crop_scene:=EXTENSION+"crops/"+id+".tscn"
-		if ResourceLoader.exists(path):_paths[id]=path
+		if id in Charter.BLOCKS:_paths[id]="res://assets/library/buildings/"+Charter.BLOCKS[id].model+".glb"
+		elif ResourceLoader.exists(path):_paths[id]=path
 		elif ResourceLoader.exists(crop_scene):_paths[id]=crop_scene
 		else:_paths[id]=BASE+id+".glb"
 	return _paths[id]
 
 func spawn(parent:Node,id:String,pos:=Vector3.ZERO,scale:=1.0) -> Node3D:
+	if id in Charter.BLOCKS:
+		# Keep the footprint and pivot independent of the supplied mesh scale.
+		var lot:=Node3D.new()
+		parent.add_child(lot)
+		lot.position=pos
+		lot.scale=Vector3.ONE*scale
+		super(lot,id,Vector3.ZERO,Charter.BLOCKS[id].scale)
+		return lot
 	var instance:=super(parent,id,pos,scale)
 	if id in Campus.PARTS:Campus.new().create(self,instance,id)
 	if id=="market_hall":

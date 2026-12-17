@@ -12,7 +12,7 @@ static func section(id:String,kind:String) -> int:
 	if kind in ["soil","meadow"]:return 1
 	if kind=="tile":return 2
 	if kind in C.TREES:return 4
-	if id in ["altar","bridge"] or id in C.PROJECTS or kind in C.STATIONS:return 0
+	if id in ["altar","bridge"] or id in C.PROJECTS or kind in C.STATIONS or kind in C.BLOCKS:return 0
 	return 3
 
 static func label(site:Dictionary) -> String:

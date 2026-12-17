@@ -10,6 +10,7 @@ const MILESTONES:=[
 	["农场连起街区","完成一项公共委托，建好食堂、井、温室、磨坊和谷仓。","tasks"],
 	["第一届丰收祭","建设 72、幸福 75，建成星穗会堂。","build"],
 	["第二个家","建分岛仓，从那里带回两次货物。","sea"],
+	["正式建镇","让全员有家、有去处，食堂和井连续保障三晚。","city"],
 ]
 const OPTIONAL:={
 	"hand":["今天谁浇田","老师和同学在同一天都浇过水。"],
@@ -59,7 +60,7 @@ func check(c) -> void:
 		c.flags.has("worker_harvest") and c.flags.has("worker_sow") and (not c.staff.drivers.is_empty() or relay.size()>=4),
 		c.achieved("pier") and c.sea.trips>0 and c.sea.any_repair(0),
 		public_count>0 and c.score>=72,
-		c.achieved("hall"),outpost and c.achieved("hall")
+		c.achieved("hall"),outpost and c.achieved("hall"),c.city.founded_day>0
 	]
 	for i in earned.size():
 		if not earned[i] or milestones.has(str(i)):continue
@@ -90,7 +91,7 @@ func goal(c) -> Array:
 		if c.points<90:return ["为水井存下 90 点","种小麦，浇水，再去休息。明早会有新的收成。","field"]
 		if c.items.wood<4:return ["收集四份木料","请一位同学采木，收工后建引水井。","staff"]
 		return ["引水到菜园","在建设簿选择引水井，立项后安排施工。","build"]
-	for index in [2,3,5,4,6,7]:
+	for index in [2,3,8,5,4,6,7]:
 		if not milestones.has(str(index)):return MILESTONES[index]
 	return council.goal(c)
 

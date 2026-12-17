@@ -664,7 +664,7 @@ func _hint(id:String) -> String:
 		var o:=t.staff.active_job(id)
 		return C.name_of(id)+"  ·  "+School.job_name(o.get("job","rest"))
 	if id in t.layout.pieces:
-		if id in t.projects:return C.name_of(id)+"  ·  在建，余 %d 人班"%t.projects[id].remaining
+		if id in t.projects:return t.projects[id].name+"  ·  在建，余 %d 人班"%t.projects[id].remaining
 		var kind:String=t.layout.pieces[id].kind
 		if kind in ["tile","fence"] and not action_kind in ["edit","look"]:return ""
 		if id in C.PROJECTS and kind!=id:return C.name_of(kind)+"  ›  升级为"+C.name_of(id)
@@ -779,6 +779,7 @@ func _unhandled_input(e:InputEvent) -> void:
 				KEY_O:visit_ui("grove")
 				KEY_V:visit_ui("market")
 				KEY_B:visit_ui("build")
+				KEY_F3:visit_ui("city")
 				KEY_T:visit_ui("staff")
 				KEY_M:visit_ui("map")
 				KEY_F:visit_ui("altar")
