@@ -1,6 +1,9 @@
 extends RefCounted
 
 const BASE := "res://assets/library/valley/"
+# PackedScenes are immutable sources. Each view keeps its own materials,
+# animation and transforms, while editor resources survive a scene change.
+static var _packed:Dictionary={}
 var glass := StandardMaterial3D.new()
 var light := StandardMaterial3D.new()
 var gem := ShaderMaterial.new()
@@ -60,7 +63,9 @@ func asset_path(id: String) -> String:
 
 
 func spawn(parent: Node, id: String, pos := Vector3.ZERO, scale := 1.0) -> Node3D:
-	var packed: PackedScene = load(asset_path(id))
+	var path:=asset_path(id)
+	if path not in _packed:_packed[path]=load(path)
+	var packed:PackedScene=_packed[path]
 	var node: Node3D = packed.instantiate()
 	node.position = pos
 	node.scale = Vector3.ONE * scale

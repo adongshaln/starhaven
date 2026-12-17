@@ -1,4 +1,6 @@
 extends Node
+
+const Book=preload("res://scripts/settlement/ui/PreviewBook.gd")
 ## One live model at a time in a small studio. Reuse the finished portrait
 ## across the roster, lesson register, assignments and the visitor book.
 var scene
@@ -59,6 +61,10 @@ func portrait(parent:Node,id:String,px:int) -> TextureRect:
 	parent.add_child(image)
 	if images.has(id):image.texture=images[id]
 	elif DisplayServer.get_name()!="headless":
+		var baked:=Book.picture("student/"+id)
+		if baked!=null:
+			image.texture=baked
+			return image
 		if not id in pending:pending[id]=[]
 		pending[id].append(weakref(image))
 		set_process(true)
@@ -82,6 +88,9 @@ func _process(_delta:float) -> void:
 		set_process(false)
 		return
 	render_id=pending.keys()[0]
+	if not pending[render_id].any(func(ref):return is_instance_valid(ref.get_ref())):
+		pending.erase(render_id)
+		return
 	agent=scene._actor(room,render_id,Vector3.ZERO,1.36)
 	agent.rotation.y=.11
 	agent.set_emotion("happy")

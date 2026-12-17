@@ -87,7 +87,7 @@ def verify(godot, src, config, root, logs):
             if stamp.exists():
                 raise FileExistsError(stamp)
             checked([exe, "--windowed", "--audio-driver", "Dummy", "--resolution", "1280x800",
-                     "--quit-after", "12000", "--log-file", logs / (phase + ".engine")],
+                     "--quit-after", "15000", "--log-file", logs / (phase + ".engine")],
                     logs / (phase + ".log"), root, {"STARHAVEN_CHECK_OUT": str(logs), "STARHAVEN_PHASE": phase},
                     timeout=210)
             print(stamp.read_text(), flush=True)

@@ -258,7 +258,7 @@ func _building(parent:Control) -> void:
 
 func _visit() -> void:
 	h.close()
-	h.place_area("north","lot/"+str(focus))
+	h.travel("north","lot/"+str(focus))
 
 func _locate() -> void:
 	h.visit_ui("farmland",{"group":group})
@@ -301,7 +301,7 @@ func _claim() -> void:
 	if accept.disabled:return
 	if cost!=t.lot_cost(method=="blank"):h.redraw(false);return
 	if h.handle(t.reclaim(focus,turn,method=="dense",method=="blank"),true):
-		h.place_area("north","lot/"+str(focus))
+		await h.travel("north","lot/"+str(focus))
 		h.visit_ui("projects",{"focus":selected})
 
 func _return_book() -> void:

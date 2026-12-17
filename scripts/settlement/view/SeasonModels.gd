@@ -6,7 +6,6 @@ const NATURAL:=["riverside","bank_path","tree","sprig","tuft","undergrowth","shr
 var plants:=ShaderMaterial.new()
 var shown_season:=-1
 var _paths:Dictionary={}
-var _packed:Dictionary={}
 
 func _init() -> void:
 	super()
@@ -109,7 +108,6 @@ func asset_path(id:String) -> String:
 	return _paths[id]
 
 func spawn(parent:Node,id:String,pos:=Vector3.ZERO,scale:=1.0) -> Node3D:
-	if not id in _packed:_packed[id]=load(asset_path(id))
 	var instance:=super(parent,id,pos,scale)
 	if id in Campus.PARTS:Campus.new().create(self,instance,id)
 	if id=="market_hall":

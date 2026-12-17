@@ -4,6 +4,9 @@ extends TextureRect
 ## simulation. Looking at a blueprint never places a piece in the world.
 const Art=preload("res://scripts/settlement/view/SeasonModels.gd")
 const U=preload("res://scripts/settlement/ui/Breeze.gd")
+const Book=preload("res://scripts/settlement/ui/PreviewBook.gd")
+const Registry=preload("res://scripts/settlement/StudentRegistry.gd")
+var request:=0
 var room:SubViewport
 var camera:Camera3D
 var display:Node3D
@@ -55,6 +58,8 @@ func _lamp(angles:Vector3,color:Color,energy:float) -> void:
 
 func present(id:String) -> void:
 	if current==id or DisplayServer.get_name()=="headless":return
+	request+=1
+	texture=room.get_texture()
 	if is_instance_valid(display):display.free()
 	actor_mode=false
 	current=id
@@ -115,8 +120,20 @@ func _process(dt:float) -> void:
 func portrait(land,id:String,emotion:="normal") -> void:
 	if DisplayServer.get_name()=="headless":return
 	if current==id and is_instance_valid(display):return
-	if is_instance_valid(display):display.free()
+	request+=1
+	var token:=request
 	current=id
+	var shelf:=get_node_or_null("/root/ResidentShelf")
+	var path:String=Registry.get_entry(id).get("glb_path","")
+	if shelf and not shelf.preview_ready(path):
+		var shot:=Book.picture("student/"+id)
+		if shot!=null:texture=shot
+		room.render_target_update_mode=SubViewport.UPDATE_DISABLED
+		while not shelf.preview_ready(path):
+			await get_tree().process_frame
+			if token!=request or not is_inside_tree() or is_queued_for_deletion():return
+	if is_instance_valid(display):display.free()
+	texture=room.get_texture()
 	var actor:ChibiAgent=land._actor(room,id,Vector3.ZERO,1.46)
 	display=actor
 	actor.collision_layer=0

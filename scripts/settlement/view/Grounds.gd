@@ -95,7 +95,8 @@ func _clear(node:Node) -> void:
 			node.remove_child(child)
 			child.queue_free()
 
-func setup(engine:Sim,env:Environment) -> void:
+var streaming:=false
+func setup(engine:Sim,env:Environment,initial:="home",destination:="",defer_students:=false) -> void:
 	name="StarhavenSeasons"
 	sim=engine
 	town=engine.township
@@ -141,12 +142,17 @@ func setup(engine:Sim,env:Environment) -> void:
 	_wardrobe.process_mode=Node.PROCESS_MODE_DISABLED
 	stage=_group(self,"Scene")
 	town.changed.connect(_on_settled)
-	switch_zone("home")
+	streaming=defer_students
+	switch_zone(initial,destination)
 	display.read_from()
 	display.apply(self)
+	get_viewport().size_changed.connect(_resized)
 	ready_for_click=true
 	var shelf:=get_node_or_null("/root/ResidentShelf")
 	if shelf!=null:shelf.warm(sim.profiles)
+
+func _resized() -> void:
+	if is_visible_in_tree():display.resize(get_viewport())
 
 func switch_zone(next:String,target:="",smooth:=false) -> void:
 	farm_gates.clear()
@@ -204,7 +210,7 @@ func switch_zone(next:String,target:="",smooth:=false) -> void:
 	else:
 		_load_remote()
 	update_layout()
-	if zone in ["north","home"]:_spawn_roster()
+	if not streaming and zone in ["north","home"]:_spawn_roster()
 	overview()
 	if _camera_bookmarks.has(zone) and zone in ["home","north"]:
 		var snap:Array=_camera_bookmarks[zone]
@@ -287,14 +293,32 @@ func _spawn_roster() -> void:
 			students.erase(id)
 			_wander_timers.erase(id)
 	for id:String in people:
+		if id not in students:_join(id,people.find(id))
+
+func _join(id:String,index:int) -> void:
+	var start:Vector3=_start_of(id,index)
+	var student:=_returning(id,start)
+	student.crossing=crossing
+	students[id]=student
+	_wander_timers[id]=1.9+1.84*index
+	student.set_umbrella_active(town.weather=="rainy",student.character_profile.accent_color)
+
+## Only the covered arrival uses this path. Gameplay and forecasts never
+## observe a partially built roster. Decode each visitor just before joining
+## so that the bounded preview cache also works for large older towns.
+func finish_arrival() -> void:
+	if not streaming:return
+	var shelf:=get_node("/root/ResidentShelf")
+	var people:=daily_rounds.roster()
+	for i in people.size():
+		await get_tree().process_frame
+		var id:String=people[i]
 		if id in students:continue
-		var index:=people.find(id)
-		var start:Vector3=_start_of(id,index)
-		var student:=_returning(id,start)
-		student.crossing=crossing
-		students[id]=student
-		_wander_timers[id]=1.9+1.84*index
-		student.set_umbrella_active(town.weather=="rainy",student.character_profile.accent_color)
+		if sim.profiles.has(id):
+			var path:String=sim.profiles[id].glb_path
+			while not shelf.preview_ready(path):await get_tree().process_frame
+		_join(id,i)
+	streaming=false
 
 func _start_of(id:String,index:int) -> Vector3:
 	var spot:Vector3=[Vector3(-4.52,0,-2.16),Vector3(-1.94,0,2.89),

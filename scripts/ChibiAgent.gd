@@ -246,7 +246,10 @@ func _setup_model() -> void:
 	var inst: Node = null
 	# The catalog holds self-contained glTF files. Read via Godot so the
 	# same source works in the project and inside a signed export pack.
-	if glb_path.begins_with("res://assets/library/characters_all/"):
+	var shelf:=get_node_or_null("/root/ResidentShelf") if is_inside_tree() else null
+	if shelf!=null and shelf.raw_scenes.has(glb_path):
+		inst=shelf.raw_scenes[glb_path].instantiate()
+	elif glb_path.begins_with("res://assets/library/characters_all/"):
 		var bytes := FileAccess.get_file_as_bytes(glb_path)
 		if not bytes.is_empty():
 			var document := GLTFDocument.new()

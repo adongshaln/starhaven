@@ -21,10 +21,30 @@ var last:=[]
 var pins:=[]
 var view:Control
 var markers:Control
+const Handbook=preload("res://scripts/settlement/ui/Handbook.gd")
+const HELP_FILE:="user://starhaven_tour.cfg"
+const SERVICES:=[
+	["field","农田作业","ui_seeds"],["grove","四季果园","ui_basket"],
+	["market","河湾集市","ui_coin"],["outline","地块整理","ui_plot"]
+]
 var previous_size:=Vector2.ZERO
 var zone:=""
-var instruction:Label
 var toggle:Button
+var dock:VBoxContainer
+var list:VBoxContainer
+var detail:VBoxContainer
+var route_buttons:Dictionary={}
+var landmarks:Dictionary={}
+var stages:=[]
+var step:=-1
+var selected:=""
+var pulse:Tween
+var services:=false
+var projected:=false
+var region_name:Label
+var map_tab:Button
+var town_tab:Button
+var action:Button
 
 func open(host) -> void:
 	h=host
@@ -32,96 +52,256 @@ func open(host) -> void:
 	w=h.land
 	zone=w.zone
 	pins.clear()
+	landmarks.clear()
+	stages.clear()
+	step=-1
+	projected=false
+	selected=h.here.args.get("destination","north" if zone=="north" else "home")
+	services=h.here.args.get("services",false)
 	last=[w._target,w._zoom,w._aim_pitch,w._aim_yaw]
 	h.page_keys=key
-	h.shade.color=Color(U.DARK,.129)
+	h.shade.color=Color(U.DARK,.075)
 	h.modal_panel=U.box(h.shade,U.VOID,0,0,0)
 	h.modal_panel.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	h.modal_panel.set_meta("dock","panorama")
 	h.modal_panel.set_meta("dims",Vector2.ZERO)
 	h._measure_panel()
 	view=U.full(h.modal_panel)
-	var wash:=U.soft_edge(view,Color(U.DARK,.641))
+	var wash:=U.soft_edge(view,Color(U.DARK,.68))
 	wash.anchor_bottom=0.
-	wash.offset_bottom=145
-	var fade:=U.soft_edge(view,Color(U.DARK,.956))
-	fade.flip_v=true
-	fade.anchor_top=1.
-	fade.offset_top=-248
-	var head:=U.row(view,13)
-	head.set_anchors_and_offsets_preset(Control.PRESET_TOP_WIDE)
-	head.offset_left=32
-	head.offset_right=-32
-	head.offset_top=17
-	head.offset_bottom=81
-	if not h.history.is_empty():U.button(head,"返回",h.back,U.PAPER,69,41)
-	head.add_child(h.miniatures.card("ui_atlas",65,true))
-	var title:=U.col(head,2,true)
-	title.size_flags_vertical=Control.SIZE_SHRINK_CENTER
-	U.shade_text(U.label(title,"北原地块" if zone=="north" else "河湾导览",24,U.CLOUD,true),5,.74,2)
-	instruction=U.label(title,"已开垦 %d / 24　·　点地块查看详情"%t.layout.clearings.size() if zone=="north" else "点地标前往，也可以从下方选目的地。",15,U.CLOUD,true)
-	U.shade_text(instruction,4,.67,2)
-	toggle=U.button(head,"隐藏标记",_toggle,U.PAPER,108,43,15)
-	for item in [["field","农田作业"],["grove","四季果园"],["market","河湾集市"],["outline","地块整理"]]:
-		U.button(head,item[1],h.visit_ui.bind(item[0]),U.GLASS,105,43,15)
-	U.label_button(head,"×","关闭",h.close,U.PAPER,44,44,24)
-	var destinations:=U.row(view,13)
-	U.place(destinations,.5,1.,-547,-147,1094,118)
-	for i in LINKS.size():
-		var route:Array=LINKS[i]
-		var btn:=U.hit(destinations,route[1],_travel.bind(route[0]),128,115,25,.061)
-		U.grow(btn)
-		var active:bool=zone==route[0]
-		var ticket:=U.shape(btn,U.CUSTARD if active else Color(U.PAPER,.955),26,U.PAPER,5)
-		var art:TextureRect=h.miniatures.card(route[2],73,true)
-		ticket.add_child(art)
-		U.middle(art,73,73,0,-15)
-		var number:=U.keycap(btn,str(i+1))
-		U.place(number,.0,.0,7,7,26,27)
-		var caption:=U.centered(btn,route[1],16,U.INK)
-		U.place(caption,.5,1.,-63,-38,126,29)
-		btn.tooltip_text=route[3]
+	wash.offset_bottom=123
+	var fade:=U.soft_edge(view,Color(U.DARK,.59),false)
+	fade.flip_h=true
+	fade.anchor_left=1.
+	fade.offset_left=-454
 	markers=U.full(view)
+	var header:=U.row(view,12)
+	U.place(header,0.,0.,27,19,840,65)
+	if not h.history.is_empty():U.button(header,"返回",h.back,U.PAPER,72,40)
+	header.add_child(h.miniatures.card("ui_atlas",62,true))
+	var title:=U.col(header,2)
+	title.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	region_name=U.label(title,"北原地块" if zone=="north" else "河湾导览",24,U.PAPER,true)
+	U.shade_text(region_name,5,.7,2)
+	var help:String="已开垦 %d / 24　·　点地块查看详情"%t.layout.clearings.size() if zone=="north" else "点地标前往"
+	U.shade_text(U.label(title,help,15,U.CLOUD,true),4,.67,2)
+	var buttons:=U.row(view,10)
+	U.place(buttons,0.,1.,26,-73,490,45)
+	toggle=U.button(buttons,"隐藏标记",_toggle,U.PAPER,117,42)
+	toggle.tooltip_text="H"
+	U.button(buttons,"操作指南",_tour,U.PAPER,114,42)
 	if zone=="north":
-		_info()
 		for i in 24:_plot(i)
+		var legend:=U.row(view,8)
+		U.place(legend,0.,0.,366,37,400,33)
+		for item in [["已开垦",U.PAPER],["可申请",U.CUSTARD],["未通路",U.DARK],["施工中",U.MINT]]:
+			U.tag(legend,item[0],item[1],U.ink_on(item[1]),14)
 	elif zone=="home":_town()
 	else:toggle.hide()
+	var side:=U.box(view,U.PAPER,20,19,29,U.CLOUD,9)
+	U.place(side,1.,.5,-354,-325,328,650)
+	dock=U.col(side,12)
+	var top:=U.row(dock,8)
+	U.label(top,"地图",23,U.INK,true,true)
+	U.keycap(top,"M")
+	U.label_button(top,"×","关闭",h.close,U.SOFT,41,40,23)
+	var bar:=U.row(dock,6)
+	map_tab=U.button(bar,"目的地",_choose_tab.bind(false),U.IRIS,0,40,15)
+	town_tab=U.button(bar,"小镇",_choose_tab.bind(true),U.SOFT,0,40,15)
+	U.grow(map_tab)
+	U.grow(town_tab)
+	list=U.col(dock,7)
+	detail=U.col(dock,9)
+	U.grow(detail,true)
+	_tab(services)
 	_frame()
 	project()
+	if t.guided and not h.here.args.has("tour") and not _seen():
+		_tour()
+	elif int(h.here.args.get("tour",-1))>=0:
+		var saved:int=h.here.args.tour
+		_tour()
+		if saved!=0:_lesson(saved)
 
-func _info() -> void:
-	var note:=U.col(view,10)
-	U.place(note,.0,.5,31,-151,168,236)
-	var guide:=U.col(U.box(note,U.GLASS,15,12,22),9)
-	U.label(guide,"地块图例",17,U.CLOUD,true)
-	for item in [["已开垦",U.PAPER],["可申请",U.CUSTARD],["未通路",U.DARK],["施工中",U.MINT]]:
-		var tag:=U.tag(guide,item[0],item[1],U.ink_on(item[1]),14)
-		tag.get_parent().mouse_filter=Control.MOUSE_FILTER_IGNORE
-	U.button(note,"北原六站",h.visit_ui.bind("districts"),U.SUN,0,42)
-	U.button(note,"支渠与喷灌",h.visit_ui.bind("irrigation"),U.PAPER,0,42)
-	var summary:=U.col(U.box(view,U.GLASS,15,12,22),6)
-	U.place(summary.get_parent(),1.,.5,-211,-109,185,170)
-	U.label(summary,"下一块地",17,U.CLOUD,true)
-	U.wrap(summary,C.pretty(t.lot_cost()),15,U.SUN)
-	U.wrap(summary,"已接支渠 %d / %d 片"%[t.farm.irrigated.size(),t.farm.connected_limit(t)],14,U.PAPER)
-	U.button(summary,"农务共管",h.visit_ui.bind("office"),U.MINT,0,39)
-	U.button(summary,"北原图册",h.visit_ui.bind("north"),U.PAPER,0,39)
+func _seen() -> bool:
+	var cache:=ConfigFile.new()
+	return cache.load(HELP_FILE)==OK and bool(cache.get_value("map",zone,false))
+
+func _choose_tab(secondary:bool) -> void:
+	if step>=0:_lesson(-1)
+	_tab(secondary)
+
+func _choose(id:String) -> void:
+	if step>=0:_lesson(-1)
+	_select(id)
+
+func _tab(secondary:bool) -> void:
+	services=secondary
+	h.here.args.services=secondary
+	U.paint(map_tab,U.IRIS if not secondary else U.SOFT)
+	U.paint(town_tab,U.IRIS if secondary else U.SOFT)
+	U.remove_all(list)
+	U.remove_all(detail)
+	route_buttons.clear()
+	action=null
+	if secondary:
+		var items:=SERVICES.duplicate()
+		if zone=="north":
+			items.append_array([["districts","北原六站","ui_cottage"],["irrigation","支渠与喷灌","ui_water"],["office","农务共管","duty_book"]])
+		else:items.append_array([LINKS[4],LINKS[5]])
+		for route:Array in items:_row(route,h.visit_ui.bind(route[0]),false)
+		return
+	for route:Array in LINKS.slice(0,4):_row(route,_choose.bind(route[0]),true)
+	_select(selected)
+
+func _row(route:Array,cb:Callable,location:bool) -> void:
+	var id:String=route[0]
+	var button:=U.hit(list,route[1],cb,283,60,18,.035)
+	var bg:=U.shape(button,U.SOFT,18)
+	var thumb:TextureRect=h.miniatures.card(route[2],52,true)
+	button.add_child(thumb)
+	U.place(thumb,0.,.5,9,-26,52,52)
+	var title:=U.centered(button,route[1],17,U.INK)
+	title.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
+	title.offset_left=73
+	if id==zone:
+		var chip:=U.tag(button,"当前",U.MINT,U.TIDE,13)
+		chip.get_parent().mouse_filter=Control.MOUSE_FILTER_IGNORE
+		U.place(chip.get_parent(),1.,.5,-68,-15,56,30)
+	elif location:
+		var keycap:=U.keycap(button,str(LINKS.find(route)+1))
+		U.place(keycap,1.,.5,-45,-13,27,27)
+	else:
+		var arrow:=U.centered(button,"›",23,U.MUTED)
+		arrow.offset_left=227
+	route_buttons[id]=[bg,button]
+	if location:button.tooltip_text=route[3]
+
+func _select(id:String) -> void:
+	if services:_tab(false)
+	selected=id
+	h.here.args.destination=id
+	for choice:String in route_buttons:
+		var active:=choice==id
+		var style:=U.frame(U.CUSTARD if active else U.SOFT,0,0,18,U.SUN if active else U.VOID)
+		route_buttons[choice][0].add_theme_stylebox_override("panel",style)
+	U.remove_all(detail)
+	var route:Array=LINKS.filter(func(row):return row[0]==id)[0]
+	U.line(detail)
+	var description:=U.col(detail,6)
+	U.label(description,route[1],19,U.INK,true)
+	var text:String=route[3]
+	if id=="home" and zone=="home":
+		for entry:Array in Handbook.PAGES[2]:
+			if entry[4]=="map":text=entry[1];break
+	if id=="north":
+		if not _north_open():text="修好引水井，才有通向北原的大路"
+		else:text="已开垦 %d / 24　·　点地块查看详情"%t.layout.clearings.size()
+	U.wrap(description,text,15,U.MUTED)
+	U.grow(U.spacer(detail,1,1),true)
+	if id=="north" and zone!="north":
+		U.button(detail,"北原图册",h.visit_ui.bind("north"),U.SOFT,0,40)
+	var label:String={"home":"回到河湾" if zone!="home" else "全景","north":"北原图册" if zone=="north" else ("前往北原" if _north_open() else "引水井"),"mines":"山脚矿道","sea":"码头与航图"}[id]
+	action=U.button(detail,label+"   ›",_go.bind(id),U.IRIS,0,47,17)
+	U.appear(detail,.13)
+
+func _north_open() -> bool:
+	return t.achieved("well") or "loan" in t.farm.plots
+
+func _go(id:String) -> void:
+	if step>=0:_lesson(-1)
+	if id=="north":
+		if zone=="north":h.visit_ui("north")
+		elif _north_open():h.travel("north")
+		else:h.visit_ui("build",{"focus":"well"})
+	elif id=="home":h.travel(id)
+	else:h.visit_ui(id)
+
+func _tour() -> void:
+	if not markers.visible:_toggle()
+	stages.clear()
+	if zone=="home":
+		for id:String in landmarks:
+			if id in t.farm.plots:
+				var topic:Dictionary=h.Steps.advice(t)
+				var words:String=topic.text if topic.get("action","")=="field_action" else "点金色麦穗，或把光标移到田上看下一步。"
+				stages.append([id,"农田作业",words,"ui_seeds"])
+				break
+		if "altar" in landmarks:stages.append(["altar",C.name_of("altar"),"选一份收成献上，点数能用来建设和买种。","ui_altar"])
+	if zone=="north":
+		stages.append(["north","北原图册","已开垦 %d / 24　·　点地块查看详情"%t.layout.clearings.size(),"tractor"])
+		stages.append(["home",LINKS[0][1],LINKS[0][3],LINKS[0][2]])
+	else:stages.append(["north","北原",LINKS[1][3] if _north_open() else "修好引水井，才有通向北原的大路","tractor"])
+	_lesson(0)
+
+func _lesson(index:int) -> void:
+	if pulse and pulse.is_valid():pulse.kill()
+	for pin:Button in landmarks.values():
+		pin.modulate=Color.WHITE
+		pin.scale=Vector2.ONE
+	step=index
+	h.here.args.tour=step
+	if index<0 or index>=stages.size():
+		step=-1
+		h.here.args.tour=-1
+		var cache:=ConfigFile.new()
+		if FileAccess.file_exists(HELP_FILE):cache.load(HELP_FILE)
+		cache.set_value("map",zone,true)
+		if DisplayServer.get_name()!="headless":cache.save(HELP_FILE)
+		_select(selected)
+		return
+	var data:Array=stages[index]
+	var id:String=data[0]
+	_select("home" if id in landmarks else id)
+	if id in landmarks:
+		for other:String in landmarks:
+			var pin:Button=landmarks[other]
+			pin.modulate.a=1. if other==id else .7
+			if id==other:
+				pin.pivot_offset=pin.size*.5
+				if not U.reduced:
+					pulse=pin.create_tween().set_trans(Tween.TRANS_SINE).set_loops()
+					pulse.tween_property(pin,"scale",Vector2.ONE*1.095,.68)
+					pulse.tween_property(pin,"scale",Vector2.ONE,.68)
+	U.remove_all(detail)
+	U.line(detail)
+	var row:=U.row(detail,10)
+	row.add_child(h.miniatures.card(data[3],46,true))
+	U.label(row,data[1],17,U.INK,true,true)
+	U.tag(row,"%d / %d"%[index+1,stages.size()],U.CUSTARD,U.CINNAMON,14)
+	U.wrap(detail,data[2],15,U.INK)
+	U.grow(U.spacer(detail,1,1),true)
+	if id in landmarks:
+		action=U.button(detail,"带我去",_pin_go.bind(id),U.MINT,0,40,15)
+	else:
+		var label:="北原图册" if zone=="north" else ("前往北原" if _north_open() else "引水井")
+		if id=="home":label="回到河湾"
+		action=U.button(detail,label,_go.bind(id),U.MINT,0,40,15)
+	var bar:=U.row(detail,7)
+	U.button(bar,"跳过",_lesson.bind(-1),U.SOFT,67,39,14)
+	if index>0:U.button(bar,"上一步",_lesson.bind(index-1),U.SOFT,83,39,14)
+	U.grow(U.button(bar,"下一步" if index+1<stages.size() else "完成",_lesson.bind(index+1),U.IRIS,0,39,15))
+
+func _pin_go(id:String) -> void:
+	if step>=0:_lesson(-1)
+	h.travel(zone,id)
 
 func _toggle() -> void:
 	markers.visible=not markers.visible
 	toggle.text="隐藏标记" if markers.visible else "显示标记"
-
-func _travel(id:String) -> void:
-	if id in ["north","sea","mines","club","lessons"]:h.visit_ui(id)
-	else:h.place_area(id)
+	if not markers.visible and step>=0:_lesson(-1)
 
 func _frame() -> void:
-	if zone=="north":
-		w._set_shot(Vector3(0,.0,6.65),107.,.704,.0,true)
-	elif zone=="home":
-		w._set_shot(Vector3(4.31,.22,1.39),26.64,1.152,-.051,true)
+	var width:float=h.root.size.x
+	var height:float=maxf(1.,h.root.size.y)
+	var ratio:=maxf(1.,1.52*height/maxf(1.,width))
+	var span:=maxf(1.,width-385.)
+	var size:=maxf(107.,115.*height/span) if zone=="north" else maxf(24.5,31.*height/span)
+	var center:=Vector3(0,0,6.65) if zone=="north" else Vector3(1.85,.22,-.18)
+	center.x+=size*177./height
+	w._set_shot(center,size/ratio,.82 if zone=="north" else 1.14,0.,true)
 	previous_size=h.root.size
+	projected=false
 
 func _plot(i:int) -> void:
 	var open:bool=i in t.layout.clearings
@@ -154,7 +334,8 @@ func _town() -> void:
 
 func _pin(id:String,name:String,at:Vector3,icon:String) -> void:
 	var width:=maxf(84.,name.length()*15.+37.)
-	var button:=U.hit(markers,name,h.place_area.bind(zone,id),width,58,22,.098)
+	var button:=U.hit(markers,name,_pin_go.bind(id),width,58,22,.098)
+	landmarks[id]=button
 	var stripe:=U.shape(button,U.SUN if id=="altar" else U.PAPER,17,Color(U.CLOUD,.92),4)
 	U.place(stripe,.5,.0,-width*.5,0,width,31)
 	var title:=U.centered(stripe,name,14,U.INK)
@@ -174,6 +355,8 @@ func project() -> void:
 	if previous_size!=h.root.size:_frame()
 	if zone=="north":
 		for badge:Label3D in w.north.labels:badge.visible=false
+	if projected:return
+	projected=true
 	var placed:Array[Rect2]=[]
 	for pair:Array in pins:
 		var button:Button=pair[0]
@@ -181,7 +364,7 @@ func project() -> void:
 		var loc:Vector2=(p-pair[2]).round()
 		button.position=loc
 		var bounds:=Rect2(loc,button.size-Vector2(0,18 if zone=="home" else 0))
-		button.visible=loc.y>78. and bounds.end.y<h.root.size.y-154. and loc.x>7. and bounds.end.x<h.root.size.x-7.
+		button.visible=loc.y>78. and bounds.end.y<h.root.size.y-76. and loc.x>7. and bounds.end.x<h.root.size.x-365.
 		if not button.visible:continue
 		for earlier:Rect2 in placed:
 			if earlier.intersects(bounds):
@@ -191,13 +374,34 @@ func project() -> void:
 
 func leave() -> void:
 	if last.is_empty():return
+	if pulse and pulse.is_valid():pulse.kill()
 	if is_instance_valid(w) and w.zone==zone:w._set_shot(last[0],last[1],last[2],last[3],true)
+	if zone=="north" and w.zone==zone:w.north.tick(w.camera)
 	last.clear()
 	pins.clear()
+	landmarks.clear()
+	route_buttons.clear()
+	stages.clear()
+	step=-1
 
 func key(code:int) -> bool:
-	if code==KEY_M:h.back()
-	elif code>=KEY_1 and code<=KEY_7:_travel(LINKS[code-KEY_1][0])
-	elif code==KEY_H:_toggle()
-	else:return false
+	match code:
+		KEY_M:h.back()
+		KEY_H:_toggle()
+		KEY_ESCAPE:
+			if step<0:return false
+			_lesson(-1)
+		KEY_ENTER,KEY_KP_ENTER:
+			if step>=0:_lesson(step+1)
+			elif not services:_go(selected)
+			else:return false
+		KEY_LEFT,KEY_RIGHT:
+			if step<0:return false
+			_lesson(clampi(step+(1 if code==KEY_RIGHT else -1),0,stages.size()))
+		_:
+			if code<KEY_1 or code>=KEY_1+LINKS.size():return false
+			if step>=0:_lesson(-1)
+			var route:String=LINKS[code-KEY_1][0]
+			if code<=KEY_4:_select(route)
+			else:h.visit_ui(route)
 	return true

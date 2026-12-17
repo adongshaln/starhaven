@@ -30,7 +30,7 @@ const TermMenu=preload("res://scripts/settlement/ui/TermMenu.gd")
 var term_menu:TermMenu
 var weather_index:=0
 var light_label:Button
-var loading:ColorRect
+var arriving:=false
 var error_text:Label
 var selected:Dictionary={}
 var disabled_sound:=false
@@ -42,12 +42,24 @@ func _ready() -> void:
 		get_tree().change_scene_to_file.call_deferred(Shelf.MAIN)
 		set_process(false)
 		return
+	arriving=true
+	set_process(false)
+	var shelf:=get_node("/root/ResidentShelf")
+	if not shelf.passage.active:await shelf.passage.cover(true)
+	if leaving:return
 	get_tree().auto_accept_quit=false
 	get_window().title="星穗镇  ·  四季篇"
 	var catalog:=Shelf.scan()
 	saves=catalog.slots
 	damaged=catalog.damaged
+	_prepare_scenery()
+	await shelf.prepare(game.profiles,game.township.staff.roster)
+	if leaving:return
+	U.theme()
+	await get_tree().process_frame
 	_make_scenery()
+	await view.finish_arrival()
+	await get_tree().process_frame
 	overlay=CanvasLayer.new()
 	add_child(overlay)
 	ui=U.full(overlay)
@@ -62,18 +74,19 @@ func _ready() -> void:
 		var error:=U.tag(ui,str(get_tree().get_meta("starhaven_issue")),U.BLUSH,U.DANGER,15)
 		U.place(error.get_parent(),.5,.0,-165,26,330,45)
 		get_tree().remove_meta("starhaven_issue")
-	loading=U.full(ui,U.DARK)
-	loading.mouse_filter=Control.MOUSE_FILTER_IGNORE
-	var transition:=create_tween()
-	transition.tween_interval(.06)
-	transition.tween_property(loading,"modulate:a",0.,.36)
+	await get_tree().process_frame
 	if not disabled_sound:
 		sound=Sound.new()
 		add_child(sound)
 		sound.select_world(game.township,"home")
 		sound.sync_scene_ambience(true,9.5,"sunny",false)
 
-func _make_scenery() -> void:
+	arriving=false
+	set_process(true)
+	shelf.passage.reveal()
+	shelf.warm_north(view.art)
+
+func _prepare_scenery() -> void:
 	game=Game.new()
 	add_child(game)
 	game.begin_four_seasons(4421)
@@ -91,9 +104,11 @@ func _make_scenery() -> void:
 		t.layout.pieces["plot%d"%i].kind="soil"
 	t.layout.reindex()
 	t.score=100
+
+func _make_scenery() -> void:
 	view=View.new()
 	add_child(view)
-	view.setup(game,null)
+	view.setup(game,null,"home","",true)
 	view._daytime=585.
 	view._aim_pitch=.493
 	view._aim_yaw=-.214
@@ -291,11 +306,7 @@ func _play(route:Dictionary) -> void:
 	selected=route
 	get_tree().set_meta(Shelf.SELECTED,route)
 	if is_instance_valid(sound):sound.play_ui_chime("soft_click")
-	loading.mouse_filter=Control.MOUSE_FILTER_STOP
-	var l:=U.label(loading,"正在渡过河湾…",18,U.PAPER)
-	U.place(l,.5,.5,-150,-21,300,42)
-	l.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
-	await create_tween().tween_property(loading,"modulate:a",1.,.24).finished
+	await get_node("/root/ResidentShelf").passage.cover()
 	if not leaving:get_tree().change_scene_to_file(Shelf.MAIN)
 
 var leaving:=false
@@ -316,7 +327,7 @@ func _exit_tree() -> void:
 	get_tree().auto_accept_quit=true
 
 func _unhandled_input(event:InputEvent) -> void:
-	if click_lock:return
+	if click_lock or arriving:return
 	if event is InputEventKey and event.pressed and not event.echo:
 		if page=="terms" and term_menu!=null:
 			term_menu.key(event.keycode)

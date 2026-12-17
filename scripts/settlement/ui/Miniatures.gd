@@ -1,5 +1,7 @@
 extends Node
 
+const Book=preload("res://scripts/settlement/ui/PreviewBook.gd")
+
 ## 用同一台独立摄影机给交付的微缩件和场景里的物件拍照。
 ## UI 尺寸与模型米制尺寸无关。首帧后只保留纹理，不给每个菜单常驻一组场景。
 const Art=preload("res://scripts/settlement/view/SeasonModels.gd")
@@ -57,6 +59,10 @@ func set_icon(icon:TextureRect,asset:String,trim:=false) -> void:
 		icon.texture=cache[asset]
 		return
 	if DisplayServer.get_name()=="headless":return
+	var baked:=Book.picture(asset)
+	if baked!=null:
+		icon.texture=baked
+		return
 	if not queue.has(asset):queue[asset]={"stage":_lightbox(asset),"uses":[]}
 	var stage:SubViewport=queue[asset].stage
 	icon.texture=stage.get_texture()

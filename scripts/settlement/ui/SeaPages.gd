@@ -142,9 +142,7 @@ func _open_chart(depth:int) -> void:
 	area="map"
 	h.speed=0.
 	h.notices.hide()
-	h.land.switch_zone("map",str(depth))
-	h._area_buttons()
-	h.refresh()
+	h.travel("map",str(depth))
 
 func _cancel() -> void:
 	if h.handle(sea.cancel(t)):h.redraw()
@@ -481,7 +479,7 @@ func _chart_buttons() -> void:
 		item.disabled=i>sea.outfitting
 	if not sea.tide_options().is_empty():U.button(bar,"潮滩",_open_chart.bind(3),U.SUN if model.depth==3 else U.TIDE,70,42)
 	U.button(bar,"码头",h.visit_ui.bind("sea"),U.TIDE,83,42)
-	U.button(bar,"回河湾",h.place_area.bind("home","pier" if t.active("pier") else ""),U.PAPER,100,42)
+	U.button(bar,"回河湾",h.travel.bind("home","pier" if t.active("pier") else ""),U.PAPER,100,42)
 	for id:String in model.centers:
 		var isle:Dictionary=sea.location(id)
 		var line:String=Sea.REPAIRS[isle.repair][1]
@@ -602,7 +600,7 @@ func input(e:InputEvent) -> void:
 	elif e is InputEventKey and e.pressed and not e.echo:
 		match e.keycode:
 			KEY_ESCAPE:
-				if area=="map":h.place_area("home")
+				if area=="map":h.travel("home")
 				else:h.visit_ui("away_log")
 			KEY_R:h.land.overview()
 			KEY_T:h.visit_ui("staff")

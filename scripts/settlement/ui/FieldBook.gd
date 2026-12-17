@@ -55,6 +55,9 @@ func open(host,args:Dictionary) -> void:
 	if not t.farm.members("garden",true).is_empty() and "garden" not in groups:groups.push_front("garden")
 	if group not in groups:group="garden" if groups.is_empty() else groups.front()
 	h.target_group=group
+	if seed_id in t.farm.plots and suggestion.get("id","")==seed_id and suggestion.get("job","") in OPS:
+		_guided(seed_id)
+		return
 	h.panel_page("逐畦照料",C.clock(t.minute)+"    ·    "+("18 点查水" if t.minute<1080 else "现在浇水算明天"),1008,633)
 	ids=t.farm.members(group,true)
 	slots.clear()
@@ -96,6 +99,35 @@ func open(host,args:Dictionary) -> void:
 	h.footer("水利与喷头",_water_page,U.SOFT)
 	h.footer("派同学照料",h.visit_ui.bind("staff",{"group":group}))
 	_pick(seed_id if seed_id in ids else _first(args.get("priority","")),false)
+
+func _guided(id:String) -> void:
+	current=id
+	h.current_plot=id
+	h.target_group=group
+	cells.clear()
+	slots.clear()
+	position_button=null
+	var p:Dictionary=t.farm.plots[id]
+	var job:String=suggestion.job
+	var seed:String=suggestion.get("seed",t.farm.selected)
+	var hint:Dictionary=h.Steps.advice(t)
+	var reason:=t.direct_issue(id,job,seed)
+	var place:=F.region_name(group)+"   ·   %02d 号畦"%(int(p.index)+1)
+	h.panel_page("逐畦照料",place,602,342)
+	var sheet:=U.col(U.box(h.body,U.SOFT,23,18,23),14)
+	var row:=U.row(sheet,20)
+	var asset:="sample_"+seed if job in ["sow","calendar"] else _asset(id,p)
+	row.add_child(h.miniatures.card(asset,116,true))
+	var explanation:=U.col(row,7,true)
+	explanation.size_flags_vertical=Control.SIZE_SHRINK_CENTER
+	U.label(explanation,hint.get("title",_name(job)),21,U.INK,true)
+	U.wrap(explanation,reason if reason!="" else str(hint.get("text","")),16,U.DANGER if reason!="" else U.MUTED)
+	var summary:=U.row(sheet,9)
+	U.tag(summary,_name(job),U.MINT,U.TIDE,15)
+	U.tag(summary,"%d 分钟"%(4 if job=="water" and t.copper_can else 5),U.PAPER,U.INK,15)
+	if job=="sow":U.tag(summary,C.name_of(seed)+"   %d 点"%int(C.CROPS[seed].seed),U.CUSTARD,U.CINNAMON,15)
+	h.footer("田况本",h.visit_ui.bind("field",{"id":id}),U.SOFT,155)
+	h.footer("照料这一畦 · "+_name(job),_advised.bind(id,job,seed)).disabled=reason!=""
 
 func _first(priority:String) -> String:
 	for status:String in [priority,"ready","dry","open"]:
@@ -182,7 +214,7 @@ func _pick(id:String,sound:bool) -> void:
 func _focus() -> void:
 	if current in t.layout.pieces:
 		h.close()
-		h.place_area(h.land.content_zone(current),current)
+		h.travel(h.land.content_zone(current),current)
 
 func _move(step:int) -> void:
 	if groups.size()<2:return
@@ -258,39 +290,38 @@ func _details() -> void:
 	U.grow(gap,true)
 	var busy:=t.staff.field_locked(current)
 	var water_time:=4 if t.copper_can else 5
-	var prompt:="单畦作业　·　浇水 %d 分钟"%water_time
+	var prompt:="单畦作业　·　浇水 %d 分钟"%water_time if not f.ready else "收获  5 分钟"
 	if busy:prompt="同学正在照料，等收工后再来看看。"
 	elif t.eligible_teacher()!="":prompt=t.eligible_teacher()
 	elif dry(f):
 		if t.minute>=1080:prompt="现在可以预浇明天的水"
 		elif t.minute+water_time>=1080:prompt="完成时已到 18 点，水会留到明天。"
 		else:prompt="赶在 18 点前浇水"
+	elif f.wet and f.crop!="" and not f.ready:prompt="已浇水"
 	elif not f.ready and f.crop=="":
 		var err:=t.direct_issue(current,"sow",t.farm.selected)
 		if err!="":prompt=err
 	U.wrap(sheet,prompt,14,U.DANGER if busy or dry(f) else U.MUTED)
 	var direct:=GridContainer.new()
 	direct.columns=2
-	direct.add_theme_constant_override("h_separation",7)
-	direct.add_theme_constant_override("v_separation",6)
+	direct.add_theme_constant_override("h_separation",8)
 	sheet.add_child(direct)
-	var operations:=["harvest","water","sow","fertilize"]
-	if group in t.rotation.plans:operations.append("calendar")
+	var operations:=[]
+	if f.ready:operations.append("harvest")
+	if f.crop=="":
+		if group in t.rotation.plans:operations.append("calendar")
+		operations.append("sow")
+		if f.fertility<3:operations.append("fertilize")
+	if not f.prewater and (not f.wet or t.minute>=1080) and not f.ready:operations.append("water")
+	if operations.size()==1:direct.columns=1
+	var recommended:=t.smart_for(current)
 	for op:String in operations:
 		var err:=t.direct_issue(current,op,t.farm.selected)
 		var caption:=_name(op)+("  "+C.name_of(t.farm.selected) if op=="sow" else "")
-		var btn:=U.button(direct,caption,_act.bind(current,op),U.TIDE if t.smart_for(current)==op else U.PAPER,0,41)
+		var btn:=U.button(direct,caption,_act.bind(current,op),U.TIDE if recommended==op else U.PAPER,0,43)
 		btn.disabled=err!=""
 		btn.tooltip_text=err if err!="" else "只对 %d 号畦作业"%[int(f.index)+1]
 		U.grow(btn)
-	if suggestion.get("id","")==current:
-		var job:String=suggestion.get("job","")
-		var seed:String=suggestion.get("seed",t.farm.selected)
-		if job in OPS:
-			var advised:=U.button(sheet,"照料这一畦 · "+_name(job),_advised.bind(current,job,seed),U.TIDE,0,41)
-			var reason:=t.direct_issue(current,job,seed)
-			advised.disabled=reason!=""
-			advised.tooltip_text=reason if reason!="" else "只操作当前这畦"
 
 func _advised(id:String,job:String,seed:String) -> void:
 	if h.handle(t.manual_one(id,job,seed),true):h.back()

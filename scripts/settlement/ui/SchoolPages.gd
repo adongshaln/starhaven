@@ -221,11 +221,18 @@ func calendar(args:Dictionary) -> void:
 		h.inline_item(h.body,"大家都好" if filter_by==2 else "这一页排满了","目前没有同学需要特别关照。" if filter_by==2 else "看看下一天，或切回全班调整已排的工作。","ui_rosette" if filter_by==2 else "ui_register",U.MINT,82)
 	if day==t.day and not t.first_bell:
 		h.paragraph("按「开工」开始上午班。收割、播种、采矿和快进也会推进时间。",U.CINNAMON)
-	h.footer("工作记录",h.visit_ui.bind("log"),U.SOFT)
-	h.footer("收工预估",h.visit_ui.bind("outlook",{"day":day}),U.MINT)
-	h.footer("课程与资格",h.visit_ui.bind("academy"),U.SOFT)
-	h.footer("搭档",h.visit_ui.bind("practicum",{"tab":1}),U.SOFT)
-	h.footer("快速排班",h.visit_ui.bind("routine",{"day":day,"group":group}),U.MINT)
+	var menu:Dictionary=args.duplicate()
+	menu.more=not args.get("more",false)
+	if menu.more:
+		h.footer("更多   ›",h.visit_ui.bind("staff",menu,false),U.SOFT,122)
+		h.footer("收工预估",h.visit_ui.bind("outlook",{"day":day}),U.MINT)
+		h.footer("快速排班",h.visit_ui.bind("routine",{"day":day,"group":group}),U.MINT)
+	else:
+		h.footer("‹   返回",h.visit_ui.bind("staff",menu,false),U.SOFT,122)
+		h.footer("工作记录",h.visit_ui.bind("log"),U.MINT)
+		h.footer("课程与资格",h.visit_ui.bind("academy"),U.MINT)
+		h.footer("搭档",h.visit_ui.bind("practicum",{"tab":1}),U.MINT)
+		return
 	var caption:="完成排班"
 	if day==t.day and not t.first_bell:caption="开工  ›"
 	h.footer(caption,_go.bind(day))

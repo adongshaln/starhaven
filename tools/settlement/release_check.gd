@@ -24,7 +24,7 @@ func frames(n:int) -> void:
 
 func arrive(path:String) -> bool:
 	for i in 900:
-		if tree.current_scene and tree.current_scene.scene_file_path==path:
+		if tree.current_scene and tree.current_scene.scene_file_path==path and not tree.current_scene.arriving and not get_node("/root/ResidentShelf").passage.active:
 			await frames(15)
 			await tree.create_timer(.56).timeout
 			return true
@@ -86,6 +86,12 @@ func click(label:String) -> void:
 	print("CHECK clicked ",label," ",point)
 	await frames(9)
 
+func settle_travel(h) -> void:
+	for i in 480:
+		if not h._scene_task and h._deferred_view.is_empty() and not get_node("/root/ResidentShelf").passage.active:return
+		await tree.process_frame
+	fail("travel did not settle")
+
 func key(code:int) -> void:
 	for down in [true,false]:
 		var e:=InputEventKey.new()
@@ -142,7 +148,19 @@ func book_tour(t,h) -> void:
 	await click("关闭")
 	await key(KEY_M)
 	if h.mode!="map":fail("live atlas");return
+	if h.atlas.step!=0:fail("missing first map lesson");return
 	await capture("pack_atlas")
+	await click("下一步")
+	await click("下一步")
+	if h.atlas.selected!="north" or h.atlas._north_open():fail("locked destination");return
+	await capture("pack_map_lock")
+	await click("完成")
+	await click("引水井")
+	if h.mode!="build" or h.here.args.get("focus")!="well":fail("map unlock shortcut");return
+	await key(KEY_ESCAPE)
+	if h.mode!="map" or h.atlas.selected!="north" or h.atlas.step!=-1:fail("map return state");return
+	await key(KEY_H)
+	if h.atlas.markers.visible:fail("map labels");return
 	await key(KEY_M)
 	await key(KEY_B)
 	if h.mode!="build":fail("catalogue");return
@@ -202,11 +220,18 @@ func recruitment(t,h) -> void:
 		elif not ResourceLoader.exists(path):fail("missing scene "+id);return
 	if Registry.count()<281 or embedded<265:fail("incomplete student catalog");return
 	print("CHECK catalog ",Registry.count()," including ",embedded," embedded GLBs")
+	const Book=preload("res://scripts/settlement/ui/PreviewBook.gd")
+	if Book.picture("ui_atlas")==null or Book.picture("student/ba_seia")==null:fail("missing model previews");return
 	var old:Array=t.staff.roster.duplicate()
 	var before:int=t.gacha.pyroxene
 	await key(KEY_F2)
 	var ui=h.recruit_pages
 	if h.mode!="recruit" or not is_instance_valid(ui._bgm_player) or not ui._bgm_player.playing:fail("recruit music");return
+	var shelf:=get_node("/root/ResidentShelf")
+	for i in 300:
+		if not shelf.task:break
+		await tree.process_frame
+	if not shelf.failed.is_empty():fail("background character load");return
 	await capture("pack_recruit")
 	await click("✦ 十连招募")
 	var stage=ui._active_stage
@@ -293,7 +318,9 @@ func journey() -> void:
 			if advice.is_empty() or h.mode!="":fail("guide interrupted");return
 			await click(advice.title)
 			match advice.action:
-				"field_action":await click("照料这一畦")
+				"field_action":
+					if i==0:await capture("pack_coach")
+					await click("照料这一畦")
 				"sale":
 					await capture("pack_sacrifice")
 					await click("确认献祭")
@@ -352,6 +379,7 @@ func journey() -> void:
 		await click("经营手册")
 		await click("群岛与轮航")
 		await capture("pack_handbook")
+		await click("第二座岛和群岛灯塔")
 		await click("联岛议事")
 		if h.mode!="council":fail("manual routing");return
 		await click("关闭")
@@ -527,6 +555,7 @@ func campus(t,h) -> void:
 	h.place_area("north")
 	await frames(10)
 	h.visit_ui("build")
+	await click("更多")
 	await click("北原六站")
 	await click("河湾")
 	await click("C1")
@@ -839,6 +868,7 @@ func evening_farm(t,h) -> void:
 	if h.mines.path!="soil" or h.mines.estimate.minutes!=75:fail("short supply route");return
 	await capture("pack_mines")
 	await click("亲自去")
+	await settle_travel(h)
 	await tree.create_timer(.55).timeout
 	if h.land.zone!="mine":fail("enter mine");return
 	await click("左侧矿簇")
@@ -851,6 +881,7 @@ func evening_farm(t,h) -> void:
 	if t.items.loam!=old.loam or t.mine.ore.get("loam",0)!=6:fail("cargo paid before leaving");return
 	await capture("pack_loam")
 	await click("带回小镇")
+	await settle_travel(h)
 	await tree.create_timer(.37).timeout
 	if t.mine or t.mine_uses!=visits+1 or t.minute!=time+75 or t.items.loam!=old.loam+6 or t.items.stone!=old.stone+2 or t.items.copper!=old.copper+2:fail("short trip invoice");return
 	h.visit_ui("mines",{"tab":1})

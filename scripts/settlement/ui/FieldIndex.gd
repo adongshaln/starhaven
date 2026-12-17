@@ -171,7 +171,7 @@ func _focus(id:String) -> void:
 	if h.target_group=="glass":
 		h.greenhouse()
 		return
-	h.place_area(h.land.content_zone(id),id)
+	h.travel(h.land.content_zone(id),id)
 
 func _empty() -> void:
 	var line:="这里还没有田畦。"

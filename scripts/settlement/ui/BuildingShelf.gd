@@ -19,6 +19,8 @@ var primary:Button
 var icons:Grid
 var options:Control
 var arrangement:Node
+var shortcuts_panel:VBoxContainer
+var extras_button:Button
 
 func open(desk,items:Array,tab:int,focus:String,place:Callable,edit:Callable) -> void:
 	h=desk
@@ -52,8 +54,9 @@ func open(desk,items:Array,tab:int,focus:String,place:Callable,edit:Callable) ->
 	title.add_theme_font_override("font",U.title_font())
 	U.shade_text(title,5,.85,2)
 	U.spacer(header,8,1)
-	for shortcut in [["farmland","建造农田"],["projects","施工  "+str(t.projects.size())],["decor","田园装饰"],["outline","地块整理"],["stored","收纳  "+str(t.layout.stored.size())]]:
-		U.button(header,shortcut[1],h.visit_ui.bind(shortcut[0]),U.MINT if shortcut[0]=="farmland" else U.GLASS,94,40)
+	for shortcut in [["farmland","建造农田"],["north","开垦北原"],["outline","地块整理"]]:
+		U.button(header,shortcut[1],h.visit_ui.bind(shortcut[0]),U.MINT if shortcut[0]=="farmland" else U.GLASS,104,41)
+	extras_button=U.button(header,"更多   ›",_toggle,U.PAPER,87,41)
 	U.spacer(header)
 	var budget:=U.row(U.box(header,Color(U.PAPER,.96),17,5,30,U.CLOUD,5),10)
 	budget.add_child(h.miniatures.card("ui_coin",42,true))
@@ -67,11 +70,19 @@ func open(desk,items:Array,tab:int,focus:String,place:Callable,edit:Callable) ->
 	_card(overlay)
 	_belt(overlay,items,focus)
 
+func _toggle() -> void:
+	shortcuts_panel.visible=not shortcuts_panel.visible
+	extras_button.text="收起   ‹" if shortcuts_panel.visible else "更多   ›"
+	h.here.args.extra=shortcuts_panel.visible
+	if shortcuts_panel.visible:U.appear(shortcuts_panel,.15)
+
 func _options(parent:Node,edit:Callable) -> void:
-	var links:=U.col(parent,10)
-	U.place(links,.0,.0,29,106,141,225)
-	for cmd in [["搬迁与拆除",edit],["开垦北原",h.visit_ui.bind("north")],["北原六站  N",h.visit_ui.bind("districts")],["四季果园  O",h.visit_ui.bind("grove")],["派人采集",h.visit_ui.bind("staff",{"job":"wood"})]]:
-		U.button(links,cmd[0],cmd[1],U.PAPER,132,43,15)
+	shortcuts_panel=U.col(parent,9)
+	U.place(shortcuts_panel,.0,.0,29,100,168,398)
+	for cmd in [["施工  "+str(t.projects.size()),h.visit_ui.bind("projects")],["田园装饰",h.visit_ui.bind("decor")],["收纳  "+str(t.layout.stored.size()),h.visit_ui.bind("stored")],["搬迁与拆除",edit],["北原六站  N",h.visit_ui.bind("districts")],["四季果园  O",h.visit_ui.bind("grove")],["派人采集",h.visit_ui.bind("staff",{"job":"wood"})]]:
+		U.button(shortcuts_panel,cmd[0],cmd[1],U.PAPER,148,43,15)
+	shortcuts_panel.hide()
+	if h.here.args.get("extra",false):_toggle()
 
 func _card(parent:Node) -> void:
 	var card:=U.box(parent,Color(U.PAPER,.987),17,15,29,U.CLOUD,9)
@@ -146,7 +157,7 @@ func _inspect(id:String) -> void:
 	U.wrap(description,spec.effect,15,U.INK)
 	var footprint:=U.row(description,8)
 	U.tag(footprint,"%d × %d 格"%[dims.w,dims.h],U.LILAC,U.IRIS,14)
-	U.label(footprint,"%.2f ㎡　承载 %d 级　高差 ≤ %d cm"%[dims.w*dims.h*.25,dims.grade,dims.rise],14,U.MUTED,true)
+	U.label(footprint,"%.2f ㎡"%(dims.w*dims.h*.25),14,U.MUTED,true)
 	U.line(description)
 	U.wrap(description,price+"　·　"+work,15,U.INK)
 	if spec.get("score",0)>0:U.label(description,"建设值 +"+str(spec.score),14,U.TIDE,true)

@@ -12,6 +12,7 @@ var _progress_path := ""
 var _is_test_or_headless_mode := false
 var _load_stopped := false
 var _quitting := false
+var arriving := false
 var _save_warning: ConfirmationDialog
 
 func _ready() -> void:
@@ -37,20 +38,34 @@ func _ready() -> void:
 			return
 		get_window().title = "星穗镇  ·  四季篇"
 
+	var shelf := get_node_or_null("/root/ResidentShelf")
+	arriving = not _is_test_or_headless_mode and shelf != null and shelf.passage.active
+	if arriving:
+		set_process(false)
+		await shelf.prepare(sim_engine.profiles, sim_engine.township.staff.roster)
+		await get_tree().process_frame
 	valley_world = SeasonWorld.new()
 	add_child(valley_world)
-	valley_world.setup(sim_engine, null)
+	valley_world.setup(sim_engine, null, "home", "", arriving)
+	if arriving:await valley_world.finish_arrival()
+	if arriving:await get_tree().process_frame
 	valley_hud = SeasonHUD.new()
 	add_child(valley_hud)
 	valley_hud.title_requested.connect(_return_to_title.call_deferred)
 	valley_hud.chime.connect(_play_world_ui_chime)
 	valley_hud.checkpoint.connect(_save_valley_progress)
 	valley_hud.setup(sim_engine, valley_world)
+	if arriving:await get_tree().process_frame
 	if entry.has("term"):
 		valley_hud.visit_ui("term")
 	if entry.get("type", "") in ["new", "fork"]:
 		_save_valley_progress()
 	if not _is_test_or_headless_mode:_sync_world_audio(true)
+	if arriving:
+		arriving = false
+		set_process(true)
+		shelf.passage.reveal()
+	if not _is_test_or_headless_mode and shelf!=null:shelf.warm_north(valley_world.art)
 	if smoke:
 		_run_smoke_test.call_deferred()
 
@@ -78,7 +93,7 @@ func _open_town(entry: Dictionary) -> bool:
 
 
 func _process(delta: float) -> void:
-	var running := valley_hud.mode in ["", "follow"]
+	var running := not valley_hud._scene_task and valley_hud.mode in ["", "follow"]
 	if running:
 		sim_engine.step(delta * valley_hud.speed * 0.75)
 	valley_world.tick(delta, valley_hud.speed, running)
@@ -156,6 +171,8 @@ func _return_to_title() -> void:
 	if not _commit_progress():
 		valley_hud.toast("未能保存进度，请检查本地存储空间。")
 		return
+	set_process(false)
+	await get_node("/root/ResidentShelf").passage.cover()
 	get_tree().change_scene_to_file(SaveShelf.TITLE)
 
 func _save_valley_progress() -> void:

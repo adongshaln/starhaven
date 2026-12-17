@@ -25,7 +25,7 @@ func render(desk,args:Dictionary) -> void:
 	h.panel_page("河湾值日簿",C.date(t.day)+"   "+C.clock(t.minute),930,665 if tab!=0 else 605)
 	h.tab("今天先做什么",h.visit_ui.bind("duty",{"tab":0},false),tab==0)
 	h.tab("轮值建议",h.visit_ui.bind("duty",{"tab":1},false),tab==1)
-	h.tab("五件小事",h.visit_ui.bind("duty",{"tab":2},false),tab==2)
+	h.tab("五件小事   %d / 5"%Guide.completed(t),h.visit_ui.bind("duty",{"tab":2},false),tab==2)
 	if tab==1:_plan(plan)
 	elif tab==2:_checklist()
 	else:_today()
@@ -41,15 +41,27 @@ func _today() -> void:
 	U.wrap(current,step.get("text",goal[1]),15,U.INK)
 	if step.get("spot","") in t.layout.pieces or step.get("spot","") in t.staff.roster:
 		U.button(main,"带我去",_focus.bind(step.spot),U.PAPER,106,41)
+	var nav:=U.row(h.body,8)
+	var focus:=clampi(int(h.here.args.get("focus",0)),0,2)
+	for i in 3:
+		var cb:Callable=h.visit_ui.bind("duty",{"tab":0,"focus":i},false)
+		U.grow(U.button(nav,["田间","晚餐","今天值日"][i],cb,U.MINT if i==focus else U.SOFT,0,38,15))
+	if focus==0:_fields()
+	elif focus==1:_supper()
+	else:_crew()
+	h.footer("收工预估",h.visit_ui.bind("outlook"),U.MINT)
+	h.footer("关闭值日提示" if t.guided else "打开值日提示",_toggle,U.SOFT)
+	h.footer("按提示前往",_follow,U.IRIS)
+
+func _fields() -> void:
 	var dry:=0
 	var empty:=0
-	for bed:Dictionary in t.farm.plots.values():
-		if bed.locked:continue
+	for plot:String in t.farm.plots:
+		var bed:Dictionary=t.farm.plots[plot]
+		if bed.locked or t.staff.field_locked(plot):continue
 		if bed.crop=="":empty+=1
 		elif FieldBook.dry(bed):dry+=1
-	var columns:=U.row(h.body,13)
-	var left:=U.col(columns,8,true)
-	var right:=U.col(columns,8,true)
+	var left=h.body
 	var field:=U.col(U.box(left,U.SOFT,14,10,19),7)
 	var title:=U.row(field,8)
 	title.add_child(h.miniatures.card("ui_basket",50,true))
@@ -60,6 +72,7 @@ func _today() -> void:
 		var options:={}
 		for id:String in t.farm.plots:
 			var p:Dictionary=t.farm.plots[id]
+			if t.staff.field_locked(id):continue
 			if (record[2]=="dry" and FieldBook.dry(p)) or (record[2]=="ready" and p.ready) or (record[2]=="empty" and not p.locked and p.crop==""):
 				options={"id":id}
 				break
@@ -67,7 +80,9 @@ func _today() -> void:
 		shortcut.disabled=record[1]==0
 		U.grow(shortcut)
 	U.wrap(field,"试种只要半小时。平常种下的作物要在 18 点前浇透，午夜才会长一天。",14)
-	var supper:=U.col(U.box(left,U.CUSTARD,14,9,19),5)
+
+func _supper() -> void:
+	var supper:=U.col(U.box(h.body,U.CUSTARD,14,9,19),5)
 	var line:=U.row(supper,8)
 	line.add_child(h.miniatures.card("ui_supper",51,true))
 	U.label(line,"22:00　晚餐",17,U.INK,true,true)
@@ -77,7 +92,9 @@ func _today() -> void:
 	if t.diners().is_empty():dinner="今晚还没有本岛出勤，排班后记得留粮。"
 	if t.minute>=1320:dinner=t.ledger.supper
 	U.wrap(supper,dinner,14,U.CINNAMON)
-	var crew:=U.col(U.box(right,U.LILAC,14,12,19),10)
+
+func _crew() -> void:
+	var crew:=U.col(U.box(h.body,U.LILAC,14,12,19),10)
 	U.grow(crew,true)
 	var active:=t.staff.workers_in(t.day)
 	var header:=U.row(crew,7)
@@ -99,13 +116,10 @@ func _today() -> void:
 	if t.day==1 and not t.first_bell:note="第一次收麦就会开始早班。可以先看轮值建议。"
 	elif t.day==1 and t.minute<840:note="早班已经开始，还能安排下午班。"
 	U.wrap(crew,note,14)
-	h.footer("收工预估",h.visit_ui.bind("outlook"),U.MINT)
-	h.footer("关闭值日提示" if t.guided else "打开值日提示",_toggle,U.SOFT)
-	h.footer("按提示前往",_follow,U.IRIS)
 
 func _focus(id:String) -> void:
 	h.close()
-	h.place_area(h.land.content_zone(id),id)
+	await h.travel(h.land.content_zone(id),id)
 	h.land.focus_id(id,10.3)
 
 func _follow() -> void:
@@ -226,16 +240,18 @@ func _approve(plan:Array) -> void:
 
 func _checklist() -> void:
 	h.paragraph("按自己的节奏来。做完一件就会记在这里，跨天也会保留记录。")
-	var steps:=[
-		["从麦田带回第一份粮","点金色麦穗，或把光标移到田上看下一步。",t.harvests>0,"sample_wheat","field"],
-		["让祭坛亮起来","选一份收成献上，点数能用来建设和买种。",t.flags.has("offered"),"heartstone","altar"],
-		["大家都有一碗汤","改建篝火，再用两份同种收成备好第一锅饭。",t.meals>0,"kitchen","kitchen"],
-		["给河湾引水","备好 90 点、4 木料。建井需一位同学施工一班。",t.achieved("well"),"well","build"],
-		["在北原开第一块田","可直接开出十六畦，或先整地再自己圈田。仓库和人手紧张时先种一行。",not t.layout.clearings.is_empty(),"surveying","north"]]
+	var steps:=Guide.milestones(t)
 	for item in steps:
 		var card=h.inline_item(h.body,item[0],item[1],item[3],U.MINT if item[2] else U.SOFT,56)
 		if item[2]:U.tag(card,"已完成",U.PAPER)
-		else:U.button(card,"前往",h.visit_ui.bind(item[4]),U.PAPER,73,36,14)
+		else:
+			var route:String=item[4]
+			var args:={}
+			if route=="build":args={"focus":"well"}
+			if route=="kitchen" and not t.achieved("kitchen"):
+				route="build"
+				args={"focus":"kitchen"}
+			U.button(card,"前往",h.visit_ui.bind(route,args),U.PAPER,73,36,14)
 	h.footer("分阶段目标",h.visit_ui.bind("tasks",{"tab":0}),U.MINT)
 	h.footer("看当前安排",h.visit_ui.bind("staff"),U.IRIS)
 
@@ -264,7 +280,7 @@ func _restore(moves:Dictionary) -> void:
 	if moves.is_empty():return
 	if h.handle(t.renovate(moves),true):
 		var item:String=moves.keys()[0]
-		h.place_area(moves[item].zone,item)
+		await h.travel(moves[item].zone,item)
 		h._save_now()
 
 func _locate() -> void:
@@ -279,4 +295,4 @@ func _locate() -> void:
 	h._controller.enter(h,"add","",start)
 
 func _loan() -> void:
-	if "loan" in t.farm.plots or h.handle(t.loan_field(),true):h.place_area("north","loan")
+	if "loan" in t.farm.plots or h.handle(t.loan_field(),true):await h.travel("north","loan")

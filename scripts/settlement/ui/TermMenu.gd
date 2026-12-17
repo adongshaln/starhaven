@@ -30,12 +30,16 @@ var angle:=.0
 var yaw:=.0
 var ready:=false
 var pending:=""
+var delay:=.0
+var shade:ColorRect
 
 func enter(welcome) -> void:
 	host=welcome
 	host.page="terms"
 	U.remove_all(host.menu)
 	host.cover.dim.hide()
+	shade=U.full(host.menu,Color(U.DARK,1.))
+	shade.modulate.a=0.
 	var wash:=U.soft_edge(host.menu,Color(U.DARK,.71))
 	wash.anchor_bottom=0.
 	wash.offset_bottom=139
@@ -135,7 +139,9 @@ func choose(id:String) -> void:
 		dates[i].add_theme_color_override("font_color",U.MUTED if active else U.SOFT)
 		selection[i].get_node("Index").add_theme_color_override("font_color",U.CINNAMON if active else U.SUN)
 	host.get_viewport().gui_release_focus()
+	# Coalesce rapid navigation and render the new selection first.
 	pending=id
+	delay=.045 if U.reduced else .14
 
 func _clear() -> void:
 	ready=false
@@ -164,7 +170,8 @@ func _load(id:String) -> void:
 	host.view.hide()
 	world=View.new()
 	host.add_child(world)
-	world.setup(simulation,null)
+	var first:="north" if id in ["machine","campus"] else ("island" if id=="shore" else "home")
+	world.setup(simulation,null,first,t.sea.trip.target if id=="shore" else "")
 	var area:="home"
 	match id:
 		"club":
@@ -177,13 +184,11 @@ func _load(id:String) -> void:
 			_frame(Vector3(.0,.936,.163),6.984,.648,-.228)
 		"machine":
 			area="north"
-			world.switch_zone("north")
 			world.tick(.001,.0,false)
 			var pivot:Vector3=world.vehicle.position if is_instance_valid(world.vehicle) else world.pos("field:0")
 			_frame(pivot+Vector3(.0,.61,.0),6.23,.512,-.757)
 		"shore":
 			area="island"
-			world.switch_zone("island",t.sea.trip.target)
 			_frame(Vector3(-1.1,.112,.927),18.64,.857,-.183)
 		"market":
 			var dock:=Market.new()
@@ -191,7 +196,6 @@ func _load(id:String) -> void:
 			_frame(Vector3(0,1.38,-.15),12.91,.515,-.118)
 		"campus":
 			area="north"
-			world.switch_zone("north")
 			_frame(world.pos("river_wheel")+Vector3(.0,1.105,.751),8.792,.556,-.34)
 		"lesson":
 			area="class"
@@ -214,11 +218,15 @@ func _frame(at:Vector3,size:float,pitch:float,orientation:float) -> void:
 
 func tick(delta:float) -> void:
 	if pending!="":
+		delay-=minf(delta,.05)
+		shade.modulate.a=move_toward(shade.modulate.a,1.,delta*9.)
+		if delay>0:return
 		var next:=pending
 		pending=""
 		_load(next)
 		return
 	if not ready:return
+	if shade.modulate.a>0:shade.modulate.a=move_toward(shade.modulate.a,0.,delta*(11. if U.reduced else 5.))
 	angle+=delta
 	if not world.display.less_motion():world._aim_yaw=yaw+.051*sin(angle*.271)
 	world.tick(delta,.0,false)

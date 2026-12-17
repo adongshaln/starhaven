@@ -31,7 +31,7 @@ const PAGES:=[
 		["库满与预留","预留挡住误献祭，做饭仍然能用。粮仓满了先清点库存，可交委托、做饭或出售。开工中的班次也会占仓位。","barn","看库存","altar"]
 	],
 	[
-		["看地图找同学和设施","按 M 打开当前区域的实景导览。点地标就能前往。来到北原后再按 M，可以点选 24 片地块。","ui_atlas","看地图","map"],
+		["看地图找同学和设施","按 M 打开当前区域的实景导览。点地标就能前往。来到北原后再按 M，可以点选 24 片地块。","ui_atlas","看地图","map",{"tour":0}],
 		["在哪里落地","按 B 选图纸。预览会检查每格地质、坡差、入口和通路。R 旋转，方向键微调，G 看地质，N 看夜景。确认前都能取消。","foundation","建设","build"],
 		["整理祭坛旁的小路","按 B 选地块整理，再选铺装。在俯视图框选几块石板，松开核对后收纳。收纳室能整组放回，也能只恢复一小段。","tile0","地块整理","outline",{"section":2}],
 		["重排河湾","右键点田或设施可搬迁、收纳和拆除。祭坛固定，旁边的空田能挪走。正在用的设施先等收工，有作物的田可预约末收后退耕。","arch","看收纳","stored"],
@@ -84,6 +84,10 @@ var page_no:=0
 var matches:=[]
 var reset:Button
 var query:=""
+var card:PanelContainer
+var topics:Array[Button]=[]
+var selected:=0
+var contents:ScrollContainer
 
 static func find_entries(words:String,section:int) -> Array:
 	var tokens:=words.strip_edges().replace("　"," ").to_lower().split(" ",false)
@@ -129,7 +133,7 @@ func render(h,args:Dictionary) -> void:
 	hint.tooltip_text="按斜杠键查找"
 	search.text_changed.connect(_search)
 	search.text_submitted.connect(_submit)
-	_search(search.text)
+	_search(search.text,int(args.get("index",0)))
 	h.footer("查看今日提醒",h.visit_ui.bind("duty",{"tab":0}),U.MINT)
 	h.footer("操作指南",h.visit_ui.bind("options",{"tab":2}),U.SOFT)
 	h.footer("返回",h.back,U.SOFT)
@@ -143,10 +147,11 @@ func _submit(value:String) -> void:
 	# An IME may commit its final characters with the same Enter key.
 	if value.strip_edges()!=query:_search(value)
 	if matches.is_empty() or query.is_empty():return
-	var data:Array=matches[0].entry
+	var data:Array=matches[selected].entry
 	desk.visit_ui(data[4],data[5] if data.size()>5 else {})
 
-func _search(words:String) -> void:
+func _search(words:String,index:=0) -> void:
+	topics.clear()
 	query=words.strip_edges()
 	desk.here.args.query=words
 	desk.scroll_area.scroll_vertical=0
@@ -157,18 +162,54 @@ func _search(words:String) -> void:
 	if matches.is_empty():
 		desk.inline_item(desk.body,"没有找到相符的条目","可以缩短关键词，或试试「浇水」「班表」「建设」「出海」。","ui_lens",U.MINT,91)
 		return
-	for result:Dictionary in matches:
+	var layout:=U.row(desk.body,19)
+	contents=U.scroll(layout,370)
+	contents.custom_minimum_size.x=342
+	contents.size_flags_horizontal=Control.SIZE_SHRINK_BEGIN
+	var links:=U.col(contents,6,true)
+	for i in matches.size():
+		var result:Dictionary=matches[i]
 		var entry:Array=result.entry
-		var tint:=U.SOFT
-		var lead:String=entry[0]
-		if query!="":
-			lead=TITLES[result.group]+"　·　"+lead
-			if result.idx==matches.front().idx:tint=U.MINT
-		var target:Callable=desk.visit_ui.bind(entry[4],entry[5] if entry.size()>5 else {})
-		var row:HBoxContainer=desk.inline_item(desk.body,lead,entry[1],entry[2],tint,71)
-		U.button(row,entry[3],target,U.IRIS,123,42)
+		var b:=U.button(links,entry[0],_read.bind(i),U.SOFT,0,44,15)
+		b.alignment=HORIZONTAL_ALIGNMENT_LEFT
+		b.tooltip_text=TITLES[result.group]+"  ·  "+str(entry[0])
+		b.clip_text=true
+		topics.append(b)
+	card=U.box(layout,U.SOFT,22,16,22)
+	U.grow(card)
+	_read(clampi(index,0,matches.size()-1))
+
+func _read(index:int) -> void:
+	if index<0 or index>=matches.size():return
+	selected=index
+	desk.here.args.index=index
+	for i in topics.size():
+		U.paint(topics[i],U.IRIS if i==index else U.SOFT,15,15)
+	contents.ensure_control_visible.call_deferred(topics[index])
+	U.remove_all(card)
+	var data:Array=matches[index].entry
+	var col:=U.col(card,11)
+	var head:=U.row(col,8)
+	U.tag(head,TITLES[matches[index].group],U.PAPER,U.IRIS,14)
+	U.spacer(head)
+	U.label(head,"%d / %d"%[index+1,matches.size()],15,U.MUTED,true)
+	var art:TextureRect=desk.miniatures.card(data[2],100,true)
+	art.size_flags_horizontal=Control.SIZE_SHRINK_CENTER
+	col.add_child(art)
+	U.label(col,data[0],21,U.INK,true)
+	U.wrap(col,data[1],16,U.INK)
+	U.grow(U.spacer(col,1,1),true)
+	var bar:=U.row(col,7)
+	U.button(bar,"‹",_read.bind(index-1),U.PAPER,50,43,22).disabled=index==0
+	U.button(bar,"›",_read.bind(index+1),U.PAPER,50,43,22).disabled=index==matches.size()-1
+	var args:Dictionary=data[5] if data.size()>5 else {}
+	U.grow(U.button(bar,data[3],desk.visit_ui.bind(data[4],args),U.IRIS,0,43,16))
+	U.appear(card,.12)
 
 func key(code:int) -> bool:
+	if not search.has_focus() and not matches.is_empty() and code in [KEY_UP,KEY_DOWN]:
+		_read(clampi(selected+(1 if code==KEY_DOWN else -1),0,matches.size()-1))
+		return true
 	if code==KEY_SLASH and not search.has_focus():
 		search.grab_focus()
 		search.select_all()

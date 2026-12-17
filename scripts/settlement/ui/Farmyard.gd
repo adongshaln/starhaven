@@ -315,7 +315,7 @@ func _convert() -> void:
 	if h.handle(result,true):
 		h.target_group=group
 		var site:String=t.farm.members(group).front()
-		h.place_area(h.land.content_zone(site),site)
+		await h.travel(h.land.content_zone(site),site)
 		h.land.update_layout()
 		var center:=Vector3.ZERO
 		for id in t.farm.members(group):center+=h.land.pos(id)

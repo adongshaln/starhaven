@@ -78,6 +78,9 @@ var _ambient_target_weights: Dictionary = {
 }
 
 var _ui_chime_player: AudioStreamPlayer = null
+# Keep a small pool of immutable bundled music between the title and
+# play. User-provided songs and per-player effects stay instance-local.
+static var _bundled_loops: Dictionary = {}
 var _stream_cache: Dictionary = {}
 var _custom_stream_cache: Dictionary = {}
 var _ui_chime_cache: Dictionary = {}
@@ -419,6 +422,10 @@ func load_wav_stream(res_path: String, loop_enabled: bool = true) -> AudioStream
 				_configure_wav_loop(cached_wav, loop_enabled)
 			return cached_wav
 
+	var shared := loop_enabled and res_path.begins_with("res://assets/audio/") and DisplayServer.get_name() != "headless"
+	if shared and res_path in _bundled_loops:
+		_stream_cache[res_path] = _bundled_loops[res_path]
+		return _stream_cache[res_path]
 	var stream: AudioStreamWAV = null
 	var abs_path: String = _resolve_disk_path(res_path)
 	var exists_on_disk: bool = FileAccess.file_exists(abs_path)
@@ -454,6 +461,10 @@ func load_wav_stream(res_path: String, loop_enabled: bool = true) -> AudioStream
 
 	_configure_wav_loop(stream, loop_enabled)
 	_stream_cache[res_path] = stream
+	if shared:
+		if _bundled_loops.size() >= 4:
+			_bundled_loops.erase(_bundled_loops.keys()[0])
+		_bundled_loops[res_path] = stream
 	return stream
 
 

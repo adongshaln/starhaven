@@ -7,6 +7,20 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const School=preload("res://scripts/settlement/School.gd")
 const OPENING:=[["arisu_maid","wood",0],["ako_dress","wood",0],["hoshino","stone",0],["hina_dress","water",1]]
 
+static func milestones(t) -> Array:
+	return [
+		["从麦田带回第一份粮","点金色麦穗，或把光标移到田上看下一步。",t.harvests>0,"sample_wheat","field"],
+		["让祭坛亮起来","选一份收成献上，点数能用来建设和买种。",t.flags.has("offered"),"heartstone","altar"],
+		["大家都有一碗汤","改建篝火，再用两份同种收成备好第一锅饭。",t.meals>0,"kitchen","kitchen"],
+		["给河湾引水","备好 90 点、4 木料。建井需一位同学施工一班。",t.achieved("well"),"well","build"],
+		["在北原开第一块田","可直接开出十六畦，或先整地再自己圈田。仓库和人手紧张时先种一行。",not t.layout.clearings.is_empty(),"surveying","north"]]
+
+static func completed(t) -> int:
+	var count:=0
+	for entry:Array in milestones(t):
+		if entry[2]:count+=1
+	return count
+
 static func recommended(t) -> Array:
 	var draft:=[]
 	if t.day!=1 or t.minute>=840 or not t.staff.strike.is_empty() or t.flags.has("legacy"):return draft

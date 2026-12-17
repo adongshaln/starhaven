@@ -51,7 +51,7 @@ func _link(change:Dictionary) -> void:
 	h.visit_ui("preserves",next,false)
 
 func _show_house() -> void:
-	h.place_area(h.land.content_zone("fruit_house"),"fruit_house")
+	await h.travel(h.land.content_zone("fruit_house"),"fruit_house")
 	var at:Vector3=h.land.pos("fruit_house")+Vector3.UP*1.379
 	var yaw:float=-int(t.layout.pieces.fruit_house.turn)*PI*.5+.574
 	h.land._set_shot(at,7.386,.441,yaw)

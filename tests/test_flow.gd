@@ -1,0 +1,66 @@
+extends "res://tests/test_breeze.gd"
+
+const Prefs=preload("res://scripts/settlement/view/VisualPrefs.gd")
+const Preview=preload("res://scripts/settlement/ui/PreviewBook.gd")
+const Steps=preload("res://scripts/settlement/FirstSteps.gd")
+const Registry=preload("res://scripts/settlement/StudentRegistry.gd")
+
+func run() -> void:
+	begin()
+	var book:=load(Preview.PATH) as Preview
+	verify(book!=null,"preview book present")
+	for id:String in Registry.get_all_ids():
+		var img:=Image.new()
+		var key:="student/"+id
+		verify(book.frames.has(key) and img.load_png_from_buffer(book.frames[key])==OK and img.get_used_rect().size.y>20,"portrait "+id)
+	for id:String in ["sample_wheat","ui_cottage","ui_atlas","ui_hammer","ui_glove","ui_coin","kitchen"]:
+		var img:=Image.new()
+		verify(img.load_png_from_buffer(book.frames[id])==OK and img.get_used_rect().get_center().y>54,"framed icon "+id)
+	verify(Prefs.render_scale(Vector2i(1280,800),1)==1.,"small display native")
+	verify(is_equal_approx(Prefs.render_scale(Vector2i(2560,1600),1),.65625),"retina scene budget")
+	verify(Prefs.render_scale(Vector2i(3456,2234),2)==1.,"explicit full-quality setting")
+	var initial:=t.save()
+	var shot:=[w._target,w._zoom,w._aim_pitch,w._aim_yaw]
+	await page("map",{"tour":0})
+	verify(h.atlas.step==0 and h.atlas.stages.size()==3,"map tour")
+	verify(not h.atlas.key(KEY_7),"unbound number")
+	h.atlas.key(KEY_RIGHT)
+	verify(h.atlas.step==1 and h.atlas.stages[1][0]=="altar","altar spotlight")
+	h.atlas.key(KEY_RIGHT)
+	verify(h.atlas.selected=="north" and not h.atlas._north_open(),"locked north")
+	h.atlas.key(KEY_ENTER)
+	h.atlas.key(KEY_ENTER)
+	verify(h.mode=="build" and h.here.args.focus=="well","travel requirement leads to well")
+	h.back()
+	verify(h.mode=="map" and h.atlas.selected=="north" and h.atlas.step==-1,"destination preserved")
+	h.atlas.key(KEY_H)
+	verify(not h.atlas.markers.visible,"pin toggle")
+	h.atlas.key(KEY_M)
+	verify(h.mode.is_empty() and shot==[w._target,w._zoom,w._aim_pitch,w._aim_yaw],"restore camera")
+	verify(initial==t.save(),"no simulation changes while browsing")
+	h.follow_advice()
+	verify(h.mode=="field" and h.farm_pages.fields.current=="plot0","one guided target")
+	h.close()
+	verify(Steps.completed(t)==0,"no automatic rewards")
+	verify(t.manual_one("plot0","harvest").ok and Steps.completed(t)==1,"milestone follows gameplay")
+	for i in 3:await page("duty",{"tab":0,"focus":i})
+	await page("help",{"tab":2,"index":1})
+	var reader:=h.journal_pages.manual
+	verify(reader.selected==1,"restore topic")
+	reader._search("地图")
+	verify(not reader.matches.is_empty(),"search map")
+	reader._submit("地图")
+	verify(h.mode=="map" and h.atlas.step==0,"replay map from handbook")
+	h.back()
+	verify(h.mode=="help" and reader.query=="地图","preserve search")
+	h.close()
+	t.built.well=1
+	h.travel("north")
+	await page("map",{"tour":0})
+	verify(h.atlas.pins.size()==24,"full grid")
+	for item:Array in h.atlas.pins:
+		verify(item[0].visible,"reachable north label "+item[0].text)
+	h.close()
+	await stop()
+	print("PASS" if not failed else "FAIL"," guidance and previews ",checks-failed,"/",checks)
+	quit(int(failed>0))

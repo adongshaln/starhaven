@@ -314,7 +314,7 @@ func refresh() -> void:
 		var start:bool=t.day==1 and t.minute<840 and t.staff.workers_in(t.day).is_empty()
 		goal_button.text=tip.title+"   ›"
 		goal_info.text=tip.text
-		stage_label.text="河湾值日簿"
+		stage_label.text="河湾值日簿    %d / 5"%Steps.completed(t)
 		duty_button.text=("开工前 · 看轮值建议" if not t.first_bell else "给下午安排值日") if start else "今日安排　·　查看值日簿"
 		U.paint(duty_button,U.SUN if start else U.MINT,14)
 	var task:=t.Terms.pending(t)
@@ -350,7 +350,7 @@ func refresh() -> void:
 	var r:=t.farm.ready_count()
 	var status:="成熟 %d    ·    缺水 %d    ·    "%[r,needed]
 	if t.minute>=1080:status="成熟 %d    ·    已过收工时间    ·    "%r
-	var short:="晚餐 %d / %d 锅"%[t.pots,t.required_meals()] if t.achieved("kitchen") else "点田收种，拖动可连做"
+	var short:="晚餐 %d / %d 锅"%[t.pots,t.required_meals()] if t.achieved("kitchen") else "点一畦作业，批量耕作请排班"
 	if t.minute>=1320:short="休息到明早"
 	group_text.text=status+short
 	if t.day==1 and not t.first_bell:group_text.text="8 点的第一班还没开始    ·    点「班表」安排同学"
@@ -564,13 +564,29 @@ func _original_goal() -> void:
 	elif key=="exam" and not t.papers.is_empty():visit_ui("exam",{"id":t.papers.keys()[0]})
 	else:visit_ui(key)
 
+# Transitions on explicit travel only. Planning and placement tools need
+# their temporary camera and zone synchronously during validation.
+func travel(zone:String,target:="") -> void:
+	if _scene_task:return
+	var blocked:bool=(not t.mine.is_empty() and zone!="mine") or (t.sea.away() and zone not in ["aboard","island"]) or (zone=="north" and not t.achieved("well") and not "loan" in t.farm.plots)
+	if blocked or (zone==land.zone and zone!="map") or DisplayServer.get_name()=="headless":
+		place_area(zone,target)
+		return
+	_scene_task=true
+	var passage=get_node("/root/ResidentShelf").passage
+	await passage.cover()
+	place_area(zone,target)
+	await get_tree().process_frame
+	await passage.reveal()
+	_scene_task=false
+
 func place_area(zone:String,target:="") -> void:
 	close()
 	if not t.mine.is_empty() and zone!="mine":_notice("先把矿车开回去",true);return
 	if t.sea.away() and zone not in ["aboard","island"]:_notice("等小船回到码头才能上岸",true);return
 	if zone=="north" and not t.achieved("well") and not "loan" in t.farm.plots:
 		_notice("修好引水井，才有通向北原的大路",true);return
-	if zone!=land.zone:land.switch_zone(zone,target)
+	if zone!=land.zone or zone=="map":land.switch_zone(zone,target)
 	elif target!="" and zone in ["home","north"]:land.focus_id(target)
 	elif zone in ["home","north"]:land.overview()
 	_area_buttons()
@@ -609,7 +625,7 @@ func _area_buttons() -> void:
 		var column:=U.col(row,6,true)
 		U.button(column,"北原图册",visit_ui.bind("north"),U.IRIS,0,40,15)
 		if t.active("shed"):U.button(column,"车道预览",show_road,U.MINT,0,40,15)
-		U.button(column,"返回河湾",place_area.bind("home"),U.SOFT,0,40,15)
+		U.button(column,"返回河湾",travel.bind("home"),U.SOFT,0,40,15)
 
 func _clear_hover() -> void:
 	_hover=""
@@ -844,7 +860,8 @@ func tick(delta:float) -> void:
 	if not reader.visible and not _deferred_view.is_empty():
 		var zone:=_deferred_view
 		_deferred_view=""
-		place_area(zone)
+		travel(zone)
+	if _scene_task:return
 	if not reader.visible and mode=="" and _pause_for_story:
 		_pause_for_story=false
 		if not t.book.unread.is_empty():read_event()

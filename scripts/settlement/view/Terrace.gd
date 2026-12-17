@@ -285,6 +285,7 @@ func fields(world,projection=null) -> void:
 func tick(view:Camera3D) -> void:
 	var meters_per_pixel:=view.size/maxf(1.,view.get_viewport().get_visible_rect().size.y)
 	for label:Label3D in labels:
-		label.visible=view.size>23.
-		label.pixel_size=18.*meters_per_pixel/54.
+		var show_label:=view.size>23.
+		if label.visible!=show_label:label.visible=show_label
+		if show_label and not is_equal_approx(label.pixel_size,meters_per_pixel/3.):label.pixel_size=meters_per_pixel/3.
 
