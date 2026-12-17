@@ -285,16 +285,20 @@ func festival_story() -> void:
 	pages.append(book._line("hoshino","嗯……那就慢慢吃吧。明天的事，明天再一起想。"))
 	book.log_scene("ST10",day,pages,"我们在新世界有了第一座会堂。")
 
-func buy_tractor() -> Dictionary:
-	if eligible_teacher()!="":return C.fail(eligible_teacher())
-	if not active("shed"):return C.fail("需要农机棚")
-	if tractor:return C.fail("镇上的拖拉机已入库")
-	var cost:=C.cost(C.TRANSFORM.tractor)
-	if missing(cost)!="":return C.fail(missing(cost))
-	pay(cost)
+func tractor_manufacture_issue() -> String:
+	if eligible_teacher()!="":return eligible_teacher()
+	if tractor:return "镇上的拖拉机已入库"
+	if not active("smeltery"):return "需要能使用的冶炼房"
+	if not active("shed"):return "需要农机棚存放拖拉机"
+	return missing(C.cost(C.TRANSFORM.tractor))
+
+func make_tractor() -> Dictionary:
+	var problem:=tractor_manufacture_issue()
+	if problem!="":return C.fail(problem)
+	pay(C.cost(C.TRANSFORM.tractor))
 	tractor=true
 	layout.revision+=1
-	return done("tractor","农机棚已停好一台拖拉机")
+	return done("tractor","冶炼房已造好拖拉机，停入农机棚")
 
 func removal_issue(id:String,clear_crop:=false) -> String:
 	if id=="altar":return "星穗祭坛是固定的镇心"

@@ -223,7 +223,7 @@ func afternoon():
 	if day==8:
 		for idx in 3:go(t.answer("arisu_maid",idx))
 		go(t.grade_exam("arisu_maid"))
-		go(t.buy_tractor())
+		go(t.make_tractor())
 	if t.farm.plots.plot0.crop=="":plant(starter)
 	until(14)
 	if day in [4,7,9,14]:roundtrip()

@@ -120,13 +120,19 @@ func manual_quote(ids:Array,job:String,crop:="") -> Dictionary:
 		if job=="fertilize" and items.humus<=picked.size():break
 		if job=="water" and copper_can and not picked.is_empty() and _contiguous(picked.back(),id,positions):run+=1
 		else:run=1
-		if run%3!=0:wait+=5
+		if run%3!=0:wait+=4 if job=="water" and copper_can and ids.size()==1 else 5
 		ends.append(wait)
 		picked.append(id)
 	if picked.is_empty():return C.fail(err)
 	if job=="calendar":crop=by_plot[picked.front()]
 	return {"ok":true,"ids":picked,"ends":ends,"crop":crop,"job":job,"by_plot":by_plot,"varieties":varieties,"cost":cost,"minutes":wait,"at":minute+wait,"message":""}
 
+## All direct player inputs resolve exactly one selected bed.
+func manual_one(id:String,job:String,crop:="") -> Dictionary:
+	if id=="" or id not in farm.plots:return C.fail("请先选择一畦田")
+	return manual([id],job,crop)
+
+## Internal sequence runner for deterministic campaign replays, not a player control.
 func manual(ids:Array,job:String,crop:="") -> Dictionary:
 	if engine==null or not manual_order.is_empty():return C.fail("正在作业")
 	if crop=="":crop=farm.selected

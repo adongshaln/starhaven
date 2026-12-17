@@ -227,7 +227,8 @@ func dense_routes():
 		t.projects["field:0"].remaining=0
 		good(t.complete_project("field:0"))
 		build_now("shed")
-		good(t.buy_tractor())
+		build_now("smeltery")
+		good(t.make_tractor())
 		good(t.expand("canal","n0"))
 		t.projects["canal:n0"].remaining=0
 		good(t.complete_project("canal:n0"))

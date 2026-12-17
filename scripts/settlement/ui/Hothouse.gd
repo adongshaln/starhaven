@@ -14,7 +14,6 @@ var seed:=""
 var mode:="smart"
 var crop_buttons:Dictionary={}
 var tools:Dictionary={}
-var bulk_buttons:Dictionary={}
 var summary:Label
 var time:Label
 var header:Label
@@ -76,9 +75,7 @@ func _build() -> void:
 	detail=U.wrap(facts,"",14,U.IRIS)
 	todo=U.button(facts,"",_one,U.IRIS,0,42)
 	U.line(facts)
-	U.label(facts,"整棚照料",16,U.INK,true)
-	for op:String in VERBS:
-		bulk_buttons[op]=U.button(facts,"",_all.bind(op),U.MINT,0,38,14)
+	U.wrap(facts,"老师每次只照料一畦。同学可从班表照料温室。",14,U.MUTED)
 	summary=U.wrap(facts,"",14,U.MUTED)
 	var bar:=U.box(controls,U.PAPER,12,9,17,U.LINE,6)
 	U.place(bar,.5,1.,-260,-91,520,66)
@@ -132,35 +129,21 @@ func _redraw() -> void:
 	todo.text=VERBS.get(act,"")+"这一畦" if error=="" else (error if error.length()<=12 else "暂不可用")
 	if act=="calendar" and error=="":todo.text="按历播"+C.name_of(t.rotation.next_seed(t,current))
 	todo.tooltip_text=error
-	for op:String in VERBS:
-		var calendar:=op=="sow" and mode=="smart" and "glass" in t.rotation.plans
-		var q:=t.manual_quote(t.farm.members("glass"),"calendar" if calendar else op,seed)
-		var count:int=q.ids.size() if q.ok else 0
-		var button:Button=bulk_buttons[op]
-		button.disabled=not q.ok
-		button.text="%s %d 畦"%["按历播种" if calendar else VERBS[op],count]+("　%d 分钟"%q.minutes if q.ok else "")
-		if q.ok and q.cost:button.text+="  -%d 点"%q.cost
-		button.tooltip_text=q.message
 	summary.text="棚内不接雨。明晨喷灌 %d 畦。"%t.farm.water_report(t,t.day+1).groups.get("glass",[]).size()
 	name_tag.text="左键照料　·　右键查看田况　·　Q / E 转动视角"
 
-func _work(ids:Array,op:String) -> void:
+func _work(id:String,op:String) -> void:
 	if op not in VERBS and op!="calendar":return
-	var result:=t.manual(ids,op,seed)
+	var result:=t.manual_one(id,op,seed)
 	if h.handle(result,false,false):
-		if not t.manual_quote(t.farm.members("glass"),mode,seed).ok:mode="smart"
-		for id:String in result.ids:
-			var at:=room.position_for(id)
-			if op=="water":world._water(at)
-			if op=="harvest":world._fly(result.crop,at+Vector3.UP*.33,at+Vector3(.15,1.02,1.79))
+		var at:=room.position_for(id)
+		if op=="water":world._water(at)
+		if op=="harvest":world._fly(result.crop,at+Vector3.UP*.33,at+Vector3(.15,1.02,1.79))
 	_redraw()
 	name_tag.text=result.message
 
 func _one() -> void:
-	_work([current],_op(current))
-
-func _all(op:String) -> void:
-	_work(t.farm.members("glass"),"calendar" if op=="sow" and mode=="smart" and "glass" in t.rotation.plans else op)
+	_work(current,_op(current))
 
 func event(e:InputEvent) -> void:
 	if e is InputEventKey and e.pressed and not e.echo:

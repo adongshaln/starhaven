@@ -13,7 +13,8 @@ func prepare(lots:=2):
 	t.tasks.milestones["3"]=1
 	build_now("barn")
 	build_now("shed")
-	good(t.buy_tractor())
+	build_now("smeltery")
+	good(t.make_tractor())
 	t.staff.pupils[DRIVER].cert=true
 	t.staff.drivers.append(DRIVER)
 	t.staff.auto_feed=true

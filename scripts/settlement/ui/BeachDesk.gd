@@ -32,7 +32,6 @@ var mode_label:Label
 var report:Label
 var details:Label
 var one:Button
-var all:Dictionary={}
 var build_box:Control
 var permit:Button
 var preview:={}
@@ -147,7 +146,6 @@ func _change(key:String,focus:=true) -> void:
 func _farm() -> void:
 	seeds.clear()
 	tools.clear()
-	all.clear()
 	var menu:=_side(false,196,527)
 	U.label(menu,"　"+C.SEASONS[C.season(t.day)]+"　·　种子袋",17,U.IRIS,true)
 	for crop:String in C.CROPS:
@@ -167,10 +165,7 @@ func _farm() -> void:
 	details=U.wrap(field,"",15,U.INK)
 	one=U.button(field,"",_single,U.IRIS,0,42)
 	U.line(field)
-	U.label(field,"全田照料",16,U.INK,true)
-	for op:String in VERBS:
-		all[op]=U.button(field,"",_batch.bind(op),U.MINT,0,38,14)
-	U.line(field)
+	U.wrap(field,"老师每次只照料一畦。",14,U.MUTED)
 	report=U.wrap(field,"",14,U.MUTED)
 	U.spacer(field)
 	U.button(field,"回到田边",_view.bind("farm"),U.SOFT,0,36,14)
@@ -230,16 +225,6 @@ func _fields() -> void:
 		details.text="打开布置页，\n放回收好的田框。"
 		one.disabled=true
 		one.text="无田可用"
-	for code:String in VERBS:
-		var ids:=camp.fields_for(code,t,seed)
-		var plan:=camp.labor(t,ids,code,seed)
-		var b:Button=all[code]
-		b.text="%s %d 畦"%[VERBS[code],ids.size()]
-		b.disabled=not plan.ok
-		if plan.ok:
-			b.text+="　%d 分钟"%plan.minutes
-			if plan.cost:b.text+="  -%d 点"%plan.cost
-		b.tooltip_text=plan.get("message","")
 	var next_day:=t.day+1
 	var auto:=camp.spray_limit(next_day,t.forecast(next_day))
 	report.text="田边存粮 %d / %d　·　堆肥 %d\n明晨%s"%[farm.count(),camp.capacity(),farm.materials.get("humus",0),
@@ -247,21 +232,17 @@ func _fields() -> void:
 
 func _single() -> void:
 	if current=="" or _op(current) not in VERBS:return
-	_work([current],_op(current))
+	_work(current,_op(current))
 
-func _batch(code:String) -> void:
-	_work(camp.fields_for(code,t,seed),code)
-
-func _work(ids:Array,code:String) -> void:
-	var crops:Dictionary={}
-	for id in ids:crops[id]=camp.farm.plots[id].crop
-	var result:=camp.hand(t,ids,code,seed)
+func _work(id:String,code:String) -> void:
+	if id not in camp.farm.plots:return
+	var crop:String=camp.farm.plots[id].crop
+	var result:=camp.hand(t,[id],code,seed)
 	if result.ok:
 		h._tone({"water":"watering","harvest":"reap","sow":"handful","fertilize":"soil_step"}[code])
-		for id in ids:
-			var p:Vector3=room.pieces[id].position
-			if code=="water":w._water(p)
-			if code=="harvest":w._fly(crops[id],p+Vector3.UP*.34,p+Vector3(.45,1.234,1.524))
+		var p:Vector3=room.pieces[id].position
+		if code=="water":w._water(p)
+		if code=="harvest":w._fly(crop,p+Vector3.UP*.34,p+Vector3(.45,1.234,1.524))
 		if action!="smart" and camp.fields_for(action,t,seed).is_empty():action="smart"
 		_update()
 		_fields()

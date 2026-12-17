@@ -37,7 +37,7 @@ static func recommended(t) -> Array:
 static func _step(name:String,text:String,action:String,spot:="",args:Dictionary={},icon:="duty_book") -> Dictionary:
 	return {"title":name,"text":text,"action":action,"spot":spot,"args":args,"icon":icon}
 
-static func _batch(t,ids:Array,operation:String,seed:="wheat") -> Dictionary:
+static func _field_step(t,ids:Array,operation:String,seed:="wheat") -> Dictionary:
 	var first:String=ids[0]
 	var p:Dictionary=t.farm.plots[first]
 	var name:=C.name_of(p.crop) if not p.crop.is_empty() else C.name_of(seed)
@@ -46,17 +46,17 @@ static func _batch(t,ids:Array,operation:String,seed:="wheat") -> Dictionary:
 	var art:String="sample_"+(p.crop if p.crop!="" else seed)
 	match operation:
 		"harvest":
-			title="%s熟了"%name if ids.size()==1 else "先收成熟的 %d 畦"%ids.size()
+			title="收一畦"+name
 			note="点金色麦穗收粮。首班可先安排。" if not t.flags.has("offered") else "收成可以留作晚餐，也能去祭坛换点数。"
 		"water":
-			title="试种田在等水" if p.trial>0 else "给 %d 畦浇水"%ids.size()
+			title="试种田在等水" if p.trial>0 else "给这一畦浇水"
 			note="浅色土还干着。点幼苗浇水，试种麦半小时后成熟。" if p.trial>0 else "18 点前让土壤湿润。错过只会晚熟，作物还在。"
 			art="watering_can"
 		"sow":
 			title="补种明天的小麦"
 			note="小麦可以免费留种。播下后再浇水，明早会有收成。"
 	if operation=="harvest" and not t.flags.has("offered") and name=="小麦":title="麦子熟了"
-	return _step(title,note,"batch",first,{"ids":ids,"job":operation,"seed":seed},art)
+	return _step(title,note,"field_action",first,{"id":first,"job":operation,"seed":seed},art)
 
 static func _market(t,keep:int,avoid_carrot:=false,minimum:=0) -> Dictionary:
 	var order:=C.CROPS.keys()
@@ -136,13 +136,13 @@ static func advice(t) -> Dictionary:
 	if not got:
 		var offer:=_market(t,0)
 		if not offer.is_empty():return offer
-		if not ripe.is_empty():return _batch(t,[ripe[0]],"harvest")
+		if not ripe.is_empty():return _field_step(t,[ripe[0]],"harvest")
 	if not kitchen and got and t.points>=30:
 		return _step("篝火旁的空地","花 30 点建食堂。可直接选用原址，饭菜需要两份同种收成。","build_at","kitchen",{"id":"kitchen"},"kitchen")
-	if not wet.is_empty() and t.minute<1080:return _batch(t,wet,"water")
+	if not wet.is_empty() and t.minute<1080:return _field_step(t,wet,"water")
 	if not ripe.is_empty() and (not kitchen or not has_meal or t.day==1):
 		var a:String=t.farm.plots[ripe[0]].group
-		return _batch(t,ripe.filter(func(id):return t.farm.plots[id].group==a),"harvest")
+		return _field_step(t,ripe.filter(func(id):return t.farm.plots[id].group==a),"harvest")
 	var required:int=maxi(0,t.required_meals()-t.pots)*2 if kitchen and t.minute<1320 else 0
 	if kitchen and not has_meal and t.meal_crop(required)!="":
 		var food:String="carrot" if t.farm.quantity("carrot")>=required+2 else t.meal_crop(required)
@@ -167,8 +167,8 @@ static func advice(t) -> Dictionary:
 				if id in local and not id in delegated:delegated.append(id)
 			if delegated.size()==local.size():
 				return _step("等到 "+C.clock(horizon)+" 收工","%s已排了浇水班，预计能照料剩下的 %d 畦。到收工后复查。"%[C.name_of(o.who),local.size()],"bell",o.who,{"at":horizon},"watering_can")
-		return _batch(t,local.filter(func(id):return id not in delegated),"water")
-	if not ripe.is_empty():return _batch(t,ripe,"harvest")
+		return _field_step(t,local.filter(func(id):return id not in delegated),"water")
+	if not ripe.is_empty():return _field_step(t,ripe,"harvest")
 	var target:="kitchen" if not kitchen else ("well" if not t.achieved("well") else "north")
 	var cost:Dictionary=C.cost(C.PROJECTS[target]) if target!="north" else t.lot_cost()
 	if target=="north":
@@ -181,7 +181,7 @@ static func advice(t) -> Dictionary:
 	if t.points<cost.cost:
 		var sale:=_market(t,required if t.meal_crop(required)!="" else 0,false,cost.cost-t.points)
 		if not sale.is_empty():return sale
-	if not empty.is_empty() and t.minute<1035:return _batch(t,empty,"sow")
+	if not empty.is_empty() and t.minute<1035:return _field_step(t,empty,"sow")
 	var lack:=""
 	for key in ["wood","stone"]:
 		if int(t.items[key])>=int(cost.get(key,0)):continue

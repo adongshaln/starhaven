@@ -9,7 +9,8 @@ func prepare():
 	start()
 	unlock()
 	build_now("shed")
-	good(t.buy_tractor())
+	build_now("smeltery")
+	good(t.make_tractor())
 	t.staff.pupils[DRIVER].cert=true
 	t.staff.drivers.append(DRIVER)
 
@@ -211,8 +212,51 @@ func planning_warning():
 	good(t.road_plan("n0"),"free after undo")
 	check(t.layout._cells.north.size()>0,"audit cannot mutate live occupancy")
 
+func player_and_machine_boundaries():
+	start()
+	# Player inputs cannot encode a sweep. One tap leaves the neighboring bed unchanged.
+	var untouched:Dictionary=t.farm.plots.plot1.duplicate(true)
+	bad(t.manual_one("plot0,plot1","harvest"),"reject a combined bed identifier")
+	good(t.manual_one("plot0","harvest"))
+	check(t.farm.plots.plot1.crop==untouched.crop and t.farm.plots.plot1.wet==untouched.wet,"manual harvest only changes the selected bed")
+	good(t.manual_one("plot0","sow","wheat"))
+	check(t.farm.plots.plot1.crop==untouched.crop and t.farm.plots.plot1.wet==untouched.wet,"manual sow only changes the selected bed")
+	t.items.water=2
+	var dry:=t.bottle_one_quote("garden","plot2")
+	good(dry,"stored water offers one bed")
+	check(dry.get("ids",[])==["plot2"],"no stored-water row sweep")
+	good(t.bottled_water_one("garden","plot2"))
+	var remaining:int=t.items.water
+	bad(t.bottled_water_one("garden","plot2"),"stale confirmation cannot move to another bed")
+	check(t.items.water==remaining and remaining==1 and not t.farm.plots.plot4.wet,"one stored water, one bed, one hand-water record")
+	check(t.ledger.hand==1 and t.ledger.student==0,"stored water counts as player hand watering")
+
+	start()
+	unlock()
+	build_now("shed")
+	var before:int=t.points
+	bad(t.make_tractor(),"cannot manufacture without a smeltery")
+	check(not t.tractor and t.points==before,"blocked manufacture spends nothing")
+	build_now("smeltery")
+	for job:String in ["plant","reap"]:
+		var request:={"job":job,"crop":"wheat","group":"n0"}
+		check(t.staff.qualification(t,DRIVER,request).contains("驾驶证"),"unlicensed "+job)
+		t.staff.pupils[DRIVER].cert=true
+		check(t.staff.qualification(t,DRIVER,request).contains("拖拉机"),"licensed but no machine "+job)
+		t.staff.pupils[DRIVER].cert=false
+	before=t.points
+	good(t.make_tractor())
+	check(t.tractor and before-t.points==int(C.TRANSFORM.tractor.cost),"manufacture pays once")
+	bad(t.make_tractor(),"duplicate manufacture rejected")
+	check(t.points==before-int(C.TRANSFORM.tractor.cost),"no duplicate manufacturing charge")
+	save_load()
+	check(t.tractor,"owned tractor survives reload")
+	for job:String in ["plant","reap"]:
+		check(t.staff.qualification(t,DRIVER,{"job":job,"crop":"wheat","group":"n0"}).contains("驾驶证"),"owned machine without license "+job)
+
 func run():
 	SLOT="user://qa__tractor.json"
+	player_and_machine_boundaries()
 	path_on_all_lots()
 	fences()
 	active()

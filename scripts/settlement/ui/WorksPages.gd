@@ -244,7 +244,8 @@ func property(args:Dictionary) -> void:
 		U.grow(U.button(actions,"海图室",h.chart_room,U.SUN,94,42))
 		U.grow(U.button(actions,"联岛议事",h.visit_ui.bind("council"),U.MINT,102,42))
 	if service and kind=="shed":U.grow(U.button(actions,"车道预览",h.show_road,U.MINT,103,42))
-	if kind=="shed" and not t.tractor:U.grow(U.button(actions,"购置拖拉机　900 点",_buy_tractor,U.SUN,110,42))
+	if kind in ["shed","smeltery"] and not t.tractor:
+		U.grow(U.button(actions,"去冶炼房看农机" if kind=="shed" else "制造农机",h.visit_ui.bind("mines",{"tab":1}),U.SUN,110,42))
 	if kind in t.tasks.news.PROGRAMS:h.paragraph("使用效果　"+t.tasks.news.PROGRAMS[kind][7],U.IRIS)
 	h.section("地块调整")
 	var reason:=t.removal_issue(id)
@@ -257,9 +258,6 @@ func property(args:Dictionary) -> void:
 
 func _retire(id:String) -> void:
 	h.handle(t.retire(id),true)
-
-func _buy_tractor() -> void:
-	if h.handle(t.buy_tractor()):h.redraw()
 
 func remove(args:Dictionary) -> void:
 	var id:String=args.id

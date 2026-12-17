@@ -276,17 +276,7 @@ func _active() -> void:
 	var lead:HBoxContainer=h.inline_item(h.body,R.formula(stored.steps),status+"　·　"+note,"lesson_farm",U.MINT,68)
 	U.button(lead,"调整顺序",_go.bind(0),U.PAPER,102,39,15)
 	var members:=t.farm.members(group)
-	var care:=members.filter(func(id):return t.farm.plots[id].crop!="" and not t.farm.plots[id].ready)
-	var batch:=U.row(h.body,8)
-	for job:String in ["harvest","calendar","water"]:
-		var chosen:Array=care if job=="water" else members
-		var quote:=t.manual_quote(chosen,job)
-		var label:String={"harvest":"收获","calendar":"按历播种","water":"补水"}[job]
-		var count:int=quote.ids.size() if quote.ok else 0
-		var btn:=U.button(batch,label+"　%d 畦"%count,h.visit_ui.bind("batch",{"ids":chosen,"job":job,"seed":t.farm.selected}),U.IRIS if job=="calendar" else U.MINT,0,42)
-		btn.disabled=not quote.ok
-		btn.tooltip_text=quote.message if not quote.ok else "%d 分钟，种子 %d 点"%[quote.minutes,quote.cost]
-		U.grow(btn)
+	h.paragraph("点开一畦可亲自按历播种或照料；整区安排交给同学。")
 	var grid:=_grid(group)
 	for id in members:
 		var p:Dictionary=t.farm.plots[id]

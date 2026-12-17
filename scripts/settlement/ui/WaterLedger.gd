@@ -74,7 +74,7 @@ func open(host,args:Dictionary) -> void:
 	var headings:=["明晨水分","已装 %d  ·  收纳 %d"%[devices.size(),spare.size()],"安装与升级"]
 	for i in 3:h.tab(headings[i],_page.bind(i),tabs==i)
 	anchor=args.get("row","")
-	pour=t.bottle_quote(group,anchor) if tabs==0 and t.items.water>0 else {}
+	pour=t.bottle_one_quote(group,anchor) if tabs==0 and t.items.water>0 else {}
 	_region()
 	match tabs:
 		0:_weather()
@@ -151,11 +151,11 @@ func _weather() -> void:
 	if t.items.water>0:
 		var plan:=pour
 		var opt:=U.row(stats,6)
-		var caption:="储水浇一行　·　%d 畦"%plan.ids.size() if plan.ok else "储水浇一行"
+		var caption:="储水浇这一畦"
 		var bottle:=U.button(opt,caption,_bottle,U.PAPER,0,39,14)
 		U.grow(bottle)
 		if plan.ok and plan.choices.size()>1:
-			U.button(opt,"换一行",_next_row,U.CUSTARD,82,39,14).tooltip_text="只切换预览，不消耗储水。"
+			U.button(opt,"换一畦",_next_water_bed,U.CUSTARD,82,39,14).tooltip_text="只切换预览，不消耗储水。"
 		bottle.disabled=not plan.ok
 		if plan.ok:
 			var slots:=PackedStringArray()
@@ -260,7 +260,7 @@ func _schemes() -> void:
 		action.disabled=target==""
 	h.paragraph("先在田里比较覆盖，确认后选择合格的同学安装。开工时扣工料，完工后的次晨开始供水。")
 
-func _next_row() -> void:
+func _next_water_bed() -> void:
 	if not pour.get("ok",false):return
 	var next:=posmod(int(pour.selected)+1,pour.choices.size())
 	h.here.args.row=pour.choices[next].front()
@@ -268,7 +268,7 @@ func _next_row() -> void:
 
 func _bottle() -> void:
 	if not pour.get("ok",false):return
-	if h.handle(t.bottled_water(group,anchor,pour.ids)):h.here.args.erase("row")
+	if h.handle(t.bottled_water_one(group,str(pour.ids.front()))):h.here.args.erase("row")
 	h.redraw()
 
 func _device(index:int,op:String) -> void:

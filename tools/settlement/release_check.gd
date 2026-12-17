@@ -129,14 +129,11 @@ func book_tour(t,h) -> void:
 	await click("田况本")
 	if h.mode!="field" or h.current_plot!="plot2":fail("field pin to dry plot");return
 	await capture("pack_field")
-	await key(KEY_SPACE)
-	await click("只选缺水")
-	await click("浇水 1 畦")
-	if h.mode!="batch":fail("dry selection count");return
-	await capture("pack_batch")
+	await click("缺水")
+	if h.mode!="field" or h.current_plot!="plot2":fail("find a single dry bed");return
 	await click("关闭")
 	await key(KEY_6)
-	if h.river.lens.active or t.farm.plots.plot2.wet:fail("checking the batch watered a plot");return
+	if h.river.lens.active or t.farm.plots.plot2.wet:fail("inspection watered a bed");return
 	await key(KEY_F)
 	await click("木石与加工品")
 	await click("铜锭")
@@ -251,7 +248,7 @@ func journey() -> void:
 			if advice.is_empty() or h.mode!="":fail("guide interrupted");return
 			await click(advice.title)
 			match advice.action:
-				"batch":await click("确认")
+				"field_action":await click("照料这一畦")
 				"sale":
 					await capture("pack_sacrifice")
 					await click("确认献祭")
@@ -701,9 +698,7 @@ func northern_fields(t,h) -> void:
 	if h.mode!="field" or h.farm_pages.fields.current!=plots[9]:fail("3D bed address");return
 	await capture("pack_selected_field")
 	await key(KEY_R)
-	if not h.farm_pages.fields.choosing or h.farm_pages.fields.marked!=t.row_items(plots[9]) or h.farm_pages.fields.marked.size()!=4:fail("plot to physical row");return
-	await capture("pack_selected_row")
-	await key(KEY_ESCAPE)
+	if h.mode!="field" or h.farm_pages.fields.current!=plots[9]:fail("field remains on one bed");return
 	await key(KEY_ESCAPE)
 	if h.mode!="lot" or h.works_pages.atlas.details.chosen!=plots[9]:fail("back to selected 3D bed");return
 	await click("关闭")

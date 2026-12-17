@@ -76,7 +76,6 @@ var _measured:=""
 var _walk_keys:=Vector2.ZERO
 var _start_drag:=Vector2.ZERO
 var _last_click:=Vector2.ZERO
-var _batch:=[]
 var _stage_return:=false
 var _ignored:=false
 var _deferred_view:=""
@@ -388,7 +387,6 @@ func visit_ui(which:String,args:Dictionary={},push:=true) -> void:
 	if notices.visible:_set_note()
 	_drag=false
 	_tap=""
-	_batch.clear()
 	U.remove_all(shade)
 	shade.color=U.DIM
 	page_keys=Callable()
@@ -434,7 +432,6 @@ func close() -> void:
 	_clear_hover()
 	_drag=false
 	_tap=""
-	_batch.clear()
 	_measured=""
 	refresh()
 
@@ -504,7 +501,7 @@ func follow_advice() -> void:
 			var id:String=hint.args.id
 			_controller=preload("res://scripts/settlement/ui/Planning.gd").new()
 			_controller.enter(self,"build",id,t.layout.candidate(id))
-		"batch":
+		"field_action":
 			if hint.spot in t.farm.plots:
 				target_group=t.farm.plots[hint.spot].group
 				current_plot=hint.spot
@@ -512,7 +509,7 @@ func follow_advice() -> void:
 					var zone:String=t.layout.pieces[hint.spot].zone
 					if zone!=land.zone:place_area(zone,hint.spot)
 					else:land.focus_id(hint.spot,10.887)
-			visit_ui("batch",hint.args)
+			visit_ui("field",{"id":hint.spot,"suggestion":hint.args})
 		_:visit_ui(hint.action,hint.args)
 
 func _original_goal() -> void:
@@ -655,7 +652,7 @@ func _click(id:String) -> void:
 		if operation in ["locked","inspect"] or action_kind=="look":
 			visit_ui("field",{"id":id})
 			return
-		handle(t.manual([id],operation))
+		handle(t.manual_one(id,operation))
 		return
 	if id in t.orchard.trees:
 		if action_kind in ["water","harvest"]:handle(t.orchard.manual(t,id,action_kind))
@@ -675,25 +672,6 @@ func _click(id:String) -> void:
 	elif id in C.PROJECTS and not t.active(id):visit_ui("build",{"focus":id})
 	else:visit_ui("property",{"id":id})
 
-func _batch_drag(from:Vector2,to:Vector2) -> void:
-	if _tap=="" or not _tap in t.farm.plots or _operation(_tap) in ["locked","inspect"]:return
-	var group:String=t.farm.plots[_tap].group
-	var p:Vector3=land.ground(to,.217)
-	var a:Vector3=land.pos(_tap)
-	var area:=Rect2(Vector2(a.x,a.z),Vector2(p.x-a.x,p.z-a.z)).abs().grow(1.31)
-	_batch.clear()
-	for id in t.farm.members(group):
-		if not id in t.layout.pieces:continue
-		var b:Vector3=land.pos(id)
-		if not area.has_point(Vector2(b.x,b.z)):continue
-		if _operation(_tap)=="calendar" and t.direct_issue(id,"calendar","")!="":continue
-		_batch.append(id)
-	land.call("highlight",_batch) if land.has_method("highlight") else null
-	if _batch.size()>=2:
-		var q:=t.manual_quote(_batch,_operation(_tap))
-		if q.ok:_tip("选择 %d 畦　·　需 %d 分钟　·　%s 完成"%[q.ids.size(),q.minutes,C.clock(q.at)],to)
-		else:_tip(q.message,to)
-
 func _tip(msg:String,at:Vector2) -> void:
 	if msg=="":hovers.hide();return
 	if hover_words.text!=msg:
@@ -705,17 +683,13 @@ func _tip(msg:String,at:Vector2) -> void:
 
 func _release_mouse(at:Vector2) -> void:
 	if not _tap.is_empty():
-		var last:=_tap
-		if _batch.size()>=2 and last in t.farm.plots:
-			visit_ui("batch",{"ids":_batch.duplicate(),"job":_operation(last),"seed":t.farm.selected})
-		elif _tap==_street_pick(at):_click(_tap)
+		if _last_click.distance_to(at)<6. and _tap==_street_pick(at):_click(_tap)
 	elif action_kind=="edit" and not river.lens.active and _last_click.distance_to(at)<6. and _street_pick(at)=="" and land.zone in ["home","north"]:
 		var cell:=Board.cell(land.ground(at,0.0))
 		if t.layout.open_zone(land.zone,cell):
 			var district:=Board.home_district(cell) if land.zone=="home" else "n"+str(Board.at_lot(cell))
 			visit_ui("farmland",{"group":district,"at":cell})
 	_tap=""
-	_batch.clear()
 	if land.has_method("highlight"):land.highlight([])
 	_clear_hover()
 
@@ -798,7 +772,8 @@ func _unhandled_input(e:InputEvent) -> void:
 			land.pan(-e.relative*land.camera.size/maxf(root.size.y,1))
 			_clear_hover()
 		elif not _tap.is_empty() and e.button_mask&MOUSE_BUTTON_MASK_LEFT:
-			_batch_drag(_last_click,e.position)
+			if _last_click.distance_to(e.position)>=6.:_tap=""
+			_clear_hover()
 		else:_drag=false
 	elif mode=="" and e is InputEventMagnifyGesture:
 		land.zoom((1.-e.factor)*13.0)
@@ -849,9 +824,9 @@ func tick(delta:float) -> void:
 		next_summary=false
 		visit_ui("morning")
 	if mode=="" and not reader.visible and land.zone in ["home","north"]:
-		if _tap!="" and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):_tap="";_batch.clear()
+		if _tap!="" and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):_tap=""
 		if _drag and not (Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT) or Input.is_mouse_button_pressed(MOUSE_BUTTON_MIDDLE)):_drag=false
-		if not _drag and _batch.size()<2:
+		if not _drag and _tap.is_empty():
 			if get_viewport().gui_get_hovered_control()==null and root.get_local_mouse_position().x>2.:
 				var mouse:=root.get_local_mouse_position()
 				_hover=_street_pick(mouse)

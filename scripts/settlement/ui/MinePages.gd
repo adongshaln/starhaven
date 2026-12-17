@@ -136,9 +136,18 @@ func _works() -> void:
 	var shelf:=U.row(h.body,11)
 	for job:String in ["smelt_c","smelt_i","can"]:_recipe(shelf,job,active)
 	U.wrap(h.body,"每班只开一炉，最多炼两批。开工时按现有材料取料，收工后入仓。可提前排班，记得在开炉前把矿石带回镇。",14)
+	var machine_note:="已入库。持证同学可排机播或机收，一台农机每班只做一项作业。" if t.tractor else "冶炼房制造，农机棚存放；机播、机收都需要持证同学。"
+	var machine:HBoxContainer=h.inline_item(h.body,"农机 · 拖拉机",machine_note,"tractor",U.MINT,65)
+	var make:=U.button(machine,"已制造" if t.tractor else "制造 · %d 点"%C.TRANSFORM.tractor.cost,_make_tractor,U.SUN,145,40,15)
+	var reason:=t.tractor_manufacture_issue()
+	make.disabled=reason!=""
+	make.tooltip_text=reason
 	h.footer("查看班表",h.visit_ui.bind("staff"),U.SOFT)
 	h.footer("去采矿",_choose_route.bind({"tab":0}),U.MINT)
 	h.footer("喷头配方与安装",h.visit_ui.bind("irrigation"))
+
+func _make_tractor() -> void:
+	if h.handle(t.make_tractor(),true):h.redraw()
 
 func _recipe(row:Node,job:String,running:bool) -> void:
 	var can:=job=="can"
@@ -161,7 +170,7 @@ func _recipe(row:Node,job:String,running:bool) -> void:
 	col.add_child(art)
 	U.label(col,("每把　" if can else "每批　")+C.pretty(recipe[0]),14,U.INK,true)
 	var note:String=available.message
-	if can and (available.ok or complete):note="浇一行相邻的三畦只用十分钟。"
+	if can and (available.ok or complete):note="老师每次只浇一畦，铜壶将用时从 5 分钟缩短至 4 分钟。"
 	if not running and not complete:note+="　先建好冶炼房。"
 	var info:=U.wrap(col,note,14,U.DANGER if not available.ok and not complete else U.MUTED)
 	info.custom_minimum_size.y=65.

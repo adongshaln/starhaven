@@ -329,7 +329,8 @@ func atomic_rejections():
 	good(b0)
 	good(b1)
 	build_now("shed")
-	good(t.buy_tractor())
+	build_now("smeltery")
+	good(t.make_tractor())
 	t.staff.pupils.arisu_maid.cert=true
 	t.staff.drivers=["arisu_maid"]
 	var lane_plan:=t.retrofit_plan("n0")

@@ -17,7 +17,7 @@ func dispatch(input:Dictionary) -> Dictionary:
 func follow(step:Dictionary) -> Dictionary:
 	var args:Dictionary=step.args
 	match step.action:
-		"batch":return t.manual(args.ids,args.job,args.seed)
+		"field_action":return t.manual_one(args.id,args.job,args.seed)
 		"sale":return t.offer(args.crop,args.n)
 		"staff":return dispatch(args)
 		"bell":return t.skip_to(args.at)
@@ -86,7 +86,7 @@ func farm_start(variant:String) -> void:
 			save_load()
 			check(Guide.advice(t)==next,"same suggestion after loading")
 		if t.day==2 and t.minute==360 and variant=="default":
-			check(t.points==48 and t.farm.ready_count()==6 and t.joy==43 and t.items.wood==8 and t.items.stone==4,"day one pacing")
+			check(t.points==48 and t.farm.ready_count()==4 and t.joy==43 and t.items.wood==8 and t.items.stone==4,"day one pacing under single-bed guidance")
 			check(t.reports.front().warnings.is_empty(),"no duplicate work")
 			check(t.reports.front().student==3,"honor assigned watering")
 	check(0 in t.layout.clearings,"found north "+variant+" at "+str(count)+" "+str(Guide.advice(t)))
