@@ -5,11 +5,13 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const B=preload("res://scripts/settlement/SiteBoard.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const Exhibit=preload("res://scripts/settlement/ui/Exhibit.gd")
+const ZonePanel=preload("res://scripts/settlement/ui/ZonePanel.gd")
 const TABS:=["镇务总览","住宅与娱乐","分配住房","设施管理"]
 var h
 var t:Town
 var p:Dictionary
 var begin:Callable
+var zones:=ZonePanel.new()
 
 func render(desk,args:Dictionary,place:Callable) -> void:
 	h=desk
@@ -17,6 +19,14 @@ func render(desk,args:Dictionary,place:Callable) -> void:
 	begin=place
 	p=t.city.plan(t)
 	var tab:=int(args.get("tab",0))
+	zones.h=h
+	zones.t=t
+	if tab==4:
+		if t.city.founded_day>0:
+			var zone:String=args.get("zone",h.land.zone)
+			zones.detail(zone if zone in ZonePanel.ZONES else B.HOME,TABS)
+			return
+		tab=0
 	var who:String=args.get("who","")
 	h.panel_page("镇务",t.star_name+"　·　%d 位居民"%p.total if tab!=1 else "%d 点　·　木料 %d　·　石料 %d"%[t.points,t.items.wood,t.items.stone],864,626)
 	for i in TABS.size():h.tab(TABS[i],h.visit_ui.bind("city",{"tab":i},false),tab==i)
@@ -29,7 +39,7 @@ func render(desk,args:Dictionary,place:Callable) -> void:
 		_:_overview()
 
 func _catalog_link(kind:String) -> Callable:
-	return h.visit_ui.bind("city",{"tab":1,"kind":kind},false)
+	return h.visit_ui.bind("city",{"tab":1,"kind":kind,"zone":h.here.args.get("zone",h.land.zone)},false)
 
 func _overview() -> void:
 	var town:=t.city.founded_day>0
@@ -45,6 +55,7 @@ func _overview() -> void:
 	var status:=t.city.issue(t,p)
 	if status=="":status="今晚已达标" if t.city.last.get("day",0)==t.day else "22:00 晚餐后验收"
 	U.wrap(summary,status+"　·　"+("每日出勤上限 %d 人"%t.staff_limit() if town else "连续达标三晚，建设 +8，出勤名额 +2"),15,U.CINNAMON)
+	zones.overview_row(h.body,town)
 	var cards:=U.row(h.body,12)
 	var home_kind:="apartments" if t.active("well") and p.total-p.housed>2 else "cottage"
 	var leisure:="bookshop" if t.weather in ["rainy","snow"] or not p.venues.is_empty() else "commons_park"
@@ -78,7 +89,8 @@ func _stat(parent,title:String,n:int,total:int,icon:String,detail:String,action:
 func effect(kind:String) -> String:
 	var spec:Dictionary=C.BLOCKS[kind]
 	if "beds" in spec:return "正式床位 %d　·　每晨体力 +5，压力 −2"%spec.beds
-	if kind=="flower_shop":return "被动绿化设施，无座位，提供绿意并提升区域幸福舒适。"
+	if kind=="flower_shop":return zones.text("block.flower_shop_effect",{},"绿化设施，无座位。")
+	if kind=="bakery":return zones.text("block.bakery_effect",{},"室内茶点座位")
 	if "seats" not in spec:return "被动环境设施"
 	return "%d 座　·　步行 %d 分钟内　·　心情 +%d，压力 −%d"%[spec.seats,spec.reach,spec.mood,spec.relief]
 
@@ -98,6 +110,7 @@ func _catalogue(kind:String) -> void:
 		title.offset_left=80
 		title.offset_bottom=-20
 		var caption:="无座位"
+		if key=="flower_shop":caption="被动设施"
 		if "beds" in item:caption="%d 床"%item.beds
 		elif "seats" in item:caption="%d 座"%item.seats
 		var note:=U.centered(btn,caption+"　·　%d 点"%item.cost,14,U.MUTED)
@@ -114,6 +127,8 @@ func _catalogue(kind:String) -> void:
 	stage.present(kind)
 	U.wrap(card,effect(kind),16,U.INK)
 	var hint:String={"commons_park":"雨雪天只开放 2 座。","bookshop":"室内阅读，雨雪天照常开放。","cafe":"需要食堂持续营业。","apartments":"集中安置，适合靠近娱乐设施的硬地。","cottage":"可重复建造，适合小块空地。"}.get(kind,"")
+	if kind=="bakery":hint=zones.text("block.bakery_hint",{},"需食堂启用且正式建镇。")
+	if kind=="flower_shop":hint=zones.text("block.flower_shop_hint",{},"食堂启用后可建。")
 	U.wrap(card,hint,14)
 	U.line(card)
 	U.label(card,C.pretty(C.cost(spec))+"　·　%d 人班"%spec.work,16,U.INK,true)
@@ -127,7 +142,8 @@ func _catalogue(kind:String) -> void:
 	h.footer("选址建造",_start.bind(kind)).disabled=issue!=""
 
 func _start(kind:String) -> void:
-	begin.call("build","",t.city.candidate(t,kind,h.land.zone if h.land.zone==B.NORTH else B.HOME))
+	var zone:String=h.here.args.get("zone",h.land.zone)
+	begin.call("build","",t.city.candidate(t,kind,B.NORTH if zone==B.NORTH else B.HOME))
 
 func _outing(who:String) -> String:
 	if t.city.evening_day==t.day:

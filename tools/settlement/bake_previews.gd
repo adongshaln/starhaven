@@ -24,7 +24,8 @@ func run() -> void:
 	for dir:String in [minis.studio.BASE,minis.studio.EXTENSION,minis.studio.EXTENSION+"crops/"]:
 		for file in DirAccess.get_files_at(dir):
 			if file.get_extension() in ["glb","tscn"] and file.get_basename() not in ids:ids.append(file.get_basename())
-	ids.append_array(minis.studio.Charter.BLOCKS.keys())
+	for id:String in minis.studio.Charter.BLOCKS:
+		if id not in ids:ids.append(id)
 	ids.sort()
 	for i in range(0,ids.size(),8):
 		var batch:={}

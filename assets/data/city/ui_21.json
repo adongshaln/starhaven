@@ -1,0 +1,356 @@
+{
+  "zone.home": {
+    "text": "河湾",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.north": {
+    "text": "北原",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.happiness": {
+    "text": "区域幸福",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.comfort": {
+    "text": "舒适度",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.noise": {
+    "text": "噪音",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.pollution": {
+    "text": "污染",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.greenery": {
+    "text": "绿意",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.warm": {
+    "text": "暖意",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.road": {
+    "text": "铺路加成",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.neutral": {
+    "text": "常规片区",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.livable": {
+    "text": "宜居慢生活区",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.workshop": {
+    "text": "高效工坊区",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.pastoral": {
+    "text": "田园风貌区",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.mixed": {
+    "text": "商住混杂区",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.preview": {
+    "text": "选址环境预览",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.locked": {
+    "text": "正式建镇后开放两区详情，连续三晚全员保障解锁。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.noise_hint": {
+    "text": "绿化无法降噪，把工坊迁往无住宅区可隔区避噪。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.pollution_hint": {
+    "text": "花房、公园与树灌提供的绿意可等量抵消污染。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.no_seats": {
+    "text": "步行可达但已满座，或雨雪减座时请增建室内娱乐。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.no_route": {
+    "text": "家门距设施超步行上限，请铺石板路或就近换房。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.bakery": {
+    "text": "奶油蛋糕店",
+    "params": [],
+    "surface": "label"
+  },
+  "block.flower_shop": {
+    "text": "四季花房",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.panel_title": {
+    "text": "区域环境",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.locked_tag": {
+    "text": "建镇后开放",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.net_pollution": {
+    "text": "净污染",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.raw_pollution": {
+    "text": "原始污染",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.decor_cap": {
+    "text": "装饰封顶",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.sources_title": {
+    "text": "主要来源",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.warm_on": {
+    "text": "已有暖意",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.warm_off": {
+    "text": "暂无暖意",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.preview_happy": {
+    "text": "幸福 {value}",
+    "params": [
+      "value"
+    ],
+    "surface": "label"
+  },
+  "zone.preview_comfort": {
+    "text": "舒适 {value}",
+    "params": [
+      "value"
+    ],
+    "surface": "label"
+  },
+  "block.passive_tag": {
+    "text": "被动环境设施",
+    "params": [],
+    "surface": "label"
+  },
+  "block.no_seats_tag": {
+    "text": "无固定座位",
+    "params": [],
+    "surface": "label"
+  },
+  "zone.rule_map": {
+    "text": "环境指标按整张地图汇总，住宅与工坊分图更省心。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.rule_walk": {
+    "text": "娱乐座位仍按家门步行计时，石板每格1分、土路2分。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.guide_road": {
+    "text": "超步行上限时先铺石板路，单格耗时由2分降为1分。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.guide_seats": {
+    "text": "能走到却满座，或雨雪公园减座时，增建书屋蛋糕店。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.overview_row": {
+    "text": "{zone}当前为{value}，点开查看指标与来源。",
+    "params": [
+      "zone",
+      "value"
+    ],
+    "surface": "hint"
+  },
+  "zone.north_locked": {
+    "text": "建成引水井后开放北原，届时可将住宅与工坊分区规划。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.diminish_note": {
+    "text": "同区同名正面建筑自第2座起衰减，噪音与污染始终全额。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.pollution_detail": {
+    "text": "原始污染 {value}，已由本区绿意抵消 {count}。",
+    "params": [
+      "value",
+      "count"
+    ],
+    "surface": "hint"
+  },
+  "zone.sources_empty": {
+    "text": "本区暂无已完工的环境来源，施工中设施暂不计入。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.neutral_desc": {
+    "text": "本区尚在起步阶段，可按需要补齐住宅、绿意或工坊。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.livable_desc": {
+    "text": "本区有正式住宅且安静舒适，适合集中布置生活设施。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.workshop_desc": {
+    "text": "本区无住宅且集中了多座工坊，可减少对生活区的干扰。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.pastoral_desc": {
+    "text": "本区农田成片、绿意充足且零净污染，整体风貌清新。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.mixed_desc": {
+    "text": "住宅与高噪或污染源同图，建议补绿缓冲或迁出工坊。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.preview_worse": {
+    "text": "{building}将拉低{zone}舒适或幸福，建议隔区。",
+    "params": [
+      "building",
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "zone.preview_move_out": {
+    "text": "迁出{zone}后，该区预计变动：{value}。",
+    "params": [
+      "zone",
+      "value"
+    ],
+    "surface": "hint"
+  },
+  "zone.preview_move_in": {
+    "text": "迁入{zone}后，该区预计变动：{value}。",
+    "params": [
+      "zone",
+      "value"
+    ],
+    "surface": "hint"
+  },
+  "zone.preview_invalid": {
+    "text": "当前落点未通过地质或入口校验，暂不计环境变化。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.preview_pending": {
+    "text": "预览按竣工效果估算，实际在建与收纳设施暂不计分。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.bakery_effect": {
+    "text": "4座，步行64分内，心情+5、压力减4，提升幸福。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.bakery_hint": {
+    "text": "需食堂启用且正式建镇，20:00结算室内茶点座位。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.flower_shop_effect": {
+    "text": "被动绿化设施，无座位，提供绿意并提升区域幸福舒适。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.flower_shop_hint": {
+    "text": "食堂启用后可建，前期单图抵消污染的实用绿化设施。",
+    "params": [],
+    "surface": "hint"
+  },
+  "zone.btn_detail": {
+    "text": "查看详情",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_switch": {
+    "text": "切换片区",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_locate": {
+    "text": "定位设施",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_build_flower": {
+    "text": "新建花房",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_build_bakery": {
+    "text": "建蛋糕店",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_pave": {
+    "text": "铺石板路",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_reassign": {
+    "text": "调整分房",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_move_out": {
+    "text": "搬迁工坊",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_expand": {
+    "text": "展开余项",
+    "params": [],
+    "surface": "button"
+  },
+  "zone.btn_collapse": {
+    "text": "收起余项",
+    "params": [],
+    "surface": "button"
+  }
+}

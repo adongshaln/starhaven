@@ -461,6 +461,11 @@ func restore(data:Dictionary) -> void:
 	evening_day=int(data.get("evening",0))
 	visits=data.get("visits",{}).duplicate(true)
 	last=data.get("last",{}).duplicate(true)
+	# JSON numbers arrive as floats. Keep the nightly snapshot identical to
+	# the live simulation, including the signed ranks used for dawn recovery.
+	if not last.is_empty():
+		for key in ["day","housed","total","guests"]:last[key]=int(last[key])
+		for who in last.rest:last.rest[who]=int(last.rest[who])
 	_key=[]
 	_path_key=[]
 	_housing_key=[]

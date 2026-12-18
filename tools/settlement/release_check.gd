@@ -943,6 +943,39 @@ func neighbourhood(t,h) -> void:
 	await capture("pack_district")
 	await click("关闭")
 	print("PASS apartments, facilities, town desk, pedestrian directions and paving")
+	await environment_panel(t,h)
+
+func environment_panel(t,h) -> void:
+	const Text=preload("res://scripts/settlement/ui/CityText.gd")
+	const Book=preload("res://scripts/settlement/ui/PreviewBook.gd")
+	if not Text.available("zone.panel_title") or not Text.available("block.bakery_effect"):
+		fail("missing exported city catalog");return
+	for key in ["bakery","flower_shop","apartments","student/arisu_maid"]:
+		if Book.picture(key)==null:fail("missing baked "+key);return
+	# Only this end-of-run isolated fixture accelerates the three-night unlock.
+	t.city.founded_day=t.day
+	t.city.streak=3
+	h.notices.hide()
+	await key(KEY_F3)
+	await click("查看详情")
+	if h.here.args.get("tab",0)!=4:fail("zone detail");return
+	var before:Dictionary=t.save()
+	await click("舒适度")
+	await capture("pack_environment")
+	await click("展开余项")
+	if not h.here.args.get("expanded",false):fail("zone expand");return
+	await click("切换片区")
+	if h.land.zone!="home" or h.here.args.get("zone","")!="north" or before!=t.save():
+		fail("zone switch changed the town or the camera map");return
+	await click("新建花房")
+	await click("选址建造")
+	if h.mode!="planning" or h.land.zone!="north" or not h._controller.validation.ok:
+		fail("flower placement in selected zone");return
+	await tree.create_timer(.65).timeout
+	await capture("pack_zone_preview")
+	await click("取消")
+	await settle_travel(h)
+	print("PASS exported zone catalog, sources, zone selection and footprint preview")
 
 func selection(title) -> void:
 	const Terms=preload("res://scripts/settlement/Terms.gd")

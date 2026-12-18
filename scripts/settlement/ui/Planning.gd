@@ -67,6 +67,15 @@ var condition:PanelContainer
 var measurements:PanelContainer
 var head:Label
 var hint:PanelContainer
+const ZonePanel=preload("res://scripts/settlement/ui/ZonePanel.gd")
+const ZRules=preload("res://scripts/settlement/ZoneRules.gd")
+var zone_box:PanelContainer
+var zone_estimate:Label
+var zone_note:Label
+var zone_result:Dictionary={}
+var zone_key:Array=[]
+var zone_worse:=false
+var zone_flash:=0.
 
 func enter(desk,op:String,id:String,data:Dictionary) -> void:
 	h=desk
@@ -151,6 +160,11 @@ func make_controls() -> void:
 	check.add_theme_font_override("font",U.bold())
 	reinforce=U.button(side,"安排地基加固",_reinforce,U.SUN,0,38,15)
 	reinforce.hide()
+	zone_box=U.box(side,U.SOFT,12,9,15)
+	var zone_stack:=U.col(zone_box,4)
+	zone_estimate=U.wrap(zone_stack,"",14,U.INK)
+	zone_note=U.wrap(zone_stack,"",13,U.CINNAMON)
+	zone_box.hide()
 	switch_places=U.button(side,"预览互换",_swap,U.MINT,0,37,15)
 	switch_places.hide()
 	extra=U.wrap(side,"浅绿可用，金色留给入口。\n红色禁建，条纹地格可加固。",13,U.MUTED)
@@ -173,7 +187,7 @@ func make_controls() -> void:
 	hint.mouse_filter=Control.MOUSE_FILTER_IGNORE
 	instructions=U.label(hint,"",15,U.PAPER,true)
 	instructions.horizontal_alignment=HORIZONTAL_ALIGNMENT_CENTER
-	for copy:Label in [costs,metrics,soil,extra,check]:
+	for copy:Label in [costs,metrics,soil,extra,check,zone_estimate,zone_note]:
 		var width:=222. if copy==check else 246.
 		copy.custom_minimum_size.x=width
 		copy.size.x=width
@@ -459,6 +473,11 @@ func _switch() -> void:
 		draft.x=start.x
 		draft.y=start.y
 	else:draft=B.make(draft.kind,next,start,draft.turn)
+	if command=="build" and draft.kind in C.BLOCKS:
+		var site:=t.city.candidate(t,draft.kind,next)
+		if site.zone==next:
+			site.turn=draft.turn
+			draft=site
 	if command=="add" and draft.kind in ["soil","cropland"]:
 		var option:=finder.find(t,draft)
 		if option:draft=option
@@ -598,6 +617,7 @@ func refresh() -> void:
 	if validation.ok and swapping=="" and (draft.kind in C.BLOCKS or draft.kind in ["dorm","camp","hall"]):
 		var projected:=t.city.forecast(t,identity,draft)
 		metrics.text+="\n预计安居 %d/%d　·　娱乐 %d/%d"%[projected.housed,projected.total,projected.covered,projected.total]
+	_zone_feedback()
 	if initial and err=="":check.text="位置合格，松开预览。"
 	if swapping!="" and err=="":check.text="两处均可安放，费用合并结算。"
 	check.add_theme_color_override("font_color",U.TIDE if err=="" else U.DANGER)
@@ -630,6 +650,58 @@ func refresh() -> void:
 	measurements.size=Vector2(286,302)
 	_align_card()
 	_inspect(h.get_viewport().get_mouse_position())
+
+## Environmental feedback for the current footprint. Only re-queries the zone
+## when the draft or its validity actually changes; invalid placements clear
+## the stale numbers instead of keeping the last good forecast.
+func _zone_feedback() -> void:
+	var swap:=swapping!="" and not paired.is_empty()
+	var active:=ZRules.is_scoring_kind(draft.kind) or ZRules.is_paving(draft.kind) or swap
+	var key:=[t.rev,t.layout.revision,command,identity,draft.kind,draft.zone,draft.x,draft.y,draft.turn,validation.ok,swapping,paired.hash()]
+	if zone_key==key:return
+	zone_key=key
+	zone_box.visible=active
+	zone_worse=false
+	zone_result={}
+	zone_note.hide()
+	zone_note.text=""
+	zone_estimate.text=""
+	if not active:return
+	if not validation.ok:
+		zone_estimate.text=ZonePanel.text_static("zone.preview_invalid",{},"落点无效，暂不计分。")
+		return
+	var changes:Dictionary=paired if swap else {identity if command=="move" else "":draft}
+	var removed:Array=paired.keys() if swap else ([identity] if command=="move" else [])
+	var maps:Array=[draft.zone]
+	for id:String in removed:
+		if id in t.layout.pieces:
+			var source:String=t.layout.pieces[id].zone
+			if source not in maps:maps.append(source)
+	var lines:=PackedStringArray()
+	var losses:=PackedStringArray()
+	var deltas:={}
+	for zone:String in maps:
+		var before:=t.city.zone_snapshot(t,zone)
+		var after:=t.city.zone_preview(t,zone,changes,removed)
+		var happy:=int(after.happiness)-int(before.happiness)
+		var comfort:=int(after.comfort)-int(before.comfort)
+		deltas[zone]={"happiness":happy,"comfort":comfort}
+		var area:=ZonePanel.zone_name_static(zone)
+		var left:=ZonePanel.text_static("zone.preview_happy",{"value":ZonePanel.signed(happy)},"幸福 "+ZonePanel.signed(happy))
+		var right_label:=ZonePanel.text_static("zone.preview_comfort",{"value":ZonePanel.signed(comfort)},"舒适 "+ZonePanel.signed(comfort))
+		lines.append(area+"　"+left+"　"+right_label)
+		if happy<0 or comfort<0:
+			var reason:="设施加成减少"
+			if after.raw_noise>before.raw_noise and after.net_pollution>before.net_pollution:reason="噪音和净污染上升"
+			elif after.raw_noise>before.raw_noise:reason="噪音上升"
+			elif after.net_pollution>before.net_pollution:reason="净污染上升"
+			losses.append(area+" · "+reason)
+	zone_worse=not losses.is_empty()
+	zone_result={"lines":Array(lines),"worse":zone_worse,"zone":draft.zone,"deltas":deltas}
+	zone_estimate.text="\n".join(lines)
+	if zone_worse:zone_note.text="\n".join(losses)
+	elif command=="build":zone_note.text=ZonePanel.text_static("zone.preview_pending",{},"按竣工效果估算。")
+	zone_note.visible=zone_note.text!=""
 
 func _align_card() -> void:
 	measurements.position.y=h.root.size.y-23.-measurements.size.y
