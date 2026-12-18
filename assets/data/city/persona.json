@@ -1,0 +1,764 @@
+{
+  "version": 1,
+  "defaults": {
+    "likes": [],
+    "dislikes": [],
+    "noise_sensitivity": 1.0,
+    "primary_tag": "",
+    "reaction_multiplier": 1.5,
+    "dislike_stress_penalty": 2,
+    "gourmet_hungry_mood_multiplier": 1.5,
+    "positive_comment_rate": 0.25
+  },
+  "window": {
+    "days": 3,
+    "min_days": 2,
+    "high_noise_threshold": 6,
+    "min_greenery_threshold": 3
+  },
+  "tag_order": [
+    "sweet_tooth",
+    "quiet_bookworm",
+    "outdoor_active",
+    "gamer_indoor",
+    "gourmet",
+    "craft_maker"
+  ],
+  "tags": {
+    "sweet_tooth": {
+      "label": "甜食控",
+      "noise_sensitivity": 1.0,
+      "default_dislikes": [
+        "no_sweet_streak"
+      ],
+      "like_buildings": [
+        "bakery",
+        "cafe"
+      ],
+      "like_tags": [
+        "sweet",
+        "sweet_tooth",
+        "bakery",
+        "cafe",
+        "dessert",
+        "pastry"
+      ],
+      "like_jobs": [],
+      "like_jobs_exclude_heavy": [],
+      "like_activities": []
+    },
+    "quiet_bookworm": {
+      "label": "静谧书虫",
+      "noise_sensitivity": 1.5,
+      "default_dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "like_buildings": [
+        "bookshop",
+        "birch_retreat"
+      ],
+      "like_tags": [
+        "bookish",
+        "quiet",
+        "quiet_bookworm",
+        "bookshop",
+        "birch_retreat",
+        "read"
+      ],
+      "like_jobs": [],
+      "like_jobs_exclude_heavy": [],
+      "like_activities": [
+        "read"
+      ]
+    },
+    "outdoor_active": {
+      "label": "户外运动",
+      "noise_sensitivity": 0.8,
+      "default_dislikes": [
+        "indoor_streak"
+      ],
+      "like_buildings": [
+        "commons_park"
+      ],
+      "like_tags": [
+        "outdoor",
+        "outdoor_active",
+        "park",
+        "commons_park",
+        "light_farm",
+        "sea",
+        "sail",
+        "outing_outdoor"
+      ],
+      "like_jobs": [
+        "sail",
+        "shipping",
+        "pilot",
+        "chart",
+        "sow",
+        "water",
+        "harvest",
+        "care",
+        "fieldwork",
+        "orchard"
+      ],
+      "like_jobs_exclude_heavy": [
+        "sow",
+        "water",
+        "harvest",
+        "care",
+        "fieldwork",
+        "orchard"
+      ],
+      "like_activities": [
+        "stretch"
+      ]
+    },
+    "gamer_indoor": {
+      "label": "玩乐宅系",
+      "noise_sensitivity": 1.0,
+      "default_dislikes": [
+        "heavy_farm_streak",
+        "early_overtime"
+      ],
+      "like_buildings": [
+        "cafe",
+        "club_room"
+      ],
+      "like_tags": [
+        "game",
+        "gamer",
+        "gamer_indoor",
+        "club",
+        "after_class",
+        "cafe",
+        "minigame",
+        "indoor_game"
+      ],
+      "like_jobs": [],
+      "like_jobs_exclude_heavy": [],
+      "like_activities": [
+        "pages",
+        "blooms",
+        "signal",
+        "music",
+        "club",
+        "game"
+      ]
+    },
+    "gourmet": {
+      "label": "美食派",
+      "noise_sensitivity": 1.0,
+      "default_dislikes": [
+        "missed_meal"
+      ],
+      "like_buildings": [
+        "bakery",
+        "market_hall"
+      ],
+      "like_tags": [
+        "gourmet",
+        "quality_meal",
+        "excellent_meal",
+        "special_meal",
+        "bakery",
+        "market",
+        "market_hall",
+        "dining_quality"
+      ],
+      "like_jobs": [
+        "chef",
+        "vendor"
+      ],
+      "like_jobs_exclude_heavy": [],
+      "like_activities": [
+        "supper_quality"
+      ]
+    },
+    "craft_maker": {
+      "label": "工坊实干",
+      "noise_sensitivity": 0.5,
+      "default_dislikes": [
+        "idle_streak"
+      ],
+      "like_buildings": [
+        "smeltery",
+        "mill",
+        "shed",
+        "mine_station",
+        "engine_yard",
+        "observatory",
+        "signal_house"
+      ],
+      "like_tags": [
+        "craft",
+        "craft_maker",
+        "workshop",
+        "industry",
+        "machine",
+        "tractor",
+        "smelt",
+        "research",
+        "construct"
+      ],
+      "like_jobs": [
+        "reap",
+        "plant",
+        "lesson",
+        "practice",
+        "tutor",
+        "exam",
+        "coach",
+        "smelt_c",
+        "smelt_i",
+        "can",
+        "construct",
+        "spray4",
+        "spray8",
+        "spray16",
+        "hydro",
+        "seminar",
+        "flour"
+      ],
+      "like_jobs_exclude_heavy": [],
+      "like_activities": []
+    }
+  },
+  "dislike_rules": {
+    "no_sweet_streak": {
+      "tag": "sweet_tooth",
+      "windowed": true,
+      "action": "persona.btn_venue",
+      "work_action": "persona.btn_venue",
+      "label": "连续多日无甜点娱乐"
+    },
+    "high_noise_home": {
+      "tag": "quiet_bookworm",
+      "windowed": false,
+      "action": "persona.btn_housing",
+      "work_action": "persona.btn_housing",
+      "label": "高噪区域居住或活动"
+    },
+    "frequent_heavy_work": {
+      "tag": "quiet_bookworm",
+      "windowed": true,
+      "action": "persona.btn_staff",
+      "work_action": "persona.btn_staff",
+      "label": "近期频繁重体力班次"
+    },
+    "indoor_streak": {
+      "tag": "outdoor_active",
+      "windowed": true,
+      "action": "persona.btn_venue",
+      "work_action": "persona.btn_staff",
+      "label": "连续多日缺少户外与公园活动"
+    },
+    "heavy_farm_streak": {
+      "tag": "gamer_indoor",
+      "windowed": true,
+      "action": "persona.btn_staff",
+      "work_action": "persona.btn_staff",
+      "label": "连续重体力农活"
+    },
+    "early_overtime": {
+      "tag": "gamer_indoor",
+      "windowed": false,
+      "action": "persona.btn_staff",
+      "work_action": "persona.btn_staff",
+      "label": "早起或额外加班"
+    },
+    "missed_meal": {
+      "tag": "gourmet",
+      "windowed": false,
+      "action": "persona.btn_venue",
+      "work_action": "persona.btn_venue",
+      "mood_negative_multiplier": 1.5,
+      "label": "22:00 实际缺餐"
+    },
+    "idle_streak": {
+      "tag": "craft_maker",
+      "windowed": true,
+      "action": "persona.btn_staff",
+      "work_action": "persona.btn_staff",
+      "label": "连续多日未安排工坊或工作"
+    }
+  },
+  "student_aliases": {
+    "ako_uniform": "ako_dress",
+    "hina_uniform": "hina_dress"
+  },
+  "club_aliases": {
+    "放学后甜点部": "甜点部",
+    "图书委员会": "图书管理部",
+    "训练部": "健身部",
+    "供给部": "供餐部",
+    "真理部": "真理社"
+  },
+  "empty_clubs": [
+    "",
+    "无",
+    "none",
+    "None"
+  ],
+  "empty_hobbies": [
+    "",
+    "无",
+    "正在寻找",
+    "寻找中",
+    "もうすぐ決まる……と思う"
+  ],
+  "club_profiles": {
+    "甜点部": {
+      "primary_tag": "sweet_tooth",
+      "likes": [
+        "sweet_tooth"
+      ],
+      "noise_sensitivity": 1.0,
+      "source_doc": "设计总纲 5.1（放学后甜点部 -> 实测字段「甜点部」）"
+    },
+    "图书管理部": {
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "noise_sensitivity": 1.5,
+      "source_doc": "设计总纲 5.1（图书委员会 -> 实测字段「图书管理部」）"
+    },
+    "补习部": {
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "noise_sensitivity": 1.5,
+      "source_doc": "设计总纲 5.1（补习部）"
+    },
+    "对策委员会": {
+      "primary_tag": "outdoor_active",
+      "likes": [
+        "outdoor_active"
+      ],
+      "noise_sensitivity": 0.8,
+      "source_doc": "设计总纲 5.1（对策委员会）"
+    },
+    "健身部": {
+      "primary_tag": "outdoor_active",
+      "likes": [
+        "outdoor_active"
+      ],
+      "noise_sensitivity": 0.8,
+      "source_doc": "设计总纲 5.1（训练部 -> 实测字段「健身部」）"
+    },
+    "游戏开发部": {
+      "primary_tag": "gamer_indoor",
+      "likes": [
+        "gamer_indoor"
+      ],
+      "noise_sensitivity": 1.0,
+      "source_doc": "设计总纲 5.1（游戏开发部）"
+    },
+    "美食研究会": {
+      "primary_tag": "gourmet",
+      "likes": [
+        "gourmet"
+      ],
+      "noise_sensitivity": 1.0,
+      "source_doc": "设计总纲 5.1（美食研究会）"
+    },
+    "供餐部": {
+      "primary_tag": "gourmet",
+      "likes": [
+        "gourmet"
+      ],
+      "noise_sensitivity": 1.0,
+      "source_doc": "设计总纲 5.1（供给部 -> 实测字段「供餐部」）"
+    },
+    "工程部": {
+      "primary_tag": "craft_maker",
+      "likes": [
+        "craft_maker"
+      ],
+      "noise_sensitivity": 0.5,
+      "source_doc": "设计总纲 5.1（工程部）"
+    },
+    "真理社": {
+      "primary_tag": "craft_maker",
+      "likes": [
+        "craft_maker"
+      ],
+      "noise_sensitivity": 0.5,
+      "source_doc": "设计总纲 5.1（真理部 -> 实测字段「真理社」）"
+    }
+  },
+  "hobby_rules": {
+    "sweet_tooth": {
+      "contains": [
+        "甜品",
+        "甜点",
+        "甜食",
+        "蛋糕",
+        "下午茶",
+        "点心",
+        "零食"
+      ],
+      "exact": []
+    },
+    "quiet_bookworm": {
+      "contains": [
+        "读书",
+        "阅读",
+        "読書",
+        "读哲学书",
+        "读童话书",
+        "读兵法书",
+        "读轻小说",
+        "读言情小说",
+        "书籍",
+        "古书",
+        "安静",
+        "冥想",
+        "茶道",
+        "独处",
+        "一人消磨时间",
+        "俳句",
+        "睡午觉",
+        "睡眠",
+        "思考",
+        "思索"
+      ],
+      "exact": []
+    },
+    "outdoor_active": {
+      "contains": [
+        "跑步",
+        "慢跑",
+        "骑行",
+        "骑自行车",
+        "锻炼",
+        "体能训练",
+        "运动",
+        "散步",
+        "潜水",
+        "巡逻",
+        "登高",
+        "打雪仗",
+        "随性旅行"
+      ],
+      "exact": []
+    },
+    "gamer_indoor": {
+      "contains": [
+        "游戏",
+        "漫画",
+        "电影",
+        "麻将",
+        "宠物视频",
+        "视频"
+      ],
+      "exact": []
+    },
+    "gourmet": {
+      "contains": [
+        "美食",
+        "烹饪",
+        "料理",
+        "便当",
+        "暴饮暴食",
+        "自制饮品"
+      ],
+      "exact": []
+    },
+    "craft_maker": {
+      "contains": [
+        "发明",
+        "修理",
+        "机械",
+        "电子设备",
+        "无线通讯",
+        "无线电通信",
+        "改造",
+        "温泉开发",
+        "拆除",
+        "施工",
+        "做研究",
+        "天文观测",
+        "制作奖状框",
+        "制作服装/饰品"
+      ],
+      "exact": [
+        "设计"
+      ]
+    }
+  },
+  "base_policies": {
+    "Toki": {
+      "mode": "conservative_neutral",
+      "likes": [],
+      "dislikes": [],
+      "noise_sensitivity": 1.0,
+      "primary_tag": "",
+      "confidence": "ambiguous",
+      "evidence": "ba_toki(正在寻找) 与 ba_toki_bunny_girl(寻找中) 均无稳定偏好，ba_toki_battle 仅标注「（暂时）」；按换装只继承可解释共性统一回退中性，待策划确认。"
+    },
+    "Shun": {
+      "mode": "conservative_neutral",
+      "likes": [],
+      "dislikes": [],
+      "noise_sensitivity": 1.0,
+      "primary_tag": "",
+      "confidence": "ambiguous",
+      "evidence": "成年形态 ba_shun/ba_shun_swimsuit_1(和孩子们玩耍) 无甜食共性，仅幼年形态 ba_shun_kid(吃甜食) 分歧；按同 base 保守共性暂统一回退中性，待策划确认是否对幼年形态单列覆写。"
+    }
+  },
+  "student_overrides": {
+    "arisu_maid": {
+      "base": "Arisu",
+      "primary_tag": "gamer_indoor",
+      "likes": [
+        "gamer_indoor"
+      ],
+      "dislikes": [
+        "heavy_farm_streak",
+        "early_overtime"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "arisu_maid",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=游戏开发部, hobby=游戏（RPG）); CharacterCatalog(game_affinity=1.75); ui_23(student.arisu_maid.*)"
+    },
+    "midori_maid": {
+      "base": "Midori",
+      "primary_tag": "gamer_indoor",
+      "likes": [
+        "gamer_indoor",
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "heavy_farm_streak",
+        "early_overtime",
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.2,
+      "message_id": "midori_maid",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=游戏开发部, hobby=绘画); CharacterCatalog(game_affinity=1.45, study_affinity=1.10, 文静画画); ui_23(student.midori_maid.* 提及安静构思与周围偏吵)"
+    },
+    "momoi_maid": {
+      "base": "Momoi",
+      "primary_tag": "gamer_indoor",
+      "likes": [
+        "gamer_indoor"
+      ],
+      "dislikes": [
+        "heavy_farm_streak",
+        "early_overtime"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "momoi_maid",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=游戏开发部, hobby=打游戏); CharacterCatalog(game_affinity=1.65); ui_23(student.momoi_maid.*); 姓名口径 桃/桃井 按 id 联接"
+    },
+    "noa_pajama": {
+      "base": "Noa",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "noa_pajama",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=研讨会, hobby=读书、背诵); CharacterCatalog(study_affinity=1.25, tea_coffee_affinity=1.38); ui_23(student.noa_pajama.*)"
+    },
+    "yuuka_pajama": {
+      "base": "Yuuka",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "yuuka_pajama",
+      "confidence": "verified",
+      "evidence": "gacha_students(intro 明确提及失眠困扰, hobby=计算); CharacterCatalog(study_affinity=1.40, game_affinity=0.72); ui_23(student.yuuka_pajama.*); 显式覆写避免误判为低噪敏感 craft_maker"
+    },
+    "kisaki": {
+      "base": "Kisaki",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "kisaki",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=玄龙门, hobby=茶道、私访, dream=等茶凉一点再看落日); CharacterCatalog(nap_affinity=1.35, tea_coffee_affinity=1.50, 体弱喜静); ui_23(student.kisaki.*)"
+    },
+    "kazusa_band": {
+      "base": "Kazusa",
+      "primary_tag": "sweet_tooth",
+      "likes": [
+        "sweet_tooth"
+      ],
+      "dislikes": [
+        "no_sweet_streak"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "kazusa_band",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=甜点部[别名放学后甜点部], hobby=“普通地”吃甜点); CharacterCatalog(snack_affinity=1.48, tea_coffee_affinity=1.42); ui_23(student.kazusa_band.*); 姓名口径 和纱/千纱 按 id 联接"
+    },
+    "mari_idol": {
+      "base": "Mari",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "mari_idol",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=姐妹会, hobby=祷告、思考, dream=在花架下听一会儿风); CharacterCatalog(tea_coffee_affinity=1.35, 温柔安宁); ui_23(student.mari_idol.*)"
+    },
+    "mika": {
+      "base": "Mika",
+      "primary_tag": "sweet_tooth",
+      "likes": [
+        "sweet_tooth"
+      ],
+      "dislikes": [
+        "no_sweet_streak"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "mika",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=茶话会, dream=烤一份可以分给同桌的蛋糕); CharacterCatalog(snack_affinity=1.40, tea_coffee_affinity=1.55); ui_23(student.mika.*)"
+    },
+    "ako_dress": {
+      "base": "Ako",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "ako_dress",
+      "confidence": "verified",
+      "evidence": "gacha_students(dream=把手账和屋里的便签重新分色); ChibiProfile(study_affinity=1.35, tea_coffee_affinity=1.25); 01_角色声音(红茶放空与日程条理); ui_23(student.ako_dress.*); 别名 ako_uniform 同源"
+    },
+    "aru_dress": {
+      "base": "Aru",
+      "primary_tag": "sweet_tooth",
+      "likes": [
+        "sweet_tooth"
+      ],
+      "dislikes": [
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "aru_dress",
+      "confidence": "ambiguous",
+      "evidence": "gacha_students(club=便利屋68, hobby=学习经营) 无直接 6 标签命中；依据 CharacterCatalog(tea_coffee_affinity=1.28, snack_affinity=1.15, 咖啡与下午茶点心) 与 ui_23(student.aru_dress.like 茶点 / dislike 连着干粗活) 暂作核心单人覆写；姓名口径 阿露/爱露 按 id 联接，待策划复核。"
+    },
+    "hina_dress": {
+      "base": "Hina",
+      "primary_tag": "quiet_bookworm",
+      "likes": [
+        "quiet_bookworm"
+      ],
+      "dislikes": [
+        "high_noise_home",
+        "frequent_heavy_work"
+      ],
+      "noise_sensitivity": 1.5,
+      "message_id": "hina_dress",
+      "confidence": "verified",
+      "evidence": "gacha_students(hobby=睡眠、休息, dream=晚饭后安静地听完一首曲子); ChibiProfile(nap_affinity=1.45, tea_coffee_affinity=1.30); 01_角色声音(喜静); ui_23(student.hina_dress.*); 别名 hina_uniform 同源"
+    },
+    "hoshino": {
+      "base": "Hoshino",
+      "primary_tag": "sweet_tooth",
+      "likes": [
+        "sweet_tooth",
+        "outdoor_active"
+      ],
+      "dislikes": [
+        "frequent_heavy_work",
+        "no_sweet_streak"
+      ],
+      "noise_sensitivity": 1.0,
+      "message_id": "hoshino",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=对策委员会, hobby=白天睡觉、偷懒, dream=在河边晒着太阳睡一个午觉); ChibiProfile(nap_affinity=1.50, snack_affinity=1.35); 01_角色声音(晒太阳午觉与布丁甜点); ui_23(student.hoshino.*); 显式覆写解决社团(对策委员会)与个人冲突"
+    },
+    "shiroko_riding": {
+      "base": "Shiroko",
+      "primary_tag": "outdoor_active",
+      "likes": [
+        "outdoor_active"
+      ],
+      "dislikes": [
+        "indoor_streak"
+      ],
+      "noise_sensitivity": 0.8,
+      "message_id": "shiroko_riding",
+      "confidence": "verified",
+      "evidence": "gacha_students(club=对策委员会, hobby=慢跑、体能训练、骑自行车, dream=沿着新河道跑一趟); CharacterCatalog(骑行与体能拉练); ui_23(student.shiroko_riding.*)"
+    }
+  },
+  "fallback_labels": {
+    "reactions": {
+      "like": "命中喜好",
+      "neutral": "常规匹配",
+      "dislike": "偏好冲突"
+    },
+    "actions": {
+      "persona.btn_staff": "调整排班",
+      "persona.btn_housing": "安排换房",
+      "persona.btn_venue": "查看设施"
+    },
+    "scenes": {
+      "leisure": "晚间休闲",
+      "work": "班次工作",
+      "outing": "放学同行",
+      "supper": "22:00 晚餐"
+    },
+    "reasons": {
+      "like.sweet_tooth": "偏好甜食设施",
+      "like.quiet_bookworm": "偏好清静环境",
+      "like.outdoor_active": "偏好户外活动",
+      "like.gamer_indoor": "偏好室内玩乐",
+      "like.gourmet": "偏好美食餐饮",
+      "like.craft_maker": "偏好工坊研究",
+      "like.override": "符合个人偏好",
+      "dislike.no_sweet_streak": "连续多日缺少甜点放松",
+      "dislike.high_noise_home": "住处或片区噪音偏高",
+      "dislike.frequent_heavy_work": "近期频繁承接重体力班次",
+      "dislike.indoor_streak": "连续多日缺少户外绿意活动",
+      "dislike.heavy_farm_streak": "连续承接重体力农活",
+      "dislike.early_overtime": "早起或额外加班压力偏高",
+      "dislike.missed_meal": "22:00 实际缺餐",
+      "dislike.idle_streak": "连续多日未安排工坊或研究任务",
+      "dislike.override": "触碰个人偏好冲突",
+      "neutral.default": "常规匹配",
+      "neutral.unknown_student": "未知档案回退中性",
+      "not_participated": "未实际参与"
+    }
+  }
+}
