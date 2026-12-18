@@ -71,6 +71,20 @@ func requirement(id:String) -> String:
 		_:return "没有这张图纸"
 	return ""
 
+## Read-only health/service query for other settlement modules. It checks the
+## stored site itself (true zone and kind) and active(id), so a pending build,
+## a packed site or a same-kind site on the other map never counts. There may
+## be several matching sites; any one finished and enabled instance answers
+## true. Deliberately does not touch city.plan or the zone snapshot: callers
+## such as the night report run while those caches are being computed.
+func has_service(zone:String,kind:String) -> bool:
+	if kind=="":return false
+	for id:String in layout.pieces:
+		var site:Dictionary=layout.pieces[id]
+		if site.get("zone","")!=zone or site.get("kind","")!=kind:continue
+		if active(id):return true
+	return false
+
 func _reserve_project(id:String,title:String,cost:Dictionary,work:int,extra:Dictionary) -> Dictionary:
 	if projects.has(id):return C.fail("工程已经登记")
 	var err:=missing(cost)

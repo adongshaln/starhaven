@@ -29,7 +29,8 @@ const ENVELOPES:={
 	"N":{"field_dry":Vector3(3.,.26,2.5),"field_wet":Vector3(3.,.26,2.5),
 		"ui_loam":Vector3.ONE,"ui_cropland":Vector3.ONE},
 	"O":{"field_gate":Vector3(.98,.72,.14),"field_hurdle":Vector3(.98,.72,.14)},
-	"Z1":{"bakery":Vector3(3.84,4.10,3.34),"flower_shop":Vector3(3.34,3.60,3.34)}
+	"Z1":{"bakery":Vector3(3.84,4.10,3.34),"flower_shop":Vector3(3.34,3.60,3.34)},
+	"Z2":{"infirmary":Vector3(3.84,4.00,3.84),"bathhouse":Vector3(4.84,4.55,3.84)}
 }
 var failed:=0
 var checked:Dictionary={}

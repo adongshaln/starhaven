@@ -86,7 +86,9 @@ const BLOCKS:={
 	"bookshop":{"name":"街角书屋","model":"bldg_bakery_bookshop","scale":.64,"cost":260,"wood":7,"stone":3,"work":2,"seats":4,"reach":76,"mood":4,"relief":3,"activity":"read","needs":"well"},
 	"cafe":{"name":"甜点咖啡馆","model":"bldg_corner_dessert_cafe","scale":.65,"cost":420,"wood":8,"stone":5,"work":2,"seats":6,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"mill"},
 	"bakery":{"name":"奶油蛋糕店","model":"bakery","scale":1.0,"cost":220,"wood":6,"stone":3,"work":2,"seats":4,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"kitchen","founded":true},
-	"flower_shop":{"name":"四季花房","model":"flower_shop","scale":1.0,"cost":180,"wood":5,"stone":2,"work":1,"needs":"kitchen"}
+	"flower_shop":{"name":"四季花房","model":"flower_shop","scale":1.0,"cost":180,"wood":5,"stone":2,"work":1,"needs":"kitchen"},
+	"infirmary":{"name":"保健室","model":"infirmary","scale":1.0,"cost":340,"wood":7,"stone":5,"work":2,"founded":true},
+	"bathhouse":{"name":"星穗汤屋","model":"bathhouse","scale":1.0,"cost":480,"wood":9,"stone":7,"work":3,"seats":6,"reach":64,"mood":3,"relief":6,"activity":"stretch","needs":["well","mill"],"founded":true}
 }
 const PROJECTS := {
 	"kitchen":{"name":"露天食堂","old":"fire","cost":30,"wood":0,"stone":0,"work":0,"score":10,"effect":"两份收成做饭，让同学们围桌休息。"},

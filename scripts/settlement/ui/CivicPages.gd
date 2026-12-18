@@ -7,6 +7,11 @@ const Town=preload("res://scripts/settlement/Town.gd")
 const Exhibit=preload("res://scripts/settlement/ui/Exhibit.gd")
 const ZonePanel=preload("res://scripts/settlement/ui/ZonePanel.gd")
 const TABS:=["镇务总览","住宅与娱乐","分配住房","设施管理"]
+## Nine drawings no longer fit one unscrolled column on a 1280×800 sheet.
+## Grouping also keeps the selected drawing, its price and the place button
+## on screen together when the window is as small as the panel allows.
+const BLOCK_GROUPS:=[["住宅",["cottage","apartments"]],["休闲",["commons_park","bookshop","cafe","bakery"]],
+	["照护",["infirmary","bathhouse"]],["绿化",["flower_shop"]]]
 var h
 var t:Town
 var p:Dictionary
@@ -89,16 +94,43 @@ func _stat(parent,title:String,n:int,total:int,icon:String,detail:String,action:
 func effect(kind:String) -> String:
 	var spec:Dictionary=C.BLOCKS[kind]
 	if "beds" in spec:return "正式床位 %d　·　每晨体力 +5，压力 −2"%spec.beds
-	if kind=="flower_shop":return zones.text("block.flower_shop_effect",{},"绿化设施，无座位。")
-	if kind=="bakery":return zones.text("block.bakery_effect",{},"室内茶点座位")
+	if kind in ["flower_shop","bakery","infirmary","bathhouse"]:
+		var fallback:String={"flower_shop":"绿化设施，无座位。","bakery":"室内茶点座位",
+			"infirmary":"同区生效，降低缺觉致病概率并减半静养天数。",
+			"bathhouse":"6座，20:00实际到访可减压并抬升当晚睡眠档。"}.get(kind,"")
+		return zones.text("block."+kind+"_effect",{},fallback)
 	if "seats" not in spec:return "被动环境设施"
 	return "%d 座　·　步行 %d 分钟内　·　心情 +%d，压力 −%d"%[spec.seats,spec.reach,spec.mood,spec.relief]
 
+## The first prerequisite the real build command would still refuse.
+## A BLOCKS entry can carry one need (String) or several (Array).
+func _waiting_need(spec:Dictionary) -> String:
+	var needs:Variant=spec.get("needs","")
+	if needs is String:return needs if needs!="" and not t.active(needs) else ""
+	if needs is Array:
+		for need:String in needs:
+			if need!="" and not t.active(need):return need
+	return ""
+
 func _catalogue(kind:String) -> void:
+	if not C.BLOCKS.has(kind):kind="cottage"
 	var spec:Dictionary=C.BLOCKS[kind]
+	var group:=0
+	for i in BLOCK_GROUPS.size():
+		if kind in BLOCK_GROUPS[i][1]:group=i
 	var split:=U.row(h.body,18)
-	var list:=U.col(split,6)
-	for key:String in C.BLOCKS:
+	var left:=U.col(split,6)
+	var chooser:=GridContainer.new()
+	chooser.columns=2
+	chooser.add_theme_constant_override("h_separation",6)
+	chooser.add_theme_constant_override("v_separation",6)
+	left.add_child(chooser)
+	for i in BLOCK_GROUPS.size():
+		var pick:String=BLOCK_GROUPS[i][1][0]
+		var tab_btn:=U.button(chooser,BLOCK_GROUPS[i][0],_catalog_link(pick),U.IRIS if i==group else U.SOFT,112,34,14)
+		tab_btn.tooltip_text="切换图纸分类"
+	var list:=U.col(left,6)
+	for key:String in BLOCK_GROUPS[group][1]:
 		var item:Dictionary=C.BLOCKS[key]
 		var btn:=U.hit(list,item.name,_catalog_link(key),230,54,19)
 		U.shape(btn,U.CUSTARD if key==kind else U.SOFT,18)
@@ -109,8 +141,7 @@ func _catalogue(kind:String) -> void:
 		title.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 		title.offset_left=80
 		title.offset_bottom=-20
-		var caption:="无座位"
-		if key=="flower_shop":caption="被动设施"
+		var caption:="被动设施"
 		if "beds" in item:caption="%d 床"%item.beds
 		elif "seats" in item:caption="%d 座"%item.seats
 		var note:=U.centered(btn,caption+"　·　%d 点"%item.cost,14,U.MUTED)
@@ -126,18 +157,20 @@ func _catalogue(kind:String) -> void:
 	stage.mount(card,295,174)
 	stage.present(kind)
 	U.wrap(card,effect(kind),16,U.INK)
-	var hint:String={"commons_park":"雨雪天只开放 2 座。","bookshop":"室内阅读，雨雪天照常开放。","cafe":"需要食堂持续营业。","apartments":"集中安置，适合靠近娱乐设施的硬地。","cottage":"可重复建造，适合小块空地。"}.get(kind,"")
-	if kind=="bakery":hint=zones.text("block.bakery_hint",{},"需食堂启用且正式建镇。")
-	if kind=="flower_shop":hint=zones.text("block.flower_shop_hint",{},"食堂启用后可建。")
+	var hint:String={"commons_park":"雨雪天只开放 2 座。","bookshop":"室内阅读，雨雪天照常开放。","cafe":"需要食堂持续营业。","apartments":"集中安置，适合靠近娱乐设施的硬地。","cottage":"可重复建造，适合小块空地。",
+		"infirmary":"被动照护设施，无座位，同区建多座不重复叠加。","bathhouse":"室内带暖灯，须同区步行可达且实际到访才生效。"}.get(kind,"")
+	hint=zones.text("block."+kind+"_hint",{},hint)
 	U.wrap(card,hint,14)
 	U.line(card)
 	U.label(card,C.pretty(C.cost(spec))+"　·　%d 人班"%spec.work,16,U.INK,true)
 	var issue:=t.requirement(kind)
 	var expense:=t.missing(C.cost(spec))
 	U.wrap(card,issue if issue!="" else expense if expense!="" else "材料齐备，确认选址后安排施工。",14,U.TIDE if issue+expense=="" else U.CINNAMON)
-	if issue!="" and spec.get("founded",false) and t.active("kitchen") and not t.city.founded_day:
+	var waiting:=_waiting_need(spec)
+	if issue!="" and waiting!="":
+		h.footer("查看"+C.name_of(waiting),h.visit_ui.bind("build",{"focus":waiting}),U.SOFT)
+	elif issue!="":
 		h.footer("镇务总览",h.visit_ui.bind("city",{},false),U.SOFT)
-	elif issue!="":h.footer("查看"+C.name_of(spec.needs),h.visit_ui.bind("build",{"focus":spec.needs}),U.SOFT)
 	else:h.footer("施工队列  %d"%t.projects.size(),h.visit_ui.bind("projects"),U.SOFT)
 	h.footer("选址建造",_start.bind(kind)).disabled=issue!=""
 
