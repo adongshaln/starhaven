@@ -6,6 +6,7 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const B=preload("res://scripts/settlement/SiteBoard.gd")
 const Paths=preload("res://scripts/settlement/Trellis.gd")
 const Care=preload("res://scripts/settlement/Welfare.gd")
+const Zones=preload("res://scripts/settlement/ZoneStats.gd")
 const NIGHTS:=3
 const HOME_REST:=Vector3i(5,0,-2)
 const OVERFLOW:=Vector3i(-10,-3,4)
@@ -16,12 +17,17 @@ var streak:=0
 var evening_day:=0
 var visits:Dictionary={}
 var last:Dictionary={}
+var zones:=Zones.new()
 var _key:Array=[]
 var _plan:Dictionary={}
 var _path_key:Array=[]
 var _routes:Dictionary={}
 var _crop_rev:=-1
 var _obstacles:Dictionary={}
+var _housing_key:Array=[]
+var _housing:Dictionary={}
+var _housing_pieces:Dictionary={}
+var _housing_ver:=0
 
 func candidate(t,kind:String,zone:=B.HOME) -> Dictionary:
 	# Prefer the selected zone. The north road only opens with the well.
@@ -63,12 +69,96 @@ func plan(t) -> Dictionary:
 	var off:=[]
 	for who:String in t.staff.roster:
 		if t.staff.pupils[who].stop:off.append(who)
+	var proj_ids:=_project_ids(t)
 	var key:=[stamp,t.day,t.weather,t.staff.roster,t.modules.get("beds",0),preferred,housing_order,
-		t.projects.size(),off,t.sea.trip.get("at_sea",false),t.sea.trip.get("crew",[]),t.staff.strike.is_empty()]
+		proj_ids,off,t.sea.trip.get("at_sea",false),t.sea.trip.get("crew",[]),t.staff.strike.is_empty()]
 	if key!=_key:
 		_key=key.duplicate(true)
 		_plan=_compute(t,t.layout,_routes)
 	return _plan
+
+func _project_ids(t) -> Array[String]:
+	var ids:Array[String]=[]
+	for key:String in t.projects:ids.append(key)
+	ids.sort()
+	return ids
+
+static func _is_housing_site(id:String,site:Dictionary) -> bool:
+	if id=="hall":return true
+	var kind:=str(site.get("kind",""))
+	return kind=="dorm" or kind in ["camp","hall"] or int(C.BLOCKS.get(kind,{}).get("beds",0))>0
+
+static func _edits_affect_housing(pieces:Dictionary,changes:Dictionary,removed:Array) -> bool:
+	for raw_id in removed:
+		var id:=str(raw_id)
+		if id=="hall":return true
+		var old_site:Dictionary=pieces.get(id,{})
+		if not old_site.is_empty() and _is_housing_site(id,old_site):return true
+	for raw_id in changes:
+		var id:=str(raw_id)
+		if id=="hall":return true
+		var old_site:Dictionary=pieces.get(id,{})
+		if not old_site.is_empty() and _is_housing_site(id,old_site):return true
+		var next_site:Variant=changes[raw_id]
+		if next_site is Dictionary and not next_site.is_empty() and _is_housing_site(id,next_site):return true
+	return false
+
+static func _camp_in_zone(housing:Dictionary,pieces:Dictionary,projects:Dictionary,zone:String) -> int:
+	if int(housing.get("camp",0))<=0:return 0
+	if "hall" in projects or not pieces.has("hall"):return 0
+	var hall:Dictionary=pieces["hall"]
+	if str(hall.get("zone",""))!=zone or str(hall.get("kind","")) not in ["camp","hall"]:return 0
+	return int(housing.camp)
+
+func _upgrade_revision() -> int:
+	return 0
+
+func _live_housing(t,proj_ids:Array[String]) -> Dictionary:
+	var key:=[t.layout.get_instance_id(),t.layout.revision,proj_ids,t.staff.roster,
+		int(t.modules.get("beds",0)),t.achieved("dorm"),preferred,housing_order]
+	if key!=_housing_key:
+		_housing_key=key.duplicate(true)
+		_housing_pieces={}
+		for id:String in t.layout.pieces:
+			var site:Dictionary=t.layout.pieces[id]
+			if _is_housing_site(id,site):_housing_pieces[id]=site
+		_housing=_allocate_housing(t,_housing_pieces,t.projects,false)
+		_housing_ver+=1
+	return _housing
+
+## Read-only per-zone metrics snapshot. Never recurses into plan() or runs
+## pathfinding; allocates housing first so camp occupancy gates workshop zones.
+func zone_snapshot(t,zone:String) -> Dictionary:
+	var proj_ids:=_project_ids(t)
+	var housing:=_live_housing(t,proj_ids)
+	var camp_count:=_camp_in_zone(housing,_housing_pieces,t.projects,zone)
+	return zones.snapshot(t,zone,camp_count,_housing_ver,proj_ids,_upgrade_revision())
+
+## Read-only preview of zone metrics after applying removed then changes.
+## Never mutates t.layout, consumes uid() or runs pathfinding.
+func zone_preview(t,zone:String,changes:Dictionary,removed:Array=[]) -> Dictionary:
+	if changes.is_empty() and removed.is_empty():return zone_snapshot(t,zone)
+	var proj_ids:=_project_ids(t)
+	var housing:=_live_housing(t,proj_ids)
+	var camp_count:=_camp_in_zone(housing,_housing_pieces,t.projects,zone)
+	if zone in Zones.Rules.RESIDENTIAL_ZONES and _edits_affect_housing(t.layout.pieces,changes,removed):
+		var eff_housing_pieces:Dictionary=_housing_pieces.duplicate()
+		var eff_projects:Dictionary=t.projects.duplicate()
+		var norm_changes:=Zones._normalize_changes(changes,t.layout.pieces)
+		for raw_id in removed:
+			var rid:=str(raw_id)
+			eff_housing_pieces.erase(rid)
+			eff_projects.erase(rid)
+		for id:String in norm_changes:
+			var site:Variant=norm_changes[id]
+			eff_projects.erase(id)
+			if site is Dictionary and not site.is_empty() and _is_housing_site(id,site):
+				eff_housing_pieces[id]=site
+			else:
+				eff_housing_pieces.erase(id)
+		var preview_housing:=_allocate_housing(t,eff_housing_pieces,eff_projects,true)
+		camp_count=_camp_in_zone(preview_housing,eff_housing_pieces,eff_projects,zone)
+	return zones.preview(t,zone,changes,removed,camp_count,proj_ids)
 
 ## Same calculation as a live neighbourhood, against a temporary footprint.
 ## In particular a preview must never advance the lot serial or change beds.
@@ -121,51 +211,67 @@ func assign(t,who:String,to:String,swap:="") -> Dictionary:
 	preferred[who]=to
 	return t.done("housing",C.name_of(who)+"入住"+label(t,to))
 
-func _compute(t,board,routes:Dictionary) -> Dictionary:
+func _allocate_housing(t,pieces:Dictionary,projects:Dictionary,is_preview:=false) -> Dictionary:
 	var students:Array=t.staff.roster
 	var queue:=housing_order.duplicate()
 	for who:String in students:
 		if who not in queue:queue.append(who)
-	var p:={"homes":{},"venues":{},"address":{},"destinations":{},"minutes":{},"options":{},
-		"total":students.size(),"beds":0,"housed":0,"camp":0,"seats":0,"overflow":[]}
+	var h:={"homes":{},"address":{},"total":students.size(),"beds":0,"housed":0,"camp":0,"overflow":[]}
+	var ids:=[]
+	for key:String in pieces:
+		var kind:String=pieces[key].kind
+		if kind=="dorm" or kind in C.BLOCKS:ids.append(key)
+	ids.sort_custom(func(a:String,b:String):return a.naturalnocasecmp_to(b)<0)
+	for id:String in ids:
+		var site:Dictionary=pieces[id]
+		var kind:String=site.kind
+		if id in projects:continue
+		var spec:Dictionary=C.BLOCKS.get(kind,{})
+		var beds:=int(spec.get("beds",0))
+		if kind=="dorm" and (t.achieved("dorm") or is_preview):beds=2*(1+int(t.modules.get("beds",0)))
+		if beds>0:
+			h.beds+=beds
+			h.homes[id]={"kind":kind,"capacity":beds,"people":[]}
+	# Permanent slots first. Packing a building keeps its reservations so
+	# placing it again brings the same students back.
+	for who:String in queue:
+		var id:String=preferred.get(who,"")
+		if id in h.homes and h.homes[id].people.size()<h.homes[id].capacity:_place(h,who,id)
+	for id:String in h.homes:
+		for who:String in queue:
+			if h.homes[id].people.size()>=h.homes[id].capacity:break
+			if who not in h.address:_place(h,who,id)
+	h.housed=h.address.size()
+	if pieces.get("hall",{}).get("kind","") in ["camp","hall"] and "hall" not in projects:
+		h.homes.hall={"kind":"camp","capacity":4,"people":[]}
+	for who:String in queue:
+		if who in h.address:continue
+		if "hall" in h.homes and h.camp<4:
+			_place(h,who,"hall")
+			h.camp+=1
+		else:h.overflow.append(who)
+	return h
+
+func _compute(t,board,routes:Dictionary) -> Dictionary:
+	var h:=_allocate_housing(t,board.pieces,t.projects,board!=t.layout)
+	var p:={"homes":h.homes,"venues":{},"address":h.address,"destinations":{},"minutes":{},"options":{},
+		"total":h.total,"beds":h.beds,"housed":h.housed,"camp":h.camp,"seats":0,"overflow":h.overflow}
 	var ids:=[]
 	for key:String in board.pieces:
-		if key=="dorm" or board.pieces[key].kind in C.BLOCKS:ids.append(key)
+		if board.pieces[key].kind in C.BLOCKS:ids.append(key)
 	ids.sort_custom(func(a:String,b:String):return a.naturalnocasecmp_to(b)<0)
 	for id:String in ids:
 		var site:Dictionary=board.pieces[id]
 		var kind:String=site.kind
 		if id in t.projects:continue
 		var spec:Dictionary=C.BLOCKS.get(kind,{})
-		var beds:=int(spec.get("beds",0))
-		if kind=="dorm" and (t.achieved("dorm") or board!=t.layout):beds=2*(1+int(t.modules.get("beds",0)))
-		if beds>0:
-			p.beds+=beds
-			p.homes[id]={"kind":kind,"capacity":beds,"people":[]}
 		if "seats" in spec:
 			var n:int=spec.seats
 			if kind=="commons_park" and t.weather in ["rainy","snow"]:n=2
 			if kind=="cafe" and not t.active("kitchen"):n=0
 			p.venues[id]={"kind":kind,"capacity":n,"people":[]}
 			p.seats+=n
-	# Permanent slots first. Packing a building keeps its reservations so
-	# placing it again brings the same students back.
-	for who:String in queue:
-		var id:String=preferred.get(who,"")
-		if id in p.homes and p.homes[id].people.size()<p.homes[id].capacity:_place(p,who,id)
-	for id:String in p.homes:
-		for who:String in queue:
-			if p.homes[id].people.size()>=p.homes[id].capacity:break
-			if who not in p.address:_place(p,who,id)
-	p.housed=p.address.size()
-	if board.pieces.get("hall",{}).get("kind","") in ["camp","hall"] and "hall" not in t.projects:
-		p.homes.hall={"kind":"camp","capacity":4,"people":[]}
-	for who:String in queue:
-		if who in p.address:continue
-		if "hall" in p.homes and p.camp<4:
-			_place(p,who,"hall")
-			p.camp+=1
-		else:p.overflow.append(who)
+	var students:Array=t.staff.roster
 	var maps:={}
 	for id:String in p.venues:
 		var venue:Dictionary=p.venues[id]
@@ -357,6 +463,11 @@ func restore(data:Dictionary) -> void:
 	last=data.get("last",{}).duplicate(true)
 	_key=[]
 	_path_key=[]
+	_housing_key=[]
+	_housing={}
+	_housing_pieces={}
+	_housing_ver=0
+	zones.clear()
 
 func nearby(t,who:String) -> Array:
 	var p:=plan(t)
