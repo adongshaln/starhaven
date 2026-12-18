@@ -3,6 +3,7 @@ extends "res://scripts/world/ValleyModels.gd"
 const Charter=preload("res://scripts/settlement/Charter.gd")
 const Campus=preload("res://scripts/settlement/view/CampusView.gd")
 const EXTENSION:="res://assets/library/settlement/"
+const BUILDINGS:="res://assets/library/buildings/"
 const NATURAL:=["riverside","bank_path","tree","sprig","tuft","undergrowth","shrub","meadow","aspen","fir","birch","rock","reed"]+preload("res://scripts/settlement/view/Wayside.gd").PLANTS
 var plants:=ShaderMaterial.new()
 var shown_season:=-1
@@ -103,7 +104,15 @@ func asset_path(id:String) -> String:
 	if id not in _paths:
 		var path:=EXTENSION+id+".glb"
 		var crop_scene:=EXTENSION+"crops/"+id+".tscn"
-		if id in Charter.BLOCKS:_paths[id]="res://assets/library/buildings/"+Charter.BLOCKS[id].model+".glb"
+		if id in Charter.BLOCKS:
+			var spec:Dictionary=Charter.BLOCKS[id]
+			var model:String=str(spec.get("model",""))
+			if spec.get("library","")=="settlement" or model=="" or model==id:
+				_paths[id]=EXTENSION+id+".glb"
+			elif model.begins_with("settlement/"):
+				_paths[id]=EXTENSION+model.substr(11)+".glb"
+			else:
+				_paths[id]=BUILDINGS+model+".glb"
 		elif ResourceLoader.exists(path):_paths[id]=path
 		elif ResourceLoader.exists(crop_scene):_paths[id]=crop_scene
 		else:_paths[id]=BASE+id+".glb"
@@ -111,13 +120,16 @@ func asset_path(id:String) -> String:
 
 func spawn(parent:Node,id:String,pos:=Vector3.ZERO,scale:=1.0) -> Node3D:
 	if id in Charter.BLOCKS:
-		# Keep the footprint and pivot independent of the supplied mesh scale.
-		var lot:=Node3D.new()
-		parent.add_child(lot)
-		lot.position=pos
-		lot.scale=Vector3.ONE*scale
-		super(lot,id,Vector3.ZERO,Charter.BLOCKS[id].scale)
-		return lot
+		var block_scale:float=float(Charter.BLOCKS[id].get("scale",1.0))
+		if not is_equal_approx(block_scale,1.0):
+			# Keep the footprint and pivot independent of the supplied mesh scale.
+			var lot:=Node3D.new()
+			parent.add_child(lot)
+			lot.position=pos
+			lot.scale=Vector3.ONE*scale
+			super(lot,id,Vector3.ZERO,block_scale)
+			return lot
+		return super(parent,id,pos,scale)
 	var instance:=super(parent,id,pos,scale)
 	if id in Campus.PARTS:Campus.new().create(self,instance,id)
 	if id=="market_hall":

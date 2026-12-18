@@ -84,7 +84,9 @@ const BLOCKS:={
 	"apartments":{"name":"青瓦公寓","model":"kk_emerald_rooftop_apt","scale":.82,"cost":300,"wood":8,"stone":5,"work":2,"beds":4,"needs":"well"},
 	"commons_park":{"name":"凉亭公园","model":"bldg_park_gazebo_plaza","scale":.616,"cost":110,"wood":5,"stone":2,"work":1,"seats":4,"reach":52,"mood":2,"relief":5,"activity":"stretch","needs":"kitchen"},
 	"bookshop":{"name":"街角书屋","model":"bldg_bakery_bookshop","scale":.64,"cost":260,"wood":7,"stone":3,"work":2,"seats":4,"reach":76,"mood":4,"relief":3,"activity":"read","needs":"well"},
-	"cafe":{"name":"甜点咖啡馆","model":"bldg_corner_dessert_cafe","scale":.65,"cost":420,"wood":8,"stone":5,"work":2,"seats":6,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"mill"}
+	"cafe":{"name":"甜点咖啡馆","model":"bldg_corner_dessert_cafe","scale":.65,"cost":420,"wood":8,"stone":5,"work":2,"seats":6,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"mill"},
+	"bakery":{"name":"奶油蛋糕店","model":"bakery","scale":1.0,"cost":220,"wood":6,"stone":3,"work":2,"seats":4,"reach":64,"mood":5,"relief":4,"activity":"tea","needs":"kitchen","founded":true},
+	"flower_shop":{"name":"四季花房","model":"flower_shop","scale":1.0,"cost":180,"wood":5,"stone":2,"work":1,"needs":"kitchen"}
 }
 const PROJECTS := {
 	"kitchen":{"name":"露天食堂","old":"fire","cost":30,"wood":0,"stone":0,"work":0,"score":10,"effect":"两份收成做饭，让同学们围桌休息。"},

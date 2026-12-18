@@ -28,7 +28,8 @@ const ENVELOPES:={
 		"ui_bread":Vector3.ONE,"ui_bento":Vector3.ONE,"ui_water":Vector3.ONE},
 	"N":{"field_dry":Vector3(3.,.26,2.5),"field_wet":Vector3(3.,.26,2.5),
 		"ui_loam":Vector3.ONE,"ui_cropland":Vector3.ONE},
-	"O":{"field_gate":Vector3(.98,.72,.14),"field_hurdle":Vector3(.98,.72,.14)}
+	"O":{"field_gate":Vector3(.98,.72,.14),"field_hurdle":Vector3(.98,.72,.14)},
+	"Z1":{"bakery":Vector3(3.84,4.10,3.34),"flower_shop":Vector3(3.34,3.60,3.34)}
 }
 var failed:=0
 var checked:Dictionary={}
@@ -143,9 +144,12 @@ func install(replace:bool) -> void:
 func main() -> void:
 	var args:=OS.get_cmdline_user_args()
 	var selected:=[]
+	var names:=PackedStringArray()
+	for key:String in ENVELOPES.keys():names.append(key)
+	var hint:="、".join(names.slice(0,names.size()-1))+" 或 "+names[names.size()-1]
 	for arg in args:
 		if arg in ["--install","--replace"]:continue
-		if arg not in ENVELOPES:problem(arg,"请指定 F、G、H、J、L、N 或 O，可同时选择多个组别");quit(2);return
+		if arg not in ENVELOPES:problem(arg,"请指定 %s，可同时选择多个组别"%hint);quit(2);return
 		if arg not in selected:selected.append(arg)
 	if not selected:selected=ENVELOPES.keys()
 	for group:String in selected:

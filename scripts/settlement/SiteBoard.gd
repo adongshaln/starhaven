@@ -29,7 +29,7 @@ const DEFAULTS := {
 	"compost":[28,-4,0],"oven":[28,5,0],"observatory":[37,9,0],"hub":[-17,106,0],
 	"shed":[-6,106,0],"fruit_house":[7,105,0],"market_hall":[-34,105,0],
 }
-const EXTRAS := {"cottage":[9,8,2],"apartments":[8,8,3],"commons_park":[8,7,1],"bookshop":[8,7,2],"cafe":[8,8,2],
+const EXTRAS := {"cottage":[9,8,2],"apartments":[8,8,3],"commons_park":[8,7,1],"bookshop":[8,7,2],"cafe":[8,8,2],"bakery":[8,7,2],"flower_shop":[7,7,2],
 	"tree":[2,2,1],"bench":[3,1,1],"arch":[4,1,1],"rose_lattice":[2,1,1],
 	"guest_board":[3,2,1],"tea_corner":[4,3,1],"rain_barrel":[2,2,1],"quay_crane":[3,3,1],
 	"grain_scale":[3,2,1],"bread_safe":[3,2,1],"firefly_lamp":[2,2,1],"study_desk":[4,3,1],
@@ -38,7 +38,7 @@ const EXTRAS := {"cottage":[9,8,2],"apartments":[8,8,3],"commons_park":[8,7,1],"
 	"engine_yard":[12,9,3],"reed_basin":[11,8,2],"signal_house":[9,8,3],"six_paths":[3,3,1],
 	"market_hall":[11,7,2],"fruit_house":[9,8,2],"cherry_tree":[5,5,2],"peach_tree":[5,5,2],"apple_tree":[5,5,2],"mandarin_tree":[5,5,2]}
 const PASSABLE := ["tile","bridge","arch","canal"]
-const FOREGROUND := ["cottage","apartments","commons_park","bookshop","cafe","lamp","lantern","mill","barn","tree","camp","glasshouse","smeltery","hall","shed","oven","dorm","observatory","mine_station","four_winds","frost_globe","island_light","market_hall","fruit_house","cherry_tree","peach_tree","apple_tree","mandarin_tree","six_paths"]+C.STATIONS
+const FOREGROUND := ["cottage","apartments","commons_park","bookshop","cafe","bakery","flower_shop","lamp","lantern","mill","barn","tree","camp","glasshouse","smeltery","hall","shed","oven","dorm","observatory","mine_station","four_winds","frost_globe","island_light","market_hall","fruit_house","cherry_tree","peach_tree","apple_tree","mandarin_tree","six_paths"]+C.STATIONS
 var pieces: Dictionary = {}
 var stored: Dictionary = {}
 var improved: Dictionary = {}

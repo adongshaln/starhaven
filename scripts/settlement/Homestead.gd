@@ -22,8 +22,16 @@ var pending_retire:Array=[]
 
 func requirement(id:String) -> String:
 	if id in C.BLOCKS:
-		var needs:String=C.BLOCKS[id].needs
-		return "" if active(needs) else "先启用"+C.name_of(needs)
+		var spec:Dictionary=C.BLOCKS[id]
+		var needs:Variant=spec.get("needs","")
+		if needs is String and needs!="":
+			if not active(needs):return "先启用"+C.name_of(needs)
+		elif needs is Array:
+			for need:String in needs:
+				if need!="" and not active(need):return "先启用"+C.name_of(need)
+		if spec.get("founded",false) and city.founded_day<=0:
+			return "先完成正式建镇"
+		return ""
 	if id in projects:return "工程正在等待施工"
 	if id in layout.stored and layout.stored[id].kind==id:return "已收纳，可直接放回"
 	if active(id):return "已投入运行"
@@ -86,9 +94,14 @@ func build(id:String,where:Dictionary={}) -> Dictionary:
 		var price:=C.cost(block)
 		err=missing(price)
 		if err!="":return C.fail(err)
+		var serial:=layout._next_id
 		var address:=layout.uid()
 		layout.set_piece(address,site)
-		return _reserve_project(address,block.name,price,block.work,{"kind":"building","old":{},"stored":{},"at":site})
+		var reserved:=_reserve_project(address,block.name,price,block.work,{"kind":"building","old":{},"stored":{},"at":site})
+		if not reserved.ok:
+			layout.set_piece(address,{})
+			layout._next_id=serial
+		return reserved
 	var data:=layout.candidate(id) if where.is_empty() else where.duplicate()
 	if data.get("kind","")!=id:return C.fail("图纸与地基不符")
 	var result:=preview(id,data)
