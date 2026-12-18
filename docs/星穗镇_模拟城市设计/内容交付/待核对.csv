@@ -1,0 +1,179 @@
+id,名称,原型base,是否核心,依据字段,当前推断或回退,冲突
+ako_dress,亚子（礼服）,Ako,是,club=风纪委员会; hobby=日奈; dream=把手账和屋里的便签重新分色; ChibiProfile.gd(tea_coffee=1.25/日程条理); 01_角色声音,推断倾向 quiet_bookworm（偏好整洁静谧与红茶，排斥嘈杂失序）,图鉴hobby为人名「日奈」而非活动词，且社团未在总纲5.1默认表；换装变体ba_ako及别名ako_uniform须共享同一人设
+aru_dress,爱露（礼服）,Aru,是,club=便利屋68; hobby=学习经营; dream=把门牌最上面那一颗星擦亮; CharacterCatalog.gd(tea_coffee=1.28/social=1.25),推断倾向 cafe/茶点与体面休闲（暂回退中性或单人覆写）,图鉴无直接6类标签命中；姓名口径冲突：Charter.gd写「阿露」、图鉴写「爱露（礼服）」；变体ba_aru/ba_aru_new_year须同源
+hina_dress,日奈（礼服）,Hina,是,club=风纪委员会; hobby=睡眠、休息; dream=晚饭后安静地听完一首曲子; ChibiProfile.gd(nap=1.45/喜静),推断倾向 quiet_bookworm（建议噪音敏感度1.5）,社团「风纪委员会」未在总纲5.1默认表，喜静高敏感度依赖hobby与项目档案推断；变体ba_hina/ba_hina_swimsuit及别名hina_uniform须同源
+hoshino,星野,Hoshino,是,club=对策委员会; hobby=白天睡觉、偷懒; dream=在河边晒着太阳睡一个午觉; ChibiProfile.gd(nap=1.50/snack=1.35),单人覆写偏好松弛休息、阳光公园与甜点，排斥连轴重活,明确社团与个人冲突：社团「对策委员会」按总纲映射outdoor_active，但个人hobby与ChibiProfile强偏向午睡与甜食，须由P单人覆写；变体ba_hoshino_swimsuit须同源
+mika,未花,Mika,是,club=茶话会; hobby=聊天、收集首饰; dream=烤一份可以分给同桌的蛋糕; CharacterCatalog.gd(snack=1.40/tea=1.55),推断倾向 sweet_tooth（偏好蛋糕店与咖啡馆）,图鉴hobby仅写「聊天、收集首饰」无甜食词，甜食控推断依赖dream与CharacterCatalog.gd；变体ba_mika_swimsuit须同源
+yuuka_pajama,优香（睡衣）,Yuuka,是,club=研讨会; hobby=计算; intro(明确提及失眠困扰); skill=机械; CharacterCatalog.gd(study=1.40/game=0.72),建议单人覆写为偏安静规律作息、较高噪音敏感度,潜在规则冲突：hobby「计算」与skill「机械」易误命中craft_maker（噪音敏感0.5），但图鉴intro明确写明易失眠，与低噪音敏感相悖；变体ba_yuuka/ba_yuuka_sportswear须同源
+noa_pajama,诺亚（睡衣）,Noa,是,club=研讨会; hobby=读书、背诵; dream=记下每一块带回来的石头; CharacterCatalog.gd(tea=1.38/study=1.25),由hobby推断为 quiet_bookworm,社团「研讨会」未在总纲5.1默认表，完全依赖hobby关键词；变体ba_noa须继承同一设定
+kisaki,妃咲,Kisaki,是,club=玄龙门; hobby=茶道、私访; dream=等茶凉一点再看落日; CharacterCatalog.gd(nap=1.35/tea=1.50/体弱喜静),推断倾向 quiet_bookworm（偏静谧茶歇，忌喧闹重活）,社团「玄龙门」未在总纲5.1默认表，且「体弱」仅见于CharacterCatalog.gd、未见于gacha_students.json的intro；变体ba_kisaki_swimsuit须同源
+mari_idol,玛丽（偶像）,Mari,是,club=姐妹会; hobby=祷告、思考; dream=在花架下听一会儿风; CharacterCatalog.gd(tea=1.35/温柔安宁),推断倾向 quiet_bookworm（偏安静舒缓环境）,社团「姐妹会」未在总纲5.1默认表，hobby偏静思而dream偏花架微风，存在静谧/田园轻度多倾向；变体ba_mari/ba_mari_sportswear须同源
+midori_maid,绿（女仆）,Midori,是,club=游戏开发部; hobby=绘画; dream=留下一页四季叶脉的拓印; CharacterCatalog.gd(game=1.45/study=1.10),主标签 gamer_indoor，辅以安静舒适需求,社团指向gamer_indoor但hobby「绘画」无游戏词且性格文静，存在gamer_indoor与quiet_bookworm双重倾向；变体ba_midori须同源
+kazusa_band,和纱（乐队）,Kazusa,是,club=甜点部; hobby=“普通地”吃甜点; dream=找一处回声好听的排练场,主标签 sweet_tooth,口径与别名冲突：①总纲5.1写「放学后甜点部」，图鉴为「甜点部」；②CharacterCatalog.gd写「杏山千纱」，图鉴与Charter.gd为「杏山和纱/和纱」；变体ba_kazusa须同源
+momoi_maid,桃（女仆）,Momoi,是,club=游戏开发部; hobby=打游戏; dream=设计一张只有自己能过的地图,主标签 gamer_indoor,姓名口径差异：Charter.gd与CharacterCatalog.gd写「桃井/才羽桃井」，图鉴写「桃（女仆）/才羽桃」；变体ba_momoi的hobby写作「游戏」须同源处理
+ba_arisu,爱丽丝,Arisu,否,base=Arisu; club=游戏开发部; hobby=游戏（RPG）; 对应核心ID=arisu_maid,沿用核心角色 arisu_maid 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_arisu_battle,爱丽丝（武装）,Arisu,否,base=Arisu; club=游戏开发部; hobby=游戏（尤其是RPG）; 对应核心ID=arisu_maid,沿用核心角色 arisu_maid 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物；hobby措辞与核心项略有差异（本条「游戏（尤其是RPG）」vs 核心「游戏（RPG）」）
+ba_midori,绿,Midori,否,base=Midori; club=游戏开发部; hobby=绘画; 对应核心ID=midori_maid,沿用核心角色 midori_maid 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_noa,诺亚,Noa,否,base=Noa; club=研讨会; hobby=读书、背诵; 对应核心ID=noa_pajama,沿用核心角色 noa_pajama 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_yuuka_sportswear,优香（体操服）,Yuuka,否,base=Yuuka; club=研讨会; hobby=计算; 对应核心ID=yuuka_pajama,沿用核心角色 yuuka_pajama 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_kisaki_swimsuit,妃咲（泳装）,Kisaki,否,base=Kisaki; club=玄龙门; hobby=茶道、私访; 对应核心ID=kisaki,沿用核心角色 kisaki 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_kazusa,和纱,Kazusa,否,base=Kazusa; club=甜点部; hobby=“普通地”吃甜点; 对应核心ID=kazusa_band,沿用核心角色 kazusa_band 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_mari_sportswear,玛丽（体操服）,Mari,否,base=Mari; club=姐妹会; hobby=祷告、思考; 对应核心ID=mari_idol,沿用核心角色 mari_idol 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_mika_swimsuit,未花（泳装）,Mika,否,base=Mika; club=茶话会; hobby=聊天、收集饰品; 对应核心ID=mika,沿用核心角色 mika 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物；hobby措辞与核心项略有差异（本条「聊天、收集饰品」vs 核心「聊天、收集首饰」）
+ba_ako,亚子,Ako,否,base=Ako; club=风纪委员会; hobby=日奈; 对应核心ID=ako_dress,沿用核心角色 ako_dress 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_aru,爱露,Aru,否,base=Aru; club=便利屋68; hobby=学习经营; 对应核心ID=aru_dress,沿用核心角色 aru_dress 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_aru_new_year,爱露（新年）,Aru,否,base=Aru; club=便利屋68; hobby=学习经营; 对应核心ID=aru_dress,沿用核心角色 aru_dress 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_hina,日奈,Hina,否,base=Hina; club=风纪委员会; hobby=睡眠、休息; 对应核心ID=hina_dress,沿用核心角色 hina_dress 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_hina_swimsuit,日奈（泳装）,Hina,否,base=Hina; club=风纪委员会; hobby=睡眠、休息; 对应核心ID=hina_dress,沿用核心角色 hina_dress 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_hoshino_swimsuit,星野（泳装）,Hoshino,否,base=Hoshino; club=对策委员会; hobby=白天睡觉、偷懒; 对应核心ID=hoshino,沿用核心角色 hoshino 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_shiroko,白子,Shiroko,否,base=Shiroko; club=对策委员会; hobby=慢跑、体能训练、骑自行车; 对应核心ID=shiroko_riding,沿用核心角色 shiroko_riding 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_shiroko_swimsuit,白子（泳装）,Shiroko,否,base=Shiroko; club=对策委员会; hobby=慢跑、体能训练、骑自行车; 对应核心ID=shiroko_riding,沿用核心角色 shiroko_riding 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_momoi,桃,Momoi,否,base=Momoi; club=游戏开发部; hobby=游戏; 对应核心ID=momoi_maid,沿用核心角色 momoi_maid 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物；hobby措辞与核心项略有差异（本条「游戏」vs 核心「打游戏」）
+ba_yuuka,优香,Yuuka,否,base=Yuuka; club=研讨会; hobby=计算; 对应核心ID=yuuka_pajama,沿用核心角色 yuuka_pajama 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_mari,玛丽,Mari,否,base=Mari; club=姐妹会; hobby=祷告、思考; 对应核心ID=mari_idol,沿用核心角色 mari_idol 的偏好设定，不另编新经历,换装变体与核心ID共属同一角色，不得拆分为独立人物
+ba_azusa_racing,アズサ（レーシング）,Azusa,否,"name=アズサ（レーシング）; club=补习部; hobby=もうすぐ決まる……と思う; 含日文字段=name,full_name,hobby,intro,quote",暂按社团推断 quiet_bookworm 并参考同原型中文条目,"元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；同原型中文条目：ba_azusa,ba_azusa_swimsuit"
+ba_hifumi_racing,ヒフミ（レーシング）,Hifumi,否,"name=ヒフミ（レーシング）; club=补习部; hobby=ペロログッズ集め、可愛いもの収集、ショッピング、相談に乗ること; 含日文字段=name,full_name,hobby,intro,quote",暂按社团推断 quiet_bookworm 并参考同原型中文条目,"元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；同原型中文条目：ba_hifumi,ba_hifumi_swimsuit"
+ba_shimiko_magical,シミコ（マジカル）,Shimiko,否,"name=シミコ（マジカル）; club=图书管理部; hobby=読書、しおりづくり; 含日文字段=name,full_name,hobby,intro,quote",暂按社团推断 quiet_bookworm 并参考同原型中文条目,元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；同原型中文条目：ba_shimiko
+ba_manami,マナミ,Manami,否,"name=マナミ; club=艺术评议会; hobby=美術品収集; 含日文字段=name,full_name,intro,quote",暂回退中性（neutral），待补中文字段,元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；无同原型中文条目
+ba_urara,ウララ,Urara,否,"name=ウララ; club=艺术评议会; hobby=台本収集; 含日文字段=name,full_name,intro,quote",暂回退中性（neutral），待补中文字段,元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；无同原型中文条目
+ba_rana,ラナ,Rana,否,"name=ラナ; club=183号特别班; hobby=編み物、岩登り; 含日文字段=name,full_name,hobby,intro",暂回退中性（neutral），待补中文字段,元数据含未翻译日文字符，中文关键词规则易漏检或与原版变体不一致；无同原型中文条目
+ba_toki,时,Toki,否,base=Toki; club=C&C; hobby=正在寻找,暂回退中性（neutral）或按同base主设定统一,同原型ba_toki_battle有游戏/漫画hobby，但本条hobby为「正在寻找」；换装不得拆成不同身份，请P统一base策略
+ba_toki_bunny_girl,时（邦妮）,Toki,否,base=Toki; club=C&C; hobby=寻找中,暂回退中性（neutral）或按同base主设定统一,同原型ba_toki_battle有游戏/漫画hobby，但本条hobby为「寻找中」；换装不得拆成不同身份，请P统一base策略
+ba_toki_battle,时（武装）,Toki,否,base=Toki; club=C&C; hobby=观看直播（暂时）、游戏（暂时）、漫画（暂时）,暂回退中性（neutral）或按同base主设定统一,仅武装换装hobby出现「游戏/漫画（暂时）」，本尊ba_toki为「正在寻找」；换装差异待P统一base继承
+ba_shun,瞬,Shun,否,base=Shun; club=梅花园; hobby=和孩子们玩耍,暂回退中性（neutral）或按同base主设定统一,同原型ba_shun_kid的hobby为「吃甜食」，本条为「和孩子们玩耍」；换装/形态hobby差异待P裁定是否共享sweet_tooth
+ba_shun_swimsuit_1,瞬（泳装）,Shun,否,base=Shun; club=梅花园; hobby=和孩子们玩耍,暂回退中性（neutral）或按同base主设定统一,同原型ba_shun_kid的hobby为「吃甜食」，本条为「和孩子们玩耍」；换装/形态hobby差异待P裁定是否共享sweet_tooth
+ba_shun_kid,瞬（小）,Shun,否,base=Shun; club=梅花园; hobby=吃甜食,暂回退中性（neutral）或按同base主设定统一,仅幼年形态hobby写「吃甜食」，成年形态ba_shun为「和孩子们玩耍」；同base不同形态偏好分歧待核对
+ba_hatsune_miku,初音未来,Hatsune Miku,否,club=无; hobby=唱歌，跳舞; school=其他,无社团且hobby未命中6类标签，回退中性（neutral）,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_azusa,梓,Azusa,否,club=补习部; hobby=无,仅按社团默认 quiet_bookworm,hobby字段为空义占位词「无」，元数据不充分，禁止凭外部印象臆测
+ba_azusa_swimsuit,梓（泳装）,Azusa,否,club=补习部; hobby=无,仅按社团默认 quiet_bookworm,hobby字段为空义占位词「无」，元数据不充分，禁止凭外部印象臆测
+ba_misaka_mikoto,御坂美琴,Misaka Mikoto,否,club=无; hobby=在便利店里站着看杂志、收集呱太周边; school=常盘台中学,无社团且hobby未命中6类标签，回退中性（neutral）,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_shokuhou_misaki,食蜂操祈,Shokuhou Misaki,否,club=无; hobby=喝茶、吃有机食品; school=常盘台中学,仅由hobby弱命中 gourmet，建议复核或回退中性,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_wakamo,若藻,Wakamo,否,club=无; hobby=破坏、掠夺; school=百鬼夜行,无社团且hobby未命中6类标签，回退中性（neutral）,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_wakamo_swimsuit,若藻（泳装）,Wakamo,否,club=无; hobby=破坏、掠夺; school=百鬼夜行,无社团且hobby未命中6类标签，回退中性（neutral）,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_saori,纱织,Saori,否,club=阿里乌斯战术小队; hobby=无,社团与爱好均无明确标签，回退中性（neutral）,hobby字段为空义占位词「无」，元数据不充分，禁止凭外部印象臆测
+ba_saori_dress,纱织（礼服）,Saori,否,club=阿里乌斯战术小队; hobby=无,社团与爱好均无明确标签，回退中性（neutral）,hobby字段为空义占位词「无」，元数据不充分，禁止凭外部印象臆测
+ba_saori_swimsuit,纱织（泳装）,Saori,否,club=阿里乌斯战术小队; hobby=无,社团与爱好均无明确标签，回退中性（neutral）,hobby字段为空义占位词「无」，元数据不充分，禁止凭外部印象臆测
+ba_rabu,兰舞,Rabu,否,club=无; hobby=擦拭头盔、搜刮自动贩卖机底下; school=崔尼蒂,无社团且hobby未命中6类标签，回退中性（neutral）,社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_saten_ruiko,佐天泪子,Saten Ruiko,否,club=无; hobby=在网上打麻将、调查各种甜点; school=栅川中学,"仅由hobby弱命中 sweet_tooth,gamer_indoor，建议复核或回退中性",社团字段为「无」（含联动/游离角色），缺少第一层社团模板依据
+ba_hare_camping,晴（露营）,Hare,否,club=真理社（总纲5.1写「真理部」，图鉴实际为「真理社」）; hobby=打游戏、看电影,社团指向 craft_maker，hobby指向 gamer_indoor,第一层社团默认(craft_maker)与第二层爱好关键词(gamer_indoor)不一致，需P明确优先级
+ba_maki,真纪,Maki,否,club=真理社（总纲5.1写「真理部」，图鉴实际为「真理社」）; hobby=涂鸦、打游戏,社团指向 craft_maker，hobby指向 gamer_indoor,第一层社团默认(craft_maker)与第二层爱好关键词(gamer_indoor)不一致，需P明确优先级
+ba_maki_camping,真纪（露营）,Maki,否,club=真理社（总纲5.1写「真理部」，图鉴实际为「真理社」）; hobby=涂鸦、打游戏,社团指向 craft_maker，hobby指向 gamer_indoor,第一层社团默认(craft_maker)与第二层爱好关键词(gamer_indoor)不一致，需P明确优先级
+ba_hanako_swimsuit,花子（泳装）,Hanako,否,club=补习部; hobby=散步,社团指向 quiet_bookworm，hobby指向 outdoor_active,第一层社团默认(quiet_bookworm)与第二层爱好关键词(outdoor_active)不一致，需P明确优先级
+ba_natsu,夏,Natsu,否,club=甜点部（总纲5.1写「放学后甜点部」，图鉴实际为「甜点部」）; hobby=浪漫的东西、思考,社团指向 sweet_tooth，hobby指向 quiet_bookworm,第一层社团默认(sweet_tooth)与第二层爱好关键词(quiet_bookworm)不一致，需P明确优先级
+ba_natsu_band,夏（乐队）,Natsu,否,club=甜点部（总纲5.1写「放学后甜点部」，图鉴实际为「甜点部」）; hobby=浪漫的事物、思索,社团指向 sweet_tooth，hobby指向 quiet_bookworm,第一层社团默认(sweet_tooth)与第二层爱好关键词(quiet_bookworm)不一致，需P明确优先级
+ba_hare,晴,Hare,否,club=真理社（总纲5.1写「真理部」，图鉴实际为「真理社」）; hobby=打游戏、看电影,社团指向 craft_maker，hobby指向 gamer_indoor,第一层社团默认(craft_maker)与第二层爱好关键词(gamer_indoor)不一致，需P明确优先级
+ba_hanako,花子,Hanako,否,club=补习部; hobby=散步,社团指向 quiet_bookworm，hobby指向 outdoor_active,第一层社团默认(quiet_bookworm)与第二层爱好关键词(outdoor_active)不一致，需P明确优先级
+ba_yuzu,柚子,Yuzu,否,club=游戏开发部; hobby=制作游戏,"hobby同时命中多标签：gamer_indoor,craft_maker（社团=gamer_indoor）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_yuzu_battle,柚子（武装）,Yuzu,否,club=游戏开发部; hobby=游戏制作,"hobby同时命中多标签：gamer_indoor,craft_maker（社团=gamer_indoor）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_kokoro,心,Kokoro,否,club=潜水部; hobby=潜水、烹饪、（独自）唱歌,"hobby同时命中多标签：outdoor_active,gourmet（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_kotone,琴音,Kotone,否,club=潜水部; hobby=潜水、阅读、无线电通信,"hobby同时命中多标签：quiet_bookworm,outdoor_active,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_rumi,瑠海,Rumi,否,club=玄武商会; hobby=料理、食品开发,"hobby同时命中多标签：gourmet,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_nagisa,渚,Nagisa,否,club=茶话会; hobby=收集茶叶、制作点心、打理庭院,"hobby同时命中多标签：sweet_tooth,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_nagisa_swimsuit,渚（泳装）,Nagisa,否,club=茶话会; hobby=收集茶叶、制作点心、照料庭园,"hobby同时命中多标签：sweet_tooth,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_tsurugi,鹤城,Tsurugi,否,club=正义实现部; hobby=看电影、读言情小说,"hobby同时命中多标签：quiet_bookworm,gamer_indoor（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_haruna,晴奈,Haruna,否,club=美食研究会; hobby=美食探店、制作美食清单,"hobby同时命中多标签：gourmet,craft_maker（社团=gourmet）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_haruna_new_year,晴奈（新年）,Haruna,否,club=美食研究会; hobby=美食探店、制作美食清单,"hobby同时命中多标签：gourmet,craft_maker（社团=gourmet）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_haruna_sportswear,晴奈（体操服）,Haruna,否,club=美食研究会; hobby=美食探店、制作美食清单,"hobby同时命中多标签：gourmet,craft_maker（社团=gourmet）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_izumi,泉,Izumi,否,club=美食研究会; hobby=制作黑暗料理、享用黑暗料理,"hobby同时命中多标签：gourmet,craft_maker（社团=gourmet）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_kanna,康娜,Kanna,否,club=公共安全局; hobby=读书、鉴赏电影（推理片）,"hobby同时命中多标签：quiet_bookworm,gamer_indoor（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_kanna_swimsuit,康娜（泳装）,Kanna,否,club=公共安全局; hobby=读书、鉴赏电影（推理片）,"hobby同时命中多标签：quiet_bookworm,gamer_indoor（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_michiru_dress,满（礼服）,Michiru,否,club=忍术研究部; hobby=设计新忍术、制作视频,"hobby同时命中多标签：gamer_indoor,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_renge,莲华,Renge,否,club=百花缭乱纠纷调解委员会; hobby=阅读轻小说、锻炼,"hobby同时命中多标签：quiet_bookworm,outdoor_active（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_renge_swimsuit,莲华（泳装）,Renge,否,club=百花缭乱纠纷调解委员会; hobby=读轻小说、锻炼,"hobby同时命中多标签：quiet_bookworm,outdoor_active（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_yuzu_maid,柚子（女仆）,Yuzu,否,club=游戏开发部; hobby=制作游戏,"hobby同时命中多标签：gamer_indoor,craft_maker（社团=gamer_indoor）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_shimiko,志美子,Shimiko,否,club=图书管理部; hobby=读书、制作书签,"hobby同时命中多标签：quiet_bookworm,craft_maker（社团=quiet_bookworm）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_tsurugi_swimsuit,鹤城（泳装）,Tsurugi,否,club=正义实现部; hobby=看电影、读言情小说,"hobby同时命中多标签：quiet_bookworm,gamer_indoor（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_izumi_swimsuit,泉（泳装）,Izumi,否,club=美食研究会; hobby=制作黑暗料理、享用黑暗料理,"hobby同时命中多标签：gourmet,craft_maker（社团=gourmet）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_michiru,满,Michiru,否,club=忍术研究部; hobby=开发新的自创忍术，拍摄视频,"hobby同时命中多标签：gamer_indoor,craft_maker（无社团默认）",多标签并行命中，主标签与噪音敏感度取值需按P冲突裁定顺序确认
+ba_kurumi,胡桃,Kurumi,否,club=FOX小队; hobby=收集贴纸、打扫,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_miyu,美游,Miyu,否,club=RABBIT小队; hobby=（消极的）妄想，逃避现实，拣小石子,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_moe,萌绘,Moe,否,club=RABBIT小队; hobby=烟花,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_moe_swimsuit,萌绘（泳装）,Moe,否,club=RABBIT小队; hobby=烟花,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_saki,咲,Saki,否,club=RABBIT小队; hobby=保养枪械、采集食物,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_saki_swimsuit,咲（泳装）,Saki,否,club=RABBIT小队; hobby=保养枪械、采集食物,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_akane_bunny_girl,茜（邦妮）,Akane,否,club=C&C; hobby=打扫,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_akane_school_uniform,茜（制服）,Akane,否,club=C&C; hobby=清扫,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_asuna_bunny_girl,明日奈（邦妮）,Asuna,否,club=C&C; hobby=突袭,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_asuna_school_uniform,明日奈（制服）,Asuna,否,club=C&C; hobby=突袭,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_eimi,艾米,Eimi,否,club=超自然现象调查部; hobby=发呆、听音乐,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_eimi_battle,艾米（武装）,Eimi,否,club=超自然现象调查部; hobby=发呆、音乐鉴赏,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_eimi_swimsuit,艾米（泳装）,Eimi,否,club=超自然现象调查部; hobby=发呆、听音乐,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_himari,日鞠,Himari,否,club=超自然现象调查部; hobby=查看今日运势、一切超自然现象,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_himari_battle,日鞠（武装）,Himari,否,club=超自然现象调查部; hobby=确认今日运势、一切超自然事物,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_karin,花凛,Karin,否,club=C&C; hobby=清洁,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_karin_bunny_girl,花凛（邦妮）,Karin,否,club=C&C; hobby=清洁,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_koyuki,小雪,Koyuki,否,club=研讨会; hobby=测试运气、逃脱,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_koyuki_pajama,小雪（睡衣）,Koyuki,否,club=研讨会; hobby=测试运气、逃脱,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_neru,妮露,Neru,否,club=C&C; hobby=胜利,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_neru_bunny_girl,妮露（邦妮）,Neru,否,club=C&C; hobby=胜利,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_neru_school_uniform,妮露（制服）,Neru,否,club=C&C; hobby=胜利,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kokona,心奈,Kokona,否,club=梅花园; hobby=读童话书,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_saya,纱绫,Saya,否,club=炼丹研究会; hobby=做研究,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_saya_casual,纱绫（便服）,Saya,否,club=炼丹研究会; hobby=做研究,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hanae_christmas,花江（圣诞）,Hanae,否,club=救护骑士团; hobby=跳舞、拉拉队,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hinata,日向,Hinata,否,club=姐妹会; hobby=祈祷、整理物品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hinata_swimsuit,日向（泳装）,Hinata,否,club=姐妹会; hobby=祈祷、整理物品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_ichika,一花,Ichika,否,club=正义实现部; hobby=帮助他人、尝试各种挑战,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_mine,美祢,Mine,否,club=救护骑士团; hobby=收集医疗用品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_reisa,玲纱,Reisa,否,club=崔尼蒂自警团; hobby=申请决斗、自我介绍,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_reisa_magical,玲纱（魔法）,Reisa,否,club=崔尼蒂自警团; hobby=申请决斗、自我介绍,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_sakurako,樱子,Sakurako,否,club=姐妹会; hobby=祈祷,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_sakurako_idol,樱子（偶像）,Sakurako,否,club=姐妹会; hobby=祈祷,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_serina_christmas,芹娜（圣诞）,Serina,否,club=救护骑士团; hobby=看护病人、参加志愿服务,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_chiaki,千明,Chiaki,否,club=万魔殿; hobby=发行周刊、交朋友,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_erika,绘梨香,Erika,否,club=闪闪亮亮部; hobby=橱窗购物、收集商品目录,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_haruka_dress,春香（礼服）,Haruka,否,club=便利屋68; hobby=培育杂草,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_haruka_new_year,春香（新年）,Haruka,否,club=便利屋68; hobby=培育杂草,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_ibuki_swimsuit,伊吹（泳装）,Ibuki,否,club=万魔殿; hobby=预习、复习、收集玩偶,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kayoko_dress,佳代子（礼服）,Kayoko,否,club=便利屋68; hobby=收集音乐CD,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kayoko_new_year,佳代子（新年）,Kayoko,否,club=便利屋68; hobby=收藏音乐CD,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kirara,绮罗罗,Kirara,否,club=闪闪亮亮部; hobby=聊天,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_makoto,真琴,Makoto,否,club=万魔殿; hobby=搞阴谋诡计、陪伊吹玩,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_makoto_swimsuit,真琴（泳装）,Makoto,否,club=万魔殿; hobby=搞阴谋诡计、陪伊吹玩,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_mutsuki_dress,睦月（礼服）,Mutsuki,否,club=便利屋68; hobby=收集炸弹,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_mutsuki_new_year,睦月（新年）,Mutsuki,否,club=便利屋68; hobby=收集炸弹,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_satsuki,皋月,Satsuki,否,club=万魔殿; hobby=催眠研究、购物,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_satsuki_swimsuit,皋月（泳装）,Satsuki,否,club=万魔殿; hobby=催眠研究、购物,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_sena,濑名,Sena,否,club=急救医学部; hobby=待命、清点药品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_sena_casual,濑名（便服）,Sena,否,club=急救医学部; hobby=待命、清点药品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hikari,光,Hikari,否,club=CCC; hobby=（奇怪的）驾驶练习、观察蚂蚁,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_nozomi,望,Nozomi,否,club=CCC; hobby=刷新最快纪录,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_fuyu,冬,Fuyu,否,club=特殊交易部（第5宿舍402室）; hobby=收看电视、改造家电,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kanoe,庚,Kanoe,否,club=神秘学研究会（第4宿舍404室）; hobby=妄想,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_miyo,美代,Miyo,否,club=特殊交易部（第5宿舍402室）; hobby=收集打字机,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_ritsu,律,Ritsu,否,club=特殊交易部（第5宿舍402室）; hobby=走私、采石,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_izuna,泉奈,Izuna,否,club=忍术研究部; hobby=学习忍法卷轴、保护主公,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_izuna_swimsuit,泉奈（泳装）,Izuna,否,club=忍术研究部; hobby=学习卷轴上的忍法、保护主公,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kaede,枫,Kaede,否,"club=修行部; hobby=恶作剧（尽可能忍耐中）,抓独角仙",回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kaho,果穗,Kaho,否,club=阴阳部; hobby=宣传百鬼夜行文化、收藏百鬼夜行周边,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_niya,尼娅,Niya,否,club=阴阳部; hobby=疼爱后辈、密谋,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_tsukuyo,月咏,Tsukuyo,否,club=忍术研究部; hobby=伪装为树木、屏息,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_tsukuyo_dress,月咏（礼服）,Tsukuyo,否,club=忍术研究部; hobby=替身术、消去气息,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_umika,海香,Umika,否,club=庆典运营管理部; hobby=体验庆典、收集庆典周边（手册）,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_minori,实梨,Minori,否,club=工务部; hobby=罢工、抗议、施工,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_tomoe_qipao,巴（旗袍）,Tomoe,否,club=红冬事务局; hobby=煽动,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_yakumo,八云,Yakumo,否,club=出版部; hobby=制订事业企划、分析铁路路线,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_atsuko,亚津子,Atsuko,否,club=阿里乌斯战术小队; hobby=打理花朵,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hiyori,日和,Hiyori,否,club=阿里乌斯战术小队; hobby=收集杂志,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hiyori_swimsuit,日和（泳装）,Hiyori,否,club=阿里乌斯战术小队; hobby=收集杂志,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_misaki_swimsuit,美咲（泳装）,Misaki,否,club=阿里乌斯战术小队; hobby=一人消磨时间,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_subaru,昴,Subaru,否,club=尼科米底亚部队; hobby=演奏口琴,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_akane,茜,Akane,否,club=C&C; hobby=清洁,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_hanae,花江,Hanae,否,club=救护骑士团; hobby=跳舞、拉拉队,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_kayoko,佳代子,Kayoko,否,club=便利屋68; hobby=收藏音乐CD,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_mutsuki,睦月,Mutsuki,否,club=便利屋68; hobby=收集炸弹,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_shizuko,静子,Shizuko,否,club=庆典运营管理部; hobby=扮可爱迎客、看板娘拳,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_miyu_swimsuit,美游（泳装）,Miyu,否,club=RABBIT小队; hobby=（消极的）妄想、逃避现实、拣小石子,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_otogi,御伽,Otogi,否,club=FOX小队; hobby=解谜、空想,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_asuna,明日奈,Asuna,否,club=C&C; hobby=突袭,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_karin_school_uniform,花凛（制服）,Karin,否,club=C&C; hobby=打扫,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_ichika_swimsuit,一花（泳装）,Ichika,否,club=正义实现部; hobby=帮助他人、各种动手的时候,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_mine_idol,美祢（偶像）,Mine,否,club=救护骑士团; hobby=收集医疗用品,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_serina,芹娜,Serina,否,club=救护骑士团; hobby=看护病人、参加志愿服务,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_chiaki_swimsuit,千明（泳装）,Chiaki,否,club=万魔殿; hobby=发行周刊、交朋友,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_haruka,春香,Haruka,否,club=便利屋68; hobby=培育杂草,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_ibuki,伊吹,Ibuki,否,club=万魔殿; hobby=预习、复习、收集玩偶,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_aoba,青叶,Aoba,否,club=货运管理部; hobby=妄想、若无其事地毒舌发言,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_shizuko_swimsuit,静子（泳装）,Shizuko,否,club=庆典运营管理部; hobby=可爱地接客、看板娘拳,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_tomoe,巴,Tomoe,否,club=红冬事务局; hobby=煽动,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签
+ba_atsuko_swimsuit,亚津子（泳装）,Atsuko,否,club=阿里乌斯战术小队; hobby=打理花朵,回退中性（neutral，噪音敏感度1.0）,社团未在总纲5.1映射表且hobby未命中6类关键词，元数据不足以强推断具体标签

@@ -1,0 +1,880 @@
+{
+  "persona.tag.sweet_tooth": {
+    "text": "甜食控",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.tag.quiet_bookworm": {
+    "text": "静谧书虫",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.tag.outdoor_active": {
+    "text": "户外运动",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.tag.gamer_indoor": {
+    "text": "玩乐宅系",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.tag.gourmet": {
+    "text": "美食派",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.tag.craft_maker": {
+    "text": "工坊实干",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.reaction.like": {
+    "text": "命中喜好",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.reaction.neutral": {
+    "text": "常规匹配",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.reaction.dislike": {
+    "text": "偏好冲突",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.board_title": {
+    "text": "小镇留言板",
+    "params": [],
+    "surface": "label"
+  },
+  "persona.board_empty": {
+    "text": "完成晚间娱乐、同行或班次后，留言会陆续汇集在此。",
+    "params": [],
+    "surface": "hint"
+  },
+  "persona.btn_staff": {
+    "text": "调整排班",
+    "params": [],
+    "surface": "button"
+  },
+  "persona.btn_housing": {
+    "text": "安排换房",
+    "params": [],
+    "surface": "button"
+  },
+  "persona.btn_venue": {
+    "text": "查看设施",
+    "params": [],
+    "surface": "button"
+  },
+  "persona.sweet_tooth.like.leisure": {
+    "text": "在{building}吃到甜甜的点心真开心，一天的辛苦都散掉了，明天也想早点收工再来。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.sweet_tooth.neutral.leisure": {
+    "text": "{student}晚间到访{building}放松了一会儿，心情恢复平稳。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.sweet_tooth.dislike.leisure": {
+    "text": "{student}连续多日没去成甜点设施，有些提不起劲，建议增建蛋糕店或调整同区路线。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.sweet_tooth.like.work": {
+    "text": "想到收工后就能去吃一口甜点，今天这班干得格外轻快顺手。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.sweet_tooth.neutral.work": {
+    "text": "{student}按班表完成了今日工作，状态保持稳定。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.sweet_tooth.dislike.work": {
+    "text": "{student}连着忙碌又缺少甜点放松，压力有所抬头，建议留出20:00蛋糕店或咖啡馆空位。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.sweet_tooth.like.outing": {
+    "text": "放学后边走边聊着街角的新点心，微风里都像飘着淡淡甜香呢。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.sweet_tooth.neutral.outing": {
+    "text": "{student}在镇上同行散步片刻，神情舒缓如常。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.sweet_tooth.dislike.outing": {
+    "text": "{student}沿途没遇到营业中的甜点去处略感失落，可在镇务检查食堂与咖啡馆座位。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.like.leisure": {
+    "text": "刚才在{building}安静坐了一会儿，没有多余声响，连思绪都清透了许多。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.quiet_bookworm.neutral.leisure": {
+    "text": "{student}晚间去{building}稍作休整，整体状态平稳。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.dislike.leisure": {
+    "text": "{student}住处或常去片区噪音偏高难以静心，建议在镇务换房或将工坊迁至无住宅区。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.like.work": {
+    "text": "今天这班节奏平和、不必来回奔忙，做完后心里还很踏实。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.quiet_bookworm.neutral.work": {
+    "text": "{student}安稳完成了本班事务，体力和心情正常波动。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.dislike.work": {
+    "text": "{student}近期频繁承接重体力班次压力升高，建议在班表换排轻活或安排书屋休整。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.like.outing": {
+    "text": "放学后在清静小径慢慢走了一程，听着风吹叶响觉得特别安心。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.quiet_bookworm.neutral.outing": {
+    "text": "{student}随行巡看了镇上街巷，返回后状态正常。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.quiet_bookworm.dislike.outing": {
+    "text": "{student}觉得途经片区偏嘈杂难以舒缓，建议完善街角书屋路线或避开高噪工坊。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.like.leisure": {
+    "text": "在{building}迎着风活动开筋骨，浑身都透着清爽劲儿，晚上肯定睡得香。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.outdoor_active.neutral.leisure": {
+    "text": "{student}晚间到{building}歇息片刻，体力与心情照常恢复。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.dislike.leisure": {
+    "text": "{student}连日缺少户外公园与绿意活动略显闷倦，建议在同区增建凉亭公园或花房。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.like.work": {
+    "text": "在开阔田边或海风里活动了一班，出完汗反倒觉得神清气爽。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.outdoor_active.neutral.work": {
+    "text": "{student}顺利结束本班任务，各项状态维持平稳。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.dislike.work": {
+    "text": "{student}连日留在室内班次精力有些发沉，建议改排轻农活或近海出航换换空气。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.like.outing": {
+    "text": "迎着傍晚河风一路轻跑着同行，沿途风景开阔，脚下越来越有劲。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.outdoor_active.neutral.outing": {
+    "text": "{student}放学后在镇上走了一圈，回来后精神稳定。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.outdoor_active.dislike.outing": {
+    "text": "{student}觉得片区绿意和露天去处偏少，建议添置凉亭公园并铺好步行石板路。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.like.leisure": {
+    "text": "在{building}放松玩了一会儿太畅快了，感觉干劲值瞬间拉满，明天继续冲。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.gamer_indoor.neutral.leisure": {
+    "text": "{student}晚间前往{building}休息，按常规恢复了心情与压力。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.dislike.leisure": {
+    "text": "{student}近期少有机会去活动室或咖啡馆放松，建议在18:00后留出空闲或增设室内座位。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.like.work": {
+    "text": "像解开一道顺手的小关卡一样完成了这班活，收工时间也刚刚好。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.gamer_indoor.neutral.work": {
+    "text": "{student}按计划完成了本班工作，状态无明显波动。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.dislike.work": {
+    "text": "{student}连续接了重体力农活或早起加班压力偏高，建议在班表拆开重活并安排轻班。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.like.outing": {
+    "text": "和大家在室内围桌交流新点子真热闹，比一个人闷头忙开心多了。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.gamer_indoor.neutral.outing": {
+    "text": "{student}参与了放学后的日常同行，状态保持平稳。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gamer_indoor.dislike.outing": {
+    "text": "{student}连日奔波后更想回室内歇息，建议在18:00至21:20邀约活动室或查看咖啡馆空位。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.like.leisure": {
+    "text": "在{building}尝到了香气十足的茶点，胃口和心情一起被好好安抚了。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.gourmet.neutral.leisure": {
+    "text": "{student}晚间到访{building}歇脚，恢复效果符合常规。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.dislike.leisure": {
+    "text": "{student}近期没逛上蛋糕店或集市觉得嘴里寡淡，建议查看20:00座位或集市日安排。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.like.work": {
+    "text": "在食堂或集市附近闻着新鲜食材的香气干活，一整班都充满动力。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.gourmet.neutral.work": {
+    "text": "{student}按时完成了本班事务，体力和情绪维持平稳。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.dislike.work": {
+    "text": "{student}忙碌过后格外在意饮食保障，请留意22:00食堂锅数以免影响次日心情。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.like.outing": {
+    "text": "沿着集市和甜点街走了一圈，挑到不少合心意的好风味，心情特别美。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.gourmet.neutral.outing": {
+    "text": "{student}放学后在镇里散步一圈，回来后神色平和。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.dislike.outing": {
+    "text": "{student}路上没赶上开市或餐饮营业略显扫兴，可在集市日备货或保持食堂启用。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.like.supper": {
+    "text": "今晚22:00这顿热饭食材新鲜、火候正好，吃得舒坦极了，明天干活更有劲。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.gourmet.neutral.supper": {
+    "text": "{student}在22:00按时用了普通晚餐，晚间状态稳定。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.gourmet.dislike.supper": {
+    "text": "{student}昨夜22:00缺餐导致心情明显下降，请在食堂留足锅数并检查余粮。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.like.leisure": {
+    "text": "收工后在{building}喝口热茶复盘今天的工具手感，脑子里又冒出新改良点子。",
+    "params": [
+      "building"
+    ],
+    "surface": "board"
+  },
+  "persona.craft_maker.neutral.leisure": {
+    "text": "{student}晚间去{building}短暂休整，状态恢复如常。",
+    "params": [
+      "student",
+      "building"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.dislike.leisure": {
+    "text": "{student}连着几班闲着没活干反倒有些焦躁，建议在班表安排冶炼、加工或机耕任务。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.like.work": {
+    "text": "今天这班机械与工坊活计衔接得严丝合缝，动手把成果做出来最痛快了。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.craft_maker.neutral.work": {
+    "text": "{student}稳妥完成了今日工作，精力消耗处于常规范围。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.dislike.work": {
+    "text": "{student}近期长时间未安排工坊或研究岗位略显乏味，可在班表优先分派加工与建造。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.like.outing": {
+    "text": "顺路看了看工坊和农机棚的动线布局，感觉大家把小镇的运转节奏理得越来越顺了。",
+    "params": [],
+    "surface": "board"
+  },
+  "persona.craft_maker.neutral.outing": {
+    "text": "{student}在镇区巡看设施一圈后返回，状态平稳。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "persona.craft_maker.dislike.outing": {
+    "text": "{student}发现工坊与施工队列一直空着有些手痒，可在建设簿立项或安排加工班次。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "student.arisu_maid.like": {
+    "text": "刚才畅快玩了一轮放松心情，爱丽丝的活力槽叮咚一声回满了，明天也能元气出发。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.arisu_maid.dislike": {
+    "text": "连续接了好几班重体力农活，爱丽丝的耐久快见底了，好想回活动室歇一会儿再冒险。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.midori_maid.like": {
+    "text": "安静坐下来歇了会儿，连构思插画配色的思路都顺畅多了，真是一段轻松的傍晚。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.midori_maid.dislike": {
+    "text": "连着干重活加上周围偏吵，手腕和精神都有点发紧，希望下一班能换个轻松些的安排。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.momoi_maid.like": {
+    "text": "刚才玩得超尽兴，连新关卡的点子都一起冒出来了，果然劳逸结合才最有灵感嘛。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.momoi_maid.dislike": {
+    "text": "一整天都在埋头干重活快憋坏了，好想去活动室或咖啡馆换换脑子再接着干呀。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.noa_pajama.like": {
+    "text": "静静读完几页书再啜一口温茶，今晚这份难得的清幽很值得工整记进手账里呢。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.noa_pajama.dislike": {
+    "text": "周遭声响一直没停，思绪总被打断，若能在镇务调到清静些的住处就更惬意了。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.yuuka_pajama.like": {
+    "text": "按表早早安顿下来果然最划算，精力恢复完全符合预算，明天的进度也能稳步推进。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.yuuka_pajama.dislike": {
+    "text": "片区太吵加上排班偏紧，作息全被打乱了，再这样下去明天的工作效率可要掉档了。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.kisaki.like": {
+    "text": "此间清静雅致，烹一盏温茶小坐片刻，倒令妾身眉间倦意舒展了不少。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.kisaki.dislike": {
+    "text": "周遭喧嚣不休且劳作过重，实在难得安宁，盼能寻一处更清幽的住处与去处。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.kazusa_band.like": {
+    "text": "甜度刚好不腻口。像这样安安静静坐着吃块点心喘口气，确实挺能缓过劲来的。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.kazusa_band.dislike": {
+    "text": "连着好几天没碰上一口像样的甜点了，嘴里淡得很，有空的话我想去蛋糕店坐坐。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.mari_idol.like": {
+    "text": "微风轻轻吹过令人特别安心，安静歇息了一会儿，心里满是温暖与感激呢。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.mari_idol.dislike": {
+    "text": "周围一直有些嘈杂，心里不太容易静下来，若是有片清净些的角落歇歇脚就好了。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.mika.like": {
+    "text": "香甜的点心配上轻松的聊天，今天真是太开心啦，感觉连心情都亮闪闪的☆",
+    "params": [],
+    "surface": "board"
+  },
+  "student.mika.dislike": {
+    "text": "忙了这么久都没吃到喜欢的小蛋糕，心情有点蔫蔫的，真想去甜点店歇一会儿呀。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.ako_dress.like": {
+    "text": "今天的日程衔接得井井有条，傍晚还能腾出十分钟泡杯红茶整理便签，表现合格。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.ako_dress.dislike": {
+    "text": "噪音干扰加上班次排得太紧，进度表都快对不齐了，请尽快调整片区环境或班表。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.aru_dress.like": {
+    "text": "哼哼，收工后在这么体面的店里品一杯茶点，才配得上优雅从容的日常格调嘛。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.aru_dress.dislike": {
+    "text": "咳，连着干这么多粗活实在太损气场了，下一班还是让我缓口气重整节奏吧。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.hina_dress.like": {
+    "text": "这里很安静，也没有多余的催促。坐着缓了一会儿，肩膀终于轻下来了。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.hina_dress.dislike": {
+    "text": "附近太吵了，闭上眼也静不下心。如果能换到清静些的片区，晚上应该会好睡很多。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.hoshino.like": {
+    "text": "晒着暖阳慢慢歇一会儿，再配点顺口的小甜食，大叔我这会儿可是舒服得很呐。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.hoshino.dislike": {
+    "text": "哎呀，连轴转得大叔腰都要酸咯，下回少排点重活，让我去公园晒晒太阳嘛。",
+    "params": [],
+    "surface": "diary"
+  },
+  "student.shiroko_riding.like": {
+    "text": "嗯，外面风向正好，活动完筋骨整个人都轻快了。明天也按这个节奏出发吧。",
+    "params": [],
+    "surface": "board"
+  },
+  "student.shiroko_riding.dislike": {
+    "text": "嗯，在屋里闷太久状态有点沉。附近要是有公园或户外班次，我想出去透透气。",
+    "params": [],
+    "surface": "diary"
+  },
+  "tier.1": {
+    "text": "临时营地",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.2": {
+    "text": "正式建镇",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.3": {
+    "text": "河湾商镇",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.4": {
+    "text": "四季名镇",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.5": {
+    "text": "群岛母港",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.current_label": {
+    "text": "当前星级",
+    "params": [],
+    "surface": "label"
+  },
+  "tier.next_label": {
+    "text": "下阶：{value}",
+    "params": [
+      "value"
+    ],
+    "surface": "label"
+  },
+  "tier.promote_1": {
+    "text": "当前为一星营地，保障食宿与娱乐可迈向正式建镇。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.promote_2": {
+    "text": "晋升二星正式建镇，开放蛋糕店、保健室与区域详情。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.promote_3": {
+    "text": "晋升三星河湾商镇，开放2级升档、林荫路与政策槽。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.promote_4": {
+    "text": "晋升四星四季名镇，开放喷泉钟楼、3级升档与夜市。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.promote_5": {
+    "text": "晋升五星群岛母港，连续安眠达标，开放跨岛分工。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.gap_3": {
+    "text": "升三星需至少一处宜居慢生活区且区域幸福达15。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.gap_4": {
+    "text": "升四星需分图建成宜居区与工坊区，且宜居舒适达24。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.gap_5": {
+    "text": "升五星需海图室前置，且连续7晚全员安眠（已达{days}晚）。",
+    "params": [
+      "days"
+    ],
+    "surface": "hint"
+  },
+  "tier.streak_paused": {
+    "text": "有同学出海或初来暂缺夜评，连夜计数暂留 {days} 晚。",
+    "params": [
+      "days"
+    ],
+    "surface": "hint"
+  },
+  "tier.streak_reset": {
+    "text": "昨夜有人未达安眠或静养中，五星连夜计数已归零。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.max_reached": {
+    "text": "已达五星群岛母港，可继续拓展联岛议事与跨岛分工。",
+    "params": [],
+    "surface": "hint"
+  },
+  "tier.btn_detail": {
+    "text": "查看星级",
+    "params": [],
+    "surface": "button"
+  },
+  "upgrade.level_tag": {
+    "text": "等级 {count}",
+    "params": [
+      "count"
+    ],
+    "surface": "label"
+  },
+  "upgrade.before_label": {
+    "text": "升级前",
+    "params": [],
+    "surface": "label"
+  },
+  "upgrade.after_label": {
+    "text": "升级后",
+    "params": [],
+    "surface": "label"
+  },
+  "upgrade.ready_tag": {
+    "text": "可升档",
+    "params": [],
+    "surface": "label"
+  },
+  "upgrade.max_tag": {
+    "text": "已满级",
+    "params": [],
+    "surface": "label"
+  },
+  "upgrade.home_lv1": {
+    "text": "1级住宅：基础睡眠分4，提供标准正式床位。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.home_lv2": {
+    "text": "2级住宅：基础睡眠分升至5，外观增添花窗灯饰。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.home_lv3": {
+    "text": "3级住宅：睡眠分6、床位+1、夜间压力额外减1。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.venue_lv1": {
+    "text": "1级设施：维持基础座位数与20:00放松恢复。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.venue_lv2": {
+    "text": "2级设施：座位数+1，单次到访心情恢复+1。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.venue_lv3": {
+    "text": "3级设施：座位+2、心情+2，区域幸福另+2。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.need_lv2": {
+    "text": "升2级需三星，且本区舒适达12、区域幸福达10。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.need_lv3": {
+    "text": "升3级需四星、本区舒适24幸福20及已竣工钟楼。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.paused": {
+    "text": "本区环境回落暂缓新升档，建筑已得等级继续保留。",
+    "params": [],
+    "surface": "hint"
+  },
+  "upgrade.confirm_hint": {
+    "text": "{building}已达升档条件，可在镇务免费升至 {count} 级。",
+    "params": [
+      "building",
+      "count"
+    ],
+    "surface": "hint"
+  },
+  "upgrade.done": {
+    "text": "{building}已确认升至 {count} 级，新加成自本次结算起生效。",
+    "params": [
+      "building",
+      "count"
+    ],
+    "surface": "diary"
+  },
+  "upgrade.btn_confirm": {
+    "text": "确认升级",
+    "params": [],
+    "surface": "button"
+  },
+  "upgrade.btn_preview": {
+    "text": "对比升档",
+    "params": [],
+    "surface": "button"
+  },
+  "season.winter_warn": {
+    "text": "冬季将至，{zone}暂无暖灯覆盖，住户睡眠分将减2。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "season.winter_action": {
+    "text": "在{zone}建咖啡馆、汤屋、温室或3盏路灯可覆暖意。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "season.winter_ready": {
+    "text": "{zone}已具暖意覆盖，冬夜不会因寒冷扣减睡眠分。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "season.winter_morning": {
+    "text": "冬季有 {count} 处住宅区缺暖灯，请尽快补灯防寒。",
+    "params": [
+      "count"
+    ],
+    "surface": "hint"
+  },
+  "season.spring_green": {
+    "text": "春季花季生效，绿意建筑的正向区域幸福提升两成。",
+    "params": [],
+    "surface": "hint"
+  },
+  "season.summer_rain": {
+    "text": "夏雨湿滑，土路步行增至每格3分，石板与林荫路仍1分。",
+    "params": [],
+    "surface": "hint"
+  },
+  "season.autumn_market": {
+    "text": "秋季{zone}区域幸福达15，今日集市成交另获分成。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "block.plaza_fountain": {
+    "text": "喷泉钟楼广场",
+    "params": [],
+    "surface": "label"
+  },
+  "block.plaza_fountain_hint": {
+    "text": "每区限建一座，四星解锁，用于开放本区3级升档。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.boulevard_tile": {
+    "text": "林荫车行道",
+    "params": [],
+    "surface": "label"
+  },
+  "block.boulevard_tile_hint": {
+    "text": "三星且有农机棚解锁，兼顾农机通行与1分步行。",
+    "params": [],
+    "surface": "hint"
+  },
+  "policy.quiet_night": {
+    "text": "夜间静音",
+    "params": [],
+    "surface": "label"
+  },
+  "policy.quiet_night_hint": {
+    "text": "次日起睡眠噪音减2，同时暂缓本区工坊效率加成。",
+    "params": [],
+    "surface": "hint"
+  },
+  "season.btn_warm": {
+    "text": "去补暖灯",
+    "params": [],
+    "surface": "button"
+  },
+  "season.btn_pave": {
+    "text": "铺林荫路",
+    "params": [],
+    "surface": "button"
+  },
+  "policy.btn_toggle": {
+    "text": "切换政策",
+    "params": [],
+    "surface": "button"
+  }
+}

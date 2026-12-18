@@ -1,0 +1,401 @@
+{
+  "sleep.sound": {
+    "text": "安眠",
+    "params": [],
+    "surface": "label"
+  },
+  "sleep.normal": {
+    "text": "普通",
+    "params": [],
+    "surface": "label"
+  },
+  "sleep.light": {
+    "text": "浅眠",
+    "params": [],
+    "surface": "label"
+  },
+  "sleep.restless": {
+    "text": "不安稳",
+    "params": [],
+    "surface": "label"
+  },
+  "sleep.score_label": {
+    "text": "睡眠分 {value}",
+    "params": [
+      "value"
+    ],
+    "surface": "label"
+  },
+  "sleep.report_title": {
+    "text": "昨夜睡眠详情",
+    "params": [],
+    "surface": "label"
+  },
+  "sleep.debt_tag": {
+    "text": "缺觉 {value}",
+    "params": [
+      "value"
+    ],
+    "surface": "label"
+  },
+  "sleep.sound_desc": {
+    "text": "夜休充足，次晨精力回满并清空累计缺觉。",
+    "params": [],
+    "surface": "hint"
+  },
+  "sleep.normal_desc": {
+    "text": "夜休平稳，正常恢复精力并略微缓解缺觉。",
+    "params": [],
+    "surface": "hint"
+  },
+  "sleep.light_desc": {
+    "text": "恢复偏少且累计缺觉，建议查噪音或换正式住宅。",
+    "params": [],
+    "surface": "hint"
+  },
+  "sleep.restless_desc": {
+    "text": "夜间休息受扰、压力上升，请尽快改善住处环境。",
+    "params": [],
+    "surface": "hint"
+  },
+  "sleep.first_night": {
+    "text": "22:00晚餐后记夜休，次晨06:00结算恢复。",
+    "params": [],
+    "surface": "hint"
+  },
+  "sleep.debt_warn": {
+    "text": "{student}连续缺觉（{value}），今晨心情下滑，请查住处。",
+    "params": [
+      "student",
+      "value"
+    ],
+    "surface": "hint"
+  },
+  "sleep.debt_risk": {
+    "text": "{student}近几晚睡得偏浅，请尽快减噪、供暖或安排汤屋。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "sleep.debt_diary": {
+    "text": "{student}连续几晚没睡踏实（累计缺觉 {value}），今晨略显倦怠，请在镇务核对床位与片区环境。",
+    "params": [
+      "student",
+      "value"
+    ],
+    "surface": "diary"
+  },
+  "sleep.morning_warn": {
+    "text": "今晨有 {count} 位同学连续缺觉，可在镇务查看原因。",
+    "params": [
+      "count"
+    ],
+    "surface": "hint"
+  },
+  "health.sick_tag": {
+    "text": "静养中",
+    "params": [],
+    "surface": "label"
+  },
+  "health.sick_days_left": {
+    "text": "静养余{days}天",
+    "params": [
+      "days"
+    ],
+    "surface": "label"
+  },
+  "health.rested_tag": {
+    "text": "已静养{days}天",
+    "params": [
+      "days"
+    ],
+    "surface": "label"
+  },
+  "health.returned_tag": {
+    "text": "已复工",
+    "params": [],
+    "surface": "label"
+  },
+  "health.rested_days": {
+    "text": "{student}已静养 {days} 天，暂退出重活、机耕与出航。",
+    "params": [
+      "student",
+      "days"
+    ],
+    "surface": "hint"
+  },
+  "health.remaining_days": {
+    "text": "{student}尚余静养 {days} 天，期间照常供应餐食照料。",
+    "params": [
+      "student",
+      "days"
+    ],
+    "surface": "hint"
+  },
+  "health.sick_start": {
+    "text": "{student}因持续缺觉精神疲惫，今日起进入静养（预计 {days} 天），已自动取消重负荷排班。",
+    "params": [
+      "student",
+      "days"
+    ],
+    "surface": "diary"
+  },
+  "health.recovering": {
+    "text": "{student}静养满一日，缺觉有所缓解，预计尚余 {days} 天，请保持餐食与安静住处。",
+    "params": [
+      "student",
+      "days"
+    ],
+    "surface": "diary"
+  },
+  "health.returned": {
+    "text": "{student}已完成静养并恢复出勤，今日可正常排班，近期宜先安排轻松班次。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "health.returned_hint": {
+    "text": "{student}今日复工，建议先排轻松班次并留意夜休。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.sick_morning": {
+    "text": "今日有 {count} 位同学正在静养，重活与出航已暂缓。",
+    "params": [
+      "count"
+    ],
+    "surface": "hint"
+  },
+  "health.roster_disabled": {
+    "text": "{student}静养中（尚余 {days} 天），今日暂不安排出勤。",
+    "params": [
+      "student",
+      "days"
+    ],
+    "surface": "hint"
+  },
+  "health.care_kept": {
+    "text": "静养期间照料照旧，满一日于次晨06:00推进休整。",
+    "params": [],
+    "surface": "hint"
+  },
+  "health.cause_noise": {
+    "text": "{zone}噪音偏高影响入睡，请迁出工坊或安排换房。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_noise_diary": {
+    "text": "{student}所住的{zone}夜间工坊声响偏大，休息不深，可将冶炼房等迁往无住宅区或换房。",
+    "params": [
+      "student",
+      "zone"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_pollution": {
+    "text": "{zone}净污染偏高拉低舒适，请建花房或种树灌中和。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_pollution_diary": {
+    "text": "{student}所住的{zone}空气偏闷拉低舒适，添置四季花房、公园或树灌可用绿意抵消污染。",
+    "params": [
+      "student",
+      "zone"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_hall": {
+    "text": "{student}暂住营地通铺，新建正式住宅可提升睡眠分。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_hall_diary": {
+    "text": "{student}昨晚睡在营地通铺，环境较挤难以深睡，建成小屋或公寓后分房可明显改善。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_overflow": {
+    "text": "{student}昨晚临时借宿休息不足，请在镇务补充床位。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_overflow_diary": {
+    "text": "{student}因床位不足临时借宿，精力恢复偏少，请在镇务增建住宅或调配空床。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_cold": {
+    "text": "冬季{zone}缺暖灯覆盖，请建咖啡馆、汤屋或3盏路灯。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_cold_diary": {
+    "text": "冬夜{zone}暂无暖灯覆盖，{student}夜里偏凉没睡安稳，可添3盏路灯或暖灯建筑。",
+    "params": [
+      "student",
+      "zone"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_hungry": {
+    "text": "{student}昨夜22:00缺餐，请在食堂留足餐份减轻疲惫。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_hungry_diary": {
+    "text": "{student}昨夜22:00未领到晚餐，叠加缺觉更易倦怠，请在食堂提前备足锅数。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "health.cause_heavy": {
+    "text": "{student}连续重活易透支，请在班表拆开重活留空班。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.cause_heavy_diary": {
+    "text": "{student}近两班均为重活，叠加睡眠偏浅容易疲乏，建议在班表穿插轻松班次或休整。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "block.infirmary": {
+    "text": "保健室",
+    "params": [],
+    "surface": "label"
+  },
+  "block.infirmary_effect": {
+    "text": "同区生效，降低缺觉致病概率并减半静养天数。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.infirmary_hint": {
+    "text": "被动照护设施，无座位，同区建多座不重复叠加。",
+    "params": [],
+    "surface": "hint"
+  },
+  "health.infirmary_active": {
+    "text": "{zone}保健室已启用，正在照护本区静养同学。",
+    "params": [
+      "zone"
+    ],
+    "surface": "hint"
+  },
+  "health.infirmary_shortened": {
+    "text": "因{zone}建有保健室，{student}本次预计静养天数减半。",
+    "params": [
+      "zone",
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "block.bathhouse": {
+    "text": "星穗汤屋",
+    "params": [],
+    "surface": "label"
+  },
+  "block.bathhouse_effect": {
+    "text": "6座，20:00实际到访可减压并抬升当晚睡眠档。",
+    "params": [],
+    "surface": "hint"
+  },
+  "block.bathhouse_hint": {
+    "text": "室内带暖灯，须同区步行可达且实际到访才生效。",
+    "params": [],
+    "surface": "hint"
+  },
+  "health.bathhouse_visited": {
+    "text": "{student}于20:00到访星穗汤屋放松身心，今晚睡眠分提升且档位至少抬升一档。",
+    "params": [
+      "student"
+    ],
+    "surface": "diary"
+  },
+  "health.bathhouse_unvisited": {
+    "text": "{student}今晚未到访汤屋，请查同区路线与空余座位。",
+    "params": [
+      "student"
+    ],
+    "surface": "hint"
+  },
+  "health.btn_detail": {
+    "text": "查看详情",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_assign": {
+    "text": "安排换房",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_move_noise": {
+    "text": "迁出工坊",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_add_green": {
+    "text": "增建绿化",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_build_home": {
+    "text": "新建住宅",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_add_warm": {
+    "text": "补建暖灯",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_kitchen": {
+    "text": "去备晚餐",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_staff": {
+    "text": "调整班表",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_infirmary": {
+    "text": "建保健室",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_bathhouse": {
+    "text": "建汤屋",
+    "params": [],
+    "surface": "button"
+  },
+  "health.btn_route": {
+    "text": "查看路线",
+    "params": [],
+    "surface": "button"
+  }
+}
