@@ -209,6 +209,8 @@ func property(args:Dictionary) -> void:
 	var actions:=U.row(h.body)
 	if kind in C.BLOCKS:
 		if id in t.projects:U.grow(U.button(actions,"查看工程",h.visit_ui.bind("projects",{"focus":id}),U.IRIS))
+		elif not C.BLOCKS[kind].has("beds") and not C.BLOCKS[kind].has("seats"):
+			U.grow(U.button(actions,"设施管理",h.visit_ui.bind("city",{"tab":3}),U.MINT))
 		else:
 			var p:=t.city.plan(t)
 			var data:Dictionary=p.homes.get(id,p.venues.get(id,{}))

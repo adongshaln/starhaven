@@ -78,24 +78,28 @@ func _stat(parent,title:String,n:int,total:int,icon:String,detail:String,action:
 func effect(kind:String) -> String:
 	var spec:Dictionary=C.BLOCKS[kind]
 	if "beds" in spec:return "正式床位 %d　·　每晨体力 +5，压力 −2"%spec.beds
+	if kind=="flower_shop":return "被动绿化设施，无座位，提供绿意并提升区域幸福舒适。"
+	if "seats" not in spec:return "被动环境设施"
 	return "%d 座　·　步行 %d 分钟内　·　心情 +%d，压力 −%d"%[spec.seats,spec.reach,spec.mood,spec.relief]
 
 func _catalogue(kind:String) -> void:
 	var spec:Dictionary=C.BLOCKS[kind]
 	var split:=U.row(h.body,18)
-	var list:=U.col(split,8)
+	var list:=U.col(split,6)
 	for key:String in C.BLOCKS:
 		var item:Dictionary=C.BLOCKS[key]
-		var btn:=U.hit(list,item.name,_catalog_link(key),230,68,19)
+		var btn:=U.hit(list,item.name,_catalog_link(key),230,54,19)
 		U.shape(btn,U.CUSTARD if key==kind else U.SOFT,18)
-		var icon:TextureRect=h.miniatures.card(key,60,true)
+		var icon:TextureRect=h.miniatures.card(key,50,true)
 		btn.add_child(icon)
-		U.place(icon,0.,.5,9,-30,60,60)
+		U.place(icon,0.,.5,12,-25,50,50)
 		var title:=U.centered(btn,item.name,16,U.INK)
 		title.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 		title.offset_left=80
 		title.offset_bottom=-20
-		var caption:="%d 床"%item.beds if "beds" in item else "%d 座"%item.seats
+		var caption:="无座位"
+		if "beds" in item:caption="%d 床"%item.beds
+		elif "seats" in item:caption="%d 座"%item.seats
 		var note:=U.centered(btn,caption+"　·　%d 点"%item.cost,14,U.MUTED)
 		note.horizontal_alignment=HORIZONTAL_ALIGNMENT_LEFT
 		note.offset_left=80
@@ -116,7 +120,9 @@ func _catalogue(kind:String) -> void:
 	var issue:=t.requirement(kind)
 	var expense:=t.missing(C.cost(spec))
 	U.wrap(card,issue if issue!="" else expense if expense!="" else "材料齐备，确认选址后安排施工。",14,U.TIDE if issue+expense=="" else U.CINNAMON)
-	if issue!="":h.footer("查看"+C.name_of(spec.needs),h.visit_ui.bind("build",{"focus":spec.needs}),U.SOFT)
+	if issue!="" and spec.get("founded",false) and t.active("kitchen") and not t.city.founded_day:
+		h.footer("镇务总览",h.visit_ui.bind("city",{},false),U.SOFT)
+	elif issue!="":h.footer("查看"+C.name_of(spec.needs),h.visit_ui.bind("build",{"focus":spec.needs}),U.SOFT)
 	else:h.footer("施工队列  %d"%t.projects.size(),h.visit_ui.bind("projects"),U.SOFT)
 	h.footer("选址建造",_start.bind(kind)).disabled=issue!=""
 
@@ -193,6 +199,13 @@ func _properties() -> void:
 		if item.kind=="commons_park" and item.capacity==2:status+="　·　雨雪减半"
 		var row:HBoxContainer=h.inline_item(h.body,t.city.label(t,id),status,item.kind,U.SOFT if id in p.homes else U.MINT,66)
 		U.button(row,"定位",h.travel.bind(t.layout.pieces[id].zone,id),U.PAPER,70)
+		U.button(row,"管理",h.visit_ui.bind("property",{"id":id}),U.PAPER,70)
+	# Passive sites have no place in the bed or seat allocation.
+	for id:String in t.layout.pieces:
+		var site:Dictionary=t.layout.pieces[id]
+		if site.kind not in C.BLOCKS or id in t.projects or id in p.homes or id in p.venues:continue
+		var row:HBoxContainer=h.inline_item(h.body,t.city.label(t,id),effect(site.kind),site.kind,U.SOFT,66)
+		U.button(row,"定位",h.travel.bind(site.zone,id),U.PAPER,70)
 		U.button(row,"管理",h.visit_ui.bind("property",{"id":id}),U.PAPER,70)
 	h.footer("收纳  %d"%t.layout.stored.size(),h.visit_ui.bind("stored"),U.SOFT)
 	h.footer("施工队列  %d"%t.projects.size(),h.visit_ui.bind("projects"),U.SOFT)

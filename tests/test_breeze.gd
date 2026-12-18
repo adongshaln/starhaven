@@ -354,6 +354,15 @@ func run() -> void:
 	t.modules.beds=4
 	verify(t.city.plan(t).homes.dorm.people.size()==10,"full dorm")
 	await page("city",{"tab":2,"who":t.staff.roster.back()})
+	# The flower shop belongs in facility management but supplies no seats.
+	var shop:=t.layout.uid()
+	t.layout.set_piece(shop,t.city.candidate(t,"flower_shop"))
+	await page("property",{"id":shop})
+	await page("city",{"tab":3})
+	var listed:=false
+	for caption:Label in h.body.find_children("*","Label",true,false):
+		if caption.text.begins_with(C.name_of("flower_shop")):listed=true
+	verify(listed and not t.city.plan(t).venues.has(shop),"passive facility is listed without a seat allocation")
 	await stop()
 	begin()
 	await frame()
