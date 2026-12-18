@@ -1,0 +1,266 @@
+{
+  "_meta": {
+    "version": 1,
+    "group": "Z3",
+    "target_release": "0.23.0",
+    "coordinate_space": "post_block_scale_lot_local_meters",
+    "coordinate_space_note": "All anchor positions are in Godot local meters AFTER applying Charter.BLOCKS[kind].scale (matching the scale-1.0 lot Node3D returned by SeasonModels.spawn). Mount attachments directly under that scale-1.0 building lot node; DO NOT multiply position or attachment scale by Charter.BLOCKS[kind].scale again.",
+    "axes": "+X right, +Y up, +Z front (Godot right-handed)",
+    "rotation_y_deg_convention": "Right-handed Godot rotation around +Y: 0 faces +Z, +90 faces +X, -90 faces -X, 180 faces -Z.",
+    "cumulative_levels": true,
+    "part_specs": {
+      "upgrade_window": {
+        "glb": "upgrade_window.glb",
+        "origin": "bottom_center",
+        "front_axis": "+Z",
+        "wall_back_plane_z_m": -0.120,
+        "flush_wall_offset_formula": "wall_point + outward_normal * (0.114 * scale)"
+      },
+      "upgrade_lamp": {
+        "glb": "upgrade_lamp.glb",
+        "origin": "bottom_center",
+        "front_axis": "+Z",
+        "wall_back_plane_z_m": -0.140,
+        "flush_wall_offset_formula": "wall_point + outward_normal * (0.134 * scale)",
+        "emissive_material": "Lantern",
+        "lantern_core_local_m": [0.0, 0.218, 0.036]
+      }
+    },
+    "measured_buildings": {
+      "cottage": { "model": "assets/library/buildings/bldg_suburban_villa.glb", "game_scale": 0.69 },
+      "apartments": { "model": "assets/library/buildings/kk_emerald_rooftop_apt.glb", "game_scale": 0.82 },
+      "commons_park": { "model": "assets/library/buildings/bldg_park_gazebo_plaza.glb", "game_scale": 0.616 },
+      "bookshop": { "model": "assets/library/buildings/bldg_bakery_bookshop.glb", "game_scale": 0.64 },
+      "cafe": { "model": "assets/library/buildings/bldg_corner_dessert_cafe.glb", "game_scale": 0.65 },
+      "bakery": { "model": "模型交付/Z1/bakery.glb", "game_scale": 1.0 }
+    }
+  },
+  "cottage": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [0.759, 0.365, 1.099],
+      "rotation_y_deg": 0.0,
+      "scale": 0.96,
+      "surface": "front +Z LivingWin sill (HouseBody Z=+0.990, sill Y=0.597..0.645)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [1.747, 1.855, -0.335],
+      "rotation_y_deg": 90.0,
+      "scale": 0.92,
+      "surface": "right +X SideWin2 upper sill (HouseBody X=+1.642, sill Y=2.084..2.132)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-1.445, 2.480, 1.111],
+      "rotation_y_deg": 0.0,
+      "scale": 0.90,
+      "surface": "front +Z upper-left stucco wall under MainRoof eave (Z=+0.990, eave Y=3.119)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [1.763, 2.480, 0.560],
+      "rotation_y_deg": 90.0,
+      "scale": 0.90,
+      "surface": "right +X upper-front stucco wall under MainRoof eave (X=+1.642, eave Y=3.119)"
+    }
+  ],
+  "apartments": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [-1.107, 1.845, 1.166],
+      "rotation_y_deg": 0.0,
+      "scale": 0.68,
+      "surface": "front +Z 2F window col-1 sill (wall Z=+1.088, sill Y=1.993..2.044)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [1.107, 1.845, 1.166],
+      "rotation_y_deg": 0.0,
+      "scale": 0.68,
+      "surface": "front +Z 2F window col-4 sill (wall Z=+1.088, sill Y=1.993..2.044)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [-0.369, 3.135, 1.166],
+      "rotation_y_deg": 0.0,
+      "scale": 0.68,
+      "surface": "front +Z 3F window col-2 sill (wall Z=+1.088, sill Y=3.285..3.335)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [0.369, 3.135, 1.166],
+      "rotation_y_deg": 0.0,
+      "scale": 0.68,
+      "surface": "front +Z 3F window col-3 sill (wall Z=+1.088, sill Y=3.285..3.335)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-0.738, 1.055, 1.202],
+      "rotation_y_deg": 0.0,
+      "scale": 0.85,
+      "surface": "front +Z 1F entrance pier left-mid below 1F cornice (wall Z=+1.088, cornice Y=1.568)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [0.738, 1.055, 1.202],
+      "rotation_y_deg": 0.0,
+      "scale": 0.85,
+      "surface": "front +Z 1F pier right-mid below 1F cornice (wall Z=+1.088, cornice Y=1.568)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [0.000, 2.345, 1.202],
+      "rotation_y_deg": 0.0,
+      "scale": 0.85,
+      "surface": "front +Z 2F center emerald pier below 2F cornice (wall Z=+1.088, cornice Y=2.860)"
+    }
+  ],
+  "commons_park": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [-0.816, 0.535, 0.379],
+      "rotation_y_deg": -45.0,
+      "scale": 0.62,
+      "surface": "gazebo front-left railing GazRailT_4 (between GazCol_4 and GazCol_5, top Y=0.730)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [0.373, 0.535, 0.379],
+      "rotation_y_deg": 45.0,
+      "scale": 0.62,
+      "surface": "gazebo front-right railing GazRailT_6 (between GazCol_6 and GazCol_7, top Y=0.730)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-0.509, 1.065, 0.621],
+      "rotation_y_deg": 0.0,
+      "scale": 0.76,
+      "surface": "gazebo front-left pillar GazCol_5 (+Z face Z=+0.519, column Y=0.277..1.522)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [0.066, 1.065, 0.621],
+      "rotation_y_deg": 0.0,
+      "scale": 0.76,
+      "surface": "gazebo front-right pillar GazCol_6 (+Z face Z=+0.519, column Y=0.277..1.522)"
+    }
+  ],
+  "bookshop": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [-1.018, 0.175, 0.967],
+      "rotation_y_deg": 0.0,
+      "scale": 0.90,
+      "surface": "front +Z ground WinGlassL lower oak wall (GroundBody Z=+0.864, glass bottom Y=0.422)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [0.838, 0.175, 0.967],
+      "rotation_y_deg": 0.0,
+      "scale": 0.90,
+      "surface": "front +Z ground WinGlassR lower oak wall (GroundBody Z=+0.864, glass bottom Y=0.422)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-1.610, 2.500, 0.995],
+      "rotation_y_deg": 0.0,
+      "scale": 0.88,
+      "surface": "front +Z upper-left plaster pier under RoofMain eave (UpperBody Z=+0.877, eave Y=3.072)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [1.430, 2.500, 0.995],
+      "rotation_y_deg": 0.0,
+      "scale": 0.88,
+      "surface": "front +Z upper-right plaster pier under RoofMain eave (UpperBody Z=+0.877, eave Y=3.072)"
+    }
+  ],
+  "cafe": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [1.555, 1.870, -0.442],
+      "rotation_y_deg": 90.0,
+      "scale": 0.92,
+      "surface": "right +X upper SideWin2 sill (UpperBody X=+1.450, sill Y=2.096..2.142)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [1.535, 0.235, -0.442],
+      "rotation_y_deg": 90.0,
+      "scale": 0.92,
+      "surface": "right +X ground SideWin1 sill (GroundBody X=+1.430, sill Y=0.455..0.501)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-0.130, 2.520, 0.898],
+      "rotation_y_deg": 0.0,
+      "scale": 0.88,
+      "surface": "front +Z upper center pier between UpWinL and UpWinR (UpperBody Z=+0.780, eave Y=3.198)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [1.568, 2.520, 0.420],
+      "rotation_y_deg": 90.0,
+      "scale": 0.88,
+      "surface": "right +X upper-front stucco pier under MainRoof eave (UpperBody X=+1.450, eave Y=3.198)"
+    }
+  ],
+  "bakery": [
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [-1.728, 0.545, -0.220],
+      "rotation_y_deg": -90.0,
+      "scale": 0.95,
+      "surface": "left -X side window sill (bakery wall X=-1.620, sill Y=0.80, Z=-0.220)"
+    },
+    {
+      "level": 2,
+      "part": "upgrade_window",
+      "position": [1.728, 0.545, -0.220],
+      "rotation_y_deg": 90.0,
+      "scale": 0.95,
+      "surface": "right +X side window sill (bakery wall X=+1.620, sill Y=0.80, Z=-0.220)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [-1.734, 1.430, 0.620],
+      "rotation_y_deg": -90.0,
+      "scale": 0.85,
+      "surface": "left -X front-side cream wall under scalloped eave (wall X=-1.620, eave soffit Y=1.97)"
+    },
+    {
+      "level": 3,
+      "part": "upgrade_lamp",
+      "position": [1.734, 1.430, 0.620],
+      "rotation_y_deg": 90.0,
+      "scale": 0.85,
+      "surface": "right +X front-side cream wall under scalloped eave (wall X=+1.620, eave soffit Y=1.97)"
+    }
+  ]
+}
