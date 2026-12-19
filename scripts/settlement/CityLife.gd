@@ -7,6 +7,7 @@ const B=preload("res://scripts/settlement/SiteBoard.gd")
 const Paths=preload("res://scripts/settlement/Trellis.gd")
 const Care=preload("res://scripts/settlement/Welfare.gd")
 const Zones=preload("res://scripts/settlement/ZoneStats.gd")
+const Health=preload("res://scripts/settlement/SleepCare.gd")
 const NIGHTS:=3
 const HOME_REST:=Vector3i(5,0,-2)
 const OVERFLOW:=Vector3i(-10,-3,4)
@@ -18,6 +19,7 @@ var evening_day:=0
 var visits:Dictionary={}
 var last:Dictionary={}
 var zones:=Zones.new()
+var health:=Health.new()
 var _key:Array=[]
 var _plan:Dictionary={}
 var _path_key:Array=[]
@@ -71,7 +73,8 @@ func plan(t) -> Dictionary:
 		if t.staff.pupils[who].stop:off.append(who)
 	var proj_ids:=_project_ids(t)
 	var key:=[stamp,t.day,t.weather,t.staff.roster,t.modules.get("beds",0),preferred,housing_order,
-		proj_ids,off,t.sea.trip.get("at_sea",false),t.sea.trip.get("crew",[]),t.staff.strike.is_empty()]
+		proj_ids,off,t.sea.trip.get("at_sea",false),t.sea.trip.get("crew",[]),t.staff.strike.is_empty(),
+		health.revision]
 	if key!=_key:
 		_key=key.duplicate(true)
 		_plan=_compute(t,t.layout,_routes)
@@ -378,7 +381,7 @@ func _distances(board,grid,id:String,homes:Dictionary,limit:int,trace:Variant=nu
 	return result
 
 func can_visit(t,who:String) -> bool:
-	return not Care.at_sea(t,who) and not t.staff.pupils[who].stop and t.staff.strike.is_empty()
+	return not health.is_sick(who) and not Care.at_sea(t,who) and not t.staff.pupils[who].stop and t.staff.strike.is_empty()
 
 func site_for(t,who:String) -> String:
 	if t.minute>=1260 or t.minute<360:return plan(t).address.get(who,"")
@@ -395,7 +398,7 @@ func evening(t) -> void:
 		var spec:Dictionary=C.BLOCKS[p.venues[id].kind]
 		var r=t.resident(who)
 		var attend:bool=r!=null and can_visit(t,who)
-		visits[who]={"kind":p.venues[id].kind,"attend":attend}
+		visits[who]={"kind":p.venues[id].kind,"attend":attend,"site":id,"capacity":int(p.venues[id].capacity)}
 		if not attend:continue
 		var before:Vector3i=t.staff.state_of(r)
 		t.staff._change(r,Vector3i(0,spec.mood,-spec.relief))
@@ -437,21 +440,22 @@ func night(t) -> void:
 			t.score=mini(100,t.score+8)
 			t.notify("正式建镇 · 建设 +8　每日出勤名额 +2")
 	last={"day":t.day,"housed":p.housed,"total":p.total,"guests":count,"rest":rest,"issue":reason}
+	health.capture(t,p,visits if evening_day==t.day else {})
 	if p.beds or p.seats or p.overflow or founded_day:
 		t.ledger.affairs.append("镇务 · 安居 %d/%d　休闲 %d 人　%s"%[p.housed,p.total,count,reason if reason!="" else "全员保障"])
 
 func recovery(t,who:String,night_day:int) -> Vector3i:
-	if night_day<1:return Vector3i.ZERO
-	var rank:=0
-	if last.get("day",0)==night_day:rank=int(last.rest.get(who,0))
-	elif night_day>=t.day and not Care.at_sea(t,who):
-		var home:String=plan(t).address.get(who,"")
-		rank=-1 if home=="" else 0 if home=="hall" else 1
-	return HOME_REST if rank==1 else OVERFLOW if rank<0 else Vector3i.ZERO
+	# J calls health.advance() on entering School.wake before any recovery read.
+	# Until then (and while an old save has no health snapshot), keep the exact
+	# pre-0.22 path for existing readers. After that one-time dawn settlement
+	# the new score-based delta is used; this function itself is read-only.
+	if health.morning_settled(t.day):return health.recovery_delta(t,who,night_day)
+	return health.legacy_recovery(t,who,night_day)
 
 func save() -> Dictionary:
 	return {"preferred":preferred.duplicate(),"order":housing_order.duplicate(),"streak":streak,"founded":founded_day,
-		"evening":evening_day,"visits":visits.duplicate(true),"last":last.duplicate(true)}
+		"evening":evening_day,"visits":visits.duplicate(true),"last":last.duplicate(true),
+		"health":health.save()}
 
 func restore(data:Dictionary) -> void:
 	preferred=data.get("preferred",{}).duplicate()
@@ -460,7 +464,11 @@ func restore(data:Dictionary) -> void:
 	founded_day=int(data.get("founded",0))
 	evening_day=int(data.get("evening",0))
 	visits=data.get("visits",{}).duplicate(true)
+	for who in visits:
+		var visit:Variant=visits[who]
+		if visit is Dictionary and visit.has("capacity"):visit["capacity"]=int(visit.capacity)
 	last=data.get("last",{}).duplicate(true)
+	health.restore(data.get("health",{}))
 	# JSON numbers arrive as floats. Keep the nightly snapshot identical to
 	# the live simulation, including the signed ranks used for dawn recovery.
 	if not last.is_empty():
