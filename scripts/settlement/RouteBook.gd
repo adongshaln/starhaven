@@ -86,6 +86,7 @@ func _closed(t,row:Dictionary) -> String:
 
 func _unavailable(t,id:String) -> String:
 	if not id in t.staff.roster or not t.staff.pupils[id].pilot:return "领航证无效"
+	if t.city.health.is_sick(id):return "正在病假休养"
 	if t.staff.pupils[id].stop or t.staff.pupils[id].warn or id in t.staff.requests:
 		return "领航员正在休整或申请换班"
 	for h in 2:

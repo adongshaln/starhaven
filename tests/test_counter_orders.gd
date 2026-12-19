@@ -12,6 +12,9 @@ func fixture():
 	for id in ["kitchen","market_hall","hall"]:
 		t.layout.set_piece(id,t.layout.candidate(id))
 		t.built[id]=t.day
+	build_block_now("commons_park")
+	build_block_now("cottage")
+	build_block_now("cottage")
 	t.staff.auto_feed=false
 func supply(day:int,index:int):
 	var goods:=Order.demand(t.sea.world_seed,day,index)

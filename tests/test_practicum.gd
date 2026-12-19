@@ -21,6 +21,9 @@ func qualify():
 	energize()
 	build_now("smeltery")
 	good(t.make_tractor())
+	good(t.remove("smeltery",true),"store smeltery after making the tractor")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	bad(t.tasks.paths.appoint(t,A),"unlicensed")
 	assign(0,"lesson",0)
 	assign(0,"lesson",1)
@@ -91,6 +94,7 @@ func instructor():
 func cooperation():
 	start()
 	unlock()
+	build_block_now("apartments")
 	energize()
 	sim.rel_graph.set_affinity(A,BETA,56.)
 	var tag:=Pathbook.key(A,BETA)

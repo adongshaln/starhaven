@@ -3,6 +3,7 @@ extends RefCounted
 const Care=preload("res://scripts/settlement/Welfare.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const LEARNING:=preload("res://scripts/settlement/OpenLessons.gd")
+const Sleep=preload("res://scripts/settlement/SleepCare.gd")
 const JOBS:={
 	"instruct":["公开课主讲","","轻"],"attend":["公开课学员","","轻"],
 	"rest":["自由休息","","休"],"harvest":["收割","农艺","普"],"sow":["播种","农艺","普"],
@@ -51,6 +52,7 @@ var settlements:Array=[]
 var agreements:=0
 var rest_count:=0
 var auto_feed:=false
+var wake_day:=0
 
 func _init() -> void:
 	for id:String in C.BASE_CREW:enroll(id)
@@ -160,10 +162,18 @@ func projection(c,id:String,day:int,half:int,proposal:Dictionary={}) -> Dictiona
 	var active_today:bool=student.last_work>=(c.day-1)*1440
 	var prior_ok:bool=student.prior_share>=.5
 	var strikes:int=student.observe
+	var health=c.city.health
+	var debt:int=health.debt_of(id)
+	var sick_left:int=health.sick_days(id)
+	var morning_settled:bool=health.morning_settled(c.day)
+	var heavy_pair:=false
 	for d in range(c.day,day+1):
 		if d>c.day or c.minute<360:
+			var night:=d-1
+			var missed_night:=false
+			var report:Dictionary={}
+			var pending_report:=false
 			if d>c.day and (d>c.day+1 or c.minute<1320):
-				var night:=d-1
 				var actual:bool=night==c.day
 				var meal:bool=(actual and c.pots>=c.required_meals()) or c.sea.fed_today(id,night) or not active_today or student.stop
 				if not meal and auto_feed and c.active("kitchen"):
@@ -173,10 +183,52 @@ func projection(c,id:String,day:int,half:int,proposal:Dictionary={}) -> Dictiona
 				if not meal and "未落实的晚餐按缺餐预估" not in assume:assume.append("未落实的晚餐按缺餐预估")
 				if meal and actual and active_today:vals=_bound(vals+c.dining.projected(c,id)+Vector3i(0,int(c.amenity("firefly_lamp")),0))
 				vals=_bound(vals+impact("餐" if meal else "饿"))
-			vals=_bound(vals+impact("夜")+c.city.recovery(c,id,d-1))
+				missed_night=not meal
+			if d>c.day:
+				var raw:Dictionary=health.report(id)
+				if int(raw.get("night",0))==night and not bool(raw.get("settled",false)):
+					report=raw
+					pending_report=true
+				else:
+					report=health.preview(c,id,night,{"missed_meal":missed_night})
+					pending_report=not report.is_empty()
+					for phrase:Variant in report.get("assumptions",[]):
+						if phrase is String and not str(phrase) in assume:assume.append(str(phrase))
+			elif c.minute<360 and not morning_settled:
+				var raw_current:Dictionary=health.report(id)
+				if int(raw_current.get("night",0))==night and not bool(raw_current.get("settled",false)):
+					report=raw_current
+					pending_report=true
+			var sleep_delta:=Vector3i.ZERO
+			if pending_report and not report.is_empty():
+				var quality:=str(report.get("quality",""))
+				if quality in Sleep.QUALITY_ORDER:
+					var predicted:=bool(report.get("predicted",false))
+					if sick_left>0:
+						sick_left-=1
+						debt=maxi(0,debt-2)
+					else:
+						debt=Sleep.debt_after(debt,quality)
+						var threshold:=Sleep.threshold_for(missed_night,heavy_pair) if predicted else int(report.get("sick_threshold",4))
+						if debt>=threshold:
+							# The 22:00 report's infirmary flag is a frozen fact,
+							# including a legitimate false. Never re-read today's
+							# layout here: after 22:00 a clinic can be stored or
+							# restored, but that must not rewrite what happened.
+							# A preview already sets this flag false on purpose.
+							var infirmary:=bool(report.get("infirmary",false))
+							var roll:=Sleep.roll_for(c.sea.world_seed,id,night)
+							if not infirmary or roll<.5:sick_left=Sleep.sick_days_for(infirmary)
+					var penalty:=Sleep.mood_penalty_for(debt)
+					sleep_delta=Sleep.recovery_for_quality(quality)+Vector3i(0,penalty,0)
+					if predicted and "infirmary_not_assumed" not in assume:assume.append("infirmary_not_assumed")
+			elif d==c.day and c.minute<360:
+				sleep_delta=health.recovery_delta(c,id,night)
+			vals=_bound(vals+impact("夜")+sleep_delta)
 			previous=""
 			active_today=false
 			prior_ok=true
+			heavy_pair=false
 		for h in 2:
 			if d==c.day and ((h==0 and c.minute>=720) or (h==1 and c.minute>=1080)):continue
 			var order:=entry(id,d,h)
@@ -186,7 +238,8 @@ func projection(c,id:String,day:int,half:int,proposal:Dictionary={}) -> Dictiona
 			var second:=kind=="重" and previous=="重" and h==1 and prior_ok
 			var note:=""
 			if kind!="休" and not order.get("started",false):
-				if student.stop or not strike.is_empty():note="暂停工作"
+				if sick_left>0:note="病假休养"
+				elif student.stop or not strike.is_empty():note="暂停工作"
 				elif strikes>0 and kind=="重":note="复工观察，先接轻活或普通班"
 				elif vals.x<25 or vals.x+impact(kind).x<5:note="预计精力不足"
 				elif vals.z>=80 or vals.y<=25:note="预计需要休养"
@@ -196,6 +249,7 @@ func projection(c,id:String,day:int,half:int,proposal:Dictionary={}) -> Dictiona
 			if d==day and h==half:
 				return {"before":before,"after":vals,"note":note,"load":kind,"double":second,"assume":assume}
 			if kind!="休":active_today=true
+			if h==1 and second:heavy_pair=true
 			previous=kind
 			prior_ok=true
 			strikes=maxi(0,strikes-1)
@@ -208,6 +262,7 @@ func qualification(c,id:String,order:Dictionary,now:=false) -> String:
 	var job:String=order.get("job","")
 	if not id in pupils or not job in JOBS:return "没有这项安排"
 	if job=="rest":return ""
+	if c.city.health.is_sick(id):return C.name_of(id)+"正在病假休养，只排休息班"
 	if job in LEARNING.ROLES:
 		if not now:return "请从公开课选择主讲人和学员，一起安排班次。"
 		if order.get("target","") not in C.SKILLS or order.get("peer","") not in roster:return "两人的课堂信息不完整。"
@@ -324,6 +379,8 @@ func assign(c,id:String,day:int,half:int,options:Dictionary,replace:=true) -> Di
 
 func relay(c,id:String,substitute:String,day:int,half:int,confirm:=false) -> Dictionary:
 	if id==substitute:return C.fail("请选择另一位同学")
+	if c.city.health.is_sick(id):return C.fail(C.name_of(id)+"正在病假休养，不能接替")
+	if substitute in roster and c.city.health.is_sick(substitute):return C.fail(C.name_of(substitute)+"正在病假休养，不能接替")
 	var original:=entry(id,day,half)
 	if original.is_empty() or original.job in ["sail","rest"] or original.started:return C.fail("原班次已锁定或无需接替")
 	if original.job in TRAINING+["hydro"]+LEARNING.ROLES:return C.fail("个人课程不能转让，可以改为休息")
@@ -579,7 +636,90 @@ func supper(c,has_meal:bool,served:Array=[]) -> void:
 	if not strike.is_empty() and strike.at<c.total_time():strike.fed=true
 	_recover(c)
 
+## Release only reservations the sick student has not started. Pair lessons,
+## packing orders and a waiting voyage go through their owning cancellation
+## helpers so seats, escrow and the other student's paired order move together.
+## A started order is evidence of work already under way and is left intact.
+func _release_sick_reservations(c) -> Dictionary:
+	var sick_ids:Array=[]
+	for id:String in roster:
+		if c.city.health.is_sick(id):sick_ids.append(id)
+	var out:={"canceled":0,"trips":0,"blocked":[]}
+	if sick_ids.is_empty():return out
+	var trip:Dictionary=c.sea.trip
+	if not trip.is_empty() and not trip.get("at_sea",false):
+		var affected:=false
+		for id:Variant in trip.get("crew",[]):
+			if str(id) in sick_ids:affected=true;break
+		if affected:
+			# Whole-group preflight: sea.cancel() also erases its crew orders.
+			# If any seat is already started, keep the complete original group.
+			var conflict:=""
+			for dt in range(int(trip.get("start",c.day)),int(trip.get("end",c.day))+1):
+				for id:Variant in trip.get("crew",[]):
+					for h in 2:
+						var row:Dictionary=entry(str(id),dt,h)
+						if not row.is_empty() and row.get("started",false):
+							conflict=str(id)
+							break
+					if conflict!="":break
+				if conflict!="":break
+			if conflict=="":
+				var result:Dictionary=c.sea.cancel(c)
+				if result.get("ok",false):
+					out.trips=int(out.trips)+1
+					c.issue("病假休养 · 出航预约已撤销，补给与货物已退回。")
+				else:
+					out.blocked.append(str(result.get("message","航次取消失败")))
+			else:
+				out.blocked.append("航次仍有已开工班次，保留整组预约")
+	var keys:Array=orders.keys()
+	for k:Variant in keys:
+		if not orders.has(k):continue
+		var order:Dictionary=orders[k]
+		var who:=str(order.get("who",""))
+		if not who in sick_ids:continue
+		if order.get("started",false) or str(order.get("job",""))=="rest":continue
+		if int(order.get("day",0))<c.day:continue
+		var job:=str(order.get("job",""))
+		if job=="sail":
+			# A live waiting trip was handled atomically above. If a trip is
+			# still here it is at sea or conflicted and keeps its own protocol.
+			if not c.sea.trip.is_empty():continue
+			orders.erase(k)
+			out.canceled=int(out.canceled)+1
+		elif job in LEARNING.ROLES:
+			var peer:=str(order.get("peer",""))
+			var other:Dictionary=entry(peer,int(order.day),int(order.half))
+			if other.get("started",false):
+				out.blocked.append(C.name_of(who)+"的公开课已开工，保留原班")
+				continue
+			var before:=orders.size()
+			c.lessons.release(c,order)
+			out.canceled=int(out.canceled)+maxi(0,before-orders.size())
+		elif job=="packing":
+			var row:Dictionary=c.counter.booking(c,int(order.day))
+			if row.is_empty() or str(row.get("who",""))!=who:
+				out.blocked.append(C.name_of(who)+"的装箱单已变化，保留原班")
+				continue
+			var result:Dictionary=c.counter.cancel(c,int(order.day))
+			if result.get("ok",false):out.canceled=int(out.canceled)+1
+			else:out.blocked.append(str(result.get("message","装箱单取消失败")))
+		else:
+			# Unstarted field, machine, kitchen and construction seats have not
+			# consumed stock or incremented held yet. Removing the seat is the
+			# same rollback review() uses; a started one was protected above.
+			orders.erase(k)
+			out.canceled=int(out.canceled)+1
+	return out
+
 func wake(c) -> void:
+	# wake_day is the attribute-application receipt. health.morning_day only
+	# says the ledger was settled: a 05:59 caller may already have done that
+	# while the residents still need this morning's one night-rest vector.
+	if wake_day==c.day:return
+	wake_day=c.day
+	var newly:Array=c.city.health.advance(c)
 	for id:String in roster:
 		var r=c.resident(id)
 		if r==null:continue
@@ -590,6 +730,15 @@ func wake(c) -> void:
 		pupils[id].prior=""
 		pupils[id].prior_share=1.
 		_pressure(c,id,false)
+	# Check every still-sick student, not only this morning's newly_sick list:
+	# after a reload or a direct schedule mutation the cross-day lock must hold.
+	_release_sick_reservations(c)
+	for id:Variant in newly:
+		var who:=str(id)
+		var person=c.resident(who)
+		if person==null:continue
+		Care.record(c,who,"sick","病假休养",state_of(person),{"days":c.city.health.sick_days(who)})
+		c.issue(C.name_of(who)+"今晨开始病假，已撤下未开始的排班与预约。")
 	_recover(c)
 
 func accept_rest(c,id:String) -> Dictionary:
@@ -604,7 +753,7 @@ func accept_rest(c,id:String) -> Dictionary:
 func save() -> Dictionary:
 	return {"roster":roster.duplicate(),"pupils":pupils.duplicate(true),"orders":orders.duplicate(true),
 		"log":work_log.duplicate(true),"drivers":drivers.duplicate(),"strike":strike.duplicate(true),
-		"requests":requests.duplicate(),"strike_serial":strike_serial,"settlements":settlements.duplicate(true),"agreements":agreements,"rest_count":rest_count,"auto_feed":auto_feed}
+		"requests":requests.duplicate(),"strike_serial":strike_serial,"settlements":settlements.duplicate(true),"agreements":agreements,"rest_count":rest_count,"auto_feed":auto_feed,"wake_day":wake_day}
 
 func restore(data:Dictionary) -> void:
 	roster.clear()
@@ -641,6 +790,7 @@ func restore(data:Dictionary) -> void:
 	settlements=C.copy_data(data.get("settlements"),[])
 	rest_count=C.clean_int(data.get("rest_count"))
 	auto_feed=data.get("auto_feed",false)==true
+	wake_day=C.clean_int(data.get("wake_day"),0)
 
 ## Count every person-shift once. The site holds work in progress, while
 ## unstarted reservations live in the timetable. Test an edit without

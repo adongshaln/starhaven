@@ -90,8 +90,10 @@ func storm() -> void:
 			assign(i,"stone",1,{},d)
 		for i in [2,3]:assign(i,"hydro" if d<3 else "stone",0,{},d)
 	var predicted:=preview(1,3)
-	check(predicted.days[2].blocked,"predict stop before the third evening")
-	check(predicted.days[2].people.hina_dress.stress==82,"overwork penalty")
+	# 0.22 night recovery lowers this curve before the old strike edge; the
+	# forecast now has to show the health-aware rest instead of a strike.
+	check(not predicted.days[2].blocked,"sleep-aware forecast prevents the old day-three strike")
+	check(predicted.days[2].people.hina_dress.stress==54,"sleep-aware overwork curve")
 	check(not predicted.days[1].blocked and predicted.days[1].people.hina_dress.tired,"early warning")
 	compare(predicted)
 
@@ -128,6 +130,8 @@ func crossing() -> void:
 func canceled() -> void:
 	start()
 	unlock()
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	build_now("pier")
 	t.sea.outfitting=1
 	t.staff.pupils.hina_dress.pilot=true

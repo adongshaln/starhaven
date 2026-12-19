@@ -40,7 +40,8 @@ static func accessible(t,g:String) -> bool:
 func defaults(t,focus:String) -> Dictionary:
 	var groups:Array=t.farm.groups().filter(func(g):return accessible(t,g))
 	var group:String=focus if focus in groups else (groups.front() if not groups.is_empty() else "")
-	var result:={"groups":{},"crew":t.staff.roster.duplicate(),"days":1,"min_cash":50,
+	var available:Array=t.staff.roster.filter(func(id):return not t.city.health.is_sick(id))
+	var result:={"groups":{},"crew":available,"days":1,"min_cash":50,
 		"machine":true,"one_shift":true,"wet_only":true,"leave_room":0,"priority":group}
 	if group!="":result.groups[group]={"mode":"gather","crop":t.farm.selected}
 	return result
@@ -63,6 +64,7 @@ func issue(t,data:Dictionary) -> String:
 	if data.leave_room>=t.staff_limit():return "出勤名额都预留给了其他岗位。"
 	for id in data.crew:
 		if not id in t.staff.roster:return "有同学还没到镇上。"
+		if t.city.health.is_sick(id):return C.name_of(id)+"正在病假休养，请从共管名单移除。"
 	for group:String in data.groups:
 		if not accessible(t,group):return F.region_name(group)+"暂时没有可照料的田。"
 		var rule:Dictionary=data.groups[group]
@@ -134,6 +136,7 @@ static func barrier(t,id:String,date:int,half:int,one_shift:bool) -> String:
 	if not t.staff.strike.is_empty():return "暂停派班"
 	if id in t.staff.requests:return "想换班"
 	var person:Dictionary=t.staff.pupils[id]
+	if t.city.health.is_sick(id):return "病假休养"
 	if person.stop:return "休养中"
 	if person.warn:return "需要休息"
 	if half==0 and t.staff.entry(id,date,1).get("job","rest")!="rest":return "下午已有工作"

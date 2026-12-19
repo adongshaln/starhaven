@@ -48,6 +48,26 @@ static func concerns(c,id:String) -> Array:
 	var efforts:=[]
 	var heavy:=[]
 	var work:={}
+	var health=c.city.health
+	# These are live health facts, not shift records. Keep them ahead of the
+	# older workload evidence so the first suggested next step is actionable.
+	if health.is_sick(id):
+		result.append({"reason":"正在病假休养，还剩 %d 个出勤日。"%health.sick_days(id),
+			"action":"先只排休息班、按时吃饭；等病假归零再安排轻活。",
+			"key":"sick","at":c.total_time(),"days":health.sick_days(id)})
+	if health.debt_of(id)>=2:
+		var sleep_report:Dictionary=health.report(id)
+		var cause:String=""
+		for row:Variant in sleep_report.get("causes",[]):
+			if row is Dictionary and str(row.get("key",""))!="debt":
+				cause=str(row.get("key",""))
+				break
+		var sleep_reason:="昨夜睡眠债到 %d，今晨需要先把睡眠补回来。"%health.debt_of(id)
+		if int(sleep_report.get("mood_penalty",0))<0:
+			sleep_reason+="心情另减 3，只结算一次。"
+		result.append({"reason":sleep_reason,
+			"action":"今天先排休息或轻活；今晚换到安静、暖和的正式床位，睡眠债降到 1 以下再排重活。",
+			"key":"bad_sleep","at":c.total_time(),"debt":health.debt_of(id),"cause":cause})
 	for event:Dictionary in events:
 		match event.key:
 			"hungry":missed.append(event)
@@ -99,6 +119,10 @@ static func needs(c,id:String) -> PackedStringArray:
 	var p:Dictionary=c.staff.pupils[id]
 	var r=c.resident(id)
 	var list:=PackedStringArray()
+	var health=c.city.health
+	if health.is_sick(id):
+		list.append("病假还剩 %d 日，先只排休息班"%health.sick_days(id))
+		return list
 	var minimum:=1 if c.staff.strike.is_empty() else 2
 	if p.pause<minimum:list.append("再休 %d 班"%(minimum-int(p.pause)))
 	if r.energy<50:list.append("精力还差 %d"%ceili(50-r.energy))

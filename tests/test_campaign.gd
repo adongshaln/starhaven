@@ -72,6 +72,32 @@ func build_now(key:String):
 		good(t.complete_project(key),"finish "+key)
 	check(t.active(key),key+" in service")
 
+func build_block_now(kind:String) -> String:
+	var result:=t.build(kind)
+	good(result,kind)
+	if not result.ok:return ""
+	var id:=str(result.target)
+	t.projects[id].remaining=0
+	good(t.complete_project(id),kind)
+	check(t.active(id),kind+" in service")
+	return id
+
+func build_block_free(kind:String,zone:=B.HOME) -> String:
+	for y in range(-31,31,2):
+		for x in range(-52,53,2):
+			var site:=B.make(kind,zone,Vector2i(x,y))
+			if not t.preview("",site).ok:continue
+			var result:=t.build(kind,site)
+			good(result,kind)
+			if not result.ok:continue
+			var id:=str(result.target)
+			t.projects[id].remaining=0
+			good(t.complete_project(id),kind)
+			check(t.active(id),kind+" in service")
+			return id
+	check(false,"no free site for "+kind)
+	return ""
+
 func lot_now(index:=0):
 	good(t.reclaim(index))
 	var key:="field:"+str(index)
@@ -248,6 +274,9 @@ func certification():
 	build_now("shed")
 	build_now("smeltery")
 	good(t.make_tractor())
+	good(t.remove("smeltery",true),"store smeltery after making the tractor")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	bad(t.staff.assign(t,"arisu_maid",1,0,{"job":"plant","group":"n0"}),"nobody is certified yet")
 	assign(0,"lesson",0)
 	assign(0,"lesson",1)
@@ -334,8 +363,14 @@ func overwork():
 	jump(18)
 	check(not t.staff.strike.is_empty() and t.resident("hina_dress").mood < 45,"two breaks still require recovery")
 	jump(6)
+	# 0.22 sleep debt adds a little more recovery time before the stop gate
+	# clears; let the real clock advance while they keep resting.
+	for i in 4:
+		if t.staff.strike.is_empty():break
+		jump(18)
+		jump(6)
 	check(t.staff.strike.is_empty() and not t.staff.pupils.hina_dress.stop,"no money needed to recover")
-	check(t.staff.pupils.hina_dress.observe==2,"return on light duty")
+	check(t.staff.pupils.hina_dress.observe==1,"return on light duty after the extra rest wake")
 
 func equivalent_time():
 	start()

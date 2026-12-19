@@ -148,6 +148,8 @@ func place(kind:String) -> String:
 func facilities():
 	opening()
 	build_now("pier")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	var port:Dictionary=t.sea.itinerary(t,"isle_00",[A],2)
 	good(port)
 	var initial:=t.capacity()

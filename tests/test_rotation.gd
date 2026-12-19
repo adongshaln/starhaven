@@ -6,6 +6,12 @@ func progress(id:String) -> int:
 	var p:Dictionary=t.farm.plots[id]
 	return int(R.state(t.rotation.plans[p.group],id).step)
 
+func restful_office(lots:=2):
+	prepare(lots)
+	good(t.remove("smeltery",true),"store smeltery after tractor")
+	build_block_now("commons_park")
+	build_block_now("apartments")
+
 func permissions():
 	start()
 	var original:=t.save()
@@ -119,7 +125,7 @@ func relocation():
 	check(Town.valid(t.save()),"saves valid after demolition")
 
 func office_rows():
-	prepare()
+	restful_office()
 	var schedule:Dictionary=book("n0","calendar")
 	bad(t.office.sign_on(t,schedule),"choose a crop order first")
 	good(t.rotation.set_plan(t,["n0"],["wheat","bean",R.REST]))
@@ -138,7 +144,7 @@ func office_rows():
 	check(t.farm.plots.n0_0.crop=="wheat" and R.state(t.rotation.plans.n0,"n0_0").planted==t.day,"count actual sowing only")
 	good(t.rotation.cancel(t,"n0"))
 	check(t.office.settings.groups.n0.mode=="gather","cancelled plans cannot silently reseed")
-	prepare(1)
+	restful_office(1)
 	good(t.rotation.set_plan(t,["n0"],["wheat","bean",R.REST]))
 	# Start the bottom two rows one crop ahead of the top half. Both kinds
 	# share their field, while the one available driver only takes a valid run.
@@ -174,7 +180,7 @@ func office_rows():
 	jump(12)
 	for id in visited:check(t.farm.plots[id].crop==("wheat" if id not in half else "bean"),"intended planting "+id)
 	check(next==t.day+1,"forecast never advances clock")
-	prepare(1)
+	restful_office(1)
 	good(t.rotation.set_plan(t,["n0"],[R.REST,"wheat"]))
 	good(t.office.sign_on(t,book("n0","calendar")))
 	jump(18)

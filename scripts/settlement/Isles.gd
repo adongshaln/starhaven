@@ -112,6 +112,7 @@ func itinerary(c,target:String,crew:Array,day:int,delivery:=false) -> Dictionary
 	if crew.size()!=num or (num==2 and crew[0]==crew[1]):return C.fail("航行需要 %d 名不同的学生"%num)
 	for id in crew:
 		if not id in c.staff.pupils:return C.fail("请先邀请同行学生")
+		if c.city.health.is_sick(id):return C.fail(C.name_of(id)+"正在病假休养")
 		if c.staff.pupils[id].stop:return C.fail(C.name_of(id)+"正在恢复")
 	if (d>0 or delivery) and not c.staff.pupils[crew[0]].pilot:return C.fail("领航员需要航务证")
 	var end:=day+int(d==2 and not delivery)

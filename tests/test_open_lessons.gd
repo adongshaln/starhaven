@@ -18,6 +18,10 @@ func setup_course(skill:=TOPIC):
 	start()
 	boost()
 	build_fixture("hall")
+	build_now("kitchen")
+	build_now("well")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	t.staff.learn(t,A,skill,30,false)
 	if skill=="机械":t.staff.pupils[A].cert=true
 	if skill=="航务":t.staff.pupils[A].pilot=true

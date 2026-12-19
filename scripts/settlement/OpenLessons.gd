@@ -55,6 +55,7 @@ func pupil_issue(t,skill:String,teacher:String,who:String) -> String:
 func availability(t,person:String) -> String:
 	if person not in t.staff.roster:return "还没来镇上。"
 	if person in t.staff.requests:return "有换班请求，先听听她的想法。"
+	if t.city.health.is_sick(person):return "正在病假休养，只排休息班。"
 	if t.staff.pupils[person].stop or not t.staff.strike.is_empty():return "请先等大家恢复出勤。"
 	return ""
 

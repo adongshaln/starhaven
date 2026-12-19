@@ -52,6 +52,7 @@ func completed(day:int) -> bool:
 
 func issue(t,order:Dictionary) -> String:
 	if not t.active("market_hall"):return "先建好河湾商廊。"
+	if str(order.get("who",""))!="" and t.city.health.is_sick(str(order.who)):return "正在病假休养，只排休息班。"
 	var date:int=order.get("day",t.day)
 	if M.held_on(date):return "这是赶集日，请到集市安排值摊。"
 	if completed(date):return "当天的订单已经发走。"

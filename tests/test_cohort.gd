@@ -76,6 +76,10 @@ func works() -> void:
 			assign(i,"wood",0)
 			timber+=5
 	if course!="":
+		# Reed basin's partner is the mine station. Put it back only for that
+		# required class, then store it again after the shift.
+		if course=="reed_basin" and not t.active("mine_station"):
+			go(t.move("mine_station",t.layout.stored.mine_station),"put mine station back for reed basin")
 		assign(keep,"seminar",1,course)
 		firsts.append([day,course])
 
@@ -89,6 +93,10 @@ func third_year():
 		else:works()
 		if errors:break
 		until(12)
+		# Quartz for the two mined loads is done by noon on day 117. Storing
+		# the noisy mine station afterwards is a normal player move: with
+		# kitchen + mine station in the home zone, 0.22 sleep falls to light.
+		if n==5:go(t.remove("mine_station",true),"store mine station after quartz")
 		var standing:Array=garden.filter(func(id):return t.farm.plots[id].ready)
 		harvest(standing)
 		plant(garden)
@@ -99,6 +107,8 @@ func third_year():
 		if n%8==0 or firsts and firsts.back()[0]==t.day:roundtrip()
 		until(18)
 		if firsts and firsts.back()[0]==t.day:check(firsts.back()[1] in t.districts.rolls,"qualified class "+firsts.back()[1])
+		if firsts and firsts.back()[0]==t.day and firsts.back()[1]=="reed_basin" and t.active("mine_station"):
+			go(t.remove("mine_station",true),"store mine station after reed basin")
 		go(t.cook("wheat"))
 		spent_total+=int(t.ledger.spent)
 		if n%7==0:print("CHECK campus ",n," cash ",t.points," stage ",position," groups ",t.layout.clearings.size()," classes ",t.districts.rolls.size()," wood ",t.items.wood," stone ",t.items.stone)

@@ -10,6 +10,8 @@ func prepare(deed:=false,post:=false) -> void:
 	start()
 	unlock()
 	build_now("pier")
+	build_block_free("commons_park")
+	build_block_free("apartments")
 	t.farm.deposit("wheat",18,2)
 	t.staff.pupils.hina_dress.pilot=true
 	if deed:
@@ -174,7 +176,8 @@ func packing() -> void:
 
 func planting() -> void:
 	prepare(true,true)
-	build_now("smeltery")
+	build_block_free("smeltery")
+	good(t.remove("smeltery",true),"store smeltery once the planting fixture no longer needs it")
 	var site:=t.sea.district(PORT)
 	var seeds:=t.points
 	sail("well")

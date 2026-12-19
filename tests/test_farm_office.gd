@@ -128,13 +128,16 @@ func priorities():
 
 func full_harvest():
 	prepare(24)
+	good(t.remove("smeltery",true),"park the noisy smeltery after making the tractor")
 	build_now("dorm")
+	build_block_now("commons_park")
 	t.modules.beds=4;t.modules.storage=6
 	for who in C.STUDENTS:
 		if who not in t.staff.roster:good(t.invite(who))
 		for skill in C.SKILLS:t.staff.pupils[who].xp[skill]=18
 		var person=t.resident(who)
 		person.energy=95;person.mood=83;person.stress=6
+	build_block_now("apartments")
 	var data:Dictionary=book("n0","rotate")
 	data.leave_room=2
 	data.days=7

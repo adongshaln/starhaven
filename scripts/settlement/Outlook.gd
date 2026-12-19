@@ -36,9 +36,13 @@ static func _group(t:Town) -> Dictionary:
 static func _day(t:Town) -> Dictionary:
 	var people:={}
 	var missed:=[]
+	var health=t.city.health
 	for id:String in t.staff.roster:
 		var numbers:Vector3i=t.staff.state_of(t.resident(id))
-		people[id]={"energy":numbers.x,"mood":numbers.y,"stress":numbers.z,"tired":t.staff.pupils[id].warn,"stop":t.staff.pupils[id].stop}
+		var sleep:Dictionary=health.report(id)
+		people[id]={"energy":numbers.x,"mood":numbers.y,"stress":numbers.z,"tired":t.staff.pupils[id].warn,"stop":t.staff.pupils[id].stop,
+			"sick":health.is_sick(id),"sick_days":health.sick_days(id),"sleep_debt":health.debt_of(id),
+			"quality":str(sleep.get("quality",""))}
 	var tasks:=[]
 	var trials:=0
 	for p:Dictionary in t.farm.plots.values():
@@ -57,7 +61,8 @@ static func _day(t:Town) -> Dictionary:
 	chores.reverse()
 	return {"trees":t.orchard.stats(t),"duties":chores,"weather":t.weather,"day":t.day,"people":people,"missed":missed,"jobs":tasks,"trials":trials,
 		"blocked":not t.staff.strike.is_empty(),"ledger":t.ledger.duplicate(true),"ready":t.farm.ready_count(),"capacity":capacity,
-		"home":t.farm.count(),"regions":regions,"points":t.points,"happiness":t.joy,"islands":island_notes,"seat":t.staff_limit()}
+		"home":t.farm.count(),"regions":regions,"points":t.points,"happiness":t.joy,"islands":island_notes,"seat":t.staff_limit(),
+		"assumptions":["private_forward_copy","same_current_rules_and_orders","known_forecast"]}
 
 static func visible_through(t:Town) -> int:
 	return t.day+t.districts.range_days(t)
@@ -66,7 +71,8 @@ static func plan(t:Town,from:int,through:int,ticket:Dictionary={},office:Diction
 	if from<t.day or through<from or through>maxi(t.day+4,visible_through(t)):return C.fail("预估范围超出可排班日期。")
 	var clock:=fork(t)
 	var draft:=clock.township
-	var report:={"ok":true,"days":[],"canceled":false,"reason":"","preset":not ticket.is_empty()}
+	var report:={"ok":true,"days":[],"canceled":false,"reason":"","preset":not ticket.is_empty(),
+		"assumptions":["private_forward_copy","same_current_rules_and_orders","known_forecast"]}
 	if not office.is_empty():
 		var commitment:=draft.office.sign_on(draft,office)
 		if not commitment.ok:
@@ -108,7 +114,9 @@ static func warnings(row:Dictionary) -> Array:
 	if not row.missed.is_empty():messages.append("%d 班未开工"%row.missed.size())
 	if not row.hungry.is_empty():messages.append("缺餐 %d 人"%row.hungry.size())
 	if row.evening_stop:messages.append("可能罢工")
+	elif row.people.values().any(func(v):return bool(v.get("sick",false))):messages.append("有人正在病假休养")
 	elif row.people.values().any(func(v):return v.stop):messages.append("有人需要停工")
+	elif row.people.values().any(func(v):return int(v.get("sleep_debt",0))>=2):messages.append("有人睡眠债偏高")
 	elif row.people.values().any(func(v):return v.tired):messages.append("有人想换班")
 	return messages
 

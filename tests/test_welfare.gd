@@ -20,19 +20,51 @@ func pressure_curve(keep:bool):
 		for i in [2,3]:assign(i,"hydro" if d<3 else "stone",0)
 		jump(12)
 		if d==3:
-			check(state(PAIR[0])==Vector3i(53,50,66),"third noon")
+			check(state(PAIR[0])==Vector3i(19,45,64),"third noon")
 			var forecast:=t.staff.forecast(t,PAIR[0],3,1)
-			check(forecast==(Vector3i(28,40,82) if keep else Vector3i(78,56,56)),"predict the fork before taking action")
+			check(forecast==Vector3i(44,51,54),"predict the new-rest curve before taking action")
 		jump(18)
-		var expected:Vector3i=[Vector3i(28,60,50),Vector3i(28,50,66),Vector3i(28,40,82) if keep else Vector3i(78,56,56)][d-1]
+		var expected:Vector3i=[Vector3i(28,60,50),Vector3i(11,49,65),Vector3i(44,51,54)][d-1]
 		for who in PAIR:check(state(who)==expected,"d%d %s actual %s expected %s"%[d,who,state(who),expected])
 		if d==2:check(t.staff.requests.size()==2,"exactly two people ask")
 		if d<3:
 			jump(6)
 			check(t.reports.front().supper=="大家吃饱了" and t.farm.quantity("wheat")==12-2*d,"automatic meal actually cooked at 22:00")
-	if not keep:
-		check(t.staff.strike.is_empty() and t.staff.requests.is_empty(),"afternoon off prevents strike")
-		return
+	# 0.22 night recovery: the same workload now bottoms out in a forced
+	# rest before reaching the old pressure-strike threshold. Its forecast
+	# must match that new, health-aware outcome; the original strike
+	# negotiation and observation assertions are restored in strike_cycle below.
+	check(t.staff.strike.is_empty() and t.staff.requests.is_empty(),"new sleep recovery prevents the old day-three strike")
+	check(t.city.health.debt_of(PAIR[0])==2 and str(t.city.health.report(PAIR[0]).get("quality",""))=="light","the curve records its real sleep debt")
+
+## Restored coverage from the original welfare script. Under 0.22 sleep the
+## old hall-camp workload forced rest before the strike edge (see pressure_curve),
+## so this fixture gives the same two students ordinary normal sleep via two
+## real cottages, then drives real shifts until the collective threshold.
+func strike_cycle():
+	start()
+	unlock()
+	build_block_now("cottage")
+	build_block_now("cottage")
+	t.flags.offered=1
+	t.farm.deposit("wheat",20)
+	t.staff.auto_feed=true
+	for d in range(1,4):
+		for i in 2:
+			assign(i,"stone",0)
+			assign(i,"wood",1)
+		for i in [2,3]:assign(i,"hydro" if d<3 else "stone",0)
+		jump(12)
+		jump(18)
+		jump(6)
+	# Day 4 starts with ordinary watering, then the afternoon heavy shift
+	# pushes stress to 81 (>=80) while all four worked recently.
+	for i in 2:
+		assign(i,"water",0)
+		assign(i,"wood",1)
+	for i in [2,3]:assign(i,"stone",0)
+	jump(12)
+	jump(18)
 	check(t.staff.strike.active==4 and t.staff.strike.threshold==2 and t.staff.strike.people==PAIR,"two of four stop, snapshot at threshold")
 	check(t.staff.strike.concerns.size()==2 and t.staff.strike.concerns.front().key=="double","two supported concerns")
 	var before:=t.joy
@@ -48,11 +80,14 @@ func pressure_curve(keep:bool):
 	save_load()
 	jump(18)
 	check(t.staff.strike.is_empty() and t.staff.settlements.size()==1,"two true breaks start observation")
-	check(state(PAIR[0])==Vector3i(100,58,52) and t.staff.pupils.arisu_maid.observe==2,"fourth evening matches pressure model")
-	good(t.staff.assign(t,PAIR[0],5,0,{"job":"wood"}))
+	# Old hall-camp curve ended at (100,58,52); with normal 0.22 sleep and
+	# the same rest days the measured state is (100,56,49), observe 2.
+	check(state(PAIR[0])==Vector3i(100,56,49) and t.staff.pupils.arisu_maid.observe==2,"recovery evening matches the health-aware pressure model")
+	good(t.staff.assign(t,PAIR[0],t.day+1,0,{"job":"wood"}))
 	jump(6)
 	jump(9)
 	check(t.staff.active_job(PAIR[0]).job=="rest","observation prohibits heavy work")
+	check(str(t.staff.entry(PAIR[0],t.day,0).get("blocked","")).contains("复工期间"),"blocked heavy shift carries observation evidence")
 	jump(18)
 	check(t.staff.pupils.arisu_maid.observe==0,"two observed shifts")
 	check(t.staff.pupils.arisu_maid.diary.size()>=12,"work/sleep/meal history saved")
@@ -190,6 +225,7 @@ func run():
 	SLOT="user://qa_welfare_slot.json"
 	pressure_curve(true)
 	pressure_curve(false)
+	strike_cycle()
 	limits()
 	protected_break()
 	handoffs()

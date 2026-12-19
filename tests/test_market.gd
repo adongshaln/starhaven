@@ -10,6 +10,8 @@ func greet():
 	bad(t.market.consign(t,0,"wheat",1),"market closed before kitchen")
 	unlock()
 	build_now("barn")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	t.farm.deposit("wheat",39)
 	t.farm.deposit("wheat",17,2)
 	for id in C.CROPS:

@@ -7,8 +7,18 @@ const Sim=preload("res://scripts/sim/LifeSimEngine.gd")
 const Town=preload("res://scripts/settlement/Town.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const S=preload("res://scripts/settlement/School.gd")
-const TARGETS:=[48,106,74,90,246,722,914,1106,934,1224,656,1280,1624,2604]
+const Board=preload("res://scripts/settlement/SiteBoard.gd")
+## Old targets: [48,106,74,90,246,722,914,1106,934,1224,656,1280,1624,2604].
+## 0.22 health needs real early housing: two cottages are paid on day 2 and
+## day 3 with ordinary wood, stone and points (200 points total). Reclaim moves
+## from day-3 afternoon to day-4 morning, and the canal moves to day 5 beside
+## the smeltery; income is unchanged, so every target from day 5 on is 200
+## lower. Day-2/3 targets also include the real cottage outflow.
+const TARGETS:=[48,6,54,10,46,522,714,906,734,1024,456,1080,1424,2404]
 var campaign_file:="user://qa_starhaven_first_year.json"
+## test_real_opening keeps the original bare-camp route; the shared long
+## seasons use the early-housing route below.
+var housed_opening:=true
 var sim:Sim
 var t:Town
 var checks:=0
@@ -108,34 +118,57 @@ func morning():
 	match day:
 		2:
 			go(t.build("well"))
-			assign(0,"construct",0,"well")
-			assign(2,"copper",0)
-			assign(3,"wood",0)
-			assign(0,"stone",1)
-			assign(1,"water",1)
+			if housed_opening:
+				var c1r:=t.build("cottage",Board.make("cottage",Board.HOME,Vector2i(24,-17)))
+				go(c1r,"build cottage 1")
+				assign(0,"construct",0,"well")
+				assign(1,"construct",0,str(c1r.get("target","")))
+				assign(2,"copper",0)
+				assign(3,"wood",0)
+				assign(0,"stone",1)
+				assign(1,"water",1)
+			else:
+				assign(0,"construct",0,"well")
+				assign(2,"copper",0)
+				assign(3,"wood",0)
+				assign(0,"stone",1)
+				assign(1,"water",1)
 		3:
-			assign(0,"wood",0)
+			if housed_opening:
+				var c2r:=t.build("cottage",Board.make("cottage",Board.HOME,Vector2i(25,1)))
+				go(c2r,"build cottage 2")
+				assign(0,"construct",0,str(c2r.get("target","")))
+				assign(1,"water",0)
+				assign(2,"copper",0)
+				assign(3,"wood",0)
+				assign(0,"wood",1)
+				assign(1,"wood",1)
+				assign(2,"water",1)
+			else:
+				assign(0,"wood",0)
+				assign(1,"water",0)
+				assign(2,"copper",0)
+				assign(3,"stone",0)
+				assign(1,"stone",1)
+				assign(2,"wood",1)
+		4:
+			go(t.reclaim(0))
+			assign(0,"construct",0,"field:0")
 			assign(1,"water",0)
 			assign(2,"copper",0)
-			assign(3,"stone",0)
-			assign(1,"stone",1)
-			assign(2,"wood",1)
-		4:
+			assign(3,"wood",0)
+		# after noon on day4, reclaim completes and north plots exist
+		5:
 			go(t.expand("canal","n0"))
+			go(t.build("smeltery",Board.make("smeltery",Board.NORTH,Vector2i(20,114))))
 			assign(0,"construct",0,"canal:n0")
 			assign(1,"water",0)
-			assign(2,"copper",0)
-			assign(3,"wood",0)
-			assign(0,"wood",1)
-			assign(1,"water",1,"n0")
-			assign(3,"stone",1)
-		5:
-			go(t.build("smeltery"))
-			assign(0,"construct",0,"smeltery")
-			assign(1,"water",0)
 			assign(2,"construct",0,"smeltery")
+			assign(3,"construct",0,"smeltery")
 			assign(0,"wood",1)
-			assign(3,"wood",1)
+			assign(1,"wood",1)
+			assign(2,"copper",1)
+			assign(3,"stone",1)
 		6:
 			go(t.build("shed"))
 			assign(0,"construct",0,"shed")
@@ -165,7 +198,7 @@ func morning():
 			assign(2,"wood",1)
 			assign(3,"stone",1)
 		10:
-			go(t.build("mill"))
+			go(t.build("mill",Board.make("mill",Board.NORTH,Vector2i(36,114))))
 			first_island=t.sea.options()[0]
 			go(t.sea.book_route(t,first_island,["hina_dress"],t.day))
 			assign(2,"sow",0,"n0","bean",4)
@@ -189,6 +222,16 @@ func morning():
 			assign(3,"stone",0)
 			assign(1,"wood",1)
 			assign(2,"stone",1)
+	if day==4 and housed_opening:
+		plant(starter)
+		until(12)
+		var all:=t.farm.members("n0")
+		wheat=all.slice(0,8)
+		roots=all.slice(8,12)
+		peas=all.slice(12,16)
+		assign(0,"wood",1)
+		assign(1,"water",1,"n0")
+		assign(3,"stone",1)
 	if day>=9:
 		assign(0,"reap",0,"n0")
 		assign(0,"plant",1,"n0")
@@ -213,7 +256,7 @@ func afternoon():
 			plant(roots,"bean" if day%4==2 else "carrot")
 			plant(peas,"carrot" if day%4==2 else "bean")
 	until(12)
-	if day==3:
+	if day==3 and not housed_opening:
 		go(t.reclaim(0))
 		assign(0,"construct",1,"field:0")
 	if day==5:assign(2,"iron",1)
@@ -241,11 +284,6 @@ func run():
 	starter=t.farm.members("garden")
 	for step in 14:
 		day=t.day
-		if day==4:
-			var all:=t.farm.members("n0")
-			wheat=all.slice(0,8)
-			roots=all.slice(8,12)
-			peas=all.slice(12,16)
 		morning()
 		afternoon()
 		until(18)
@@ -305,7 +343,7 @@ func after_spring():
 	sell("bean")
 	sell("carrot")
 	plant_all(plots)
-	go(t.build("oven"))
+	go(t.build("oven",Board.make("oven",Board.NORTH,Vector2i(60,114))))
 	assign(0,"construct",1,"oven")
 	assign(1,"pilot",1)
 	assign(3,"flour",1,"","",4)

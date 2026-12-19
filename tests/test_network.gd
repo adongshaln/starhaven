@@ -27,6 +27,8 @@ func prepare():
 	unlock()
 	build_now("pier");build_now("barn");build_now("mill");build_now("glasshouse")
 	build_now("hall");build_now("hub")
+	build_block_now("commons_park")
+	build_block_now("apartments")
 	t.staff.pupils[P1].pilot=true
 	t.staff.pupils[P2].pilot=true
 	t.farm.deposit("wheat",120,1)
