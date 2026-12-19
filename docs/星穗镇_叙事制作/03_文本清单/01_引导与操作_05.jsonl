@@ -1,0 +1,110 @@
+{"id":"01-c99e21a61c2f","old":"试种作物浇过水才会继续长。","at":"scripts/settlement/ui/DaySheet.gd:220.2","n":1}
+{"id":"01-3e1a7f340a28","old":"今天漏浇 %d 畦。","at":"scripts/settlement/ui/DaySheet.gd:222.1","n":1,"params":["%d"]}
+{"id":"01-7c2315e5d9ea","old":"今天已经查过水。","at":"scripts/settlement/ui/DaySheet.gd:222.2","n":1}
+{"id":"01-58ebd4ef3999","old":"现在可以为明天预浇。","at":"scripts/settlement/ui/DaySheet.gd:223.1","n":1}
+{"id":"01-1c9b74d58a5c","old":"查看田地","at":"scripts/settlement/ui/DaySheet.gd:224.2","n":1}
+{"id":"01-76713a45d5cd","old":"今晚没有本岛出勤。","at":"scripts/settlement/ui/DaySheet.gd:227.1","n":1}
+{"id":"01-214853238cb2","old":"%d 位同学用餐，还缺 %d 锅。","at":"scripts/settlement/ui/DaySheet.gd:230.1","n":1,"params":["%d","%d"]}
+{"id":"01-b4f296ead1af","old":"食堂会尝试自动备粮。","at":"scripts/settlement/ui/DaySheet.gd:231.1","n":1}
+{"id":"01-a214e6db84ae","old":"缺餐会影响心情和幸福。","at":"scripts/settlement/ui/DaySheet.gd:231.3","n":1}
+{"id":"01-e51455332a14","old":"已备 %d 锅饭，够 %d 位同学吃。","at":"scripts/settlement/ui/DaySheet.gd:232.1","n":1,"params":["%d","%d"]}
+{"id":"01-5f7caa0a27b3","old":"22:00　晚餐","at":"scripts/settlement/ui/DaySheet.gd:233.2","n":1}
+{"id":"01-cad33713a9ab","old":"先去食堂","at":"scripts/settlement/ui/DaySheet.gd:233.3","n":1}
+{"id":"01-64154beb0c78","old":"查看食堂","at":"scripts/settlement/ui/DaySheet.gd:233.4","n":1}
+{"id":"01-aea8b239bf9e","old":"再等一会","at":"scripts/settlement/ui/DaySheet.gd:234.1","n":1}
+{"id":"01-31bfa1319220","old":"第一天","at":"scripts/settlement/ui/Handbook.gd:6.1","n":1}
+{"id":"01-7067b5b8a3e3","old":"田地与粮食","at":"scripts/settlement/ui/Handbook.gd:6.2","n":1}
+{"id":"01-74b95db47385","old":"建镇与用水","at":"scripts/settlement/ui/Handbook.gd:6.3","n":1}
+{"id":"01-40fef5954244","old":"同学与班表","at":"scripts/settlement/ui/Handbook.gd:6.4","n":1}
+{"id":"01-ad88f2cb2b89","old":"群岛与轮航","at":"scripts/settlement/ui/Handbook.gd:6.5","n":1}
+{"id":"01-7a1528ad6e13","old":"节庆与记录","at":"scripts/settlement/ui/Handbook.gd:6.6","n":1}
+{"id":"01-18425b136e82","old":"打开老师的书包","at":"scripts/settlement/ui/Handbook.gd:9.1","n":1}
+{"id":"01-9a7a82494749","old":"按 Tab 或点右下角书包。校园、田园和小镇都在里面。用 Q 和 E 翻页，方向键挑选，回车打开。","at":"scripts/settlement/ui/Handbook.gd:9.2","n":1}
+{"id":"01-1bba4ee25e31","old":"打开书包","at":"scripts/settlement/ui/Handbook.gd:9.4","n":1}
+{"id":"01-c23f3984d3dd","old":"先排上午班","at":"scripts/settlement/ui/Handbook.gd:10.1","n":1}
+{"id":"01-3d801bee95f8","old":"8 时上工，中午交班。下午班从 14 时到 18 时。先看值日簿，按需要安排采木、采石和收田，留一个人下午休息。","at":"scripts/settlement/ui/Handbook.gd:10.2","n":1}
+{"id":"01-6a14c1469088","old":"没有小镇点数","at":"scripts/settlement/ui/Handbook.gd:11.1","n":1}
+{"id":"01-a6bda00e06c0","old":"第一畦已经熟了。收下三份麦子，送到水晶祭坛能得 39 点。留下 30 点建露天食堂，先别把晚餐也卖掉。","at":"scripts/settlement/ui/Handbook.gd:11.2","n":1}
+{"id":"01-57ce574122a4","old":"去祭坛","at":"scripts/settlement/ui/Handbook.gd:11.4","n":1}
+{"id":"01-4002ce052005","old":"给今晚留两份粮","at":"scripts/settlement/ui/Handbook.gd:12.1","n":1}
+{"id":"01-ff8b2583a84c","old":"晚间 22 时开饭。一锅普通餐用两份同种作物，够四人吃。留两份胡萝卜做饭，另两份可以完成爱丽丝的心愿。","at":"scripts/settlement/ui/Handbook.gd:12.2","n":1}
+{"id":"01-a6658891236a","old":"看晚餐","at":"scripts/settlement/ui/Handbook.gd:12.4","n":1}
+{"id":"01-63fd173e2cfb","old":"试种麦子和普通田","at":"scripts/settlement/ui/Handbook.gd:13.1","n":1}
+{"id":"01-bb127fb8892f","old":"试种田浇透后很快成熟。普通作物看傍晚的水，午夜算一天。空格暂停，X 跳到下一时段。菜单打开时小镇不会走时。","at":"scripts/settlement/ui/Handbook.gd:13.2","n":1}
+{"id":"01-9a4d6ba9a0d5","old":"看田况","at":"scripts/settlement/ui/Handbook.gd:13.4","n":2}
+{"id":"01-034bc55a67a7","old":"怎么追踪一封委托","at":"scripts/settlement/ui/Handbook.gd:14.1","n":1}
+{"id":"01-e862e02c0277","old":"按 H 打开公告栏，Q 和 E 切换分类，上下选信。接单后点「置顶到主画面」，缺少的物资和期限会显示在田边。取消置顶可以继续保留委托。","at":"scripts/settlement/ui/Handbook.gd:14.2","n":1}
+{"id":"01-d8367d50667e","old":"在办委托","at":"scripts/settlement/ui/Handbook.gd:14.4","n":1}
+{"id":"01-5077f75e37eb","old":"下一步做什么","at":"scripts/settlement/ui/Handbook.gd:15.1","n":1}
+{"id":"01-aca13bb86094","old":"每个阶段都有可追踪的目标。公告栏每天提供心愿，也能查看公共工程，确认交付进度和回信。","at":"scripts/settlement/ui/Handbook.gd:15.2","n":1}
+{"id":"01-fcf2013d9fb3","old":"看目标","at":"scripts/settlement/ui/Handbook.gd:15.4","n":1}
+{"id":"01-49d25d31298a","old":"泥地大田和预制田框","at":"scripts/settlement/ui/Handbook.gd:18.1","n":1}
+{"id":"01-9a6462350486","old":"按 B 选「建造农田」。在天然泥地调节行列圈田，每四畦用一份木料。铺装、岩基和加固地面用预制田框，每畦填六份泥土。原地改造会保留作物。","at":"scripts/settlement/ui/Handbook.gd:18.2","n":1}
+{"id":"01-7480b7751fdd","old":"建造农田","at":"scripts/settlement/ui/Handbook.gd:18.4","n":2}
+{"id":"01-d22474bb6b8d","old":"圈田时怎么试喷","at":"scripts/settlement/ui/Handbook.gd:19.1","n":1}
+{"id":"01-f535f8d98ee5","old":"选址时按 V 再拖动，或按住 Shift 拉框，松手预览。G 看地质，R 旋转，H 看基础喷头范围。青色畦能浇透，橙色畦要调整。确认圈田不含喷头。","at":"scripts/settlement/ui/Handbook.gd:19.2","n":1}
+{"id":"01-16dd9e10f282","old":"去圈田","at":"scripts/settlement/ui/Handbook.gd:19.4","n":1}
+{"id":"01-209092fd9389","old":"同一片地有石板","at":"scripts/settlement/ui/Handbook.gd:20.1","n":1}
+{"id":"01-6901bdb77dd1","old":"选址时按 M 逐畦配框。天然泥地用围栏，遇到硬地的畦才填土。取用旧框或补购泥土要主动选择。按 H 看喷头能否覆盖。","at":"scripts/settlement/ui/Handbook.gd:20.2","n":1}
+{"id":"01-711cc8270852","old":"泥土不够怎么办","at":"scripts/settlement/ui/Handbook.gd:21.1","n":1}
+{"id":"01-719b1f60742e","old":"按 B 选建造农田，再选挖矿取土。两站后按 3 走岔路，带六份泥土和两份石料回镇。也可以花十二点订一袋，或开垦一片北原。","at":"scripts/settlement/ui/Handbook.gd:21.2","n":1}
+{"id":"01-1086887b59e4","old":"看看泥土","at":"scripts/settlement/ui/Handbook.gd:21.4","n":1}
+{"id":"01-8d425a7191f2","old":"田区一览和扩种","at":"scripts/settlement/ui/Handbook.gd:22.1","n":1}
+{"id":"01-9758df771f8e","old":"按 6 后打开田区一览。按缺水或可收筛选，Q、E 换页。河湾新开的田按地段单独编号，和菜园、温室共用井水。","at":"scripts/settlement/ui/Handbook.gd:22.2","n":1}
+{"id":"01-14c8e23b6670","old":"田区一览","at":"scripts/settlement/ui/Handbook.gd:22.4","n":1}
+{"id":"01-628ebb98452b","old":"巡田和逐畦照料","at":"scripts/settlement/ui/Handbook.gd:23.1","n":1}
+{"id":"01-940976916159","old":"按 6 开关巡田，点标记或右键查田况。老师每次只照料一畦，整片田可交给同学或喷灌。Q 和 E 切换田区。","at":"scripts/settlement/ui/Handbook.gd:23.2","n":1}
+{"id":"01-f4e4c1b616fb","old":"七件工具怎么换","at":"scripts/settlement/ui/Handbook.gd:24.1","n":1}
+{"id":"01-a5e5143f4e95","old":"点左下角手套，或按 1 到 5 快选随手、浇水、播种、收获和查看。整地能搬动设施，堆肥能养地。","at":"scripts/settlement/ui/Handbook.gd:24.2","n":1}
+{"id":"01-fb0cc0846688","old":"种子能不能跨季","at":"scripts/settlement/ui/Handbook.gd:25.1","n":1}
+{"id":"01-88cbecfb6f08","old":"每季 14 天。播种看季节，已经长在田里的作物能留下。温室可以跨季播种，玻璃顶会挡雨。夏天或温室的番茄能再收一茬。","at":"scripts/settlement/ui/Handbook.gd:25.2","n":1}
+{"id":"01-fe0fa3e758a2","old":"种子册","at":"scripts/settlement/ui/Handbook.gd:25.4","n":1}
+{"id":"01-3c0455f6a6f3","old":"缺水会怎样","at":"scripts/settlement/ui/Handbook.gd:26.1","n":1}
+{"id":"01-99f5128afd72","old":"傍晚 18 时检查水分。干着的田会少长一天。提前浇水或安排浇水班，借收工预估看看下午还有几畦需要照料。","at":"scripts/settlement/ui/Handbook.gd:26.2","n":1}
+{"id":"01-d12be59be018","old":"看预估","at":"scripts/settlement/ui/Handbook.gd:26.4","n":1}
+{"id":"01-6ee6263c76a4","old":"青豆、堆肥和休耕","at":"scripts/settlement/ui/Handbook.gd:27.1","n":1}
+{"id":"01-c0fa1ec4dd44","old":"连种同类作物消耗更多肥力。收青豆能养地，空畦休耕一整天也有帮助。田框能搬走，地里的肥力和前作留在原处。","at":"scripts/settlement/ui/Handbook.gd:27.2","n":1}
+{"id":"01-012b53b231e5","old":"去田里","at":"scripts/settlement/ui/Handbook.gd:27.4","n":1}
+{"id":"01-65c8fac60e0f","old":"为什么今天卖价变低","at":"scripts/settlement/ui/Handbook.gd:28.1","n":1}
+{"id":"01-b6a9699eb116","old":"每种作物前 12 份按当天行情出售。再多就要打折。幸福达到 60 的早晨有加成，品质和当日偏好也会提高报价。","at":"scripts/settlement/ui/Handbook.gd:28.2","n":1}
+{"id":"01-06057457f22a","old":"看报价","at":"scripts/settlement/ui/Handbook.gd:28.4","n":1}
+{"id":"01-696dec7d67da","old":"照料果树","at":"scripts/settlement/ui/Handbook.gd:29.1","n":1}
+{"id":"01-31443c277850","old":"修井后按 O 进果苗铺。果树需要天然土层，长成后每年结果。同种开花树在 6 米内同日浇水可以授粉。落叶树冬天休眠，蜜橘仍需浇水。","at":"scripts/settlement/ui/Handbook.gd:29.2","n":1}
+{"id":"01-5d4d502a40cb","old":"把水果留到明年","at":"scripts/settlement/ui/Handbook.gd:30.1","n":1}
+{"id":"01-87ad4cd08a4c","old":"收下第一批果实后可建林间果坊。每三份同种果实配一份木料，做果酱、罐头、果干或蜜橘露。果坊产品能跨年保存。","at":"scripts/settlement/ui/Handbook.gd:30.2","n":1}
+{"id":"01-f6513da48d3e","old":"去果坊","at":"scripts/settlement/ui/Handbook.gd:30.4","n":1}
+{"id":"01-038cbb61fdc3","old":"库满与预留","at":"scripts/settlement/ui/Handbook.gd:31.1","n":1}
+{"id":"01-987d84e27f84","old":"预留挡住误献祭，做饭仍然能用。粮仓满了先清点库存，可交委托、做饭或出售。开工中的班次也会占仓位。","at":"scripts/settlement/ui/Handbook.gd:31.2","n":1}
+{"id":"01-4fcf9104fc8e","old":"看库存","at":"scripts/settlement/ui/Handbook.gd:31.4","n":1}
+{"id":"01-0d6525b328b1","old":"看地图找同学和设施","at":"scripts/settlement/ui/Handbook.gd:34.1","n":1}
+{"id":"01-0b17314e6993","old":"按 M 打开当前区域的实景导览。点地标就能前往。来到北原后再按 M，可以点选 24 片地块。","at":"scripts/settlement/ui/Handbook.gd:34.2","n":1}
+{"id":"01-ace7e9950501","old":"看地图","at":"scripts/settlement/ui/Handbook.gd:34.4","n":1}
+{"id":"01-70790a3895df","old":"住房与镇务","at":"scripts/settlement/ui/Handbook.gd:35.1","n":1}
+{"id":"01-1df8add34f7c","old":"按 F3 查看镇务。食堂启用后能建小屋和公园。为每个人安排正式床位和步行可达的娱乐座位，保持供水和晚餐，连续达标三晚即可建镇。","at":"scripts/settlement/ui/Handbook.gd:35.2","n":1}
+{"id":"01-57ab24aa5cb1","old":"打开镇务","at":"scripts/settlement/ui/Handbook.gd:35.4","n":1}
+{"id":"01-975ff4f073fe","old":"两区环境与选址","at":"scripts/settlement/ui/Handbook.gd:36.1","n":1}
+{"id":"01-1f15f39cee9f","old":"正式建镇后，镇务总览的本区状态可点开查看河湾与北原的幸福、舒适、噪音和净污染。点指标查看来源，点定位前往建筑。选址时面板会显示两区的预计变化，落点不合格会先提示地质或入口原因。","at":"scripts/settlement/ui/Handbook.gd:36.2","n":1}
+{"id":"01-820528fea90d","old":"查看区域","at":"scripts/settlement/ui/Handbook.gd:36.4","n":1}
+{"id":"01-82d38e367c4f","old":"怎样缩短步行时间","at":"scripts/settlement/ui/Handbook.gd:37.1","n":1}
+{"id":"01-c4d549808f88","old":"镇务里打开分配住房，选「看路线」。同一区域内石板路每格 1 分钟，普通路 2 分钟。雨雪天公园只开两席，座位不够时可添书屋。","at":"scripts/settlement/ui/Handbook.gd:37.2","n":1}
+{"id":"01-928c4f827c1c","old":"在哪里落地","at":"scripts/settlement/ui/Handbook.gd:38.1","n":1}
+{"id":"01-e78c383f5a8e","old":"按 B 选图纸。预览会检查每格地质、坡差、入口和通路。R 旋转，方向键微调，G 看地质，N 看夜景。确认前都能取消。","at":"scripts/settlement/ui/Handbook.gd:38.2","n":1}
+{"id":"01-80419be5c497","old":"建设","at":"scripts/settlement/ui/Handbook.gd:38.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-2603bbcd3300","old":"整理祭坛旁的小路","at":"scripts/settlement/ui/Handbook.gd:39.1","n":1}
+{"id":"01-1824fa2234c7","old":"按 B 选地块整理，再选铺装。在俯视图框选几块石板，松开核对后收纳。收纳室能整组放回，也能只恢复一小段。","at":"scripts/settlement/ui/Handbook.gd:39.2","n":1}
+{"id":"01-8fca4df08e4c","old":"重排河湾","at":"scripts/settlement/ui/Handbook.gd:40.1","n":1}
+{"id":"01-dd68f264f85b","old":"右键点田或设施可搬迁、收纳和拆除。祭坛固定，旁边的空田能挪走。正在用的设施先等收工，有作物的田可预约末收后退耕。","at":"scripts/settlement/ui/Handbook.gd:40.2","n":1}
+{"id":"01-61b908f41c0b","old":"看收纳","at":"scripts/settlement/ui/Handbook.gd:40.4","n":1}
+{"id":"01-cdd907a2e8d1","old":"开垦北原","at":"scripts/settlement/ui/Handbook.gd:41.1","n":1}
+{"id":"01-da6d5dbfcde4","old":"修好井后从南边选地。每片最多 16 畦。可以连片建田、预留田埂或只整地。只整地省下围栏木料，收工后自己圈田。点击沙盘上的田畦，回车看田况。","at":"scripts/settlement/ui/Handbook.gd:41.2","n":1}
+{"id":"01-66a8e213f58a","old":"去北原","at":"scripts/settlement/ui/Handbook.gd:41.4","n":1}
+{"id":"01-46b765ab490a","old":"会堂之后的六站","at":"scripts/settlement/ui/Handbook.gd:42.1","n":1}
+{"id":"01-c7532fc5ea37","old":"按 N。每种地貌可建一座实习站，先开垦再选址。对应专业 2 级的学生实习一班便能开通进阶服务。收纳会暂停服务，重新放置保留首班记录。","at":"scripts/settlement/ui/Handbook.gd:42.2","n":1}
+{"id":"01-a0bc2cd129bc","old":"查看六站","at":"scripts/settlement/ui/Handbook.gd:42.4","n":1}
+{"id":"01-9c3e012bf763","old":"从水壶到喷头","at":"scripts/settlement/ui/Handbook.gd:43.1","n":1}
+{"id":"01-866456582567","old":"老师每次手浇一畦，也可以安排同学手浇。井、渠和喷头接通后，清晨自动供水。首次献祭后能下浅矿，建冶炼房再挖铁。每四份铜矿或铁矿加一份煤能冶炼一锭。","at":"scripts/settlement/ui/Handbook.gd:43.2","n":1}
+{"id":"01-d6dc7f263e99","old":"看矿道","at":"scripts/settlement/ui/Handbook.gd:43.4","n":1}
+{"id":"01-cfd85bb709e1","old":"为什么有水还要人浇","at":"scripts/settlement/ui/Handbook.gd:44.1","n":1}
+{"id":"01-055a4c52d831","old":"水源和喷头缺一不可。安装小喷头要铜铁各一锭，由水利 2 级的同学完成。次晨起喷灌，干旱时也要看渠的容量。","at":"scripts/settlement/ui/Handbook.gd:44.2","n":1}
+{"id":"01-aff6501c7906","old":"看供水","at":"scripts/settlement/ui/Handbook.gd:44.4","n":1}
+{"id":"01-eb468fcc21e8","old":"一张驾照只给一人","at":"scripts/settlement/ui/Handbook.gd:47.1","n":1}

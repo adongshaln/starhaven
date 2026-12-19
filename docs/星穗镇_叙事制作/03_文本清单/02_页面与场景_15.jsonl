@@ -1,0 +1,110 @@
+{"id":"02-842faa1441f9","old":"22:00   ·   晚餐和休息","at":"scripts/settlement/ui/JournalPages.gd:309.1","n":1}
+{"id":"02-24d708875c63","old":"需要留饭给","at":"scripts/settlement/ui/JournalPages.gd:312.1","n":1}
+{"id":"02-685984c4a4ed","old":"到晚饭时可能需要开长桌会议。空出班次能减少压力。","at":"scripts/settlement/ui/JournalPages.gd:314.1","n":1}
+{"id":"02-8a59d90dab3c","old":"%s　·　%s　18 点心情 %d，压力 %d","at":"scripts/settlement/ui/JournalPages.gd:320.1","n":1,"params":["%s","%s","%d","%d"]}
+{"id":"02-34c695e46b1c","old":"需要停工","at":"scripts/settlement/ui/JournalPages.gd:320.2","n":1}
+{"id":"02-846688830d24","old":"想换班","at":"scripts/settlement/ui/JournalPages.gd:320.3","n":2}
+{"id":"02-8a43fd251e6c","old":"看看班次","at":"scripts/settlement/ui/JournalPages.gd:321.1","n":1}
+{"id":"02-cb30de9bea58","old":"各班完成情况","at":"scripts/settlement/ui/JournalPages.gd:323.1","n":1}
+{"id":"02-53afab2cad72","old":"压力 %d","at":"scripts/settlement/ui/JournalPages.gd:329.1","n":1,"params":["%d"]}
+{"id":"02-68b764e2b710","old":"测候台建成后，最多能推演到三天后。","at":"scripts/settlement/ui/JournalPages.gd:330.2","n":1}
+{"id":"02-c39b12f8bef7","old":"查看食堂","at":"scripts/settlement/ui/JournalPages.gd:332.1","n":1}
+{"id":"02-f1e0c833a5ef","old":"调整班表","at":"scripts/settlement/ui/JournalPages.gd:333.1","n":1}
+{"id":"02-d8550dd30cbc","old":"周工程册","at":"scripts/settlement/ui/JournalPages.gd:338.1","n":3}
+{"id":"02-09e904465d79","old":"拥有 %d / %d 张图纸","at":"scripts/settlement/ui/JournalPages.gd:338.2","n":1,"params":["%d","%d"]}
+{"id":"02-eb726d188d56","old":"修通东岸便道或建成会堂，便能提议第一项周工程。优先发布还没取得的图纸。","at":"scripts/settlement/ui/JournalPages.gd:339.1","n":1}
+{"id":"02-0ebc93f7b2cc","old":"未接的工程将在 ","at":"scripts/settlement/ui/JournalPages.gd:340.1","n":1}
+{"id":"02-c388de3c4fcf","old":" 更新。已经接下的任务保留到截止日。重复图纸可换 3 份堆肥和 2 份储水。","at":"scripts/settlement/ui/JournalPages.gd:340.2","n":1}
+{"id":"02-d60a829ada3e","old":"已启用","at":"scripts/settlement/ui/JournalPages.gd:346.1","n":3}
+{"id":"02-7e3013d442a7","old":"待放置","at":"scripts/settlement/ui/JournalPages.gd:346.2","n":1}
+{"id":"02-16e1db3d478b","old":"本周","at":"scripts/settlement/ui/JournalPages.gd:346.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a315a1f9f8d6","old":"去布置  %d 点","at":"scripts/settlement/ui/JournalPages.gd:351.1","n":1,"params":["%d"]}
+{"id":"02-a56ea71fd632","old":"查看进度","at":"scripts/settlement/ui/JournalPages.gd:352.2","n":2}
+{"id":"02-340b176f03b5","old":"查看周工程","at":"scripts/settlement/ui/JournalPages.gd:353.1","n":1}
+{"id":"02-cb0f89b7c2e2","old":"公共工程","at":"scripts/settlement/ui/JournalPages.gd:356.1","n":2}
+{"id":"02-465a3a835c8d","old":"活动条件已达到，物资备齐后即可签收。","at":"scripts/settlement/ui/JournalPages.gd:364.1","n":1}
+{"id":"02-c6eeba60482f","old":"从接单后新开工的班次开始计数。只有实际完工才能留下记录。","at":"scripts/settlement/ui/JournalPages.gd:375.1","n":1}
+{"id":"02-2c7c81f0cea5","old":"和","at":"scripts/settlement/ui/JournalPages.gd:377.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-97757f6e3cae","old":"谈心","at":"scripts/settlement/ui/JournalPages.gd:377.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-18071bbb105b","old":"到同学录邀请谈心","at":"scripts/settlement/ui/JournalPages.gd:378.1","n":1}
+{"id":"02-1233368d9f55","old":"找一位同学参加茶歇","at":"scripts/settlement/ui/JournalPages.gd:379.2","n":1}
+{"id":"02-aba4809b7dd6","old":"在 22 时开饭，备好当晚餐食并让出勤的同学都吃饱。","at":"scripts/settlement/ui/JournalPages.gd:381.1","n":1}
+{"id":"02-0081421c32fb","old":"查看成熟地块","at":"scripts/settlement/ui/JournalPages.gd:383.2","n":1}
+{"id":"02-ce058d7bbeef","old":"休息班和没有排班的空档都算。工作失败或临时停工不计入。","at":"scripts/settlement/ui/JournalPages.gd:385.1","n":1}
+{"id":"02-c8deff21e6df","old":"为","at":"scripts/settlement/ui/JournalPages.gd:386.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c9572c4549eb","old":"留一班休息","at":"scripts/settlement/ui/JournalPages.gd:386.2","n":1}
+{"id":"02-d102005f3e79","old":"小镇收纳室","at":"scripts/settlement/ui/LandRegister.gd:71.1","n":1}
+{"id":"02-74576ccc4c4a","old":"%d 件　·　%d 点　·　泥土 %d","at":"scripts/settlement/ui/LandRegister.gd:71.3","n":1,"params":["%d","%d","%d"]}
+{"id":"02-0c6503e7bcf5","old":"收纳室还是空的","at":"scripts/settlement/ui/LandRegister.gd:74.1","n":1}
+{"id":"02-a56abb6fa932","old":"整地时可以框选路面、装饰和空畦。放回旧框不用再填土。","at":"scripts/settlement/ui/LandRegister.gd:74.2","n":1}
+{"id":"02-4f41879451ee","old":"框选收纳","at":"scripts/settlement/ui/LandRegister.gd:76.1","n":2}
+{"id":"02-827b630068d3","old":"全部列表","at":"scripts/settlement/ui/LandRegister.gd:105.1","n":1}
+{"id":"02-bd04eddc7ce3","old":"实景选取","at":"scripts/settlement/ui/LandRegister.gd:105.2","n":2}
+{"id":"02-c2c4c9fa89e4","old":"原址预览","at":"scripts/settlement/ui/LandRegister.gd:113.1","n":1}
+{"id":"02-fd997e7210fb","old":"点击选一件　·　拖动框选原址放回","at":"scripts/settlement/ui/LandRegister.gd:114.1","n":1}
+{"id":"02-eef65c49e67b","old":"点击选一件　·　拖动框选收纳","at":"scripts/settlement/ui/LandRegister.gd:114.2","n":1}
+{"id":"02-5576899ce38b","old":"点击看田　·　框选只收空畦和待垦地","at":"scripts/settlement/ui/LandRegister.gd:115.1","n":1}
+{"id":"02-f89b9add1628","old":"整地模式","at":"scripts/settlement/ui/LandRegister.gd:124.1","n":1}
+{"id":"02-53c73df09ce8","old":"批量铺设","at":"scripts/settlement/ui/LandRegister.gd:125.1","n":1}
+{"id":"02-3dbfc03420a5","old":"选取地块或装饰","at":"scripts/settlement/ui/LandRegister.gd:128.1","n":1}
+{"id":"02-489c913afbe9","old":"　·　%d 件","at":"scripts/settlement/ui/LandRegister.gd:135.1","n":1,"params":["%d"]}
+{"id":"02-5e9391916b2f","old":"露地 %d　框 %d　待垦 %d","at":"scripts/settlement/ui/LandRegister.gd:136.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-8f097504a0a9","old":"　·　收纳中","at":"scripts/settlement/ui/LandRegister.gd:138.1","n":1}
+{"id":"02-994b49616b85","old":"固定镇心","at":"scripts/settlement/ui/LandRegister.gd:139.2","n":1}
+{"id":"02-2c3637526092","old":"　·　施工中","at":"scripts/settlement/ui/LandRegister.gd:140.1","n":2}
+{"id":"02-5a997418b60e","old":"　·　使用中","at":"scripts/settlement/ui/LandRegister.gd:141.1","n":1}
+{"id":"02-28873bb631ec","old":"　·　初始设施","at":"scripts/settlement/ui/LandRegister.gd:142.1","n":1}
+{"id":"02-873aa33c4f40","old":"拖动右侧实物可查看细节。左右键换分类，上下键查看同组的另一件物品。","at":"scripts/settlement/ui/LandRegister.gd:154.1","n":1}
+{"id":"02-2869bc8a915b","old":"收起空畦时会跳过仍在种植、正在作业的田。想腾出种着作物的地方，可以等这一茬收完再退耕。","at":"scripts/settlement/ui/LandRegister.gd:156.1","n":1}
+{"id":"02-038009473b30","old":"每片石板可以单独移动。祭坛始终在原位，周围的铺装可以收起或换位置。","at":"scripts/settlement/ui/LandRegister.gd:157.1","n":1}
+{"id":"02-077a039be1b8","old":"收起路灯、标牌和栅栏可以留给下次布置，批量铺设时会先取用收纳中的同类物件。","at":"scripts/settlement/ui/LandRegister.gd:158.1","n":1}
+{"id":"02-0f62468a7bf6","old":"可以单件选址，也可以把同组物件放回原址。整组放回前会核对地面、通道、占地和费用。","at":"scripts/settlement/ui/LandRegister.gd:159.1","n":1}
+{"id":"02-1f16ba45a7a7","old":"原址","at":"scripts/settlement/ui/LandRegister.gd:180.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-74e8d5e1d09e","old":"位置","at":"scripts/settlement/ui/LandRegister.gd:180.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-760d6a2a888c","old":"%s　%s（%d, %d）　·　%d × %d 格","at":"scripts/settlement/ui/LandRegister.gd:181.1","n":1,"params":["%s","%s","%d","%d","%d","%d"]}
+{"id":"02-22e3f293b547","old":"　·　末收后退耕","at":"scripts/settlement/ui/LandRegister.gd:187.1","n":1}
+{"id":"02-31aeec90519c","old":"%s　·　第 %d 畦　%s","at":"scripts/settlement/ui/LandRegister.gd:188.1","n":1,"params":["%s","%d","%s"]}
+{"id":"02-52c59844c388","old":"选址免费。放回前还会检查原址有没有被占用。","at":"scripts/settlement/ui/LandRegister.gd:194.1","n":1}
+{"id":"02-236e45fcfb63","old":"放回需 %d 点搬迁费。建设值仍然保留。","at":"scripts/settlement/ui/LandRegister.gd:195.1","n":1,"params":["%d"]}
+{"id":"02-babce4b11932","old":"放回天然泥地免费，换到铺装上需要 %d 份泥土。","at":"scripts/settlement/ui/LandRegister.gd:196.2","n":1,"params":["%d"]}
+{"id":"02-699933a4e651","old":"已经填过土，放回无需再次支付泥土。","at":"scripts/settlement/ui/LandRegister.gd:197.2","n":1}
+{"id":"02-cc9e23d621c5","old":"拆除","at":"scripts/settlement/ui/LandRegister.gd:200.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-3b505495edf8","old":"选址放回","at":"scripts/settlement/ui/LandRegister.gd:201.1","n":1}
+{"id":"02-9d9636d3a1e6","old":"原址放回这一件","at":"scripts/settlement/ui/LandRegister.gd:202.1","n":1}
+{"id":"02-0f07691c5b43","old":"整组放回原址　·　%d 件","at":"scripts/settlement/ui/LandRegister.gd:203.1","n":1,"params":["%d"]}
+{"id":"02-a89c31033330","old":"祭坛固定在镇心。周围的田地和石板可以自由整理。","at":"scripts/settlement/ui/LandRegister.gd:208.1","n":1}
+{"id":"02-5308f4f79cf4","old":"去献祭","at":"scripts/settlement/ui/LandRegister.gd:211.1","n":1}
+{"id":"02-58a3ceea9f23","old":"搬迁费 %d 点。原地转向免费。","at":"scripts/settlement/ui/LandRegister.gd:216.1","n":1,"params":["%d"]}
+{"id":"02-a2bd3821d70e","old":"原地转向和另选位置都免费。","at":"scripts/settlement/ui/LandRegister.gd:216.2","n":1}
+{"id":"02-36951a11a647","old":"管理","at":"scripts/settlement/ui/LandRegister.gd:219.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d7de16fafc10","old":"搬迁","at":"scripts/settlement/ui/LandRegister.gd:220.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-08811a7a7ada","old":"收纳这一件","at":"scripts/settlement/ui/LandRegister.gd:223.1","n":1}
+{"id":"02-df76c2c0b4ec","old":"收起空畦和待垦地　·　%d 畦","at":"scripts/settlement/ui/LandRegister.gd:225.1","n":1,"params":["%d"]}
+{"id":"02-0bd68f766f10","old":"预约退耕 %d 畦","at":"scripts/settlement/ui/LandRegister.gd:228.1","n":1,"params":["%d"]}
+{"id":"02-e2787b7e50c2","old":"撤销预约 %d 畦","at":"scripts/settlement/ui/LandRegister.gd:230.1","n":1,"params":["%d"]}
+{"id":"02-134b9a553c71","old":"整组收纳　·　%d 件","at":"scripts/settlement/ui/LandRegister.gd:232.1","n":1,"params":["%d"]}
+{"id":"02-01725c147316","old":"没有选中可整理的同组物件。","at":"scripts/settlement/ui/LandRegister.gd:240.1","n":1}
+{"id":"02-0ffef830455b","old":"放回原址","at":"scripts/settlement/ui/LandRegister.gd:251.1","n":1}
+{"id":"02-a61123d9bec3","old":"确认收纳","at":"scripts/settlement/ui/LandRegister.gd:251.2","n":2}
+{"id":"02-9a0856dd8c5a","old":"预约末收后退耕","at":"scripts/settlement/ui/LandRegister.gd:259.2","n":1}
+{"id":"02-c4e1a9aa44a9","old":"撤销退耕预约","at":"scripts/settlement/ui/LandRegister.gd:260.2","n":1}
+{"id":"02-86249a0c61ab","old":"这组物件的位置发生了变化。","at":"scripts/settlement/ui/LandRegister.gd:264.1","n":1}
+{"id":"02-6f2098e957fb","old":"本茬作物照常生长。收完后将收起选中的田畦，地表和肥力留在原处。","at":"scripts/settlement/ui/LandRegister.gd:268.2","n":1}
+{"id":"02-2b0746bbbde7","old":"这些田收完后留在原处，可以继续播种。","at":"scripts/settlement/ui/LandRegister.gd:268.4","n":1}
+{"id":"02-457afdd7dca5","old":"畦号　","at":"scripts/settlement/ui/LandRegister.gd:271.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3acd6478373e","old":"再想想","at":"scripts/settlement/ui/LandRegister.gd:272.1","n":2}
+{"id":"02-ee34c65287de","old":"确认预约","at":"scripts/settlement/ui/LandRegister.gd:273.1","n":2}
+{"id":"02-904b01a3fd75","old":"确认撤销","at":"scripts/settlement/ui/LandRegister.gd:273.3","n":1}
+{"id":"02-23e8a33792fd","old":"所有物件一起检查。原址被占用时，可返回收纳室单独选址。","at":"scripts/settlement/ui/LandRegister.gd:276.1","n":1}
+{"id":"02-d28f21c18ff9","old":"收纳后可在收纳室选址放回。原有位置和建造记录会保留。","at":"scripts/settlement/ui/LandRegister.gd:276.2","n":1}
+{"id":"02-558e5c48aef6","old":"只收起空闲的田畦和待垦地。已种的作物、作业中的田和其他田区都会保留。","at":"scripts/settlement/ui/LandRegister.gd:277.2","n":1}
+{"id":"02-da85377d88e9","old":"%d 件　·　占地 %.1f 平方米","at":"scripts/settlement/ui/LandRegister.gd:278.1","n":1,"params":["%d","%.1f"]}
+{"id":"02-5412477c69ac","old":"费用 %d 点　·　泥土 %d 份","at":"scripts/settlement/ui/LandRegister.gd:280.1","n":1,"params":["%d","%d"]}
+{"id":"02-d6e45c2327eb","old":"不消耗点数和泥土。","at":"scripts/settlement/ui/LandRegister.gd:281.1","n":1}
+{"id":"02-f6c10ea8295c","old":"　位置（%d, %d）","at":"scripts/settlement/ui/LandRegister.gd:285.2","n":1,"params":["%d","%d"]}
+{"id":"02-27d6435bd676","old":"确认原址放回","at":"scripts/settlement/ui/LandRegister.gd:288.1","n":1}
+{"id":"02-83077bbb09a9","old":"田况已变化，请重新确认。","at":"scripts/settlement/ui/LandRegister.gd:295.1","n":1}
+{"id":"02-6f577a969718","old":"已撤销 %d 畦的预约","at":"scripts/settlement/ui/LandRegister.gd:301.1","n":1,"params":["%d"]}
+{"id":"02-eb681df40909","old":"已预约 %d 畦末收后退耕","at":"scripts/settlement/ui/LandRegister.gd:301.2","n":1,"params":["%d"]}
+{"id":"02-bad86eb50b53","old":"石板路","at":"scripts/settlement/ui/Landscape.gd:9.1","n":1}
+{"id":"02-ccce7a0bc071","old":"木围栏","at":"scripts/settlement/ui/Landscape.gd:9.2","n":1}

@@ -1,0 +1,110 @@
+{"id":"02-f741edfd5abf","old":"预留田埂","at":"scripts/settlement/ui/NorthBook.gd:12.2","n":1}
+{"id":"02-84f39e41ace4","old":"只整地","at":"scripts/settlement/ui/NorthBook.gd:12.3","n":1}
+{"id":"02-6386b6f70da9","old":"已整地 %d / 24 片　·　支渠 %d / %d","at":"scripts/settlement/ui/NorthBook.gd:40.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-bfa312364c80","old":"从南边选一块地，沿路向北开垦","at":"scripts/settlement/ui/NorthBook.gd:45.1","n":1}
+{"id":"02-5d8c6cc89027","old":"建好引水井后开放北路，可以先看看各地的地质与布局。","at":"scripts/settlement/ui/NorthBook.gd:46.1","n":1}
+{"id":"02-9397a7a12837","old":"下一片连片大田　","at":"scripts/settlement/ui/NorthBook.gd:48.1","n":1}
+{"id":"02-ad6a3d4132ff","old":"。只整地可少用 4 份木料。","at":"scripts/settlement/ui/NorthBook.gd:48.2","n":1}
+{"id":"02-3208247bfbc1","old":"北原已全部开放","at":"scripts/settlement/ui/NorthBook.gd:50.1","n":1}
+{"id":"02-1be1afb99114","old":"选地查看田况、调整布局或接支渠。","at":"scripts/settlement/ui/NorthBook.gd:51.1","n":1}
+{"id":"02-500d156ad366","old":"去北原","at":"scripts/settlement/ui/NorthBook.gd:54.1","n":1}
+{"id":"02-1dd80c65bcc6","old":"去建井","at":"scripts/settlement/ui/NorthBook.gd:55.1","n":2}
+{"id":"02-8441ac80d014","old":"南　·　农机棚与公田","at":"scripts/settlement/ui/NorthBook.gd:65.1","n":1}
+{"id":"02-8761b5184718","old":"方向键选地　·　回车查看","at":"scripts/settlement/ui/NorthBook.gd:66.1","n":1}
+{"id":"02-3150c26db21b","old":"北原六站   N","at":"scripts/settlement/ui/NorthBook.gd:68.1","n":1}
+{"id":"02-601db720aa2b","old":"农务簿    K","at":"scripts/settlement/ui/NorthBook.gd:69.1","n":1}
+{"id":"02-b59282f13349","old":"可立项","at":"scripts/settlement/ui/NorthBook.gd:79.1","n":1}
+{"id":"02-88ac8e298b15","old":"未接路","at":"scripts/settlement/ui/NorthBook.gd:79.2","n":1}
+{"id":"02-0103167660c1","old":"待修井","at":"scripts/settlement/ui/NorthBook.gd:80.2","n":1}
+{"id":"02-e38e52430b28","old":"可圈田","at":"scripts/settlement/ui/NorthBook.gd:85.2","n":1}
+{"id":"02-a5f6741e2e25","old":"　熟 %d","at":"scripts/settlement/ui/NorthBook.gd:86.1","n":1,"params":["%d"]}
+{"id":"02-a2e468a756a0","old":"　通水","at":"scripts/settlement/ui/NorthBook.gd:87.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-abb4f9bd9d57","old":"整地中","at":"scripts/settlement/ui/NorthBook.gd:92.1","n":1}
+{"id":"02-9427a61f333a","old":"%d 点　·　木料 %d　·　石料 %d","at":"scripts/settlement/ui/NorthBook.gd:145.1","n":2,"params":["%d","%d","%d"]}
+{"id":"02-bd38dd6944b0","old":"正在整地","at":"scripts/settlement/ui/NorthBook.gd:154.1","n":1}
+{"id":"02-9a5924945e07","old":"开垦方案","at":"scripts/settlement/ui/NorthBook.gd:154.2","n":1}
+{"id":"02-596aa34f0ed3","old":"在用 %d / 16 畦","at":"scripts/settlement/ui/NorthBook.gd:155.1","n":1,"params":["%d"]}
+{"id":"02-80fa55e83a9c","old":"拖动查看田垄　·　双击还原","at":"scripts/settlement/ui/NorthBook.gd:161.1","n":1}
+{"id":"02-3a83ad427447","old":"空地可圈田、留路、搭设施或种果树","at":"scripts/settlement/ui/NorthBook.gd:162.2","n":1}
+{"id":"02-ad0b36a65643","old":"田区已开放","at":"scripts/settlement/ui/NorthBook.gd:190.1","n":1}
+{"id":"02-3f3deff2e54b","old":"泥地 %d 畦　·　预制 %d 畦","at":"scripts/settlement/ui/NorthBook.gd:190.2","n":1,"params":["%d","%d"]}
+{"id":"02-df6d94f4d1fb","old":"成熟","at":"scripts/settlement/ui/NorthBook.gd:192.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bb4517c5812e","old":"还可以布置 %d 畦，选址时要给设施和农机留出通道。","at":"scripts/settlement/ui/NorthBook.gd:194.1","n":1,"params":["%d"]}
+{"id":"02-5957662ed2fd","old":"地已经整好。可以用木料围起大田，也能留给果园、道路和设施。","at":"scripts/settlement/ui/NorthBook.gd:195.1","n":1}
+{"id":"02-a6c5fd2b972b","old":"本区已满。想改布局时先收起空畦，也能预约收获后退耕。","at":"scripts/settlement/ui/NorthBook.gd:196.1","n":1}
+{"id":"02-1a17d4111fd4","old":"建造农田　·　","at":"scripts/settlement/ui/NorthBook.gd:198.1","n":1}
+{"id":"02-c61df6ab6659","old":"现在圈田","at":"scripts/settlement/ui/NorthBook.gd:198.2","n":1}
+{"id":"02-704a2f375504","old":"调整或扩种","at":"scripts/settlement/ui/NorthBook.gd:198.3","n":1}
+{"id":"02-9dbb1fe5215f","old":"前往果园","at":"scripts/settlement/ui/NorthBook.gd:202.1","n":1}
+{"id":"02-e4032a501ef8","old":"水利设施","at":"scripts/settlement/ui/NorthBook.gd:204.1","n":1}
+{"id":"02-11fb30a76bb1","old":"支渠通水","at":"scripts/settlement/ui/NorthBook.gd:208.1","n":1}
+{"id":"02-f565632b6942","old":"支渠已接，暂未供水","at":"scripts/settlement/ui/NorthBook.gd:208.2","n":1}
+{"id":"02-cf22156d7d1a","old":"未接支渠，可用手浇","at":"scripts/settlement/ui/NorthBook.gd:208.3","n":1}
+{"id":"02-c98efd62985c","old":"接支渠","at":"scripts/settlement/ui/NorthBook.gd:210.1","n":1}
+{"id":"02-c661a9823b6a","old":"取水口","at":"scripts/settlement/ui/NorthBook.gd:211.1","n":1}
+{"id":"02-ad12f8744744","old":"本站详情","at":"scripts/settlement/ui/NorthBook.gd:217.1","n":2}
+{"id":"02-e68286616de4","old":"查看实地","at":"scripts/settlement/ui/NorthBook.gd:218.1","n":3}
+{"id":"02-1b9673108bb9","old":"整片田况","at":"scripts/settlement/ui/NorthBook.gd:223.1","n":2}
+{"id":"02-6de8c7b84eda","old":"点选田畦　·　拖动旋转　·　双击还原","at":"scripts/settlement/ui/NorthBook.gd:230.1","n":1}
+{"id":"02-cbd77dafa9f2","old":"%d 号畦　·　%s　·　%s　·　%s","at":"scripts/settlement/ui/NorthBook.gd:239.1","n":1,"params":["%d","%s","%s","%s"]}
+{"id":"02-b7048e7e05b2","old":"泥地","at":"scripts/settlement/ui/NorthBook.gd:239.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bd7e331827e7","old":"预制","at":"scripts/settlement/ui/NorthBook.gd:239.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-971aea6983a9","old":"查看 %d 号畦　回车","at":"scripts/settlement/ui/NorthBook.gd:242.1","n":1,"params":["%d"]}
+{"id":"02-8ca801808b67","old":"已付　","at":"scripts/settlement/ui/NorthBook.gd:253.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6eaed838ccdd","old":"完工后会留下空地和一袋泥土。可回图册手动圈田。","at":"scripts/settlement/ui/NorthBook.gd:254.1","n":1}
+{"id":"02-65b80f9fddbd","old":"完工后开放十六畦，同时筛出一袋泥土。","at":"scripts/settlement/ui/NorthBook.gd:254.3","n":1}
+{"id":"02-0d9399f4cbc1","old":"选择完工布局","at":"scripts/settlement/ui/NorthBook.gd:272.1","n":1}
+{"id":"02-0eaa3cacc24b","old":"%d 人班","at":"scripts/settlement/ui/NorthBook.gd:273.1","n":1,"params":["%d"]}
+{"id":"02-069e7e94d726","old":"横向田垄","at":"scripts/settlement/ui/NorthBook.gd:280.1","n":1}
+{"id":"02-dd64f4f0f3d3","old":"纵向田垄","at":"scripts/settlement/ui/NorthBook.gd:280.2","n":1}
+{"id":"02-40ec9b9cea64","old":"16 畦共 120 平方米。沿四周设栅栏，喷头可直接插入泥地。","at":"scripts/settlement/ui/NorthBook.gd:281.1","n":1}
+{"id":"02-fcf823ed15ec","old":"16 畦之间留出窄路，便于查看和单独搬迁。可种面积仍为 120 平方米。","at":"scripts/settlement/ui/NorthBook.gd:282.2","n":1}
+{"id":"02-7367f31aa799","old":"先腾空土地，不预设田畦。少用四份围栏木料，之后自行圈田时按实际畦数计费。","at":"scripts/settlement/ui/NorthBook.gd:283.1","n":1}
+{"id":"02-cb31cfe4c1fa","old":"立项　","at":"scripts/settlement/ui/NorthBook.gd:286.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2670b6c214b5","old":"完工筛出泥土 %d 份","at":"scripts/settlement/ui/NorthBook.gd:287.1","n":1,"params":["%d"]}
+{"id":"02-07ba98755dc1","old":"，白桦林另返 8 木料","at":"scripts/settlement/ui/NorthBook.gd:288.1","n":1}
+{"id":"02-b5d5484af657","old":"材料足够。立项后在班表安排同学整地。","at":"scripts/settlement/ui/NorthBook.gd:293.1","n":1}
+{"id":"02-80b789ef8295","old":"返回图册","at":"scripts/settlement/ui/NorthBook.gd:296.1","n":1}
+{"id":"02-276d3ebe793c","old":"开垦立项","at":"scripts/settlement/ui/NorthBook.gd:297.1","n":1}
+{"id":"02-c1917124fd38","old":"镇务委托","at":"scripts/settlement/ui/Noticeboard.gd:49.1","n":1}
+{"id":"02-ab56848bd933","old":"已完成　心愿 %d  ·  公共工程 %d","at":"scripts/settlement/ui/Noticeboard.gd:49.2","n":1,"params":["%d","%d"]}
+{"id":"02-3b13c5df1305","old":"个人心愿","at":"scripts/settlement/ui/Noticeboard.gd:50.2","n":1}
+{"id":"02-f5acb21369fd","old":"进行中　%d","at":"scripts/settlement/ui/Noticeboard.gd:50.4","n":1,"params":["%d"]}
+{"id":"02-321f39b38371","old":"回信　%d","at":"scripts/settlement/ui/Noticeboard.gd:50.5","n":1,"params":["%d"]}
+{"id":"02-8a5e37002434","old":"学园实习簿","at":"scripts/settlement/ui/Noticeboard.gd:54.1","n":4}
+{"id":"02-73be1fdd98a9","old":"小镇日历","at":"scripts/settlement/ui/Noticeboard.gd:55.1","n":1}
+{"id":"02-043f6c928e1c","old":"去看看","at":"scripts/settlement/ui/Noticeboard.gd:69.1","n":1}
+{"id":"02-ffc75bf5f3e9","old":"小镇成长","at":"scripts/settlement/ui/Noticeboard.gd:72.1","n":1}
+{"id":"02-238410509b56","old":"生活与技术","at":"scripts/settlement/ui/Noticeboard.gd:73.1","n":1}
+{"id":"02-c14dd7222f5e","old":"完成 %d / %d","at":"scripts/settlement/ui/Noticeboard.gd:80.1","n":1,"params":["%d","%d"]}
+{"id":"02-8b873e1253f3","old":"达成","at":"scripts/settlement/ui/Noticeboard.gd:100.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-df817ac48813","old":"今天接下 %d / 2 份心愿　·　可同时追踪 %d 份","at":"scripts/settlement/ui/Noticeboard.gd:116.1","n":1,"params":["%d","%d"]}
+{"id":"02-b62e8a0c149c","old":"公共栏位 %d　·　建设达到 50 开放第二项","at":"scripts/settlement/ui/Noticeboard.gd:118.1","n":1,"params":["%d"]}
+{"id":"02-40d57961a92e","old":"到期当天 22 点结算，过期退还托管物资。罢工期间延期。","at":"scripts/settlement/ui/Noticeboard.gd:121.1","n":1}
+{"id":"02-56819abfd771","old":"教学委托 %d 门","at":"scripts/settlement/ui/Noticeboard.gd:122.1","n":1,"params":["%d"]}
+{"id":"02-d55d7f380cbb","old":"签收之后，大家留下的回信会收在这里。","at":"scripts/settlement/ui/Noticeboard.gd:123.1","n":1}
+{"id":"02-ce205027dab5","old":"↑ ↓  选信","at":"scripts/settlement/ui/Noticeboard.gd:136.1","n":1}
+{"id":"02-3922657beec7","old":"公告栏","at":"scripts/settlement/ui/Noticeboard.gd:156.1","n":1}
+{"id":"02-6c3d0072435f","old":"第一份心愿从食堂开始","at":"scripts/settlement/ui/Noticeboard.gd:164.1","n":1}
+{"id":"02-59038f0e4ad7","old":"把第一份收成放到祭坛，再到篝火旁搭一张长桌。建好食堂，爱丽丝会来留信。","at":"scripts/settlement/ui/Noticeboard.gd:165.1","n":1}
+{"id":"02-25aa982f01c0","old":"看看露天食堂","at":"scripts/settlement/ui/Noticeboard.gd:167.1","n":1}
+{"id":"02-015d0b860e33","old":"今天的心愿都读完了","at":"scripts/settlement/ui/Noticeboard.gd:170.1","n":1}
+{"id":"02-ee78b459848d","old":"去同学录看看大家的近况，日历上也会记下新安排。","at":"scripts/settlement/ui/Noticeboard.gd:171.1","n":1}
+{"id":"02-8df27510c9aa","old":"打开同学录","at":"scripts/settlement/ui/Noticeboard.gd:172.1","n":1}
+{"id":"02-4e80b78619dc","old":"工程册等着新图纸","at":"scripts/settlement/ui/Noticeboard.gd:175.1","n":1}
+{"id":"02-b31de578bca0","old":"在北原开出第一块田，就能帮大家修通东岸便道。","at":"scripts/settlement/ui/Noticeboard.gd:176.1","n":1}
+{"id":"02-1f48d38bf7b6","old":"修通东岸便道或建成会堂后，每季第 1、8 日发布新图纸。","at":"scripts/settlement/ui/Noticeboard.gd:176.2","n":1}
+{"id":"02-aa78a5f397de","old":"看看周工程册","at":"scripts/settlement/ui/Noticeboard.gd:178.1","n":1}
+{"id":"02-1dccca31deb8","old":"没有待交付的委托","at":"scripts/settlement/ui/Noticeboard.gd:181.1","n":1}
+{"id":"02-e453c8a76803","old":"有想帮忙的事，就去个人心愿或公共工程选一封来信。","at":"scripts/settlement/ui/Noticeboard.gd:182.1","n":1}
+{"id":"02-81a98590d0f5","old":"打开个人心愿","at":"scripts/settlement/ui/Noticeboard.gd:183.1","n":1}
+{"id":"02-bf8c053e89fc","old":"第一封回信","at":"scripts/settlement/ui/Noticeboard.gd:187.1","n":1}
+{"id":"02-86b52f7a8604","old":"一起完成心愿或工程，就会收到大家的回信。","at":"scripts/settlement/ui/Noticeboard.gd:188.1","n":1}
+{"id":"02-77dbbe650e71","old":"去看看心愿","at":"scripts/settlement/ui/Noticeboard.gd:190.1","n":1}
+{"id":"02-dbbcd64d9b99","old":"镇务组","at":"scripts/settlement/ui/Noticeboard.gd:222.2","n":2}
+{"id":"02-3a8cb8e5de2b","old":"置顶","at":"scripts/settlement/ui/Noticeboard.gd:227.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a2655d1530c7","old":"已接","at":"scripts/settlement/ui/Noticeboard.gd:227.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3204c5fc9e22","old":" · 长期","at":"scripts/settlement/ui/Noticeboard.gd:229.1","n":1}
+{"id":"02-ba880da85381","old":" · %d 天","at":"scripts/settlement/ui/Noticeboard.gd:229.2","n":1,"params":["%d"]}
+{"id":"02-de2718fc3caa","old":"接下后 %d 天","at":"scripts/settlement/ui/Noticeboard.gd:260.1","n":1,"params":["%d"]}
+{"id":"02-cc0083f56a77","old":"长期","at":"scripts/settlement/ui/Noticeboard.gd:260.2","n":1,"flags":["短词或逻辑值"]}

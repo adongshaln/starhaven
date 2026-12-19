@@ -1,0 +1,110 @@
+{"id":"03-8bb0a19a68b6","old":"第二处矿点后可以走岔道","at":"scripts/settlement/DailyWork.gd:85.1","n":1}
+{"id":"03-8f733f40333b","old":"岔路拾得　","at":"scripts/settlement/DailyWork.gd:90.2","n":1}
+{"id":"03-da111a3e8cc5","old":"沿着轨道返回吧","at":"scripts/settlement/DailyWork.gd:91.3","n":1}
+{"id":"03-3d141023c04a","old":"石屑里的星光","at":"scripts/settlement/DailyWork.gd:102.2","n":1}
+{"id":"03-15d43460d5c6","old":"尽头的岩面上，有人刻过一行很小的刻度。","at":"scripts/settlement/DailyWork.gd:102.3","n":1}
+{"id":"03-8dfddc04c42b","old":"矿车　","at":"scripts/settlement/DailyWork.gd:104.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-64b37945090e","old":"没有这种加工配方","at":"scripts/settlement/DailyWork.gd:107.1","n":1}
+{"id":"03-3cfee8add087","old":"尚未带回储水","at":"scripts/settlement/DailyWork.gd:128.1","n":1}
+{"id":"03-3932d8caf935","old":"这块地不缺水","at":"scripts/settlement/DailyWork.gd:136.1","n":1}
+{"id":"03-aa111baea224","old":"田况有变化，请重新选择要浇的畦。","at":"scripts/settlement/DailyWork.gd:144.1","n":1}
+{"id":"03-150254021b75","old":"用储水浇了这一畦","at":"scripts/settlement/DailyWork.gd:149.2","n":1}
+{"id":"03-2ec55a800310","old":"该工程已完工或撤销","at":"scripts/settlement/DailyWork.gd:175.1","n":1}
+{"id":"03-c3b64b222291","old":"该工程已经排满","at":"scripts/settlement/DailyWork.gd:177.1","n":1}
+{"id":"03-4bd886415d0a","old":"报名需 120 点","at":"scripts/settlement/DailyWork.gd:180.1","n":1}
+{"id":"03-a56f89723f45","old":"本次航行取消","at":"scripts/settlement/DailyWork.gd:182.3","n":1}
+{"id":"03-5a1eb67161cf","old":"完成","at":"scripts/settlement/DailyWork.gd:189.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-ad5539a41294","old":"给","at":"scripts/settlement/DailyWork.gd:191.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-9c43ed7eacb7","old":"上了","at":"scripts/settlement/DailyWork.gd:191.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6dc8e881acaf","old":"听了","at":"scripts/settlement/DailyWork.gd:191.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4f7b1080f87e","old":"的","at":"scripts/settlement/DailyWork.gd:191.5","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-b4d79c3a1313","old":"公开课","at":"scripts/settlement/DailyWork.gd:192.3","n":2}
+{"id":"03-4ef2264ff909","old":"工地已撤销","at":"scripts/settlement/DailyWork.gd:201.1","n":1}
+{"id":"03-0877ce2e81fe","old":"　余 %d 人班","at":"scripts/settlement/DailyWork.gd:206.1","n":1,"params":["%d"]}
+{"id":"03-e64e4c491ea3","old":"装好 %d 套，次晨开始浇水","at":"scripts/settlement/DailyWork.gd:225.1","n":1,"params":["%d"]}
+{"id":"03-be18a863c169","old":"，另收回 %d 套","at":"scripts/settlement/DailyWork.gd:226.1","n":1,"params":["%d"]}
+{"id":"03-e10f910877dd","old":"模拟练习完成，可以预约实考","at":"scripts/settlement/DailyWork.gd:229.1","n":1}
+{"id":"03-9906777a0537","old":"通过航务考核，取得领航证","at":"scripts/settlement/DailyWork.gd:233.1","n":1}
+{"id":"03-a93c7591d686","old":"排程答卷已放在教室，请老师批阅","at":"scripts/settlement/DailyWork.gd:238.1","n":1}
+{"id":"03-d53facd4c6a6","old":"的答卷准备好了","at":"scripts/settlement/DailyWork.gd:239.1","n":1}
+{"id":"03-80c79df7c084","old":"海上轮值 · ","at":"scripts/settlement/DailyWork.gd:241.1","n":1}
+{"id":"03-7b3fb5e0479f","old":"没有等待作答的试题","at":"scripts/settlement/DailyWork.gd:245.1","n":1}
+{"id":"03-f037cd8c29fe","old":"请提交考卷","at":"scripts/settlement/DailyWork.gd:247.1","n":1}
+{"id":"03-c57be375987b","old":"答对了。","at":"scripts/settlement/DailyWork.gd:250.2","n":1}
+{"id":"03-4f996300241b","old":"再想想。","at":"scripts/settlement/DailyWork.gd:250.3","n":1}
+{"id":"03-ec46d896b046","old":"没有待批的考卷","at":"scripts/settlement/DailyWork.gd:253.1","n":1}
+{"id":"03-41fbfb41e59b","old":"三张排程表都要回答","at":"scripts/settlement/DailyWork.gd:256.1","n":1}
+{"id":"03-36b78ac860a2","old":"通过农机排程考试","at":"scripts/settlement/DailyWork.gd:272.1","n":1}
+{"id":"03-b3f5881cda59","old":"取得农机驾驶证","at":"scripts/settlement/DailyWork.gd:283.2","n":1}
+{"id":"03-8b4b3e4b286a","old":"可以下班次免费补考","at":"scripts/settlement/DailyWork.gd:283.3","n":1}
+{"id":"03-ed4ad08e11d0","old":"引水入桶","at":"scripts/settlement/Districts.gd:7.3","n":1}
+{"id":"03-6301db52231d","old":"引水井的通水上限增加 2 片。","at":"scripts/settlement/Districts.gd:8.2","n":1}
+{"id":"03-b3b3c0705f82","old":"每个已通水的供区增加 4 份晨间水量，菜园与温室共用一池。","at":"scripts/settlement/Districts.gd:8.4","n":1}
+{"id":"03-493bc0c3f91a","old":"雨天多收 2 份储水。可在农田页面给一排田浇水。","at":"scripts/settlement/Districts.gd:8.6","n":1}
+{"id":"03-bec158116144","old":"抚育疏林","at":"scripts/settlement/Districts.gd:9.3","n":1}
+{"id":"03-4ddaad71a994","old":"每班休息多恢复 5 精力。","at":"scripts/settlement/Districts.gd:10.2","n":1}
+{"id":"03-f1b995fced46","old":"休息时再恢复 2 心情，降低 2 压力。","at":"scripts/settlement/Districts.gd:10.4","n":1}
+{"id":"03-375b683149c5","old":"照管林下幼苗，收集间伐木与腐叶土。普通班也能补足建材。","at":"scripts/settlement/Districts.gd:10.6","n":1}
+{"id":"03-f6b1126361e9","old":"暖床堆肥","at":"scripts/settlement/Districts.gd:11.3","n":1}
+{"id":"03-213beed970f9","old":"本岛有肥力的田畦轮作时，品质额外升一档。","at":"scripts/settlement/Districts.gd:12.2","n":1}
+{"id":"03-724130e3071d","old":"本岛肥力至少 2 的田畦新种三、四日作物时，首熟少等一天。","at":"scripts/settlement/Districts.gd:12.4","n":1}
+{"id":"03-401af21213ea","old":"肥力、轮作和天数都在播种时确定。番茄二采仍需两天。","at":"scripts/settlement/Districts.gd:12.6","n":1}
+{"id":"03-99b54ca664d9","old":"双炉配件","at":"scripts/settlement/Districts.gd:13.3","n":1}
+{"id":"03-1ea67a6beb34","old":"每班机收、机播的作业费降低 8 点。","at":"scripts/settlement/Districts.gd:14.2","n":1}
+{"id":"03-ca0e419e19fa","old":"每班共节省 12 点，不改变种子费、驾驶证或车道要求。","at":"scripts/settlement/Districts.gd:14.4","n":1}
+{"id":"03-618f4b5d3e50","old":"实习者需要本人驾驶证，镇里需有拖拉机和冶炼房。整备库有独立的配件炉。","at":"scripts/settlement/Districts.gd:14.6","n":1}
+{"id":"03-f715a753a403","old":"水洗矿砂","at":"scripts/settlement/Districts.gd:15.3","n":1}
+{"id":"03-f82dc6145627","old":"雨天早晨多存 3 份水。","at":"scripts/settlement/Districts.gd:16.2","n":1}
+{"id":"03-150a69f80dd7","old":"每天早晨额外净出 1 份储水，雨天合计 4 份。","at":"scripts/settlement/Districts.gd:16.4","n":1}
+{"id":"03-9261bd635850","old":"从矿车站取回尾砂，在沉淀池中淘洗。无需占用老师下矿的机会。","at":"scripts/settlement/Districts.gd:16.6","n":1}
+{"id":"03-0e1de22ec673","old":"灯语换货","at":"scripts/settlement/Districts.gd:17.3","n":1}
+{"id":"03-fec8c9bc84f8","old":"与测候台联用，预报和推演可看到 4 天后。","at":"scripts/settlement/Districts.gd:18.2","n":1}
+{"id":"03-0cd6e1444585","old":"天气及经营推演延长至 6 天后。手动班表仍可排四天。","at":"scripts/settlement/Districts.gd:18.4","n":1}
+{"id":"03-8cfafb7c0732","old":"实习者持有领航证，且旧码头可用。向过港船队换取物资，不占用自家船。","at":"scripts/settlement/Districts.gd:18.6","n":1}
+{"id":"03-06b0e317f592","old":"没有这个实习站","at":"scripts/settlement/Districts.gd:27.1","n":1}
+{"id":"03-e048675e987f","old":"先让星穗会堂落成","at":"scripts/settlement/Districts.gd:28.2","n":1}
+{"id":"03-0447c4170450","old":"先建好","at":"scripts/settlement/Districts.gd:30.1","n":1}
+{"id":"03-0de47edc8392","old":"先开垦一片","at":"scripts/settlement/Districts.gd:31.1","n":1}
+{"id":"03-d2c16eaf432f","old":"芦湾净水园 · 储水 +%d","at":"scripts/settlement/Districts.gd:58.1","n":1,"params":["%d"]}
+{"id":"03-554eda4bfd66","old":"这座实习站尚未开放","at":"scripts/settlement/Districts.gd:61.1","n":1}
+{"id":"03-c911f9ae7494","old":"请先启用","at":"scripts/settlement/Districts.gd:63.1","n":1}
+{"id":"03-58bd3b1853c3","old":"本人%s需达到 2 级","at":"scripts/settlement/Districts.gd:64.1","n":1,"params":["%s"]}
+{"id":"03-764f7c25043f","old":"本人未取得驾驶证","at":"scripts/settlement/Districts.gd:67.1","n":2}
+{"id":"03-a1125db09e8b","old":"需要已购拖拉机和冶炼房","at":"scripts/settlement/Districts.gd:68.2","n":1}
+{"id":"03-8f0d9289fae7","old":"本人未取得领航证","at":"scripts/settlement/Districts.gd:70.1","n":1}
+{"id":"03-ce3c87ae0436","old":"需要启用旧码头","at":"scripts/settlement/Districts.gd:71.2","n":1}
+{"id":"03-b9c946ad2e4c","old":"本班已有同学在这座站点实习","at":"scripts/settlement/Districts.gd:94.1","n":1}
+{"id":"03-c97ee7a94a16","old":"缺少实习登记","at":"scripts/settlement/Districts.gd:100.2","n":1}
+{"id":"03-fe7270b5eb2e","old":"实习站已停用，本班费用退回","at":"scripts/settlement/Districts.gd:103.1","n":1}
+{"id":"03-9027b3ace115","old":"完成北原首班实习","at":"scripts/settlement/Districts.gd:113.1","n":1}
+{"id":"03-1a39f8476761","old":"参加了这里的第一次实习。","at":"scripts/settlement/Districts.gd:116.1","n":1}
+{"id":"03-50b3495bf32f","old":"%s负责的%s已开通进阶服务","at":"scripts/settlement/Districts.gd:117.1","n":1,"params":["%s","%s"]}
+{"id":"03-d156b9b910f3","old":" · 进阶服务开通","at":"scripts/settlement/Districts.gd:118.1","n":1}
+{"id":"03-21c8780c9eaa","old":"通往北原的六条路","at":"scripts/settlement/Districts.gd:120.2","n":1}
+{"id":"03-3960d253ea2c","old":"六站都留下了同学们的名字。建设簿里添了一张六站纪念路标图纸。","at":"scripts/settlement/Districts.gd:120.3","n":1}
+{"id":"03-d3a891453d96","old":"北原六站全部开课，获得六站纪念路标图纸。","at":"scripts/settlement/Districts.gd:121.1","n":1}
+{"id":"03-402f54bb7fd3","old":"要先在北原建好农机棚。","at":"scripts/settlement/DriveGrid.gd:73.1","n":1}
+{"id":"03-9adb0a9092ac","old":"农机棚在河湾。把它移到北原，才能连上车道。","at":"scripts/settlement/DriveGrid.gd:77.1","n":1}
+{"id":"03-7b00c3e62d42","old":"棚门前要留 4 × 4 格的调头位置。","at":"scripts/settlement/DriveGrid.gd:89.1","n":1}
+{"id":"03-5e0df5afb1f2","old":"适用田只有 %d 畦，至少要八畦。","at":"scripts/settlement/DriveGrid.gd:229.1","n":1,"params":["%d"]}
+{"id":"03-c6d98e245fcd","old":"棚门前车道不足。向外保留四格宽的直路，再留出转向空地。","at":"scripts/settlement/DriveGrid.gd:232.1","n":1}
+{"id":"03-85f6eff43354","old":"转弯会碰到%s，请给车身和机具留出空地。","at":"scripts/settlement/DriveGrid.gd:260.4","n":1,"params":["%s"]}
+{"id":"03-36d8dc098c38","old":"农机开不到连片田。沿途至少要四格宽，门口和转弯处再留出空地。","at":"scripts/settlement/DriveGrid.gd:261.3","n":1}
+{"id":"03-4d5fbb1a250c","old":"仓库或种子预算不够完成八畦连片作业。","at":"scripts/settlement/DriveGrid.gd:263.1","n":1}
+{"id":"03-f095dcd593ff","old":"最大连片只有 %d 畦。至少要八畦同向成行，间距不超过两格，中间不设围栏。","at":"scripts/settlement/DriveGrid.gd:264.1","n":1,"params":["%d"]}
+{"id":"03-21ac1e5a35bb","old":"为明天预浇","at":"scripts/settlement/Evening.gd:4.2","n":1}
+{"id":"03-54b83e3cfd61","old":"补磨一批面粉","at":"scripts/settlement/Evening.gd:4.4","n":1}
+{"id":"03-5823df94b278","old":"补烤一炉面包","at":"scripts/settlement/Evening.gd:4.6","n":1}
+{"id":"03-12095cd61c28","old":"无效轮值","at":"scripts/settlement/Evening.gd:7.1","n":1}
+{"id":"03-80c21d23a52d","old":"晚间轮值只在 18:00 到 21:00 之间接受报名。","at":"scripts/settlement/Evening.gd:9.1","n":1}
+{"id":"03-4a89711cc614","old":"今天已经有两位同学留下，明天再继续吧。","at":"scripts/settlement/Evening.gd:10.1","n":1}
+{"id":"03-56abe86af09b","old":"正在休整，暂停轮值。","at":"scripts/settlement/Evening.gd:11.1","n":1}
+{"id":"03-0a48df535e8c","old":"今天想早点歇一歇","at":"scripts/settlement/Evening.gd:14.1","n":1}
+{"id":"03-17d721eff75e","old":"这周已经参加过轮值","at":"scripts/settlement/Evening.gd:15.1","n":1}
+{"id":"03-8e157f6bcb96","old":"今天参加了出航，先休息","at":"scripts/settlement/Evening.gd:16.1","n":1}
+{"id":"03-9cf54cebfb8f","old":"今天出勤名额已满","at":"scripts/settlement/Evening.gd:17.1","n":1}
+{"id":"03-46f234d5598d","old":"急","at":"scripts/settlement/Evening.gd:18.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"03-cceff53e39d0","old":"今天想把时间留给自己","at":"scripts/settlement/Evening.gd:21.1","n":1}
+{"id":"03-a997fe1c59e6","old":"不接远途提水，只给通水畦预浇","at":"scripts/settlement/Evening.gd:28.1","n":1}
+{"id":"03-f8a8ef11bce1","old":"明早有雨，露天田不用轮值","at":"scripts/settlement/Evening.gd:29.3","n":1}
+{"id":"03-382b932c6682","old":"本区没有需要预浇的幼苗","at":"scripts/settlement/Evening.gd:38.1","n":1}

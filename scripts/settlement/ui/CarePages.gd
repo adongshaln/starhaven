@@ -1,4 +1,5 @@
 extends RefCounted
+const HealthPanel=preload("res://scripts/settlement/ui/HealthPanel.gd")
 const U=preload("res://scripts/settlement/ui/Breeze.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const F=preload("res://scripts/settlement/Fields.gd")
@@ -88,6 +89,7 @@ func health(id:String) -> void:
 	_state(id,hero)
 	if id in s.requests:U.button(hero,"同意休班",_accept.bind(id),U.IRIS)
 	_observation(id,header)
+	HealthPanel.summary(h,id)
 	if info.warn or info.stop:
 		for cause in Care.concerns(t,id):
 			U.wrap(header,cause.reason+cause.action,15,U.INK)

@@ -1,0 +1,110 @@
+{"id":"02-3dc9c929ef48","old":"食物柜  %d / %d","at":"scripts/settlement/ui/SupperTable.gd:57.1","n":1,"params":["%d","%d"]}
+{"id":"02-e9c4dc3638e3","old":"自动留粮　","at":"scripts/settlement/ui/SupperTable.gd:62.1","n":1}
+{"id":"02-fc97dd79d703","old":"已开","at":"scripts/settlement/ui/SupperTable.gd:62.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-88a81fc96ec5","old":"已关","at":"scripts/settlement/ui/SupperTable.gd:62.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a8b7bff7f7c3","old":"完成「谁来接班」后，食堂可以在晚餐前自动备粮。","at":"scripts/settlement/ui/SupperTable.gd:64.1","n":1}
+{"id":"02-fb9a24982218","old":"当日班表","at":"scripts/settlement/ui/SupperTable.gd:65.1","n":1}
+{"id":"02-6214f31ac04f","old":"篝火旁的第一餐","at":"scripts/settlement/ui/SupperTable.gd:70.1","n":1}
+{"id":"02-5815f5343750","old":"22:00 开饭","at":"scripts/settlement/ui/SupperTable.gd:70.2","n":1}
+{"id":"02-09cd0df990de","old":"一起把长桌搭起来","at":"scripts/settlement/ui/SupperTable.gd:77.1","n":1}
+{"id":"02-8770bc3bde54","old":"把收成送到祭坛，攒够 %d 点建露天食堂。记得留下两份同一种作物，晚上就能煮一锅热汤。","at":"scripts/settlement/ui/SupperTable.gd:78.1","n":1,"params":["%d"]}
+{"id":"02-df3d398a2726","old":"已有 %d 点","at":"scripts/settlement/ui/SupperTable.gd:79.1","n":1,"params":["%d"]}
+{"id":"02-3f84739e5a40","old":"去看田地","at":"scripts/settlement/ui/SupperTable.gd:80.1","n":1}
+{"id":"02-07129eba0ee2","old":"建食堂","at":"scripts/settlement/ui/SupperTable.gd:82.1","n":1}
+{"id":"02-483d962f6e2a","old":"从仓库选食材","at":"scripts/settlement/ui/SupperTable.gd:88.1","n":1}
+{"id":"02-b291607d07ac","old":"还缺 %d 锅","at":"scripts/settlement/ui/SupperTable.gd:89.1","n":1,"params":["%d"]}
+{"id":"02-13d0c1a63c2d","old":"面包 %d","at":"scripts/settlement/ui/SupperTable.gd:90.1","n":1,"params":["%d"]}
+{"id":"02-d36570db9b8f","old":"推荐","at":"scripts/settlement/ui/SupperTable.gd:101.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5a1416ceeb9c","old":"暂无","at":"scripts/settlement/ui/SupperTable.gd:102.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e765a2c33dc1","old":"现有 %d 份，含预留 %d 份","at":"scripts/settlement/ui/SupperTable.gd:103.1","n":1,"params":["%d","%d"]}
+{"id":"02-f8eccf1ba741","old":"爱丽丝想留两份胡萝卜做配菜。也可以用两份小麦交付。","at":"scripts/settlement/ui/SupperTable.gd:108.1","n":1}
+{"id":"02-89fa0c986cf1","old":"查看心愿","at":"scripts/settlement/ui/SupperTable.gd:110.1","n":1}
+{"id":"02-dcfc6d52798d","old":"现在的食材不够。可以先去收获，或看看柜里有没有存饭。","at":"scripts/settlement/ui/SupperTable.gd:112.1","n":1}
+{"id":"02-69f9704ad050","old":"去收获","at":"scripts/settlement/ui/SupperTable.gd:113.1","n":1}
+{"id":"02-5407d2213291","old":"做饭会用到预留的收成，先取普通品质。食物柜里存好的饭也能直接上桌。","at":"scripts/settlement/ui/SupperTable.gd:114.1","n":1}
+{"id":"02-1792316c7761","old":"热汤","at":"scripts/settlement/ui/SupperTable.gd:138.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-862dbbcdc492","old":"仓内 %d 份","at":"scripts/settlement/ui/SupperTable.gd:139.1","n":1,"params":["%d"]}
+{"id":"02-b5d2f0a68eb3","old":"用 %d 份%s，做完还剩 %d 份。","at":"scripts/settlement/ui/SupperTable.gd:143.1","n":1,"params":["%d","%s","%d"]}
+{"id":"02-c5a7d90a7d0c","old":"每锅两份%s，%s。","at":"scripts/settlement/ui/SupperTable.gd:143.3","n":1,"params":["%s","%s"]}
+{"id":"02-e8f6d406301a","old":"会用掉预留的 %d 份%s。","at":"scripts/settlement/ui/SupperTable.gd:145.2","n":1,"params":["%d","%s"]}
+{"id":"02-08fb198c3db2","old":"下锅    ·    普通餐 %d 锅","at":"scripts/settlement/ui/SupperTable.gd:146.1","n":1,"params":["%d"]}
+{"id":"02-34068317184d","old":"%s和面包各 %d 份。额外恢复 10 精力。","at":"scripts/settlement/ui/SupperTable.gd:152.1","n":1,"params":["%s","%d"]}
+{"id":"02-92516aafe573","old":"先放回食堂。","at":"scripts/settlement/ui/SupperTable.gd:153.2","n":1}
+{"id":"02-6bafb2d7bfa0","old":"换一种蔬菜，再配面包做营养餐。","at":"scripts/settlement/ui/SupperTable.gd:154.2","n":1}
+{"id":"02-a1ffd7cf5682","old":"每锅一份蔬菜配一份面包，","at":"scripts/settlement/ui/SupperTable.gd:155.2","n":1}
+{"id":"02-cdc43d68aaef","old":"含预留 %d 份。","at":"scripts/settlement/ui/SupperTable.gd:158.1","n":1,"params":["%d"]}
+{"id":"02-a6196a15f055","old":"营养餐    ·    %d 锅","at":"scripts/settlement/ui/SupperTable.gd:160.1","n":1,"params":["%d"]}
+{"id":"02-d473fe8dec85","old":"今晚的菜单","at":"scripts/settlement/ui/SupperTable.gd:183.1","n":1}
+{"id":"02-74b298b9b2af","old":"今晚的记录","at":"scripts/settlement/ui/SupperTable.gd:183.2","n":1}
+{"id":"02-b54114630f6c","old":"今天没有上桌的饭菜。","at":"scripts/settlement/ui/SupperTable.gd:186.1","n":1}
+{"id":"02-09df653d2d96","old":"晚餐已备好。22 点按当天的出勤名单分餐，精力少、压力高的同学先挑。","at":"scripts/settlement/ui/SupperTable.gd:196.1","n":1}
+{"id":"02-a3a0cc46e30a","old":"去「今晚分餐」看每锅分给了谁。","at":"scripts/settlement/ui/SupperTable.gd:197.1","n":1}
+{"id":"02-0a48c442d505","old":"选中 %d 件","at":"scripts/settlement/ui/SurveyWindow.gd:196.1","n":1,"params":["%d"]}
+{"id":"02-fce2f1d43bfb","old":"　跳过 %d","at":"scripts/settlement/ui/SurveyWindow.gd:197.1","n":1,"params":["%d"]}
+{"id":"02-c66306a4e130","old":"　·　开市","at":"scripts/settlement/ui/TradingDay.gd:49.2","n":1}
+{"id":"02-6f50a05c6772","old":"　·　备摊","at":"scripts/settlement/ui/TradingDay.gd:49.3","n":1}
+{"id":"02-18e50d68ef2c","old":"成交 %d 轮　+%d 点","at":"scripts/settlement/ui/TradingDay.gd:50.2","n":1,"params":["%d","%d"]}
+{"id":"02-94f057eb4299","old":" 14 时开市","at":"scripts/settlement/ui/TradingDay.gd:50.3","n":1}
+{"id":"02-27720588ea16","old":"摆货","at":"scripts/settlement/ui/TradingDay.gd:53.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fb116dd9f4a2","old":"账单","at":"scripts/settlement/ui/TradingDay.gd:54.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1c356db1a1bc","old":"%s　%s　·　首选 %s　·　替代 %s、%s","at":"scripts/settlement/ui/TradingDay.gd:66.1","n":1,"params":["%s","%s","%s","%s","%s"]}
+{"id":"02-6c8fd2dc58d1","old":"老师接待","at":"scripts/settlement/ui/TradingDay.gd:67.3","n":1}
+{"id":"02-6f8b52ceff9c","old":"等到 ","at":"scripts/settlement/ui/TradingDay.gd:68.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e248ec493f91","old":"成交  +%d","at":"scripts/settlement/ui/TradingDay.gd:69.1","n":1,"params":["%d"]}
+{"id":"02-822021531144","old":"暂不匹配","at":"scripts/settlement/ui/TradingDay.gd:69.2","n":1}
+{"id":"02-3bc9246001a6","old":"在摊位调价和补货，开市后可接待五轮来客。","at":"scripts/settlement/ui/TradingDay.gd:72.1","n":1}
+{"id":"02-f6d4c7aeb1c0","old":"今天的来客已经到齐。18 时收摊后余货将自动退回。","at":"scripts/settlement/ui/TradingDay.gd:73.1","n":1}
+{"id":"02-2bc4e63c1703","old":"18 时收摊","at":"scripts/settlement/ui/TradingDay.gd:75.1","n":1}
+{"id":"02-aafacf4da39c","old":"查看日历","at":"scripts/settlement/ui/TradingDay.gd:78.1","n":1}
+{"id":"02-832121ed804d","old":" ×%d　%02d 点","at":"scripts/settlement/ui/TradingDay.gd:83.1","n":1,"params":["%d","%02d"]}
+{"id":"02-dc352b7b93bd","old":"空摊","at":"scripts/settlement/ui/TradingDay.gd:84.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-5be17a2e4a51","old":"返回全景","at":"scripts/settlement/ui/TradingDay.gd:99.1","n":1}
+{"id":"02-3e5e83df6248","old":"这个摊位还空着。可以从粮仓或林间果坊挑出货物。每个摊位可以放八份同品质的同种货。","at":"scripts/settlement/ui/TradingDay.gd:102.1","n":1}
+{"id":"02-77c937706396","old":"　·　每份 %d 点","at":"scripts/settlement/ui/TradingDay.gd:108.2","n":1,"params":["%d"]}
+{"id":"02-14ab0cf62db7","old":"平价多卖一份，精选和珍藏单价更高。首选品和特优鲜货更容易谈到好价。","at":"scripts/settlement/ui/TradingDay.gd:111.1","n":1}
+{"id":"02-a4c4391cedd2","old":"下一摊","at":"scripts/settlement/ui/TradingDay.gd:116.1","n":1}
+{"id":"02-350a550792d5","old":"%d 份 / 批　·　已收 %d 份","at":"scripts/settlement/ui/TreeWalk.gd:95.1","n":1,"params":["%d","%d"]}
+{"id":"02-54f72d4f8f26","old":"本批按现价献祭约 %d 点","at":"scripts/settlement/ui/TreeWalk.gd:97.1","n":1,"params":["%d"]}
+{"id":"02-380fc760b6b9","old":"已成熟，可以留到下季再摘。","at":"scripts/settlement/ui/TreeWalk.gd:99.1","n":1}
+{"id":"02-431cff2dd121","old":"按时浇水，最快 ","at":"scripts/settlement/ui/TreeWalk.gd:99.2","n":1}
+{"id":"02-89b119d49f60","old":"已授粉","at":"scripts/settlement/ui/TreeWalk.gd:102.1","n":2}
+{"id":"02-a3d0494d063b","old":"未授粉","at":"scripts/settlement/ui/TreeWalk.gd:102.2","n":1}
+{"id":"02-e92786a08331","old":"傍晚自然授粉","at":"scripts/settlement/ui/TreeWalk.gd:106.1","n":1}
+{"id":"02-aee8bcf38fce","old":"6 米内开花 %d 株","at":"scripts/settlement/ui/TreeWalk.gd:106.2","n":1,"params":["%d"]}
+{"id":"02-cda3f09d6fdf","old":"已追肥","at":"scripts/settlement/ui/TreeWalk.gd:107.2","n":1}
+{"id":"02-de2d8ee8d0e1","old":"可追肥","at":"scripts/settlement/ui/TreeWalk.gd:107.3","n":1}
+{"id":"02-6b8434687aad","old":"根滴管 ","at":"scripts/settlement/ui/TreeWalk.gd:109.1","n":1}
+{"id":"02-953fdedee3eb","old":"明早启用","at":"scripts/settlement/ui/TreeWalk.gd:109.2","n":1}
+{"id":"02-fa9069619ec9","old":"未装","at":"scripts/settlement/ui/TreeWalk.gd:109.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0eb19630e6e2","old":"已整枝","at":"scripts/settlement/ui/TreeWalk.gd:109.6","n":1}
+{"id":"02-33b348ac12ea","old":"未整枝","at":"scripts/settlement/ui/TreeWalk.gd:109.7","n":1}
+{"id":"02-54d3f208dece","old":"点击果树或按空格采摘。采下后入仓，可预留、加工或献祭。","at":"scripts/settlement/ui/TreeWalk.gd:113.2","n":1}
+{"id":"02-997827eddbe9","old":"相距 6 米内的同种花树都浇透，傍晚会自然授粉。也可单株授粉。","at":"scripts/settlement/ui/TreeWalk.gd:114.2","n":1}
+{"id":"02-c1d1a62c65e5","old":"青果还需要水。授粉和追肥各提升一级品质，一批可施一次肥。","at":"scripts/settlement/ui/TreeWalk.gd:115.2","n":1}
+{"id":"02-f113405b762b","old":"养树或冬眠时无需浇水。树长成后整枝，以后每批多收一份。","at":"scripts/settlement/ui/TreeWalk.gd:116.3","n":1}
+{"id":"02-2205d64cb244","old":"每天 18 时前浇透，午夜养根一天。落叶树冬季休眠，蜜橘继续生长。","at":"scripts/settlement/ui/TreeWalk.gd:117.1","n":1}
+{"id":"02-f2a8a98c6239","old":" %d 分","at":"scripts/settlement/ui/TreeWalk.gd:136.1","n":1,"params":["%d"]}
+{"id":"02-9364907bec96","old":"已施肥","at":"scripts/settlement/ui/TreeWalk.gd:139.2","n":1}
+{"id":"02-deefce67083f","old":"消耗 ","at":"scripts/settlement/ui/TreeWalk.gd:143.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d82799e6cd46","old":"消耗一份堆肥","at":"scripts/settlement/ui/TreeWalk.gd:143.4","n":1}
+{"id":"02-2c8a955f9950","old":"滴管　20 点 / 铜锭 1 / 木料 1","at":"scripts/settlement/ui/TreeWalk.gd:147.1","n":1}
+{"id":"02-a1e49be91cd2","old":"滴管需水利 2 级","at":"scripts/settlement/ui/TreeWalk.gd:149.2","n":1}
+{"id":"02-fbc263241136","old":"滴管需接通供水","at":"scripts/settlement/ui/TreeWalk.gd:150.1","n":1}
+{"id":"02-237144777a7a","old":"滴管　","at":"scripts/settlement/ui/TreeWalk.gd:151.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2a5858952b20","old":"追肥　堆肥 1","at":"scripts/settlement/ui/TreeWalk.gd:152.5","n":1}
+{"id":"02-e680ca720bf1","old":"搬迁与收纳","at":"scripts/settlement/ui/TreeWalk.gd:155.1","n":1}
+{"id":"02-ede81cf78db5","old":"安排同学","at":"scripts/settlement/ui/TreeWalk.gd:156.1","n":1}
+{"id":"02-487877199b32","old":"‹  上一株","at":"scripts/settlement/ui/TreeWalk.gd:158.1","n":1}
+{"id":"02-17de72a1e2b5","old":"下一株  ›","at":"scripts/settlement/ui/TreeWalk.gd:160.1","n":1}
+{"id":"02-aa67883cc6f9","old":"粮仓 %d / %d","at":"scripts/settlement/ui/TreeWalk.gd:166.1","n":1,"params":["%d","%d"]}
+{"id":"02-9c90169be6de","old":"Q   左转","at":"scripts/settlement/ui/TreeWalk.gd:171.1","n":1}
+{"id":"02-954c9ea377f3","old":"E   右转","at":"scripts/settlement/ui/TreeWalk.gd:172.1","n":1}
+{"id":"02-834d0a00c829","old":"手浇","at":"scripts/settlement/ui/WaterLedger.gd:12.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-9b9329c77ada","old":"留水","at":"scripts/settlement/ui/WaterLedger.gd:15.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8bca8fd0b319","old":"晨雨","at":"scripts/settlement/ui/WaterLedger.gd:16.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4ffa82ed73da","old":"待收","at":"scripts/settlement/ui/WaterLedger.gd:18.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-e45cc783a4a3","old":"最高等级　水利 %d　·　机械 %d","at":"scripts/settlement/ui/WaterLedger.gd:73.2","n":1,"params":["%d","%d"]}
+{"id":"02-17e1736e94a0","old":"明晨水分","at":"scripts/settlement/ui/WaterLedger.gd:74.1","n":1}
+{"id":"02-45258f2af3f0","old":"已装 %d  ·  收纳 %d","at":"scripts/settlement/ui/WaterLedger.gd:74.2","n":1,"params":["%d","%d"]}
+{"id":"02-8c337fb92e24","old":"安装与升级","at":"scripts/settlement/ui/WaterLedger.gd:74.3","n":1}
+{"id":"02-5e5ee497367f","old":"采矿与冶炼","at":"scripts/settlement/ui/WaterLedger.gd:84.1","n":1}

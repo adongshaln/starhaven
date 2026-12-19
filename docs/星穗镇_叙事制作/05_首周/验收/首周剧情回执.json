@@ -1,0 +1,7 @@
+{
+  "num_turns": 1,
+  "duration_seconds": 343.413423,
+  "status": "SUCCESS",
+  "requested_model": "gemini-4-neon-xhigh",
+  "effort": "xhigh"
+}

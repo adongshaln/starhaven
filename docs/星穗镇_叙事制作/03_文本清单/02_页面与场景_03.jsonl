@@ -1,0 +1,110 @@
+{"id":"02-e155c8d19550","old":"井位","at":"scripts/settlement/ui/BeachDesk.gd:388.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-05b2eff0868c","old":"栈桥","at":"scripts/settlement/ui/BeachDesk.gd:389.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5739b2cc7552","old":"地质　","at":"scripts/settlement/ui/BeachDesk.gd:390.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-99b4686f7d70","old":"开","at":"scripts/settlement/ui/BeachDesk.gd:390.2","n":6,"flags":["短词或逻辑值"]}
+{"id":"02-96ffee13b4ef","old":"关","at":"scripts/settlement/ui/BeachDesk.gd:390.3","n":6,"flags":["短词或逻辑值"]}
+{"id":"02-4f066df3d714","old":"　·　选址","at":"scripts/settlement/ui/BeachDesk.gd:400.1","n":1}
+{"id":"02-1614eec1076d","old":"移动鼠标预览，左键定点。再点一次地面可以换位置。","at":"scripts/settlement/ui/BeachDesk.gd:404.1","n":1}
+{"id":"02-265ee6a34e5e","old":"转向  R","at":"scripts/settlement/ui/BeachDesk.gd:406.1","n":2}
+{"id":"02-27dc25ae3cf0","old":"推荐位","at":"scripts/settlement/ui/BeachDesk.gd:407.1","n":1}
+{"id":"02-83ef746d372c","old":"青色为淡水含水层。四个井心格都要落在含水层内。","at":"scripts/settlement/ui/BeachDesk.gd:408.2","n":1}
+{"id":"02-be6dbe79cb67","old":"靠岸六排是承重陆基，向海四排需要可通航的水域。","at":"scripts/settlement/ui/BeachDesk.gd:409.2","n":1}
+{"id":"02-2dd3c93d8c9c","old":"确认打井","at":"scripts/settlement/ui/BeachDesk.gd:411.1","n":1}
+{"id":"02-ca0eea29029f","old":"确认安放","at":"scripts/settlement/ui/BeachDesk.gd:411.2","n":1}
+{"id":"02-a2da559152da","old":"取消放置","at":"scripts/settlement/ui/BeachDesk.gd:412.1","n":1}
+{"id":"02-1e84869463d3","old":"%d × %d 格　·　%.2f 平方米","at":"scripts/settlement/ui/BeachDesk.gd:419.1","n":1,"params":["%d","%d","%.2f"]}
+{"id":"02-43c99e748cd6","old":"收起后暂停集货与自动补给，已存物资会保留。","at":"scripts/settlement/ui/BeachDesk.gd:422.2","n":1}
+{"id":"02-f9d3d968b783","old":"收起井会暂停灌溉，已装设备和工程进度保留。","at":"scripts/settlement/ui/BeachDesk.gd:423.2","n":1}
+{"id":"02-50f1cebd8b9b","old":"田框可以搬动，肥力和轮作记录留在原地。","at":"scripts/settlement/ui/BeachDesk.gd:424.2","n":1}
+{"id":"02-cc2fee9f01d5","old":"搬动","at":"scripts/settlement/ui/BeachDesk.gd:425.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-77c489f44af2","old":"收纳","at":"scripts/settlement/ui/BeachDesk.gd:426.1","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-845c2f681762","old":"点击一处物件","at":"scripts/settlement/ui/BeachDesk.gd:428.1","n":1}
+{"id":"02-5ebb81d38f9e","old":"移动田框和设施不消耗点数。去扩建页购买田框、凿井或接通自动灌溉。","at":"scripts/settlement/ui/BeachDesk.gd:429.1","n":1}
+{"id":"02-6563e6be8ef9","old":"去扩建","at":"scripts/settlement/ui/BeachDesk.gd:430.1","n":1}
+{"id":"02-d43ae2534ac7","old":"地质图例","at":"scripts/settlement/ui/BeachDesk.gd:432.1","n":1}
+{"id":"02-c55a8a209f08","old":"含水层","at":"scripts/settlement/ui/BeachDesk.gd:433.1","n":4}
+{"id":"02-f505a531eafc","old":"岩基","at":"scripts/settlement/ui/BeachDesk.gd:433.2","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-60aa2e70799a","old":"实土","at":"scripts/settlement/ui/BeachDesk.gd:433.3","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-0783759ea36a","old":"松砂","at":"scripts/settlement/ui/BeachDesk.gd:433.4","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-aeb53b2ed186","old":"软泥","at":"scripts/settlement/ui/BeachDesk.gd:433.5","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-cb5682236673","old":"可打井","at":"scripts/settlement/ui/BeachDesk.gd:439.3","n":1}
+{"id":"02-77e835a5c78f","old":"可建仓","at":"scripts/settlement/ui/BeachDesk.gd:439.5","n":1}
+{"id":"02-bb2f3b450457","old":"可耕种","at":"scripts/settlement/ui/BeachDesk.gd:439.7","n":1}
+{"id":"02-e21e98049658","old":"只宜轻装饰","at":"scripts/settlement/ui/BeachDesk.gd:439.9","n":1}
+{"id":"02-cb5d1c93634c","old":"不宜建造","at":"scripts/settlement/ui/BeachDesk.gd:439.11","n":1}
+{"id":"02-895ce8a7902d","old":"地质　开","at":"scripts/settlement/ui/BeachDesk.gd:483.1","n":1}
+{"id":"02-a49430d312cd","old":"%d × %d 格  ·  %.2f 平方米\n%s  ·  承载 %d 级\n高差 %d 厘米  ·  邻差 %d 厘米","at":"scripts/settlement/ui/BeachDesk.gd:519.1","n":1,"params":["%d","%d","%.2f","%s","%d","%d","%d"]}
+{"id":"02-88de4c344db9","old":"符合条件","at":"scripts/settlement/ui/BeachDesk.gd:521.1","n":1}
+{"id":"02-cfcd3e35a35e","old":"　·　%d 点","at":"scripts/settlement/ui/BeachDesk.gd:521.2","n":1,"params":["%d"]}
+{"id":"02-364dde9e8d8e","old":"　·　免收费用","at":"scripts/settlement/ui/BeachDesk.gd:521.3","n":1}
+{"id":"02-12c0532ec2d7","old":"已定点。WASD 可移一格，R 转向，回车确认。","at":"scripts/settlement/ui/BeachDesk.gd:524.1","n":1}
+{"id":"02-25c8a8df50b1","old":"左键定点，黄色是入口，红色表示不符合条件。","at":"scripts/settlement/ui/BeachDesk.gd:524.2","n":1}
+{"id":"02-c6611553a6dd","old":"第 %d 畦  ·  %s  ·  %s","at":"scripts/settlement/ui/BeachDesk.gd:571.1","n":1,"params":["%d","%s","%s"]}
+{"id":"02-b4e78433081a","old":"空地","at":"scripts/settlement/ui/BeachDesk.gd:571.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-69122edb3a43","old":"查看","at":"scripts/settlement/ui/BeachDesk.gd:571.4","n":11,"flags":["短词或逻辑值"]}
+{"id":"02-741c9689f95a","old":"Hiragino Sans GB","at":"scripts/settlement/ui/Breeze.gd:37.2","n":1,"flags":["外文复核"]}
+{"id":"02-1a48d84989bc","old":"Microsoft YaHei","at":"scripts/settlement/ui/Breeze.gd:37.3","n":1,"flags":["外文复核"]}
+{"id":"02-0ed5bd872dd4","old":"Noto Sans CJK SC","at":"scripts/settlement/ui/Breeze.gd:37.4","n":1,"flags":["外文复核"]}
+{"id":"02-4965a54b57a1","old":"Source Han Sans SC","at":"scripts/settlement/ui/Breeze.gd:37.5","n":1,"flags":["外文复核"]}
+{"id":"02-2ac9c692043d","old":"Avenir Next","at":"scripts/settlement/ui/Breeze.gd:58.1","n":1,"flags":["外文复核"]}
+{"id":"02-88f1168d282c","old":"Trebuchet MS","at":"scripts/settlement/ui/Breeze.gd:58.2","n":1,"flags":["外文复核"]}
+{"id":"02-a8a85ed358b6","old":"小镇核心","at":"scripts/settlement/ui/BuildingShelf.gd:9.1","n":1}
+{"id":"02-6523089fbac9","old":"生产与农机","at":"scripts/settlement/ui/BuildingShelf.gd:9.2","n":1}
+{"id":"02-9f4e8e713906","old":"交通与生活","at":"scripts/settlement/ui/BuildingShelf.gd:9.3","n":1}
+{"id":"02-fcba285aebc3","old":"返回","at":"scripts/settlement/ui/BuildingShelf.gd:51.1","n":12,"flags":["短词或逻辑值"]}
+{"id":"02-7bda60b8d69e","old":"小镇建设","at":"scripts/settlement/ui/BuildingShelf.gd:53.1","n":1}
+{"id":"02-b7e71f2e9577","old":"镇务","at":"scripts/settlement/ui/BuildingShelf.gd:57.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6372a51b3aa4","old":"建造农田","at":"scripts/settlement/ui/BuildingShelf.gd:58.2","n":10}
+{"id":"02-9404d9426e82","old":"开垦北原","at":"scripts/settlement/ui/BuildingShelf.gd:58.4","n":2}
+{"id":"02-38ea7defecb2","old":"地块整理","at":"scripts/settlement/ui/BuildingShelf.gd:58.6","n":6}
+{"id":"02-16699d3038cc","old":"更多   ›","at":"scripts/settlement/ui/BuildingShelf.gd:60.1","n":3}
+{"id":"02-8aab1700e552","old":"关闭","at":"scripts/settlement/ui/BuildingShelf.gd:69.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-29f2489ce772","old":"收起   ‹","at":"scripts/settlement/ui/BuildingShelf.gd:76.1","n":1}
+{"id":"02-d32e16267518","old":"施工  ","at":"scripts/settlement/ui/BuildingShelf.gd:83.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-030666f6a2e3","old":"田园装饰","at":"scripts/settlement/ui/BuildingShelf.gd:83.3","n":4}
+{"id":"02-4ae628bf09a5","old":"收纳  ","at":"scripts/settlement/ui/BuildingShelf.gd:83.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3d988bfbd227","old":"搬迁与拆除","at":"scripts/settlement/ui/BuildingShelf.gd:83.7","n":1}
+{"id":"02-46a363d8a373","old":"北原六站  N","at":"scripts/settlement/ui/BuildingShelf.gd:83.8","n":1}
+{"id":"02-7e01471dc9ac","old":"四季果园  O","at":"scripts/settlement/ui/BuildingShelf.gd:83.10","n":1}
+{"id":"02-d14d4eea8d02","old":"派人采集","at":"scripts/settlement/ui/BuildingShelf.gd:83.12","n":1}
+{"id":"02-fe07cc8a8a23","old":"运营中","at":"scripts/settlement/ui/BuildingShelf.gd:101.1","n":6}
+{"id":"02-ee4d47dbce9b","old":"施工中","at":"scripts/settlement/ui/BuildingShelf.gd:102.1","n":4}
+{"id":"02-dd481a97d514","old":"已收纳","at":"scripts/settlement/ui/BuildingShelf.gd:103.1","n":5}
+{"id":"02-af52eccc7cea","old":"未解锁","at":"scripts/settlement/ui/BuildingShelf.gd:104.2","n":5}
+{"id":"02-a4f4e87150d1","old":"缺材料","at":"scripts/settlement/ui/BuildingShelf.gd:105.2","n":3}
+{"id":"02-914e3252fd6e","old":"可建造","at":"scripts/settlement/ui/BuildingShelf.gd:106.1","n":5}
+{"id":"02-42ca5bde5ea7","old":"切换图纸分类","at":"scripts/settlement/ui/BuildingShelf.gd:116.1","n":1}
+{"id":"02-bbeef51ece79","old":" 点","at":"scripts/settlement/ui/BuildingShelf.gd:125.2","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-ee4db8348c9c","old":"可建","at":"scripts/settlement/ui/BuildingShelf.gd:127.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3dbaf772b425","old":"已建","at":"scripts/settlement/ui/BuildingShelf.gd:127.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-183dc17fd1eb","old":"立即完工","at":"scripts/settlement/ui/BuildingShelf.gd:151.1","n":1}
+{"id":"02-8d7a7be3b382","old":" 人班","at":"scripts/settlement/ui/BuildingShelf.gd:151.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e17c43e42b72","old":"%d × %d 格","at":"scripts/settlement/ui/BuildingShelf.gd:160.1","n":1,"params":["%d","%d"]}
+{"id":"02-6073d1d86873","old":"建设值 +","at":"scripts/settlement/ui/BuildingShelf.gd:164.2","n":1}
+{"id":"02-367b9141bd63","old":"还需 %d 人班","at":"scripts/settlement/ui/BuildingShelf.gd:165.2","n":1,"params":["%d"]}
+{"id":"02-202f73aa2d53","old":"可以放回河湾或北原。","at":"scripts/settlement/ui/BuildingShelf.gd:168.2","n":1}
+{"id":"02-d1bcfbdac737","old":"管理设施","at":"scripts/settlement/ui/BuildingShelf.gd:173.1","n":3}
+{"id":"02-4169291b3438","old":"继续施工","at":"scripts/settlement/ui/BuildingShelf.gd:176.1","n":1}
+{"id":"02-235aafe173a3","old":"重新放置","at":"scripts/settlement/ui/BuildingShelf.gd:179.1","n":2}
+{"id":"02-8763d501e746","old":"选址建造","at":"scripts/settlement/ui/BuildingShelf.gd:182.1","n":2}
+{"id":"02-7a41a7b22c55","old":"查看预计占地","at":"scripts/settlement/ui/BuildingShelf.gd:182.2","n":2}
+{"id":"02-a45b7eb87d98","old":"图纸详情","at":"scripts/settlement/ui/BuildingShelf.gd:184.1","n":1}
+{"id":"02-1f776ef7f36f","old":"河湾小镇","at":"scripts/settlement/ui/CameraClub.gd:7.2","n":1}
+{"id":"02-2fa170964515","old":"北原田野","at":"scripts/settlement/ui/CameraClub.gd:7.4","n":1}
+{"id":"02-74808cf18fce","old":"矿道深处","at":"scripts/settlement/ui/CameraClub.gd:7.6","n":2}
+{"id":"02-360f8588855d","old":"海岛手记","at":"scripts/settlement/ui/CameraClub.gd:7.8","n":1}
+{"id":"02-d133af3189ad","old":"温室里","at":"scripts/settlement/ui/CameraClub.gd:7.10","n":1}
+{"id":"02-af1f8c55d562","old":"四季会场","at":"scripts/settlement/ui/CameraClub.gd:7.12","n":1}
+{"id":"02-13dfda292712","old":"到河湾、北原或岛上再拍吧。","at":"scripts/settlement/ui/CameraClub.gd:48.1","n":1}
+{"id":"02-6c75fead42e0","old":"没有找到这份实作记录","at":"scripts/settlement/ui/CameraClub.gd:55.2","n":1}
+{"id":"02-215e2de5c08e","old":"‹  返回","at":"scripts/settlement/ui/CameraClub.gd:82.1","n":4}
+{"id":"02-df2c65693e2b","old":"摆姿势","at":"scripts/settlement/ui/CameraClub.gd:85.1","n":1}
+{"id":"02-cb076c0daf5a","old":"日光","at":"scripts/settlement/ui/CameraClub.gd:86.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c742b6fb0d15","old":"景深　关","at":"scripts/settlement/ui/CameraClub.gd:87.1","n":2}
+{"id":"02-3321b0befb34","old":"落款　关","at":"scripts/settlement/ui/CameraClub.gd:88.1","n":2}
+{"id":"02-2d48d6299a6c","old":"重置","at":"scripts/settlement/ui/CameraClub.gd:89.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-569d80a93bb1","old":"相册","at":"scripts/settlement/ui/CameraClub.gd:90.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fa71b7ea5ea6","old":"左转","at":"scripts/settlement/ui/CameraClub.gd:94.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-edb7811d5e73","old":"右转","at":"scripts/settlement/ui/CameraClub.gd:95.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ba4d25b0e919","old":"左拖移动　右拖转向　滚轮缩放　空格拍摄","at":"scripts/settlement/ui/CameraClub.gd:98.1","n":1}
+{"id":"02-f55bd8e663ec","old":"拍一张","at":"scripts/settlement/ui/CameraClub.gd:101.1","n":1}

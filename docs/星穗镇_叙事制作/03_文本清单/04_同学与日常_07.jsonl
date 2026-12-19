@@ -1,0 +1,110 @@
+{"id":"04-8784b0b35058","old":"再一起完成","at":"scripts/settlement/ui/AfterPages.gd:135.1","n":1}
+{"id":"04-a65f6617349c","old":"，就能把四季星徽摆上窗台，幸福 +2。","at":"scripts/settlement/ui/AfterPages.gd:135.3","n":1}
+{"id":"04-699dcf979835","old":"留给今晚的第一张桌子","at":"scripts/settlement/ui/AfterPages.gd:137.1","n":1}
+{"id":"04-63bef4e5e42c","old":"每天 18:00 到 21:20，选一项活动，再约上两至四位同学。","at":"scripts/settlement/ui/AfterPages.gd:137.2","n":1}
+{"id":"04-7db0914eead7","old":"播种、收获、照料幼苗","at":"scripts/settlement/ui/BondPages.gd:8.2","n":1}
+{"id":"04-c73993b3da36","old":"水利","at":"scripts/settlement/ui/BondPages.gd:8.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-e60373b9069d","old":"浇水、水利课或安装喷灌","at":"scripts/settlement/ui/BondPages.gd:8.4","n":1}
+{"id":"04-dfb3350ac71c","old":"营造","at":"scripts/settlement/ui/BondPages.gd:8.5","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-bc46a4c402e3","old":"施工、采木或采石","at":"scripts/settlement/ui/BondPages.gd:8.6","n":1}
+{"id":"04-3ac976c116c6","old":"机械","at":"scripts/settlement/ui/BondPages.gd:9.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-59f9d33142ea","old":"机械课或持证驾驶","at":"scripts/settlement/ui/BondPages.gd:9.2","n":1}
+{"id":"04-bb89676774bb","old":"矿务","at":"scripts/settlement/ui/BondPages.gd:9.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-8ed4c3e1a5d2","old":"采矿或冶炼值守","at":"scripts/settlement/ui/BondPages.gd:9.4","n":1}
+{"id":"04-086b9e0f9f0d","old":"料理","at":"scripts/settlement/ui/BondPages.gd:9.5","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-99e2772973ca","old":"磨面和烘焙","at":"scripts/settlement/ui/BondPages.gd:9.6","n":1}
+{"id":"04-15d303776c17","old":"航务","at":"scripts/settlement/ui/BondPages.gd:9.7","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-5c1bfc9195ce","old":"航务课程、出航或补给","at":"scripts/settlement/ui/BondPages.gd:9.8","n":1}
+{"id":"04-fa60aa376b6e","old":"商贸","at":"scripts/settlement/ui/BondPages.gd:9.9","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-d25734f0a9a0","old":"集市日的下午值摊","at":"scripts/settlement/ui/BondPages.gd:9.10","n":1}
+{"id":"04-11ce592b2ccc","old":"和","at":"scripts/settlement/ui/BondPages.gd:26.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-6eddf9a48b40","old":"一起","at":"scripts/settlement/ui/BondPages.gd:26.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-e72ea8c22177","old":"信任 %d    ·    %s","at":"scripts/settlement/ui/BondPages.gd:26.3","n":1,"params":["%d","%s"]}
+{"id":"04-116ce5efb2b3","old":"闲暇时光","at":"scripts/settlement/ui/BondPages.gd:27.1","n":1}
+{"id":"04-82a8ee09c742","old":"个人研修","at":"scripts/settlement/ui/BondPages.gd:27.2","n":1}
+{"id":"04-be5cd72ca998","old":"田区委任","at":"scripts/settlement/ui/BondPages.gd:27.3","n":1}
+{"id":"04-7ef7bb19ebaa","old":"兴趣","at":"scripts/settlement/ui/BondPages.gd:33.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-25c1d6c4b86e","old":"精力 %d　心情 %d　压力 %d　谈心 %d 次","at":"scripts/settlement/ui/BondPages.gd:34.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"04-7fadd764b064","old":"想","at":"scripts/settlement/ui/BondPages.gd:36.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-72d901aaa361","old":"个人档案","at":"scripts/settlement/ui/BondPages.gd:40.1","n":1}
+{"id":"04-3415999111fd","old":"作息与预报","at":"scripts/settlement/ui/BondPages.gd:41.1","n":1}
+{"id":"04-a847b3eab303","old":"安排班次","at":"scripts/settlement/ui/BondPages.gd:42.1","n":2}
+{"id":"04-0427eaac3dd4","old":"今天想聊什么","at":"scripts/settlement/ui/BondPages.gd:45.1","n":1}
+{"id":"04-e67d766d5806","old":"谈心 15 分钟，心情 +4，压力 −3。每天一次，信任最多增加 2。","at":"scripts/settlement/ui/BondPages.gd:49.1","n":1}
+{"id":"04-f6c94b04683b","old":"只属于她的半小时","at":"scripts/settlement/ui/BondPages.gd:54.1","n":1}
+{"id":"04-b590bb590bec","old":"%s 至 %s　·　信任达到 5","at":"scripts/settlement/ui/BondPages.gd:57.1","n":1,"params":["%s","%s"]}
+{"id":"04-7afd88e74056","old":"\n现在有空，一起去吧。","at":"scripts/settlement/ui/BondPages.gd:59.3","n":1}
+{"id":"04-d5dbf221f214","old":"回忆","at":"scripts/settlement/ui/BondPages.gd:61.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-25c577b78150","old":"一起去","at":"scripts/settlement/ui/BondPages.gd:62.1","n":1}
+{"id":"04-72dd388ff6ef","old":"放学后　·　去教室赴约","at":"scripts/settlement/ui/BondPages.gd:64.1","n":1}
+{"id":"04-6081dbb3bf17","old":"她想换一班　·　听听原因","at":"scripts/settlement/ui/BondPages.gd:65.1","n":1}
+{"id":"04-bdcf570f2e5b","old":"信任 20 解锁研修，60 可负责一处田区。镇上的活动每天最多增加 6 点信任。","at":"scripts/settlement/ui/BondPages.gd:66.1","n":1}
+{"id":"04-e7206ba2bf28","old":"每人一份研修计划","at":"scripts/settlement/ui/BondPages.gd:77.1","n":1}
+{"id":"04-fbb696a43830","old":"信任达到 20 后可以选择一门学科。在三个不同的日子里完成相关工作或课程，结业额外获得 2 点经验。考证仍需本人到场。","at":"scripts/settlement/ui/BondPages.gd:78.1","n":1}
+{"id":"04-b218f4e54dfe","old":"今天已记入","at":"scripts/settlement/ui/BondPages.gd:81.1","n":1}
+{"id":"04-9d480ef7422c","old":"今天还没实作","at":"scripts/settlement/ui/BondPages.gd:81.2","n":1}
+{"id":"04-84df552ea715","old":"%s　%d / 3 天","at":"scripts/settlement/ui/BondPages.gd:82.1","n":1,"params":["%s","%d"]}
+{"id":"04-b4acce80dc21","old":"安排实作","at":"scripts/settlement/ui/BondPages.gd:84.1","n":1}
+{"id":"04-0634a52a9aea","old":"结束计划","at":"scripts/settlement/ui/BondPages.gd:85.1","n":1}
+{"id":"04-7fa09260629f","old":"  ·  %d 级","at":"scripts/settlement/ui/BondPages.gd:89.1","n":1,"params":["%d"]}
+{"id":"04-c0247c072463","old":"已结业","at":"scripts/settlement/ui/BondPages.gd:91.1","n":1}
+{"id":"04-3d12467da7ec","old":"选修","at":"scripts/settlement/ui/BondPages.gd:91.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-0bd76aeed717","old":"同伴带教","at":"scripts/settlement/ui/BondPages.gd:94.1","n":1}
+{"id":"04-c7a9e79e102a","old":"达到 4 级后，和同科的初学同伴一起工作，每天可多教一人。已带教 %d 次，跟随同伴学习 %d 次。","at":"scripts/settlement/ui/BondPages.gd:95.1","n":1,"params":["%d","%d"]}
+{"id":"04-5b1c21c79952","old":"结束本次研修","at":"scripts/settlement/ui/BondPages.gd:104.1","n":1}
+{"id":"04-d6262c4feafe","old":"当前计划的进度会清零。已取得的技能经验与证照都会保留。","at":"scripts/settlement/ui/BondPages.gd:105.1","n":1}
+{"id":"04-f0fe33cb29fb","old":"继续研修","at":"scripts/settlement/ui/BondPages.gd:106.1","n":1}
+{"id":"04-3db6463541ce","old":"确定结束","at":"scripts/settlement/ui/BondPages.gd:107.1","n":1}
+{"id":"04-920771b3e6cd","old":"自己照看的一片田","at":"scripts/settlement/ui/BondPages.gd:110.1","n":1}
+{"id":"04-118d5a5f2933","old":"信任达到 60，可以负责一个田区。本人在这里手工收播、浇水和护理时，每班可以多做两畦。仍要在班表里安排实际工作。","at":"scripts/settlement/ui/BondPages.gd:111.1","n":1}
+{"id":"04-ee6eda834a9e","old":"委任生效中","at":"scripts/settlement/ui/BondPages.gd:114.1","n":1}
+{"id":"04-8c9e2286b03c","old":"信任恢复至 60 后恢复","at":"scripts/settlement/ui/BondPages.gd:114.2","n":1}
+{"id":"04-1aa4348b9373","old":"卸任","at":"scripts/settlement/ui/BondPages.gd:116.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-47d0a6d69775","old":"还没有负责人","at":"scripts/settlement/ui/BondPages.gd:120.1","n":1}
+{"id":"04-bb244876454c","old":"正在负责","at":"scripts/settlement/ui/BondPages.gd:120.3","n":1}
+{"id":"04-5d7c6804fe7f","old":"　/　%d 畦","at":"scripts/settlement/ui/BondPages.gd:121.1","n":1,"params":["%d"]}
+{"id":"04-864fd9a9d512","old":"委任","at":"scripts/settlement/ui/BondPages.gd:122.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-1954d94836e8","old":"改任","at":"scripts/settlement/ui/BondPages.gd:122.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-00bbe5c4feed","old":"点击书盒或按 1 至 8。翻两本相同的收藏品，就留在桌上。六次以内配齐可得三星。","at":"scripts/settlement/ui/ClubEvening.gd:10.2","n":1}
+{"id":"04-1315e835eb1d","old":"按左边金色底座上的花样，把每行摆成同一种花。点击两盆交换，也可按 1 至 9。","at":"scripts/settlement/ui/ClubEvening.gd:11.2","n":1}
+{"id":"04-b061a095d91d","old":"逐格点击或按 1 至 9，顺时针转动。让井水经过全部九格，中间的水井也能转。","at":"scripts/settlement/ui/ClubEvening.gd:12.2","n":1}
+{"id":"04-0ae7e2cbc662","old":"先听和看，再按顺序点鼓或按 1 至 4 重复。答错会重放这一段，不限时。","at":"scripts/settlement/ui/ClubEvening.gd:13.2","n":1}
+{"id":"04-a4362b73aa79","old":"请重新选择活动。","at":"scripts/settlement/ui/ClubEvening.gd:58.2","n":1}
+{"id":"04-8f035e27e3c8","old":"返回活动室","at":"scripts/settlement/ui/ClubEvening.gd:83.1","n":1}
+{"id":"04-ec081e365d24","old":"木厅","at":"scripts/settlement/ui/ClubEvening.gd:93.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-cc7237ee1165","old":"帐篷","at":"scripts/settlement/ui/ClubEvening.gd:93.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-41883d4b0d29","old":"放学后　/　","at":"scripts/settlement/ui/ClubEvening.gd:94.1","n":1}
+{"id":"04-f163d5a3bca3","old":"家具 %d 件　·　%d 点　·　木料 %d","at":"scripts/settlement/ui/ClubEvening.gd:94.2","n":1,"params":["%d","%d","%d"]}
+{"id":"04-b9528565392b","old":"已收纳，可以免费放回。","at":"scripts/settlement/ui/ClubEvening.gd:113.1","n":1}
+{"id":"04-d55bb9b8ae32","old":"添置需要 ","at":"scripts/settlement/ui/ClubEvening.gd:113.2","n":1}
+{"id":"04-e792a6c4db0c","old":"正在使用，换下后可以免费摆回。","at":"scripts/settlement/ui/ClubEvening.gd:114.1","n":1}
+{"id":"04-14a79b32c3c9","old":"还没邀请她来镇上，先看看实景。","at":"scripts/settlement/ui/ClubEvening.gd:115.1","n":1}
+{"id":"04-e32cc09716e9","old":"一起参加两次聚会或完成个人邀约。已参加 %d 次。","at":"scripts/settlement/ui/ClubEvening.gd:116.1","n":1,"params":["%d"]}
+{"id":"04-ddb6c0bd81e9","old":"收起","at":"scripts/settlement/ui/ClubEvening.gd:129.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-74e031d7dc76","old":"免费放回","at":"scripts/settlement/ui/ClubEvening.gd:129.2","n":1}
+{"id":"04-355860ed9e4a","old":"添置并摆放","at":"scripts/settlement/ui/ClubEvening.gd:129.3","n":1}
+{"id":"04-eda1d8751428","old":"回到全景","at":"scripts/settlement/ui/ClubEvening.gd:131.1","n":1}
+{"id":"04-4cf0c44657f6","old":"单人试玩，不计时间和奖励","at":"scripts/settlement/ui/ClubEvening.gd:166.1","n":1}
+{"id":"04-b72095315904","old":"今晚围桌　·　收桌后经过 35 分钟","at":"scripts/settlement/ui/ClubEvening.gd:166.3","n":1}
+{"id":"04-46da608b3f85","old":"提示","at":"scripts/settlement/ui/ClubEvening.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-cea302c7e00d","old":"再听一遍","at":"scripts/settlement/ui/ClubEvening.gd:177.2","n":1}
+{"id":"04-6fe7d8dd4a36","old":"请同学完成","at":"scripts/settlement/ui/ClubEvening.gd:178.1","n":1}
+{"id":"04-643550988340","old":"看解法","at":"scripts/settlement/ui/ClubEvening.gd:178.3","n":1}
+{"id":"04-36bccb4a26f4","old":"已配对 %d / 4　·　已翻 %d 对","at":"scripts/settlement/ui/ClubEvening.gd:190.2","n":1,"params":["%d","%d"]}
+{"id":"04-31f1a6e0adab","old":"通水 %d / 9　·　转动 %d 次","at":"scripts/settlement/ui/ClubEvening.gd:191.2","n":1,"params":["%d","%d"]}
+{"id":"04-a820b55188f0","old":"已归位 %d / 9　·　交换 %d 次","at":"scripts/settlement/ui/ClubEvening.gd:195.1","n":1,"params":["%d","%d"]}
+{"id":"04-d9f5d3b0bfa6","old":"第 %d / 4 段　·　%s","at":"scripts/settlement/ui/ClubEvening.gd:198.1","n":1,"params":["%d","%s"]}
+{"id":"04-8d51001baf26","old":"听示范","at":"scripts/settlement/ui/ClubEvening.gd:198.2","n":1}
+{"id":"04-6fc6aeb43104","old":"轮到老师　%d / %d","at":"scripts/settlement/ui/ClubEvening.gd:198.3","n":1,"params":["%d","%d"]}
+{"id":"04-6f1b1a8129b7","old":"使用过提示，本轮最高两星","at":"scripts/settlement/ui/ClubEvening.gd:201.1","n":1}
+{"id":"04-de4482633a7d","old":"一段弹错可以重来","at":"scripts/settlement/ui/ClubEvening.gd:201.2","n":1}
+{"id":"04-c7643a73d860","old":"%d 次以内，独立完成得三星","at":"scripts/settlement/ui/ClubEvening.gd:201.4","n":1,"params":["%d"]}
+{"id":"04-bb235646484b","old":"按亮起的编号　","at":"scripts/settlement/ui/ClubEvening.gd:220.1","n":1}
+{"id":"04-74da175a46fa","old":"先转这一格，再看看水路。","at":"scripts/settlement/ui/ClubEvening.gd:221.2","n":1}
+{"id":"04-974808bf21ad","old":"轮到你了。按顺序点鼓，或按数字键 1、2、3、4。需要时可以再听一遍。","at":"scripts/settlement/ui/ClubEvening.gd:250.1","n":1}
+{"id":"04-2643277ff81d","old":"听示范　　","at":"scripts/settlement/ui/ClubEvening.gd:256.1","n":1}
+{"id":"04-8d1f3ecb3b6b","old":"请同学接手","at":"scripts/settlement/ui/ClubEvening.gd:271.1","n":1}
+{"id":"04-d52ea341708c","old":"看看一种解法","at":"scripts/settlement/ui/ClubEvening.gd:271.3","n":1}
+{"id":"04-be829973da5b","old":"同学会从这里继续。完成后记一星，经过 35 分钟，参加者都有基本的活动收获。","at":"scripts/settlement/ui/ClubEvening.gd:272.1","n":1}
+{"id":"04-7cce51c7b558","old":"会从当前步骤自动演示。试玩不推进时间，也不记录星数。","at":"scripts/settlement/ui/ClubEvening.gd:273.2","n":1}
+{"id":"04-b46e76688ad7","old":"我再试试","at":"scripts/settlement/ui/ClubEvening.gd:276.1","n":1}

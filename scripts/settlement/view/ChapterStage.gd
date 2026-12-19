@@ -135,6 +135,107 @@ func _party() -> void:
 		_arrange(START_ROLES[i],Vector3(-1.57+i*1.188,.026,3.442+cos(i)*.23),.19-.11*i)
 	scene_point=Vector3(.2,.5,3.747)
 
+## Rebuild the historical location from the existing 3D kit. Never depend
+## on the building still standing or the original plot being unoccupied.
+func _week_scene(props:Dictionary) -> void:
+	var scene:String=props.week
+	var people:Array=props.cast
+	_daytime=float(props.at)
+	_story_weather=props.get("weather","")
+	var center:=Club._outdoor(self,"","week")
+	# This particular memory takes place as the rain stops. Keep the wet
+	# ground and overcast sky without putting an umbrella through a face.
+	var after_rain:=scene=="SIDE_RAIN"
+	if after_rain:_rain.hide()
+	if scene=="SIDE_HOSHINO":_daytime=771.
+	var landmark:String={"OFFER_READY":"altar","OFFER_LOW":"altar","MEAL":"kitchen",
+		"WELL":"well","CAMP":"camp","SIDE_RAIN":"camp"}.get(scene,props.get("residence",""))
+	if landmark!="":
+		var model:=art.spawn(stage_props,landmark,center+Vector3(-.82,0,-2.84),.86)
+		if landmark=="altar":art.spawn(model,"heartstone",Vector3.UP*2.39)
+		if landmark=="well":art.spawn(stage_props,"water_pail",center+Vector3(-1.84,0,-.33),.85)
+		if after_rain:
+			art.spawn(stage_props,"stepping_stones",center+Vector3(-1.89,0,.73),.58)
+			_rain_pool(center)
+	else:
+		art.spawn(stage_props,"tree",center+Vector3(-2.28,0,-2.12),1.44)
+		art.spawn(stage_props,"aspen",center+Vector3(1.87,0,-3.6),1.22)
+	if scene in ["SIDE_TEAM","SIDE_AKO","SIDE_ARISU","MEAL"]:
+		art.spawn(stage_props,"farm_table",center+Vector3(-1.28,0,-1.07),.81)
+	if scene in ["SIDE_FLOWER","SIDE_HINA","SEVEN"]:
+		for i in 5:
+			art.spawn(stage_props,"meadow_daisy",center+Vector3(-1.44+i*.234,0,.82+.16*sin(i)),1.1)
+	if scene in ["SEVEN","REST","SIDE_HOSHINO"]:
+		var rock:=center+Vector3(1.49,0,1.34) if scene=="SEVEN" else center+Vector3(.04,0,-.38)
+		art.spawn(stage_props,"smooth_stone",rock)
+		if scene=="SEVEN":
+			for i in 3:art.spawn(stage_props,"wheat_bowl",rock+Vector3(.373*(i-1),.349,.09*cos(i)),.346)
+	if scene=="CAMP":_daytime=maxf(1170.,_daytime)
+	if _daytime>=1050. or _daytime<450.:
+		art.spawn(stage_props,"lantern",center+Vector3(-2.41,0,-.65))
+		var glow:=_illuminate(stage_props,center+Vector3(-1.93,2.36,1.14),Color("#FFD7A6"),5.9,0.,false)
+		glow.light_energy=.86 if _daytime>=1150. or _daytime<450. else .438
+	for i in people.size():
+		var x:float=(float(i)-float(people.size()-1)*.5)*1.143
+		var actor:=_arrange(people[i],center+Vector3(x,0,absf(x)*.209),-.312*x,1.527)
+		if actor!=null:
+			actor.set_umbrella_active(_story_weather=="rainy" and not after_rain,actor.character_profile.accent_color)
+			var pose:="read" if scene in ["SIDE_TEAM","SIDE_AKO","SIDE_ARISU"] and i==0 else ""
+			if scene=="SIDE_HOSHINO":pose="stretch"
+			if scene in ["SEVEN","REST"] and i%2==1:pose="tea"
+			if pose!="" and actor is FarmActor:actor.activity(pose,center+Vector3(0,.92,2.61))
+			if scene in ["SEVEN","CAMP","REST","SIDE_HOSHINO"] and _story_weather!="rainy":
+				var seat:=actor.position
+				if scene!="SIDE_HOSHINO":
+					var stool:=art.spawn(stage_props,"club_stool",seat-Vector3(sin(-.312*x),0,cos(-.312*x))*.147,.724)
+					stool.rotation.y=-.312*x
+				actor.position.y+=.068
+				actor._set_pose_mode("sofa_drink_tea" if pose=="tea" else "sit_sofa")
+				actor.foot_contact_shadow.hide()
+	scene_point=center+Vector3.UP*.308
+
+## A shallow patch of water below the two speakers. Only this set needs
+## screen color. Project the bank in the current shot, so a pan or a zoom
+## still puts the reflection at the characters' feet without a second camera.
+func _rain_pool(center:Vector3) -> void:
+	var pool:=MeshInstance3D.new()
+	var patch:=PlaneMesh.new()
+	patch.size=Vector2(3.66,2.56)
+	pool.name="RainPool"
+	pool.mesh=patch
+	pool.position=center+Vector3(.12,.014,1.414)
+	pool.cast_shadow=GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	var shader:=Shader.new()
+	shader.code="""
+shader_type spatial;
+render_mode unshaded, cull_disabled;
+uniform sampler2D scene : hint_screen_texture, repeat_disable, filter_linear;
+varying float shore;
+void vertex() {
+	vec4 foot = PROJECTION_MATRIX * MODELVIEW_MATRIX * vec4(0.0,0.0,-1.27,1.0);
+	shore = 0.5 + 0.5 * foot.y / foot.w;
+}
+void fragment() {
+	vec2 uv = UV * 2.0 - 1.0;
+	float edge = length(uv) + .071*sin(uv.x*8.0+uv.y*2.0) + .05*sin(uv.y*14.0+uv.x*4.0);
+	if (edge>.9) discard;
+	float phase = mod(TIME,3.6);
+	float r = length((uv-vec2(.28,-.09))*vec2(1.43,1.0));
+	float ripple = sin(54.0*r-16.0*phase)*exp(-48.0*pow(abs(r-.42*phase),2.0))*(1.0-smoothstep(.65,2.4,phase));
+	vec2 at = vec2(SCREEN_UV.x,2.0*shore-SCREEN_UV.y);
+	at.y += ripple*.009+.0015*sin(73.0*uv.y+TIME);
+	vec3 reflected = texture(scene,at).rgb;
+	float cloud = .503+.12*sin(5.1*uv.x+2.9*uv.y+.26*TIME);
+	ALBEDO=mix(reflected,vec3(.25,.55,.69),cloud)+.071*max(0.0,ripple);
+	ALBEDO+=vec3(.14,.2,.22)*smoothstep(.813,.875,edge);
+	ALPHA=.87*(1.0-smoothstep(.86,.9,edge));
+}
+"""
+	var wet:=ShaderMaterial.new()
+	wet.shader=shader
+	pool.material_override=wet
+	stage_props.add_child(pool)
+
 func _stop_pan() -> void:
 	if choreography!=null and choreography.is_valid():choreography.kill()
 	choreography=null
@@ -159,6 +260,7 @@ func start_scene(record:Dictionary) -> void:
 	match record.id:
 		"S01","S02":Keepsake.arrange(self,record.props)
 		"ST01":_first_arrival()
+		"ST02","ST03","week_main","week_side":_week_scene(record.props)
 		"ST06":_at_exam(record.props)
 		"open_class":_open_class(record.props)
 		"ST08":_on_quay(record.props)
@@ -187,7 +289,7 @@ func _speak(id:String,beat:Dictionary) -> void:
 	for name_id in cast:
 		var agent:ChibiAgent=cast[name_id]
 		if name_id!=id:agent.set_bubble("","normal")
-		if agent.book_prop!=null and active_record.id not in ["moment","outing","ST13"]:agent.book_prop.visible=false
+		if agent.book_prop!=null and active_record.id not in ["moment","outing","ST13","week_side"]:agent.book_prop.visible=false
 	if not id in cast:return
 	var actor:ChibiAgent=cast[id]
 	var mood:String=beat.get("emote","")
@@ -209,6 +311,10 @@ func scene_beat(beat:Dictionary,first:=false) -> void:
 	var actor_pos:Vector3=cast[speaking].position if speaking in cast else scene_point
 	var closeup:=actor_pos+Vector3.UP*.242
 	match active_record.id:
+		"ST02","ST03","week_main","week_side":
+			if speaking in cast and not beat.has("choices"):
+				_set_shot(closeup.lerp(scene_point,.47),4.53 if cast.size()>2 else 3.665,.321,-.096,first)
+			else:_set_shot(scene_point,4.79 if cast.size()<3 else 5.81,.38,.102,first)
 		"ST01":
 			if active_cue=="bridge_to_camp":
 				_set_shot(Vector3(5.987,.03,-1.712),12.276,.478,-.199,true)
@@ -260,6 +366,7 @@ func finish_scene() -> void:
 	_rain.show()
 	_petals.show()
 	_daytime=saved_view.time
+	_story_weather=""
 	if zone!=saved_view.zone:switch_zone(saved_view.zone)
 	_dust.visible=zone=="home"
 	_last_time_sample=-500.

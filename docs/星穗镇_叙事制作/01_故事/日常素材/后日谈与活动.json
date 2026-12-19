@@ -1,0 +1,638 @@
+{
+  "status": "仅供选段，尚未接入。原触发条件已移除，复用前按新总纲重新审核。",
+  "excerpts": [
+    {
+      "source_id": "PG_EPILOGUE_HINA",
+      "title": "后日谈 · 日奈《周四晚上的钢琴声》",
+      "variants": [
+        {
+          "source_branch": "hina_thursday_piano",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "立式钢琴流淌出完整流畅的曲子。窗外路灯照见晚归同学安静走过，没人来敲门催促。",
+              "sound": "encore"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……老师，周四晚上的这半小时，现在全镇都知道不用给我排班了。连亚子昨天路过门口，都只是悄悄把新烤的小饼干放在窗台上就走了。……我现在连回去风纪委员会处理完急件，只要想到周四傍晚还能坐回这张琴凳上，心里就一点也不觉得透支。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "琴谱架上夹着那页手写谱子《水声与热茶》。",
+              "choices": [
+                {
+                  "label": "只要我还在这座镇上，每个周四晚上的头排听众位都算我预定好了。"
+                },
+                {
+                  "label": "今年春天河水响得比去年亮，这首曲子可以再添一段副歌了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_EPILOGUE_HOSHINO",
+      "title": "后日谈 · 星野《焦糖布丁终于出锅》",
+      "variants": [
+        {
+          "source_branch": "hoshino_caramel_pudding",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "餐盘轻落桌面，两只瓷碗里颤巍巍地扣着金黄透亮、浇满琥珀色焦糖汁的小布丁，甜香一下子漫开了半间屋子。",
+              "sound": "supper"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "呜嘿~ 老师快尝一口！从第一天刚进山谷我就一直惦记着焦糖布丁，今天总算凑齐了果坊的甜汁和稳当的炉火，一连烤出五只——日奈、亚子、爱丽丝都留好了，这一只是专门给老师的头一份！",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "你知道大叔为什么现在最爱在下午烤布丁吗？因为只有心里确定“明天大家还会准时坐回这张桌子”，人才舍得花一整下午慢慢熬一勺不顶饿的甜糖呀。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "勺背轻敲焦糖壳，发出清脆的一声响。",
+              "choices": [
+                {
+                  "label": "甜而不苦，火候比河湾任何一道招牌菜都棒。以后每换一个季节都来一份吧。"
+                },
+                {
+                  "label": "桌角那颗绿纹小石子还擦得这么亮呢。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_EPILOGUE_ARISU",
+      "title": "后日谈 · 爱丽丝《冒险日志第二卷封面》",
+      "variants": [
+        {
+          "source_branch": "arisu_volume_two",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "《冒险日志·第一卷》已经鼓鼓囊囊夹满了干花、拓片与旧车票。爱丽丝把一本簇新的布面本子端正摊在游戏机旁，正认真描着第二卷的标题。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师看！第一卷叫《迷路到星穗山谷》，已经完结撒花啦！第二卷爱丽丝想换个完全不一样的名字——就叫《住在星穗镇的每一天》！而且我还打算照着这一年大家的经历，和桃井、绿一起做一盘真正能种麦子、能开船、能听大家聊天的小游戏！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "新封面的右下角留出了一块签合作人名字的方框。",
+              "choices": [
+                {
+                  "label": "那第一号试玩员的位置归我。记住，别把种地难度调得太刁钻。"
+                },
+                {
+                  "label": "我替第二卷写一句扉页寄语吧：愿每一粒新种，都等到自己的春天。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_EPILOGUE_GUESTS",
+      "title": "后日谈 · 群像《长桌新添的碗筷》",
+      "variants": [
+        {
+          "source_branch": "four_starters_intimate_town",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "河湾里依旧住着最初的那五个人，安静小巧，却在傍晚收到了一只从桥对岸寄来的大礼盒——里面塞着优香算好的账本模板、未花的果酱卷方子、白子的晨跑路线图和玛丽编的花绳。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "哈哈，虽然咱们镇子一直维持着小而暖和的四人班底，桥对岸的熟人们倒是一个没忘咱们呢。什么时候想热闹点，随时可以按同学录请她们过来串门住一阵；想继续这么安安静静过小日子，也舒服得很嘛。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "把礼盒里的贺卡一张张摆在壁炉架上。",
+              "choices": [
+                {
+                  "label": "人少有清静的好，什么时候想请新朋友来，都按我们自己的节奏。"
+                },
+                {
+                  "label": "回寄一箱星穗镇自产的果酱和麦粉过去，算给对岸老朋友的伴手礼。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_PROJ_02_ORCHARD_CELLAR",
+      "title": "跨季工程二 ·《四季果香窖藏》",
+      "variants": [
+        {
+          "source_branch": "orchard_cellar_sealed",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "木架上按颜色排起了一整排玻璃罐与纸包：春天的深红樱桃酱、夏天的明黄蜜桃罐头、秋天的琥珀苹果干，旁边还空着一格专门留给冬天的蜜橘露。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "从栽下第一棵幼苗养根、授粉、修枝，再到进林间果坊一炉炉封罐——咱们终于把星穗镇四个季节的味道，全都装进不会过期的玻璃瓶里咯。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "每一罐标签上都写着采摘日期和那天浇过水的同学名字！以后就算外面下着大雪，拧开一罐红樱果酱，就能尝回春天的阳光呀！",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "满架果香在秋日午后的木屋里轻轻散开。",
+              "choices": [
+                {
+                  "label": "挑品质最好的各留一罐封到最上层，留到除夕长桌一起开封。"
+                },
+                {
+                  "label": "余下的做成星穗镇招牌果礼盒，送去河湾商廊让更多人尝尝我们的手艺。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_PROJ_03_ACADEMY_ARCHIVE",
+      "title": "跨季工程三 ·《星穗公开课与北原六站名册》",
+      "variants": [
+        {
+          "source_branch": "academy_archive_established",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "会堂书柜里整整齐齐排起了厚实的布脊教案，每一册扉页都签着主讲人与首位结业学员的名字；旁边挂着北原各座实习站的木质铜牌。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "以前新同学刚来镇上，连怎么分轮作、怎么避开设备冲突都得从头摸索。现在只要推开会堂教案柜翻一翻前辈们的实作笔记，第一次上手就能白白多悟出一分经验——这就是真正的“学园”气象了。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……北原六站加上八门公开课，把我们跌过的跤、试出的好法子，全留给了后面的人。等八科全齐、六站都刻上名字，就能在路口立起那座「六站纪念路标」了。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "指尖拂过一排还带着油墨香的教案书脊。",
+              "choices": [
+                {
+                  "label": "慢慢把剩下的几门课和北原站点也补齐，让这只教案柜一格不空。"
+                },
+                {
+                  "label": "教案柜不锁门，以后跨岸过来串门的同学想借哪本，随时都能翻。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_01",
+      "title": "长期事件池 01 ·《桥头新设的自助鲜花摊》",
+      "variants": [
+        {
+          "source_branch": "pool_01_main",
+          "excerpt": [
+            {
+              "speaker": "arisu_maid",
+              "text": "老师快看桥头！爱丽丝把修剪花圃多出来的几枝鲜花插在水桶里，摆了块“路过随便拿一枝”的小木牌——结果刚才回来一看，花少了一半，桶边竟然多出两颗水果糖和一张手绘笑脸！",
+              "action": "cheer"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……有一枝是我拿的，放在琴架上了。水果糖不是我放的——大概是顺桥过来串门的同学吧。这种不用标价的交换，很像星穗镇。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "水桶边压着那张画着小太阳的谢卡。",
+              "choices": [
+                {
+                  "label": "给这只小木桶加个遮阳小棚吧，以后每换一季就插当季的花。"
+                },
+                {
+                  "label": "在桶边也压一张回复纸条：欢迎常来河湾坐坐。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_02",
+      "title": "长期事件池 02 ·《烤坏半边的歪面包》",
+      "variants": [
+        {
+          "source_branch": "pool_02_main",
+          "excerpt": [
+            {
+              "speaker": "hoshino",
+              "text": "哎呀，今天下午试烤大麦新配方时，大叔一时看云走了神，出炉的面包鼓歪了半个身子——卖相肯定过不了亚子商廊质检咯。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "……确实不能装箱出货。不过刚才我掰了一小角尝过，歪出来的那块烤得格外脆！……咳，要是没地方处理的话，正好配我下午那杯红茶，别浪费了。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "热乎乎的歪面包冒着浓烈麦香。",
+              "choices": [
+                {
+                  "label": "最脆的角大家当场分掉，剩下的切块泡今晚的胡萝卜浓汤。"
+                },
+                {
+                  "label": "亚子既然夸它配红茶刚好，那这半块就专供你的窗边十分钟吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_03",
+      "title": "长期事件池 03 ·《暴雨后的旧河床小化石》",
+      "variants": [
+        {
+          "source_branch": "pool_03_main",
+          "excerpt": [
+            {
+              "speaker": "arisu_maid",
+              "text": "雨把河岸冲出一块带着小小螺旋贝壳印子的石头！原来好多好多年以前，连咱们现在种麦子的河湾底下，也是一片浅海呀！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "沧海桑田原来就是这么一回事嘛。以前游鱼的地方现在长出了麦穗，以后咱们留下的故事也会变成这片土的一部分咯。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "细雨落在螺旋贝纹上，泛起深青光泽。",
+              "choices": [
+                {
+                  "label": "洗干净摆进活动室展示架吧，给以后读故事配对添一张新卡片。"
+                },
+                {
+                  "label": "拓下它的花纹，石头放回桥墩边，让它继续听河水声。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_04",
+      "title": "长期事件池 04 ·《晴天下午的河岸无班茶会》",
+      "variants": [
+        {
+          "source_branch": "pool_04_main",
+          "excerpt": [
+            {
+              "speaker": "ako_dress",
+              "text": "今天阳光刚好、风也不大，我按空白页上写好的约定，把藤荫茶桌搬到树影底下了！红茶泡了满满一大壶，没带账本，也没带铅笔。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……难得看见亚子双手空空地坐到树荫下。茶色很透，闻起来一点都不涩。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "树影在茶杯表面轻轻晃动。",
+              "choices": [
+                {
+                  "label": "这壶茶泡得比书屋里还香，看来没带账本确实发挥更好。"
+                },
+                {
+                  "label": "以后每逢天气最好的一天，都照今天这样搬茶桌出来歇半下午吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_05",
+      "title": "长期事件池 05 ·《长椅底下的彩蛋纸条》",
+      "variants": [
+        {
+          "source_branch": "pool_05_main",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚散步坐上河湾长椅，手指无意间摸到椅板下缘粘着一只折成星星的小纸条。展开一看，上面工整写着：「恭喜发现隐藏长椅！此刻风速舒适，建议抬头数三朵云，明天运气加一！」",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "呀，老师居然真摸到第三号长椅的纸条啦！而且刚刚我路过第一号长椅时，发现有人在我的纸条底下又补写了一行「云数完了，汤快烧开了，早点回家」——肯定是星野前辈干的！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "纸条空白处刚好还能再添一句。",
+              "choices": [
+                {
+                  "label": "添一句「今天也辛苦了，坐满五分钟再走」，原样折回椅板下。"
+                },
+                {
+                  "label": "照纸条写的，先抬头把三朵云认真数完再起身。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_06",
+      "title": "长期事件池 06 ·《教案柜里夹进的批注》",
+      "variants": [
+        {
+          "source_branch": "pool_06_main",
+          "excerpt": [
+            {
+              "speaker": "hina_dress",
+              "text": "……老师，刚才整理教案柜，发现《水利入门》和《农机排程》两本笔记空白边上，多出几行不同笔迹的铅笔小注——有夸图示清楚的，还有人帮忙补了一句“雨天别忘先查温室不接雨”。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "以前写手册总觉得得由一个人一字不差定稿。现在看着越来越多同学把各自踩过的坑添到页边，这柜子反倒像活过来了一样。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "翻开满是铅笔批注的旧笔记，字迹各异却都很认真。",
+              "choices": [
+                {
+                  "label": "在书柜门上贴张小条吧：欢迎所有借阅者把新发现直接写在页边。"
+                },
+                {
+                  "label": "我也往扉页补一句老师的心得：排班表空一格，比排满十格走得更远。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_07",
+      "title": "长期事件池 07 ·《长风天的磨坊比赛》",
+      "variants": [
+        {
+          "source_branch": "pool_07_main",
+          "excerpt": [
+            {
+              "speaker": "arisu_maid",
+              "text": "今天挂长风不能出远海，可山风磨坊的叶片转得呼呼响，一口气比平常多磨出好几袋白面粉！脸颊上全沾满面霜啦！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "不能出海的日子，就该让风替咱们干活嘛。老师快躲远半步，不然这阵山风一卷，你头发也得变白胡子老爷爷咯。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "漫天长风裹着扑鼻新麦面香。",
+              "choices": [
+                {
+                  "label": "趁面粉新鲜，明天让烘焙炉坊多烘两炉甜面包分给大家。"
+                },
+                {
+                  "label": "先别急着炫耀战绩，爱丽丝鼻尖上挂着一团大面粉呢。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_POOL_08",
+      "title": "长期事件池 08 ·《雪夜壁炉与常青徽记》",
+      "variants": [
+        {
+          "source_branch": "pool_08_evergreen_handoff",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "晚灯底下，这本记满第二年零碎趣事的《常青录》已经翻到了厚厚的后半本——桥头花桶、烤歪的脆面包、贝壳小石、树荫红茶与长椅纸条，每一页都沾着不同的风声。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……往后就算不再每天冒出意料之外的新事件，星穗镇也已经足够热闹了。想种一茬新果树、想搬动一排房子、或者只是下班回来和谁坐下来喝一杯茶，我们一直都在这里。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "而且以后每逢入镇周年日，我都会按这一年真实种出的收成、造出的屋子和到港的船，替老师印一份绝不重样的《星穗周年年报》。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "合上温热的茶盖，抬头看着这间熟悉的屋子。",
+              "choices": [
+                {
+                  "label": "只要这盏灯还亮着，我随时都会回来转转、看看大家。"
+                },
+                {
+                  "label": "偶尔翻翻镇志回看刚来那天，大概还是会笑出声吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_SUMMER_02",
+      "title": "通关后 · 夏（下）《骤雨里的瓜棚与冰汤》",
+      "variants": [
+        {
+          "source_branch": "summer_gale_calm_teamwork",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "夏末午后，一阵又急又密的阵雨忽然扫过河湾。要是放在第一年，大家早该手忙脚乱满地找蓑衣了——可今天老师刚推开门，四个人已经各自把事妥妥办完，正擦着头发围坐桌边。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……外面的排水沟我已经提前掀开盖板了，积水不会泡烂根菜，雨桶也接得满满当当。老师不用冒雨再出去巡了。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "码头那边我趁风起前就通知推迟了非紧急船期，架黄瓜和架葡萄的竹竿也绑了双结——而且因为提前铺过石板路，大家跑回屋里连鞋底都没沾多少泥。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "温室里的番茄隔着玻璃听雨声特别好玩！爱丽丝还顺手把晾在廊下的种子袋全搬进干柜子里啦！",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "所以老师眼下唯一的工作，就是坐下来喝一碗刚镇好的清甜绿豆冬瓜汤——顺便听听窗外这场白捡的免费大浇水。怎么样，这帮学生是不是早就能替您遮风挡雨咯？",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "窗外雨点打在屋檐上沙沙作响，屋里却干爽明亮。",
+              "choices": [
+                {
+                  "label": "确实比我第一年手忙脚乱强多了。那这半下午我就真放手，陪大家听雨喝汤。"
+                },
+                {
+                  "label": "这场雨替全镇省下不少浇水班，明天晴了正好用来准备河灯会展位。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_SUMMER_03",
+      "title": "通关后 · 夏（末）《停电半小时与漂流木夜市》",
+      "variants": [
+        {
+          "source_branch": "summer_blackout_driftwood_night",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "盛夏闷热的傍晚，码头和广场主灯线因潮气跳闸，整条河岸忽然暗下来半分钟，紧接着一片满天繁星落进了河水里。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "别慌！我查过配电盒了，只是海风潮气触发了防漏电跳闸，晾干绝缘套大概需要半个小时。……咦，怎么谁也没催我抢修？",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "哈哈，好不容易全镇一起关回大灯嘛！大叔顺手把下午从沙滩捡的白漂流木码成了凉茶台，还冰了一盆薄荷酸梅汤——就趁这半小时办场“无灯星空小集”，岂不美哉？",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……没有路灯晃眼，连远海航标和河面碎星都比平时亮了一倍。老师，你今天也不用盯着工期表了，挑一盏小提灯陪我们坐满这半小时吧。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "夏夜虫鸣清亮，手里的薄荷冰杯外壁挂满细水珠。",
+              "choices": [
+                {
+                  "label": "合闸的事不急，咱们就伴着星光把这盆薄荷凉茶喝透，顺便把漂亮漂流木挑出来做秋展木牌。"
+                },
+                {
+                  "label": "以后每年盛夏河灯会前夜，咱们都定个“熄灯半小时看星夜”，留给所有住在镇上的人。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "半小时后主灯重新亮起，河面却已飘满笑声与纸船。意外早已吓不到这座成熟的小镇，反而成了大家最舍不得忘的一晚。",
+              "sound": "celebration_chime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PG_AUTUMN_02",
+      "title": "通关后 · 秋（下）《讲台换了人》",
+      "variants": [
+        {
+          "source_branch": "students_on_podium",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "秋阳斜穿教室木窗。今天站在黑板前写粉笔字的不是老师——爱丽丝画着轮作养地示意，亚子在角落补上建材尺寸，日奈示范支渠水位，星野拿着面包配方当教具。老师被她们一致按在了最后一排当听众。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "所以记住啦，万一傍晚忘了浇水，晚上补浇的水会好好留给明天，绝对不要慌张删档哦——嗯，爱丽丝的农艺第一课讲完啦！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "接下来换我讲选址通风与门口留路……咳，坐在最后一排的那位旁听生，请不要露出那么欣慰的笑，弄得我粉笔都要拿不稳了。",
+              "action": "react"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……一年前，还是老师手把手教我们收下第一畦麦子。现在轮到我们把这一屋子本事写成教案，传给后面来的同伴了。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "最后一排课桌微微发暖，黑板上密密麻麻全是她们的笔迹。",
+              "choices": [
+                {
+                  "label": "给四位主讲人鼓掌。我这个旁听生，今天真的学到不少新东西。"
+                },
+                {
+                  "label": "举手提问：听完这么多干货，今晚的晚饭能不能加一道焦糖甜点？"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

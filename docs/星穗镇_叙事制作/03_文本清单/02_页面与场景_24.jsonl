@@ -1,0 +1,110 @@
+{"id":"02-80409ceb68c2","old":"便当 %d 份","at":"scripts/settlement/ui/SeaPages.gd:242.1","n":1,"params":["%d"]}
+{"id":"02-ebb7f4ba6b5c","old":"补给　","at":"scripts/settlement/ui/SeaPages.gd:243.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3b2ded198e45","old":"改用","at":"scripts/settlement/ui/SeaPages.gd:244.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8218e4b0d831","old":"食堂小灶制作　·　现有便当 %d 份","at":"scripts/settlement/ui/SeaPages.gd:245.1","n":1,"params":["%d"]}
+{"id":"02-93ec16061c00","old":"同行补给　","at":"scripts/settlement/ui/SeaPages.gd:246.1","n":1}
+{"id":"02-ff960be739f4","old":"已装","at":"scripts/settlement/ui/SeaPages.gd:253.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-2dcaf4666faf","old":"带上","at":"scripts/settlement/ui/SeaPages.gd:253.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e0149bcddc79","old":"要带的货　","at":"scripts/settlement/ui/SeaPages.gd:254.2","n":1}
+{"id":"02-7cd3c3e8e515","old":"不带建材","at":"scripts/settlement/ui/SeaPages.gd:260.2","n":1}
+{"id":"02-4bb93f25f441","old":"长风天暂不远航，请改期","at":"scripts/settlement/ui/SeaPages.gd:269.2","n":1}
+{"id":"02-493794e83568","old":"长风天会自动停航并全额退还补给。","at":"scripts/settlement/ui/SeaPages.gd:272.1","n":1}
+{"id":"02-473beca0981a","old":"已占 %d / %d 个舱位　·　出航扣除　%s","at":"scripts/settlement/ui/SeaPages.gd:273.1","n":1,"params":["%d","%d","%s"]}
+{"id":"02-b2175345dc77","old":"返回航图","at":"scripts/settlement/ui/SeaPages.gd:274.1","n":1}
+{"id":"02-95f1865712c4","old":"共用一船　·　定期检查","at":"scripts/settlement/ui/SeaPages.gd:297.2","n":1}
+{"id":"02-e98bb685ea03","old":"分岛仓与栈桥","at":"scripts/settlement/ui/SeaPages.gd:304.1","n":1}
+{"id":"02-da074c8ccc6a","old":"完成会堂，接下「第二个家」，把物资运去已修复的岛。地契附送四畦，建仓后可开通补给线。","at":"scripts/settlement/ui/SeaPages.gd:304.2","n":1}
+{"id":"02-92190f435472","old":"去公共工程","at":"scripts/settlement/ui/SeaPages.gd:305.1","n":1}
+{"id":"02-376fd52d4cb7","old":"所有驻点　%d / %d","at":"scripts/settlement/ui/SeaPages.gd:316.1","n":1,"params":["%d","%d"]}
+{"id":"02-346b8c80873a","old":"　·　海边农场","at":"scripts/settlement/ui/SeaPages.gd:319.1","n":1}
+{"id":"02-3a0429bc199c","old":"%s 田况　·　自动浇灌 %d 畦，缺水 %d 畦。","at":"scripts/settlement/ui/SeaPages.gd:323.1","n":1,"params":["%s","%d","%d"]}
+{"id":"02-8371af3d811e","old":"岛上已有临时存放处，可手动运回作物。建好分岛仓与栈桥，驻点粮仓增至 120 份，并开启定期集货。","at":"scripts/settlement/ui/SeaPages.gd:325.1","n":1}
+{"id":"02-55c036e3a8eb","old":"分岛仓立项","at":"scripts/settlement/ui/SeaPages.gd:326.1","n":1}
+{"id":"02-3bad4941374f","old":"待运　","at":"scripts/settlement/ui/SeaPages.gd:329.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a34e1896240b","old":"等待集货","at":"scripts/settlement/ui/SeaPages.gd:329.2","n":1}
+{"id":"02-a0ffb4ec6fe2","old":"　·　已送达 %d 次","at":"scripts/settlement/ui/SeaPages.gd:329.3","n":1,"params":["%d"]}
+{"id":"02-7446be3ccda8","old":"分岛仓已收纳，库存保留。下次登岛请在布置页放回仓库。","at":"scripts/settlement/ui/SeaPages.gd:330.1","n":1}
+{"id":"02-91b2f8a2da9f","old":"本岛集货站图纸","at":"scripts/settlement/ui/SeaPages.gd:333.1","n":1}
+{"id":"02-6be7d8988f96","old":"每班最多 %d 件　·　启航消耗 %d 份同种原粮","at":"scripts/settlement/ui/SeaPages.gd:341.1","n":1,"params":["%d","%d"]}
+{"id":"02-cec489e6f0fc","old":"　候补 ","at":"scripts/settlement/ui/SeaPages.gd:343.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5acf5750f88f","old":"领航员 ","at":"scripts/settlement/ui/SeaPages.gd:344.1","n":1}
+{"id":"02-4923dd934caf","old":"　下次 ","at":"scripts/settlement/ui/SeaPages.gd:344.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-837991035eab","old":"　满 %d 件起运　·　%s优先","at":"scripts/settlement/ui/SeaPages.gd:344.3","n":1,"params":["%d","%s"]}
+{"id":"02-4e7bce7b1cee","old":"停止此线","at":"scripts/settlement/ui/SeaPages.gd:345.1","n":1}
+{"id":"02-5e22ac840fdf","old":"复查间隔","at":"scripts/settlement/ui/SeaPages.gd:348.1","n":1}
+{"id":"02-c83900a8c29a","old":"查看轮航顺序","at":"scripts/settlement/ui/SeaPages.gd:355.1","n":1}
+{"id":"02-e51a787ad468","old":"起运下限","at":"scripts/settlement/ui/SeaPages.gd:357.1","n":1}
+{"id":"02-bdc0cd21954f","old":"%d 件","at":"scripts/settlement/ui/SeaPages.gd:359.1","n":1,"params":["%d"]}
+{"id":"02-e845a71811e7","old":"粮食优先","at":"scripts/settlement/ui/SeaPages.gd:362.1","n":1}
+{"id":"02-76b38c25a2a0","old":"建材优先","at":"scripts/settlement/ui/SeaPages.gd:362.3","n":1}
+{"id":"02-b9456796f757","old":"当前可发运 %d 件。每 %d 天复查，未达下限就留仓。预约优先，船忙时次晨重试。","at":"scripts/settlement/ui/SeaPages.gd:364.1","n":1,"params":["%d","%d"]}
+{"id":"02-26f07447072b","old":"候补只在主领航员缺席、过累或已有安排时接班，两位同学都须持证。","at":"scripts/settlement/ui/SeaPages.gd:365.1","n":1}
+{"id":"02-abdd62b4711f","old":"　·　持领航证　·　占用两班","at":"scripts/settlement/ui/SeaPages.gd:372.1","n":1}
+{"id":"02-726e6bf28535","old":"撤下候补","at":"scripts/settlement/ui/SeaPages.gd:375.1","n":1}
+{"id":"02-2fd9b69ed0ff","old":"设为候补","at":"scripts/settlement/ui/SeaPages.gd:375.2","n":1}
+{"id":"02-9fb2a6213caa","old":"应用新安排","at":"scripts/settlement/ui/SeaPages.gd:376.1","n":1}
+{"id":"02-022bb95d3d49","old":"明天起定期发船","at":"scripts/settlement/ui/SeaPages.gd:376.2","n":1}
+{"id":"02-69af21c2b824","old":"还没有同学取得领航证，先安排航务课程。","at":"scripts/settlement/ui/SeaPages.gd:377.1","n":1}
+{"id":"02-3c4f2f8bc6cb","old":"安排航务课程","at":"scripts/settlement/ui/SeaPages.gd:378.1","n":1}
+{"id":"02-ce35125bd422","old":"本岛留守日报","at":"scripts/settlement/ui/SeaPages.gd:398.1","n":1}
+{"id":"02-b21e5c62b066","old":"。正在前往或停靠 ","at":"scripts/settlement/ui/SeaPages.gd:399.2","n":1}
+{"id":"02-82e6261f8274","old":"在家里的同学","at":"scripts/settlement/ui/SeaPages.gd:400.1","n":1}
+{"id":"02-ac84d64bebae","old":"现在还没有生产记录。","at":"scripts/settlement/ui/SeaPages.gd:415.1","n":1}
+{"id":"02-6c81f588d8ee","old":"调整未来班表","at":"scripts/settlement/ui/SeaPages.gd:417.1","n":1}
+{"id":"02-54796433ebd3","old":"回到同行人身边","at":"scripts/settlement/ui/SeaPages.gd:418.1","n":1}
+{"id":"02-423495deacf0","old":"   /   岸上工作","at":"scripts/settlement/ui/SeaPages.gd:425.1","n":1}
+{"id":"02-a946c10f0f5b","old":"同行","at":"scripts/settlement/ui/SeaPages.gd:425.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2551f8d97989","old":"修复","at":"scripts/settlement/ui/SeaPages.gd:426.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-f5442cef745f","old":"每趟同行同学可以做一项岸上工程。采集特产不占用这次机会。","at":"scripts/settlement/ui/SeaPages.gd:427.1","n":1}
+{"id":"02-2598b703b3a8","old":"本趟带来了委托物资　","at":"scripts/settlement/ui/SeaPages.gd:429.1","n":1}
+{"id":"02-a13d72ccfd57","old":"交付岸上委托","at":"scripts/settlement/ui/SeaPages.gd:430.1","n":1}
+{"id":"02-6c1d985ec892","old":"海边农场","at":"scripts/settlement/ui/SeaPages.gd:433.1","n":4}
+{"id":"02-c1f8ba51cc20","old":"岛仓装货","at":"scripts/settlement/ui/SeaPages.gd:435.1","n":1}
+{"id":"02-17d8affd772a","old":"返回岛上","at":"scripts/settlement/ui/SeaPages.gd:438.2","n":1}
+{"id":"02-3c98cf0bc696","old":"签好地契了。四个田框已经放好，离岛前记得浇水。","at":"scripts/settlement/ui/SeaPages.gd:449.1","n":1}
+{"id":"02-9f397664dca2","old":"　群岛航图","at":"scripts/settlement/ui/SeaPages.gd:476.1","n":1}
+{"id":"02-f5ce5dee23c9","old":"潮滩","at":"scripts/settlement/ui/SeaPages.gd:480.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6fe6d14fae32","old":"回河湾","at":"scripts/settlement/ui/SeaPages.gd:482.1","n":1}
+{"id":"02-7857221100f6","old":"点击一座岛查看航程和特产。修复一座岛后，航图会再标出三处。","at":"scripts/settlement/ui/SeaPages.gd:491.1","n":1}
+{"id":"02-0aa6cc276236","old":"只在本季出现，采得的海玻璃可以带到船坞改装。","at":"scripts/settlement/ui/SeaPages.gd:492.1","n":1}
+{"id":"02-4df62b31c50e","old":"选择一座岛，查看靠岸时间、船舱和同行人。","at":"scripts/settlement/ui/SeaPages.gd:493.1","n":1}
+{"id":"02-a4f304b390a9","old":"正在返航","at":"scripts/settlement/ui/SeaPages.gd:503.1","n":1}
+{"id":"02-76f554c1cdf5","old":"前往 ","at":"scripts/settlement/ui/SeaPages.gd:503.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2e5518f8a76d","old":"留守日报","at":"scripts/settlement/ui/SeaPages.gd:514.1","n":2}
+{"id":"02-aa5e1c98de77","old":"同行　","at":"scripts/settlement/ui/SeaPages.gd:521.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-33f20deb1836","old":"在海上","at":"scripts/settlement/ui/SeaPages.gd:525.1","n":1}
+{"id":"02-4004074fef9f","old":"航行期间可以查看本岛工作日报，修改未来班表。","at":"scripts/settlement/ui/SeaPages.gd:527.1","n":1}
+{"id":"02-3fd503c2926d","old":"安排留守同学","at":"scripts/settlement/ui/SeaPages.gd:528.1","n":1}
+{"id":"02-d3db611c383c","old":"抵达 ","at":"scripts/settlement/ui/SeaPages.gd:529.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-341cef9c71de","old":"靠岸回镇","at":"scripts/settlement/ui/SeaPages.gd:529.3","n":1}
+{"id":"02-b6b865b8710f","old":"本次工程已完成。 ","at":"scripts/settlement/ui/SeaPages.gd:533.1","n":1}
+{"id":"02-b28d1e1e3d1b","old":"船舱　","at":"scripts/settlement/ui/SeaPages.gd:533.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e6cb7c842146","old":"特产　","at":"scripts/settlement/ui/SeaPages.gd:533.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2d37d29d5cb6","old":"岸上工作","at":"scripts/settlement/ui/SeaPages.gd:534.1","n":1}
+{"id":"02-a633d9c9876b","old":"采集","at":"scripts/settlement/ui/SeaPages.gd:537.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f61c91dfacc9","old":"已装船","at":"scripts/settlement/ui/SeaPages.gd:537.2","n":1}
+{"id":"02-9c33ec8e332e","old":"勘探小径","at":"scripts/settlement/ui/SeaPages.gd:539.1","n":1}
+{"id":"02-0bbc7d543763","old":"扎营","at":"scripts/settlement/ui/SeaPages.gd:543.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0b71ee68f4c6","old":" 返航  ›","at":"scripts/settlement/ui/SeaPages.gd:545.4","n":1}
+{"id":"02-c1f0d55c0ffe","old":"已放田框 %d / %d　·　成熟 %d　·　缺水 %d　·　存粮 %d / %d","at":"scripts/settlement/ui/SeaPages.gd:571.1","n":1,"params":["%d","%d","%d","%d","%d","%d"]}
+{"id":"02-cacc9227f967","old":"　·　勘探小径","at":"scripts/settlement/ui/SeaPages.gd:615.1","n":1}
+{"id":"02-f918d903aadf","old":"距离返航 %d 分钟。同行学生实地往返，耗用岛上时间，不占岸上工程名额。采集点每七天恢复。","at":"scripts/settlement/ui/SeaPages.gd:616.1","n":1,"params":["%d"]}
+{"id":"02-2c3ebf153dfa","old":"这处浅滩在 ","at":"scripts/settlement/ui/SeaPages.gd:617.2","n":1}
+{"id":"02-f1db45b78fcf","old":" 结束后消失，带回的物资和笔记保留。","at":"scripts/settlement/ui/SeaPages.gd:617.3","n":1}
+{"id":"02-1ed8f15c4c6a","old":"%d  %s　·　单程 %.1f 米","at":"scripts/settlement/ui/SeaPages.gd:624.1","n":1,"params":["%d","%s","%.1f"]}
+{"id":"02-b73a3021e158","old":"出发","at":"scripts/settlement/ui/SeaPages.gd:626.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-ed67e8a6a31b","old":"本次见闻　","at":"scripts/settlement/ui/SeaPages.gd:627.2","n":1}
+{"id":"02-b6145d7985f8","old":"扎营过夜","at":"scripts/settlement/ui/SeaPages.gd:628.1","n":1}
+{"id":"02-f197bcfd605c","old":"回到岛上","at":"scripts/settlement/ui/SeaPages.gd:629.1","n":1}
+{"id":"02-e556dec3f2d1","old":"海玻璃 %d 片","at":"scripts/settlement/ui/SeaPages.gd:641.2","n":1,"params":["%d"]}
+{"id":"02-00e51995e377","old":"货舱和观潮镜","at":"scripts/settlement/ui/SeaPages.gd:642.1","n":1}
+{"id":"02-7073a9c2bac1","old":"在近海修复一处设施后，航图会标出本季的两处潮滩。可在潮滩采集或走小径寻找海玻璃。","at":"scripts/settlement/ui/SeaPages.gd:642.2","n":1}
+{"id":"02-6ce5cdc7f00f","old":"已装好","at":"scripts/settlement/ui/SeaPages.gd:647.1","n":1}
+{"id":"02-9ac71340a3e6","old":"安装","at":"scripts/settlement/ui/SeaPages.gd:649.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-0a53f6eb4395","old":"等返航后再安装","at":"scripts/settlement/ui/SeaPages.gd:651.1","n":1}
+{"id":"02-6e99bb3dc942","old":"回码头","at":"scripts/settlement/ui/SeaPages.gd:652.1","n":1}
+{"id":"02-0cb9bc0a5a52","old":"看看潮滩","at":"scripts/settlement/ui/SeaPages.gd:653.1","n":1}
+{"id":"02-06937e3ac039","old":"四季篇","at":"scripts/settlement/ui/SeasonUI.gd:118.2","n":1}
+{"id":"02-e0e1e223184a","old":"完成","at":"scripts/settlement/ui/SeasonUI.gd:120.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c2a5960998e4","old":"镇务手册","at":"scripts/settlement/ui/SeasonUI.gd:124.1","n":1}
+{"id":"02-37d491338a6f","old":"已经可以自由经营","at":"scripts/settlement/ui/SeasonUI.gd:131.2","n":1}

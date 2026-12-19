@@ -240,6 +240,10 @@ func _approve(plan:Array) -> void:
 
 func _checklist() -> void:
 	h.paragraph("按自己的节奏来。做完一件就会记在这里，跨天也会保留记录。")
+	var tip:=Guide.week_tip(t)
+	if tip:
+		var suggestion=h.inline_item(h.body,tip.title,tip.text,tip.icon,U.CUSTARD,56)
+		U.button(suggestion,"前往",h.visit_ui.bind(tip.action,tip.args),U.PAPER,73,36,14)
 	var steps:=Guide.milestones(t)
 	for item in steps:
 		var card=h.inline_item(h.body,item[0],item[1],item[3],U.MINT if item[2] else U.SOFT,56)

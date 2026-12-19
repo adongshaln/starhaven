@@ -1,0 +1,110 @@
+{"id":"01-9bb96d8b53e0","old":"从麦田带回第一份粮","at":"scripts/settlement/FirstSteps.gd:12.1","n":1}
+{"id":"01-92ace72a8d68","old":"点金色麦穗，或把光标移到田上看下一步。","at":"scripts/settlement/FirstSteps.gd:12.2","n":2}
+{"id":"01-8f22aa7a2d0d","old":"让祭坛亮起来","at":"scripts/settlement/FirstSteps.gd:13.1","n":1}
+{"id":"01-e35c96888a1f","old":"选一份收成献上，点数能用来建设和买种。","at":"scripts/settlement/FirstSteps.gd:13.2","n":2}
+{"id":"01-7e5171d78dfb","old":"大家都有一碗汤","at":"scripts/settlement/FirstSteps.gd:14.1","n":1}
+{"id":"01-7062ae5bcfde","old":"改建篝火，再用两份同种收成备好第一锅饭。","at":"scripts/settlement/FirstSteps.gd:14.2","n":1}
+{"id":"01-9f7c3b55ad91","old":"给河湾引水","at":"scripts/settlement/FirstSteps.gd:15.1","n":1}
+{"id":"01-b24c5acb5829","old":"备好 90 点、4 木料。建井需一位同学施工一班。","at":"scripts/settlement/FirstSteps.gd:15.2","n":1}
+{"id":"01-c17a2635f473","old":"在北原开第一块田","at":"scripts/settlement/FirstSteps.gd:16.1","n":1}
+{"id":"01-48c893a42c1e","old":"可直接开出十六畦，或先整地再自己圈田。仓库和人手紧张时先种一行。","at":"scripts/settlement/FirstSteps.gd:16.2","n":1}
+{"id":"01-3b198b9f8d0e","old":"收一畦","at":"scripts/settlement/FirstSteps.gd:63.1","n":1}
+{"id":"01-f414fbfc5992","old":"点金色麦穗收粮。首班可先安排。","at":"scripts/settlement/FirstSteps.gd:64.1","n":1}
+{"id":"01-618610ed70bf","old":"收成可以留作晚餐，也能去祭坛换点数。","at":"scripts/settlement/FirstSteps.gd:64.3","n":1}
+{"id":"01-f1567b7d06af","old":"试种田在等水","at":"scripts/settlement/FirstSteps.gd:66.1","n":1}
+{"id":"01-fafce389b450","old":"给这一畦浇水","at":"scripts/settlement/FirstSteps.gd:66.2","n":1}
+{"id":"01-d426128ee737","old":"浅色土还干着。点幼苗浇水，试种麦半小时后成熟。","at":"scripts/settlement/FirstSteps.gd:67.1","n":1}
+{"id":"01-a88e9eb7d619","old":"18 点前让土壤湿润。错过只会晚熟，作物还在。","at":"scripts/settlement/FirstSteps.gd:67.2","n":1}
+{"id":"01-e2fbbc6b4ca6","old":"补种明天的小麦","at":"scripts/settlement/FirstSteps.gd:70.1","n":1}
+{"id":"01-06ba3b3d15a1","old":"小麦可以免费留种。播下后再浇水，明早会有收成。","at":"scripts/settlement/FirstSteps.gd:71.1","n":1}
+{"id":"01-6b3b817462b6","old":"小麦","at":"scripts/settlement/FirstSteps.gd:72.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-577186d796c1","old":"麦子熟了","at":"scripts/settlement/FirstSteps.gd:72.4","n":1}
+{"id":"01-c32843e6bba1","old":"第一次献祭","at":"scripts/settlement/FirstSteps.gd:92.1","n":1}
+{"id":"01-c5efe77dcb7f","old":"给祭坛送%s","at":"scripts/settlement/FirstSteps.gd:92.3","n":1,"params":["%s"]}
+{"id":"01-f815c14931d1","old":"献上 %d 份%s，换 %d 点。","at":"scripts/settlement/FirstSteps.gd:93.1","n":1,"params":["%d","%s","%d"]}
+{"id":"01-54316b85fb5d","old":"留下晚饭用的粮。","at":"scripts/settlement/FirstSteps.gd:94.1","n":1}
+{"id":"01-0c9fdaa2aadc","old":"食堂需要 30 点。","at":"scripts/settlement/FirstSteps.gd:95.2","n":1}
+{"id":"01-efdba434102e","old":"等到清晨","at":"scripts/settlement/FirstSteps.gd:99.1","n":1}
+{"id":"01-8be4362cfcfb","old":"6 点同学们会起床，可以安排上午班。","at":"scripts/settlement/FirstSteps.gd:99.2","n":1}
+{"id":"01-738982cede80","old":"等到 ","at":"scripts/settlement/FirstSteps.gd:104.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"01-cf76ed4e8bfd","old":" 收工","at":"scripts/settlement/FirstSteps.gd:104.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-16ec826febd1","old":"已有同学接班。可以去做别的，也可直接跳到收工。","at":"scripts/settlement/FirstSteps.gd:104.4","n":1}
+{"id":"01-bdfef8da9b3d","old":"休息到清晨","at":"scripts/settlement/FirstSteps.gd:105.1","n":2}
+{"id":"01-fd81c14f7e76","old":"湿润的田地在午夜生长，明早可以继续耕种。","at":"scripts/settlement/FirstSteps.gd:105.3","n":1}
+{"id":"01-7320f02d6e5f","old":"工程已排上班，明天开工。","at":"scripts/settlement/FirstSteps.gd:112.1","n":1}
+{"id":"01-932bfb4de735","old":"等","at":"scripts/settlement/FirstSteps.gd:113.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-2cd1d5a12d96","old":"完工","at":"scripts/settlement/FirstSteps.gd:113.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-6300b925fba6","old":"同学已接下施工。可以先照料农田，或等到 ","at":"scripts/settlement/FirstSteps.gd:113.3","n":1}
+{"id":"01-26c5e848da62","old":"给工程派人","at":"scripts/settlement/FirstSteps.gd:114.1","n":1}
+{"id":"01-610a526cbfee","old":"%s还需 %d 人班。选一个空班安排施工。","at":"scripts/settlement/FirstSteps.gd:114.2","n":1,"params":["%s","%d"]}
+{"id":"01-b440a6157590","old":"重新找块地","at":"scripts/settlement/FirstSteps.gd:149.1","n":1}
+{"id":"01-b1b42da875aa","old":"田框都收起了。可放回旧田框、另选空地，或借公田免费种麦。","at":"scripts/settlement/FirstSteps.gd:149.2","n":1}
+{"id":"01-54446e4e6c3d","old":"篝火旁的空地","at":"scripts/settlement/FirstSteps.gd:155.1","n":1}
+{"id":"01-b728999894ac","old":"花 30 点建食堂。可直接选用原址，饭菜需要两份同种收成。","at":"scripts/settlement/FirstSteps.gd:155.2","n":1}
+{"id":"01-c9ad1d0efb78","old":"第一桌饭","at":"scripts/settlement/FirstSteps.gd:163.1","n":1}
+{"id":"01-b36cf33a2d6d","old":"给今天留饭","at":"scripts/settlement/FirstSteps.gd:163.2","n":1}
+{"id":"01-9b537e6862f3","old":"用 %d 份%s备餐。22 点开饭，吃饱能恢复心情。","at":"scripts/settlement/FirstSteps.gd:163.3","n":1,"params":["%d","%s"]}
+{"id":"01-1ba1f76b47e6","old":"试种田长得快。左上角可跳到下一时段，普通作物按天生长。","at":"scripts/settlement/FirstSteps.gd:166.2","n":1}
+{"id":"01-952010949e08","old":"爱丽丝的配菜","at":"scripts/settlement/FirstSteps.gd:168.2","n":2}
+{"id":"01-f4c1b5ac584f","old":"把两份胡萝卜交给爱丽丝。","at":"scripts/settlement/FirstSteps.gd:168.3","n":1}
+{"id":"01-3fa4a1ab99a2","old":"给爱丽丝留两份胡萝卜，完成心愿可以提高幸福和信任。","at":"scripts/settlement/FirstSteps.gd:170.2","n":1}
+{"id":"01-80ff783d310e","old":"%s已排了浇水班，预计能照料剩下的 %d 畦。到收工后复查。","at":"scripts/settlement/FirstSteps.gd:183.3","n":1,"params":["%s","%d"]}
+{"id":"01-ab5e86f7deb8","old":"出发去北原","at":"scripts/settlement/FirstSteps.gd:193.2","n":1}
+{"id":"01-33b65cadcdd1","old":"在河湾 A1 选连片大田能开出十六畦。也可以先整地，空出来自己规划。","at":"scripts/settlement/FirstSteps.gd:193.3","n":1}
+{"id":"01-f3f977b5b08d","old":"引水到菜园","at":"scripts/settlement/FirstSteps.gd:194.1","n":1}
+{"id":"01-d05b9f88879d","old":"点数和木料都够了。立项后还要安排一人班施工。","at":"scripts/settlement/FirstSteps.gd:194.2","n":1}
+{"id":"01-4d6ebb9c785a","old":"备好","at":"scripts/settlement/FirstSteps.gd:206.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-c6231c4bd9fa","old":"还缺 %d 份%s，选一个空班安排同学。","at":"scripts/settlement/FirstSteps.gd:206.2","n":1,"params":["%d","%s"]}
+{"id":"01-cbefe5015edc","old":"仓里有预留","at":"scripts/settlement/FirstSteps.gd:208.1","n":1}
+{"id":"01-a8aa90c316e4","old":"祭坛会保留已预订的作物。可在仓库调整预留数量。","at":"scripts/settlement/FirstSteps.gd:208.2","n":1}
+{"id":"01-7bc9ee845a00","old":"有同学在田里工作。到收工时检查收成和用水。","at":"scripts/settlement/FirstSteps.gd:209.1","n":1}
+{"id":"01-9c50b2f89477","old":"今晚邻里送汤","at":"scripts/settlement/FirstSteps.gd:211.1","n":1}
+{"id":"01-92e3248f4969","old":"公告栏里有一份免费汤饭，今天可以领一次。","at":"scripts/settlement/FirstSteps.gd:211.2","n":1}
+{"id":"01-10175c043376","old":"今晚还缺粮。留意收工时的收成，也可以先休息，明早补种。","at":"scripts/settlement/FirstSteps.gd:212.1","n":1}
+{"id":"01-0769f8c3cafb","old":"设施","at":"scripts/settlement/TownMessages.gd:147.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-c8483d98471a","old":"常规匹配","at":"scripts/settlement/TownMessages.gd:506.2","n":1}
+{"id":"01-23eca013e309","old":"河湾小镇","at":"scripts/settlement/ui/Atlas.gd:10.2","n":1}
+{"id":"01-3c4cfb0ec991","old":"回到河湾，看看祭坛和菜园。","at":"scripts/settlement/ui/Atlas.gd:10.4","n":1}
+{"id":"01-cf5a923e0d83","old":"北原","at":"scripts/settlement/ui/Atlas.gd:11.2","n":5,"flags":["短词或逻辑值"]}
+{"id":"01-7b5a6d479053","old":"查看二十四片地块，管理开垦、农机和渠系。","at":"scripts/settlement/ui/Atlas.gd:11.4","n":1}
+{"id":"01-462f9f76ac59","old":"山脚矿道","at":"scripts/settlement/ui/Atlas.gd:12.2","n":2}
+{"id":"01-bc7a32b05743","old":"下矿采集、运回矿石和安排冶炼。","at":"scripts/settlement/ui/Atlas.gd:12.4","n":1}
+{"id":"01-cb0aeb6649b9","old":"码头与航图","at":"scripts/settlement/ui/Atlas.gd:13.2","n":2}
+{"id":"01-1a41c2ead47f","old":"选择下一座岛，安排同行和留守。","at":"scripts/settlement/ui/Atlas.gd:13.4","n":1}
+{"id":"01-cf643a1fb533","old":"学园公开课","at":"scripts/settlement/ui/Atlas.gd:14.2","n":1}
+{"id":"01-9704740fb520","old":"试答课题、准备教案和安排教学委托。","at":"scripts/settlement/ui/Atlas.gd:14.4","n":1}
+{"id":"01-f2b863447cbc","old":"放学活动室","at":"scripts/settlement/ui/Atlas.gd:15.2","n":1}
+{"id":"01-88832c939b63","old":"看看布置好的角落，晚上一起围桌。","at":"scripts/settlement/ui/Atlas.gd:15.4","n":1}
+{"id":"01-ebd97f883e74","old":"镇务与住房","at":"scripts/settlement/ui/Atlas.gd:27.2","n":1}
+{"id":"01-f1e48671ef92","old":"农田作业","at":"scripts/settlement/ui/Atlas.gd:27.5","n":2}
+{"id":"01-6b0af5af82cf","old":"四季果园","at":"scripts/settlement/ui/Atlas.gd:27.8","n":3}
+{"id":"01-540f2f955269","old":"河湾集市","at":"scripts/settlement/ui/Atlas.gd:28.2","n":3}
+{"id":"01-73782b2f220d","old":"地块整理","at":"scripts/settlement/ui/Atlas.gd:28.5","n":2}
+{"id":"01-75e451a0a47f","old":"返回","at":"scripts/settlement/ui/Atlas.gd:83.1","n":5,"flags":["短词或逻辑值"]}
+{"id":"01-74a43c58f5f8","old":"北原地块","at":"scripts/settlement/ui/Atlas.gd:88.1","n":1}
+{"id":"01-c434a8a8d2e5","old":"河湾导览","at":"scripts/settlement/ui/Atlas.gd:88.3","n":1}
+{"id":"01-d2403b3eee00","old":"已开垦 %d / 24　·　点地块查看详情","at":"scripts/settlement/ui/Atlas.gd:90.1","n":3,"params":["%d"]}
+{"id":"01-d1e70f28aeef","old":"点地标前往","at":"scripts/settlement/ui/Atlas.gd:90.3","n":1}
+{"id":"01-4c84d3e0c22d","old":"隐藏标记","at":"scripts/settlement/ui/Atlas.gd:94.1","n":2}
+{"id":"01-180141ddda79","old":"操作指南","at":"scripts/settlement/ui/Atlas.gd:96.1","n":2}
+{"id":"01-97c261ab5532","old":"已开垦","at":"scripts/settlement/ui/Atlas.gd:101.1","n":2}
+{"id":"01-25d2208c7ed5","old":"可申请","at":"scripts/settlement/ui/Atlas.gd:101.2","n":1}
+{"id":"01-acacb5c76698","old":"未通路","at":"scripts/settlement/ui/Atlas.gd:101.3","n":1}
+{"id":"01-908b470896ca","old":"施工中","at":"scripts/settlement/ui/Atlas.gd:101.4","n":1}
+{"id":"01-b966668ae049","old":"地图","at":"scripts/settlement/ui/Atlas.gd:109.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-57fb252372eb","old":"关闭","at":"scripts/settlement/ui/Atlas.gd:111.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"01-cf8813a89fd2","old":"目的地","at":"scripts/settlement/ui/Atlas.gd:113.1","n":1}
+{"id":"01-c350a8171d9e","old":"小镇","at":"scripts/settlement/ui/Atlas.gd:114.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-52a96275a1e5","old":"北原六站","at":"scripts/settlement/ui/Atlas.gd:154.2","n":2}
+{"id":"01-c7bc3838a6cb","old":"支渠与喷灌","at":"scripts/settlement/ui/Atlas.gd:154.5","n":1}
+{"id":"01-a0b043379329","old":"农务共管","at":"scripts/settlement/ui/Atlas.gd:154.8","n":2}
+{"id":"01-f9ecc289f29b","old":"当前","at":"scripts/settlement/ui/Atlas.gd:172.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-ff5aec2be291","old":"修好引水井，才有通向北原的大路","at":"scripts/settlement/ui/Atlas.gd:202.1","n":2}
+{"id":"01-a2805195234e","old":"北原图册","at":"scripts/settlement/ui/Atlas.gd:207.1","n":4}
+{"id":"01-ec47214074bb","old":"回到河湾","at":"scripts/settlement/ui/Atlas.gd:208.2","n":3}
+{"id":"01-c820428dc073","old":"全景","at":"scripts/settlement/ui/Atlas.gd:208.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-2206a1c501d8","old":"前往北原","at":"scripts/settlement/ui/Atlas.gd:208.8","n":2}
+{"id":"01-c96dcca8035a","old":"引水井","at":"scripts/settlement/ui/Atlas.gd:208.9","n":2}
+{"id":"01-7a8a50ebb0df","old":"带我去","at":"scripts/settlement/ui/Atlas.gd:279.1","n":1}
+{"id":"01-2c4bc09f71b6","old":"跳过","at":"scripts/settlement/ui/Atlas.gd:285.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-50787e6c5017","old":"上一步","at":"scripts/settlement/ui/Atlas.gd:286.1","n":1}

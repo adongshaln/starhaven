@@ -1,0 +1,110 @@
+{"id":"03-fe0e75d7e88b","old":"邻里送汤","at":"scripts/settlement/Commissions.gd:32.2","n":2}
+{"id":"03-16a02fc69af0","old":"大家送来了一锅汤。幸福低于 30 时可以免费领当日餐份。","at":"scripts/settlement/Commissions.gd:32.3","n":1}
+{"id":"03-6ca213005bac","old":"把锅洗干净，我们约好了下次轮到自己。","at":"scripts/settlement/Commissions.gd:32.4","n":1}
+{"id":"03-96a9ecc798d0","old":"达成 · ","at":"scripts/settlement/Commissions.gd:68.1","n":1}
+{"id":"03-225be93d53cb","old":"再次点亮的航图","at":"scripts/settlement/Commissions.gd:70.2","n":1}
+{"id":"03-41d62914d332","old":"会堂开放了联岛议事。前往码头查看各座常驻岛的地契、班次和仓位。","at":"scripts/settlement/Commissions.gd:70.3","n":1}
+{"id":"03-08472c1adf8f","old":"田埂上的接力","at":"scripts/settlement/Commissions.gd:71.2","n":1}
+{"id":"03-f63f9e7a64b0","old":"老师不在也有人接过工具。班表可以按天重复，食堂也能自动留粮了。","at":"scripts/settlement/Commissions.gd:71.3","n":1}
+{"id":"03-d3ba05096024","old":"船上日记","at":"scripts/settlement/Commissions.gd:75.1","n":1}
+{"id":"03-d4f98089d6ee","old":"靠岸后可勘测、施工、带回当地特产。","at":"scripts/settlement/Commissions.gd:75.2","n":1}
+{"id":"03-1f314f4569dc","old":"长桌会议","at":"scripts/settlement/Commissions.gd:76.1","n":2}
+{"id":"03-0fed0f754ad4","old":"一起谈复工条件，给大家留下恢复时间。","at":"scripts/settlement/Commissions.gd:76.2","n":1}
+{"id":"03-a12871765619","old":"学园来信","at":"scripts/settlement/Commissions.gd:77.1","n":1}
+{"id":"03-8ad02193ca6b","old":"一张排程考卷等老师批阅。","at":"scripts/settlement/Commissions.gd:77.2","n":1}
+{"id":"03-60d4f3d47e58","old":"第一次献祭","at":"scripts/settlement/Commissions.gd:79.1","n":1}
+{"id":"03-e56e75ff4ba4","old":"点发光的祭坛，放上刚收获的作物。","at":"scripts/settlement/Commissions.gd:79.2","n":1}
+{"id":"03-87a54e1beb5f","old":"麦子熟了","at":"scripts/settlement/Commissions.gd:80.1","n":1}
+{"id":"03-6b3e466a7c55","old":"点金黄色的麦穗，把收成带回仓库。","at":"scripts/settlement/Commissions.gd:80.2","n":1}
+{"id":"03-d664c06aaca2","old":"第一束麦穗","at":"scripts/settlement/Commissions.gd:81.1","n":2}
+{"id":"03-dc612a2e44bd","old":"播下免费小麦，18 点前浇水，隔日收割。","at":"scripts/settlement/Commissions.gd:81.2","n":1}
+{"id":"03-9c30ecc30eb6","old":"篝火旁的空地","at":"scripts/settlement/Commissions.gd:82.2","n":1}
+{"id":"03-0c59f2471bcf","old":"打开建设簿，花 30 点建露天食堂。","at":"scripts/settlement/Commissions.gd:82.3","n":1}
+{"id":"03-27dfee753294","old":"留两份做晚餐","at":"scripts/settlement/Commissions.gd:83.1","n":1}
+{"id":"03-efc1245a40cf","old":"水壶浇透试种田，等胡萝卜长好，取两份做饭。","at":"scripts/settlement/Commissions.gd:83.2","n":1}
+{"id":"03-bf63234c9e64","old":"今天还有 %d 畦缺水","at":"scripts/settlement/Commissions.gd:88.1","n":1,"params":["%d"]}
+{"id":"03-e28e6d017cd7","old":"18 点前手浇，缺水的田会暂停生长。","at":"scripts/settlement/Commissions.gd:88.2","n":1}
+{"id":"03-a7f80d65101d","old":"等一班施工","at":"scripts/settlement/Commissions.gd:90.2","n":1}
+{"id":"03-6b7696ec7e35","old":"在班表派一位同学，完成引水井。","at":"scripts/settlement/Commissions.gd:90.3","n":1}
+{"id":"03-6449d494c28d","old":"为水井存下 90 点","at":"scripts/settlement/Commissions.gd:91.1","n":1}
+{"id":"03-993401bfbf22","old":"种小麦，浇水，再去休息。明早会有新的收成。","at":"scripts/settlement/Commissions.gd:91.2","n":1}
+{"id":"03-4f6cd9734a75","old":"收集四份木料","at":"scripts/settlement/Commissions.gd:92.1","n":1}
+{"id":"03-d92ba577bb8c","old":"请一位同学采木，收工后建引水井。","at":"scripts/settlement/Commissions.gd:92.2","n":1}
+{"id":"03-06adf43f1cc6","old":"引水到菜园","at":"scripts/settlement/Commissions.gd:93.1","n":1}
+{"id":"03-724700352098","old":"在建设簿选择引水井，立项后安排施工。","at":"scripts/settlement/Commissions.gd:93.2","n":1}
+{"id":"03-68c4b6c8b976","old":"这张委托已不在公告栏","at":"scripts/settlement/Commissions.gd:139.1","n":1}
+{"id":"03-c92710822219","old":"这项委托已经登记。","at":"scripts/settlement/Commissions.gd:144.2","n":1}
+{"id":"03-32390d6d536a","old":"一天最多接受两份心愿","at":"scripts/settlement/Commissions.gd:149.1","n":1}
+{"id":"03-3961b18f6f4f","old":"最多同时追踪 %d 份心愿","at":"scripts/settlement/Commissions.gd:150.1","n":1,"params":["%d"]}
+{"id":"03-0ef77fb60d6b","old":"公共工程栏已满，建设 50 开放第二项","at":"scripts/settlement/Commissions.gd:154.1","n":1}
+{"id":"03-b669b5b8febc","old":"接下了「","at":"scripts/settlement/Commissions.gd:158.2","n":1}
+{"id":"03-d018bc08ae81","old":"请先接受委托","at":"scripts/settlement/Commissions.gd:169.1","n":1}
+{"id":"03-9dd4d6021e14","old":"从码头预约航次并装船，靠岸后交付","at":"scripts/settlement/Commissions.gd:172.1","n":1}
+{"id":"03-99fff719f3e6","old":"请安排%s再照料 %d 畦","at":"scripts/settlement/Commissions.gd:174.1","n":1,"params":["%s","%d"]}
+{"id":"03-64272a7adbff","old":"物资已交齐，安排施工班即可","at":"scripts/settlement/Commissions.gd:177.1","n":1}
+{"id":"03-5bfef3ce2af9","old":"没有可放进箱子的货物","at":"scripts/settlement/Commissions.gd:185.1","n":1}
+{"id":"03-b62fdb56d21a","old":"还需 ","at":"scripts/settlement/Commissions.gd:190.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ccbc54e988c2","old":"物资已齐，接下来要","at":"scripts/settlement/Commissions.gd:191.3","n":1}
+{"id":"03-2d6e3e5e00e6","old":"材料交齐，请安排 1 人班施工","at":"scripts/settlement/Commissions.gd:194.2","n":1}
+{"id":"03-7d8411fd0fb9","old":"已完成签收","at":"scripts/settlement/Commissions.gd:198.1","n":1}
+{"id":"03-aa2871065cad","old":"请带着托管物资从指定港口签收。","at":"scripts/settlement/Commissions.gd:200.5","n":1}
+{"id":"03-e66f20ae73c4","old":"还有交付条件没有完成","at":"scripts/settlement/Commissions.gd:201.3","n":1}
+{"id":"03-9ead387fbb08","old":"%s 信任 +%d · 幸福 +%d","at":"scripts/settlement/Commissions.gd:212.1","n":1,"params":["%s","%d","%d"]}
+{"id":"03-582bc167c82a","old":"公共委托完成","at":"scripts/settlement/Commissions.gd:215.1","n":1}
+{"id":"03-b7fc7f5cff05","old":"无此委托","at":"scripts/settlement/Commissions.gd:225.1","n":1}
+{"id":"03-44d2269763cc","old":"这批货已装上船","at":"scripts/settlement/Commissions.gd:226.3","n":1}
+{"id":"03-8b328b20ea9e","old":"正在施工","at":"scripts/settlement/Commissions.gd:227.1","n":1}
+{"id":"03-ae9ed5dd5c77","old":"已退回「","at":"scripts/settlement/Commissions.gd:232.2","n":1}
+{"id":"03-413f8f3a317c","old":"」的托管物资","at":"scripts/settlement/Commissions.gd:232.3","n":1}
+{"id":"03-13145c282801","old":"」到期，材料已退回","at":"scripts/settlement/Commissions.gd:243.2","n":1}
+{"id":"03-7b9172c5f106","old":"每季第 14 天 22 点以前可以布展","at":"scripts/settlement/Commissions.gd:247.1","n":1}
+{"id":"03-04b8ca39e47f","old":"今天已经布展了","at":"scripts/settlement/Commissions.gd:248.1","n":1}
+{"id":"03-0344ac2d304f","old":"幸福 90 解锁特别主题","at":"scripts/settlement/Commissions.gd:249.1","n":1}
+{"id":"03-8f92c8eccd1d","old":"小路穿过了河堤","at":"scripts/settlement/Commissions.gd:266.4","n":1}
+{"id":"03-11e2768e9e5d","old":"一起完成了今天的工作","at":"scripts/settlement/Commons.gd:134.1","n":1}
+{"id":"03-163c665637c2","old":"她们在活动室里把椅子拉近了些。","at":"scripts/settlement/Commons.gd:144.1","n":1}
+{"id":"03-99f18b54f81b","old":"手头的活快做完时，她们总能接过对方的下一件工具。","at":"scripts/settlement/Commons.gd:144.3","n":1}
+{"id":"03-750ac2ec51af","old":"搭档 · ","at":"scripts/settlement/Commons.gd:145.2","n":2}
+{"id":"03-b48a01205b9f","old":"和","at":"scripts/settlement/Commons.gd:145.3","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-66805e1d26ef","old":"老师正在海上，请等返航后再动手","at":"scripts/settlement/Commons.gd:177.1","n":1}
+{"id":"03-bd3dc3489280","old":"请先从矿道返程","at":"scripts/settlement/Commons.gd:178.1","n":1}
+{"id":"03-1a15d244a327","old":"还缺 ","at":"scripts/settlement/Commons.gd:191.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-2fea3733a60a","old":"没有这种收成","at":"scripts/settlement/Commons.gd:231.1","n":1}
+{"id":"03-50ca64af1d0d","old":"预留 %s ×%d","at":"scripts/settlement/Commons.gd:233.2","n":1,"params":["%s","%d"]}
+{"id":"03-d15260dc7474","old":"第一次把收成放上祭坛，石台回应了 %d 点。亚子在手账上记下了这个数。","at":"scripts/settlement/Commons.gd:244.3","n":1,"params":["%d"]}
+{"id":"03-f3c1f7176812","old":"山脚露出一条矿道。篝火也可以改成食堂了。","at":"scripts/settlement/Commons.gd:245.1","n":1}
+{"id":"03-d318d24534db","old":"%s ×%d　+%d 点","at":"scripts/settlement/Commons.gd:246.2","n":2,"params":["%s","%d","%d"]}
+{"id":"03-2d3143634331","old":"先把篝火建成露天食堂","at":"scripts/settlement/Commons.gd:280.2","n":1}
+{"id":"03-3e38f36cdc87","old":"今晚已经结过餐，明早再来","at":"scripts/settlement/Commons.gd:281.1","n":1}
+{"id":"03-80dece32bdec","old":"营养餐需要食堂和一份蔬菜","at":"scripts/settlement/Commons.gd:282.3","n":1}
+{"id":"03-3c8f533ce679","old":"今日的餐份已经足够","at":"scripts/settlement/Commons.gd:284.1","n":1}
+{"id":"03-9870bed980f3","old":"每锅需要两份同种收成","at":"scripts/settlement/Commons.gd:286.1","n":1}
+{"id":"03-47f211970755","old":"已备%s %d 锅 · 22:00 开饭","at":"scripts/settlement/Commons.gd:294.2","n":1,"params":["%s","%d"]}
+{"id":"03-3bf23a4fc997","old":"营养餐","at":"scripts/settlement/Commons.gd:294.3","n":1}
+{"id":"03-8fbfc8c8900d","old":"晚餐","at":"scripts/settlement/Commons.gd:294.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-427ba21091e5","old":"食堂 · ","at":"scripts/settlement/Commons.gd:304.1","n":1}
+{"id":"03-ea0aaf1a0c5f","old":"今晚没有本岛出勤","at":"scripts/settlement/Commons.gd:319.1","n":1}
+{"id":"03-52720ed6d21d","old":"大家吃饱了","at":"scripts/settlement/Commons.gd:319.2","n":1}
+{"id":"03-9125b778d533","old":"有 %d 位同学没吃到晚饭","at":"scripts/settlement/Commons.gd:319.3","n":1,"params":["%d"]}
+{"id":"03-5f7ce207be09","old":"　·　恢复餐 %d 份","at":"scripts/settlement/Commons.gd:323.1","n":1,"params":["%d"]}
+{"id":"03-c478dcbb767d","old":"找不到这位同学","at":"scripts/settlement/Commons.gd:333.1","n":1}
+{"id":"03-863dd3e5ae64","old":"这位同学已经入镇","at":"scripts/settlement/Commons.gd:334.1","n":1}
+{"id":"03-0f7a6072050c","old":"先在招募图鉴中收录这位同学","at":"scripts/settlement/Commons.gd:335.1","n":1}
+{"id":"03-dacea60455c0","old":"名额已满，建好食堂可增加两个名额","at":"scripts/settlement/Commons.gd:337.2","n":1}
+{"id":"03-5bee74da31c8","old":"名额已满，修好引水井可增加两个名额","at":"scripts/settlement/Commons.gd:338.2","n":1}
+{"id":"03-836e2d4f6110","old":"名额已满，开垦北原可增加两个名额","at":"scripts/settlement/Commons.gd:339.1","n":1}
+{"id":"03-fb930ca71580","old":"名额已满，完成同学心愿可增加两个名额","at":"scripts/settlement/Commons.gd:340.1","n":1}
+{"id":"03-bf70b3579ddb","old":"名额已满，建成宿舍可增加两个名额","at":"scripts/settlement/Commons.gd:341.2","n":1}
+{"id":"03-e541cd1be604","old":"镇上名额已满，回信将保留在图鉴里","at":"scripts/settlement/Commons.gd:342.1","n":1}
+{"id":"03-976e9536be47","old":"这位同学的档案还没有就绪","at":"scripts/settlement/Commons.gd:348.1","n":1}
+{"id":"03-d1dfcadf8b35","old":"未能登记","at":"scripts/settlement/Commons.gd:349.1","n":1}
+{"id":"03-0951dc07c37d","old":"收到老师的邀请","at":"scripts/settlement/Commons.gd:351.1","n":1}
+{"id":"03-65e01a1bc0ed","old":"同学录 · ","at":"scripts/settlement/Commons.gd:352.2","n":1}
+{"id":"03-71e6f9ceb8c1","old":"今天起，","at":"scripts/settlement/Commons.gd:352.3","n":1}
+{"id":"03-287c47973e90","old":"也会来帮忙。她想","at":"scripts/settlement/Commons.gd:352.4","n":1}
+{"id":"03-a7dd6dcc3105","old":"加入了镇上的班表","at":"scripts/settlement/Commons.gd:353.2","n":1}
+{"id":"03-a704e9bd63f2","old":"海上的第二盏灯","at":"scripts/settlement/Council.gd:7.1","n":1}
+{"id":"03-87a72626cc6e","old":"在两座不同的常驻岛上建成分岛仓。","at":"scripts/settlement/Council.gd:7.2","n":1}
+{"id":"03-5ddf8e0cdb94","old":"从两端归来","at":"scripts/settlement/Council.gd:8.1","n":1}
+{"id":"03-e6c824f6d53f","old":"至少有两条航线实际带回过自动补给。","at":"scripts/settlement/Council.gd:8.2","n":1}
+{"id":"03-f2b97fd49cce","old":"三片海域","at":"scripts/settlement/Council.gd:9.1","n":1}

@@ -74,7 +74,7 @@ def main():
     for variant in ["water","transport","materials"]:
         section = story.split(f'project_category == "{variant}"', 1)[1]
         banks[variant] = voices(section,"岛貌与新道具")
-        banks[variant+"_question"] = voices(section,"建立问题，不锁谜底")
+        banks[variant+"_question"] = voices(section,"同行人的小发现")
         records["ST09"][variant] = re.search(r"^> \*\*旁白\*\*：(.+)$",section,re.M)[1].strip()
     records["ST06"]["letter"] = re.search(r"便签正文.+?“(.+?)”",story)[1]
     def encode(data):

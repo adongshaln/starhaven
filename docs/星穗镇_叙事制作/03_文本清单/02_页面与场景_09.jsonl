@@ -1,0 +1,110 @@
+{"id":"02-49c0f7d7e127","old":"加入轮值","at":"scripts/settlement/ui/DutyBook.gd:213.2","n":1}
+{"id":"02-1f72549e3814","old":"新增 %d 班　·　预计出勤 %d 人　·　本岛晚餐 %d 锅","at":"scripts/settlement/ui/DutyBook.gd:227.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-32f2d297558e","old":"轮值已经记下，开工前还可以调整。","at":"scripts/settlement/ui/DutyBook.gd:238.1","n":1}
+{"id":"02-d396f4dea4bb","old":"按自己的节奏来。做完一件就会记在这里，跨天也会保留记录。","at":"scripts/settlement/ui/DutyBook.gd:242.1","n":1}
+{"id":"02-2e5fff047bf1","old":"前往","at":"scripts/settlement/ui/DutyBook.gd:254.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-6650ba04616c","old":"分阶段目标","at":"scripts/settlement/ui/DutyBook.gd:255.1","n":1}
+{"id":"02-ca67bacc6cb9","old":"看当前安排","at":"scripts/settlement/ui/DutyBook.gd:256.1","n":1}
+{"id":"02-ecbaed943b07","old":"重新找块地","at":"scripts/settlement/ui/DutyBook.gd:261.1","n":1}
+{"id":"02-f57924ca3c0c","old":"祭坛周围可以自由布置","at":"scripts/settlement/ui/DutyBook.gd:261.2","n":1}
+{"id":"02-c11698dbc031","old":"河湾","at":"scripts/settlement/ui/DutyBook.gd:266.1","n":8,"flags":["短词或逻辑值"]}
+{"id":"02-6befd848e891","old":"北原","at":"scripts/settlement/ui/DutyBook.gd:266.2","n":7,"flags":["短词或逻辑值"]}
+{"id":"02-a54f39d0ed96","old":"　·　可放回 %d 畦","at":"scripts/settlement/ui/DutyBook.gd:266.3","n":1,"params":["%d"]}
+{"id":"02-e5c3e1d812b5","old":"只放回原址空着的田框。保留路面和装饰，肥力按原地土壤计算。可在布置页逐件调整位置。","at":"scripts/settlement/ui/DutyBook.gd:266.4","n":1}
+{"id":"02-a5447b849e82","old":"放回 %d 畦","at":"scripts/settlement/ui/DutyBook.gd:267.1","n":1,"params":["%d"]}
+{"id":"02-27b2b0bb6294","old":"原址没有可直接放回的空位。可以自己选择新位置，不必拆动广场。","at":"scripts/settlement/ui/DutyBook.gd:269.1","n":1}
+{"id":"02-bbce78442b80","old":"重新选址　·　免费","at":"scripts/settlement/ui/DutyBook.gd:270.1","n":1}
+{"id":"02-2fccb19cea26","old":"在合适的土地上选一片 6 × 5 格的表土。露天田可放在河湾或已开垦的北原。","at":"scripts/settlement/ui/DutyBook.gd:270.2","n":1}
+{"id":"02-7bdabecc7c50","old":"放新田框","at":"scripts/settlement/ui/DutyBook.gd:271.1","n":1}
+{"id":"02-5361f2858096","old":"北原南门　·　公田","at":"scripts/settlement/ui/DutyBook.gd:274.1","n":1}
+{"id":"02-9610b5f61132","old":"没有在用田畦时，可以借一块地免费种小麦。恢复自己的田以后，收完手头这一茬再归还。","at":"scripts/settlement/ui/DutyBook.gd:274.2","n":1}
+{"id":"02-cce84e5ab1e0","old":"去公田","at":"scripts/settlement/ui/DutyBook.gd:275.1","n":1}
+{"id":"02-e6d30914c152","old":"免费借田","at":"scripts/settlement/ui/DutyBook.gd:275.2","n":1}
+{"id":"02-cea070dc6b40","old":"逐件放回","at":"scripts/settlement/ui/DutyBook.gd:276.1","n":1}
+{"id":"02-d03f3bc33d2b","old":"按住左右拖动查看模型，双击还原","at":"scripts/settlement/ui/Exhibit.gd:28.1","n":1}
+{"id":"02-b0472b22a847","old":"河湾农务簿","at":"scripts/settlement/ui/FarmOfficePages.gd:47.1","n":1}
+{"id":"02-dc64fbac74e2","old":"等同学们接过工具","at":"scripts/settlement/ui/FarmOfficePages.gd:49.1","n":1}
+{"id":"02-6d2d2be69cd6","old":"先请同学收割并播种。由不同的两人接力收播同一批 4 畦，或取得首张农机驾驶证。两条路线都可解锁。","at":"scripts/settlement/ui/FarmOfficePages.gd:50.1","n":1}
+{"id":"02-3a0798a1a169","old":"解锁后可以按田区选择补浇、收获和轮作。每天两次开工时，农务簿只分配自愿参与的空班。","at":"scripts/settlement/ui/FarmOfficePages.gd:51.1","n":1}
+{"id":"02-97d41db19196","old":"阶段目标","at":"scripts/settlement/ui/FarmOfficePages.gd:52.1","n":3}
+{"id":"02-361c034d045d","old":"安排工作","at":"scripts/settlement/ui/FarmOfficePages.gd:53.1","n":2}
+{"id":"02-222a62bde6d3","old":"田区　%d 处","at":"scripts/settlement/ui/FarmOfficePages.gd:61.1","n":1,"params":["%d"]}
+{"id":"02-811a6e690764","old":"同学　%d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:61.2","n":1,"params":["%d"]}
+{"id":"02-1ec772767a52","old":"收工推演","at":"scripts/settlement/ui/FarmOfficePages.gd:61.3","n":1}
+{"id":"02-f36a826aa7f7","old":"交班记录","at":"scripts/settlement/ui/FarmOfficePages.gd:61.4","n":1}
+{"id":"02-963bf2a3d9ad","old":"取消下期共管","at":"scripts/settlement/ui/FarmOfficePages.gd:67.2","n":1}
+{"id":"02-d0fd52aafdf4","old":"暂停共管","at":"scripts/settlement/ui/FarmOfficePages.gd:67.4","n":1}
+{"id":"02-04bedd760689","old":"选择田区","at":"scripts/settlement/ui/FarmOfficePages.gd:70.1","n":2}
+{"id":"02-e9e5cce74d70","old":"预估用工与收成","at":"scripts/settlement/ui/FarmOfficePages.gd:72.1","n":1}
+{"id":"02-2341a93cd3a4","old":"返回调整","at":"scripts/settlement/ui/FarmOfficePages.gd:74.1","n":1}
+{"id":"02-9f9d8b191325","old":"确认共管 %d 天","at":"scripts/settlement/ui/FarmOfficePages.gd:75.1","n":1,"params":["%d"]}
+{"id":"02-15e68a554428","old":"老师自管","at":"scripts/settlement/ui/FarmOfficePages.gd:105.1","n":1}
+{"id":"02-cdaefb771e66","old":"轮作","at":"scripts/settlement/ui/FarmOfficePages.gd:107.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-0d3251cc174f","old":"收浇","at":"scripts/settlement/ui/FarmOfficePages.gd:107.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-5494b9c5c31b","old":"补浇","at":"scripts/settlement/ui/FarmOfficePages.gd:107.6","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-41a90fc0b3f7","old":"还没有可以照料的田","at":"scripts/settlement/ui/FarmOfficePages.gd:150.1","n":1}
+{"id":"02-ee983acfa16f","old":"先放回一处田框，或开一块北原田。","at":"scripts/settlement/ui/FarmOfficePages.gd:150.2","n":1}
+{"id":"02-cc49e01511c0","old":"起　·　只安排空班","at":"scripts/settlement/ui/FarmOfficePages.gd:166.1","n":1}
+{"id":"02-bc57edae2faf","old":"全部","at":"scripts/settlement/ui/FarmOfficePages.gd:167.1","n":6,"flags":["短词或逻辑值"]}
+{"id":"02-3cb90083ff61","old":" %d 处田区，确认共管后生效。","at":"scripts/settlement/ui/FarmOfficePages.gd:171.2","n":1,"params":["%d"]}
+{"id":"02-4ed9188178c7","old":"空班留给谁","at":"scripts/settlement/ui/FarmOfficePages.gd:192.1","n":1}
+{"id":"02-49005f40414e","old":"先照顾缺水的幼苗，同一件事先做首选田。手动班表和明确安排的休息都会保留。","at":"scripts/settlement/ui/FarmOfficePages.gd:193.1","n":1}
+{"id":"02-a2ee942bd248","old":"优先给缺水的幼苗补浇，同类作业先去首选田。","at":"scripts/settlement/ui/FarmOfficePages.gd:195.1","n":1}
+{"id":"02-4b98fa0a8c93","old":"　·　同类作业首选","at":"scripts/settlement/ui/FarmOfficePages.gd:213.2","n":1}
+{"id":"02-25b5d6625bfa","old":"可收 %d　缺水 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:230.1","n":1,"params":["%d","%d"]}
+{"id":"02-99053f10e747","old":"%d 畦　空畦 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:230.2","n":1,"params":["%d","%d"]}
+{"id":"02-86a4b6bbcd1a","old":"首选","at":"scripts/settlement/ui/FarmOfficePages.gd:233.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eb319ccb3b8a","old":"取消首选","at":"scripts/settlement/ui/FarmOfficePages.gd:247.1","n":1}
+{"id":"02-451fb5d1d112","old":"设为首选","at":"scripts/settlement/ui/FarmOfficePages.gd:247.2","n":1}
+{"id":"02-dc60cf250744","old":"成熟 %d　缺水 %d　空畦 %d　作业 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:249.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-ac7c1f136ceb","old":"先在种植历登记这片田。","at":"scripts/settlement/ui/FarmOfficePages.gd:259.1","n":1}
+{"id":"02-8e41cb7cf44a","old":"每畦按照实际收成换茬。","at":"scripts/settlement/ui/FarmOfficePages.gd:259.2","n":1}
+{"id":"02-3fed1c43c615","old":"打开种植历","at":"scripts/settlement/ui/FarmOfficePages.gd:261.1","n":1}
+{"id":"02-a05eaa8a1e8c","old":"留给老师与手动班表","at":"scripts/settlement/ui/FarmOfficePages.gd:262.1","n":1}
+{"id":"02-182812aadd76","old":"。本班只会收浇。","at":"scripts/settlement/ui/FarmOfficePages.gd:273.1","n":1}
+{"id":"02-659d5de968d1","old":"每畦种子 %d 点。季节不合时暂停播种。","at":"scripts/settlement/ui/FarmOfficePages.gd:273.2","n":1,"params":["%d"]}
+{"id":"02-cb5195754e98","old":"。按畦安排，只在适合的时段播种。","at":"scripts/settlement/ui/FarmOfficePages.gd:276.1","n":1}
+{"id":"02-eab28eb7460a","old":"尚未登记，先打开种植历。","at":"scripts/settlement/ui/FarmOfficePages.gd:276.2","n":1}
+{"id":"02-83e73fa78f9e","old":"收割后按前作、肥力和当季选择新种子。贫瘠田优先青豆，麦子不足时会先留粮。","at":"scripts/settlement/ui/FarmOfficePages.gd:278.1","n":1}
+{"id":"02-7ae2af860239","old":"只为缺水幼苗补浇，收获和下一次播种留给老师安排。","at":"scripts/settlement/ui/FarmOfficePages.gd:280.1","n":1}
+{"id":"02-460d33ff04e2","old":"同学帮忙补水并收取成熟作物。收完后把地空出来，等老师决定下一茬。","at":"scripts/settlement/ui/FarmOfficePages.gd:281.2","n":1}
+{"id":"02-d30e51d39f49","old":"这片田没有加入共管。选择上面的做法就能加入。","at":"scripts/settlement/ui/FarmOfficePages.gd:283.1","n":1}
+{"id":"02-421fdf85def8","old":"共管期限","at":"scripts/settlement/ui/FarmOfficePages.gd:287.1","n":1}
+{"id":"02-0cdbda5a1f3d","old":"%d 天","at":"scripts/settlement/ui/FarmOfficePages.gd:288.1","n":2,"params":["%d"]}
+{"id":"02-b831162a5717","old":"点数至少保留","at":"scripts/settlement/ui/FarmOfficePages.gd:290.1","n":1}
+{"id":"02-42fae4e13fda","old":"允许机耕","at":"scripts/settlement/ui/FarmOfficePages.gd:297.2","n":1}
+{"id":"02-4dd3171a84f9","old":"每人每天最多一班","at":"scripts/settlement/ui/FarmOfficePages.gd:297.4","n":1}
+{"id":"02-4ae959b88f49","old":"下午只播湿地","at":"scripts/settlement/ui/FarmOfficePages.gd:297.6","n":1}
+{"id":"02-16b600d74ee2","old":"   开","at":"scripts/settlement/ui/FarmOfficePages.gd:299.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ae316b7943ba","old":"   关","at":"scripts/settlement/ui/FarmOfficePages.gd:299.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4dc260b5388f","old":"已排休息","at":"scripts/settlement/ui/FarmOfficePages.gd:315.1","n":1}
+{"id":"02-db7ac876ea54","old":"上午已排工作","at":"scripts/settlement/ui/FarmOfficePages.gd:318.4","n":1}
+{"id":"02-52e8aab45f12","old":"出勤上限 %d 人　·　为其他岗位预留","at":"scripts/settlement/ui/FarmOfficePages.gd:327.1","n":1,"params":["%d"]}
+{"id":"02-5ca6650f8047","old":"%d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:329.1","n":1,"params":["%d"]}
+{"id":"02-104d6de340d0","old":"选择在岗同学","at":"scripts/settlement/ui/FarmOfficePages.gd:331.1","n":1}
+{"id":"02-67d267b8948c","old":"跳过换班、预警和停工中的同学","at":"scripts/settlement/ui/FarmOfficePages.gd:331.2","n":1}
+{"id":"02-710bf317757d","old":"名单 %d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:335.1","n":1,"params":["%d"]}
+{"id":"02-541043a2cd51","old":"有空班 %d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:336.1","n":1,"params":["%d"]}
+{"id":"02-de1d366feb48","old":"同学们在等长桌会议，先去听听意见","at":"scripts/settlement/ui/FarmOfficePages.gd:349.1","n":1}
+{"id":"02-ea5daa9d72a9","old":"空班还需核对技能和体力。已排的休息照常，申请换班、需要休息或预计过劳的同学不会被加派。","at":"scripts/settlement/ui/FarmOfficePages.gd:351.1","n":1}
+{"id":"02-79e226a9aa81","old":"空班","at":"scripts/settlement/ui/FarmOfficePages.gd:366.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d69d43a72ee2","old":"未参与","at":"scripts/settlement/ui/FarmOfficePages.gd:366.2","n":1}
+{"id":"02-ef2e3492a146","old":"持证司机","at":"scripts/settlement/ui/FarmOfficePages.gd:368.1","n":1}
+{"id":"02-bd67978587ac","old":"农艺 %d　水利 %d　机械 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:371.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-55086a8316b2","old":"农艺","at":"scripts/settlement/ui/FarmOfficePages.gd:371.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-14000c76b868","old":"机械","at":"scripts/settlement/ui/FarmOfficePages.gd:371.4","n":11,"flags":["短词或逻辑值"]}
+{"id":"02-f1662f67c863","old":"精力 %d　心情 %d　压力 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:372.1","n":3,"params":["%d","%d","%d"]}
+{"id":"02-1e9cd065b35a","old":"已选择","at":"scripts/settlement/ui/FarmOfficePages.gd:374.1","n":2}
+{"id":"02-71b3caed34b4","old":"加入","at":"scripts/settlement/ui/FarmOfficePages.gd:374.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a338a5c2e006","old":"看状态","at":"scripts/settlement/ui/FarmOfficePages.gd:375.1","n":1}
+{"id":"02-6465322cb0ab","old":"还不能交班","at":"scripts/settlement/ui/FarmOfficePages.gd:384.1","n":1}
+{"id":"02-b5c7a7167adb","old":"当前没有可推演的班次，先确认下次开工时间。","at":"scripts/settlement/ui/FarmOfficePages.gd:393.1","n":1}
+{"id":"02-395be1c633ae","old":"　·　预计收工","at":"scripts/settlement/ui/FarmOfficePages.gd:401.2","n":1}
+{"id":"02-d5e5370f7d3e","old":"余点 %d　·　粮仓 %d / %d　·　幸福 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:402.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-59d2a1dac364","old":"起，至 ","at":"scripts/settlement/ui/FarmOfficePages.gd:404.1","n":1}
+{"id":"02-23c6329a6b9e","old":"，预留 %d 点。","at":"scripts/settlement/ui/FarmOfficePages.gd:404.2","n":1,"params":["%d"]}
+{"id":"02-4325f15b5b1f","old":"目前只预报到 ","at":"scripts/settlement/ui/FarmOfficePages.gd:405.1","n":1}
+{"id":"02-1eaac2ee4660","old":"全镇需留意　","at":"scripts/settlement/ui/FarmOfficePages.gd:408.1","n":1}
+{"id":"02-4bd968e55b75","old":"仅列农务簿自动安排的人和费用。手动班表优先，实际开工前还会复核状态、仓位和田况。","at":"scripts/settlement/ui/FarmOfficePages.gd:410.1","n":1}
+{"id":"02-ba510455d4f5","old":"已开班","at":"scripts/settlement/ui/FarmOfficePages.gd:431.1","n":1}
+{"id":"02-a42d41effc0b","old":"共管从下一班生效，已经开始的工作照常完成。","at":"scripts/settlement/ui/FarmOfficePages.gd:436.1","n":1}

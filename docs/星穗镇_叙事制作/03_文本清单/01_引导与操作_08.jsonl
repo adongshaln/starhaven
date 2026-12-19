@@ -1,0 +1,110 @@
+{"id":"01-0ff13a26d630","old":"确认放置","at":"scripts/settlement/ui/Planning.gd:628.6","n":1}
+{"id":"01-22afeaab3057","old":"确认栽下","at":"scripts/settlement/ui/Planning.gd:629.2","n":1}
+{"id":"01-b71494986b4f","old":"确认圈田","at":"scripts/settlement/ui/Planning.gd:631.1","n":1}
+{"id":"01-6355699072a7","old":"确认铺田框","at":"scripts/settlement/ui/Planning.gd:632.1","n":2}
+{"id":"01-3cf8ccc9d2f0","old":"确认混合建造","at":"scripts/settlement/ui/Planning.gd:632.2","n":1}
+{"id":"01-b774c77642af","old":"建造 %d 点","at":"scripts/settlement/ui/Planning.gd:633.1","n":1,"params":["%d"]}
+{"id":"01-6b8e3732420e","old":"确认互换","at":"scripts/settlement/ui/Planning.gd:635.2","n":1}
+{"id":"01-418db5b90eb8","old":"加固　","at":"scripts/settlement/ui/Planning.gd:639.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-99e0bab81f4f","old":"加固需 %d 人班，完工后请重新选址。","at":"scripts/settlement/ui/Planning.gd:640.1","n":1,"params":["%d"]}
+{"id":"01-f9fce3c46874","old":"固定位置","at":"scripts/settlement/ui/Planning.gd:641.2","n":1}
+{"id":"01-6948c19a8e3c","old":"河湾","at":"scripts/settlement/ui/Planning.gd:642.3","n":3,"flags":["短词或逻辑值"]}
+{"id":"01-474ed34d1377","old":"点击地面选点或拖动模型　·　右键拖动镜头","at":"scripts/settlement/ui/Planning.gd:643.1","n":1}
+{"id":"01-b6af5fe7de77","old":"跟随中    ·    点击地面固定位置，再确认","at":"scripts/settlement/ui/Planning.gd:643.2","n":1}
+{"id":"01-1edbaa614a8c","old":"松开预览　·　最多 4 × 4 畦　·　Esc 撤销拉框","at":"scripts/settlement/ui/Planning.gd:645.1","n":1}
+{"id":"01-809871dccb39","old":"从田角按住左键拖出大田　·　松开只预览","at":"scripts/settlement/ui/Planning.gd:646.1","n":1}
+{"id":"01-0f81e1cd3475","old":"左键移田　·　Shift 拖拽圈地　·　右键移镜头","at":"scripts/settlement/ui/Planning.gd:647.1","n":1}
+{"id":"01-02f2facf7ba0","old":"落点无效，暂不计分。","at":"scripts/settlement/ui/Planning.gd:671.2","n":1}
+{"id":"01-9039bc5e9bd6","old":"幸福 ","at":"scripts/settlement/ui/Planning.gd:690.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-be15c461e896","old":"舒适 ","at":"scripts/settlement/ui/Planning.gd:691.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-fcdde0ba9aa8","old":"设施加成减少","at":"scripts/settlement/ui/Planning.gd:694.1","n":1}
+{"id":"01-05b975d1f977","old":"噪音和净污染上升","at":"scripts/settlement/ui/Planning.gd:695.1","n":1}
+{"id":"01-cd0670067996","old":"噪音上升","at":"scripts/settlement/ui/Planning.gd:696.1","n":1}
+{"id":"01-85ead9389cf4","old":"净污染上升","at":"scripts/settlement/ui/Planning.gd:697.1","n":1}
+{"id":"01-76f25411182c","old":"按竣工效果估算。","at":"scripts/settlement/ui/Planning.gd:703.3","n":1}
+{"id":"01-1a96e7e11504","old":"%s    /    %d 级    ·    (%d, %d)","at":"scripts/settlement/ui/Planning.gd:726.1","n":1,"params":["%s","%d","%d","%d"]}
+{"id":"01-1f847eddbe19","old":"地面高程 %d 厘米","at":"scripts/settlement/ui/Planning.gd:732.1","n":1,"params":["%d"]}
+{"id":"01-226e32e7cd0d","old":"天然泥地","at":"scripts/settlement/ui/Planning.gd:735.2","n":1}
+{"id":"01-d0ca5f78b790","old":" · 未开垦","at":"scripts/settlement/ui/Planning.gd:736.1","n":1}
+{"id":"01-cc54c942aac1","old":"地面或材料用量有变化，请核对后再确认。","at":"scripts/settlement/ui/Planning.gd:836.1","n":1}
+{"id":"01-8a150b0e546b","old":"查看群岛历和天气预报","at":"scripts/settlement/ui/RiverHUD.gd:50.1","n":1}
+{"id":"01-25de1bcf195f","old":"天气","at":"scripts/settlement/ui/RiverHUD.gd:58.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-dfa45243504a","old":"空格键暂停或继续　·　右键切换三倍速","at":"scripts/settlement/ui/RiverHUD.gd:68.1","n":1}
+{"id":"01-9e64b2f20b87","old":"快进到试种成熟、开工、收工或晚餐    X","at":"scripts/settlement/ui/RiverHUD.gd:72.1","n":1}
+{"id":"01-9004e139450f","old":"小镇点数","at":"scripts/settlement/ui/RiverHUD.gd:82.2","n":1}
+{"id":"01-ecb1f5f951d6","old":"建设值","at":"scripts/settlement/ui/RiverHUD.gd:82.6","n":1}
+{"id":"01-7c50ed8f9fc9","old":"账本 · ","at":"scripts/settlement/ui/RiverHUD.gd:83.1","n":1}
+{"id":"01-3220767777e2","old":"　·　打开账本    L","at":"scripts/settlement/ui/RiverHUD.gd:84.1","n":1}
+{"id":"01-4318460a7f19","old":"菜单","at":"scripts/settlement/ui/RiverHUD.gd:97.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-0b0b00a6aa81","old":"保存、设置、经营手册    Esc","at":"scripts/settlement/ui/RiverHUD.gd:98.1","n":1}
+{"id":"01-aec2209b9b12","old":"折叠今日目标","at":"scripts/settlement/ui/RiverHUD.gd:123.1","n":2}
+{"id":"01-4882b2a4141a","old":"开工前 · 看轮值建议","at":"scripts/settlement/ui/RiverHUD.gd:135.1","n":1}
+{"id":"01-17ac50880352","old":"今晚不再提醒，按 U 仍可聚会","at":"scripts/settlement/ui/RiverHUD.gd:142.1","n":1}
+{"id":"01-5c75ae0f14f6","old":"展开今日目标","at":"scripts/settlement/ui/RiverHUD.gd:153.1","n":1}
+{"id":"01-b413703cffc5","old":"祭坛","at":"scripts/settlement/ui/RiverHUD.gd:174.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-ae096705dd75","old":"食堂","at":"scripts/settlement/ui/RiverHUD.gd:175.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-bef56750a61d","old":"班表","at":"scripts/settlement/ui/RiverHUD.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-afe973555d0b","old":"委托","at":"scripts/settlement/ui/RiverHUD.gd:178.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-222fb7f60ed2","old":"随手","at":"scripts/settlement/ui/RiverHUD.gd:188.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"01-10756a007716","old":"换工具　·　1 至 5 快速切换","at":"scripts/settlement/ui/RiverHUD.gd:190.1","n":1}
+{"id":"01-c1c43b174f37","old":"种子","at":"scripts/settlement/ui/RiverHUD.gd:199.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-b8e2729ae595","old":"选种与当季生长情况","at":"scripts/settlement/ui/RiverHUD.gd:208.1","n":1}
+{"id":"01-2ae54b8b5df6","old":"留影","at":"scripts/settlement/ui/RiverHUD.gd:215.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-c92628221893","old":"镇志","at":"scripts/settlement/ui/RiverHUD.gd:216.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-6368a6eb5ab6","old":"书包","at":"scripts/settlement/ui/RiverHUD.gd:218.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-650b72824717","old":"老师的书包　·　全部功能    Tab","at":"scripts/settlement/ui/RiverHUD.gd:220.1","n":1}
+{"id":"01-3a96800f8630","old":"招募","at":"scripts/settlement/ui/RiverHUD.gd:232.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-417a41f1dcc5","old":"同学","at":"scripts/settlement/ui/RiverHUD.gd:233.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-5430bed7a857","old":"第 %d 年   %s  %d 日","at":"scripts/settlement/ui/RiverHUD.gd:240.1","n":1,"params":["%d","%s","%d"]}
+{"id":"01-91c48aec855e","old":"晴朗","at":"scripts/settlement/ui/RiverHUD.gd:241.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-53e64d69a449","old":"群岛历　","at":"scripts/settlement/ui/RiverHUD.gd:242.1","n":1}
+{"id":"01-35e74f822e34","old":"暂停中","at":"scripts/settlement/ui/RiverHUD.gd:245.1","n":1}
+{"id":"01-9eb4ff603332","old":"播放 %d×","at":"scripts/settlement/ui/RiverHUD.gd:245.2","n":1,"params":["%d"]}
+{"id":"01-73f1bce8f412","old":"到 ","at":"scripts/settlement/ui/RiverHUD.gd:249.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-b57c081585c5","old":"地图　","at":"scripts/settlement/ui/RiverHUD.gd:250.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-d136a579d18e","old":"小镇点数  %d","at":"scripts/settlement/ui/RiverHUD.gd:261.1","n":1,"params":["%d"]}
+{"id":"01-a805437cccaf","old":"已备饭","at":"scripts/settlement/ui/RiverHUD.gd:264.1","n":1}
+{"id":"01-43c74e5684cf","old":"浇水","at":"scripts/settlement/ui/RiverHUD.gd:271.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-60a93dd124ca","old":"播种","at":"scripts/settlement/ui/RiverHUD.gd:271.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-a272ad5b5515","old":"收获","at":"scripts/settlement/ui/RiverHUD.gd:271.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-0035e93ccce5","old":"施肥","at":"scripts/settlement/ui/RiverHUD.gd:271.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-a594048ff2ac","old":"整地","at":"scripts/settlement/ui/RiverHUD.gd:271.14","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-328e45ebaad2","old":"校园","at":"scripts/settlement/ui/Satchel.gd:5.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-31a8508489ec","old":"田园","at":"scripts/settlement/ui/Satchel.gd:5.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-9c954bf66240","old":"老师的书包","at":"scripts/settlement/ui/Satchel.gd:55.1","n":1}
+{"id":"01-1ef4b9cdf071","old":"收起书包    Tab / Esc","at":"scripts/settlement/ui/Satchel.gd:64.1","n":1}
+{"id":"01-3b67b4f2e9fb","old":"快捷键","at":"scripts/settlement/ui/Satchel.gd:102.1","n":1}
+{"id":"01-a905dd7200e8","old":"上一页","at":"scripts/settlement/ui/Satchel.gd:110.2","n":1}
+{"id":"01-1fad25912d50","old":"下一页","at":"scripts/settlement/ui/Satchel.gd:110.4","n":1}
+{"id":"01-79c70be80d1b","old":"收起","at":"scripts/settlement/ui/Satchel.gd:110.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-5cfb878a19fd","old":"四季选章","at":"scripts/settlement/ui/TermMenu.gd:49.1","n":1}
+{"id":"01-a9bcc02b86b6","old":"六天，六种生活。开始后另存为新镇。","at":"scripts/settlement/ui/TermMenu.gd:52.1","n":1}
+{"id":"01-96c39d37dbc2","old":"从这天开始   ›","at":"scripts/settlement/ui/TermMenu.gd:86.1","n":1}
+{"id":"01-00e173f4016d","old":"选章","at":"scripts/settlement/ui/TermMenu.gd:90.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-49cf19b7d7f7","old":"开始","at":"scripts/settlement/ui/TermMenu.gd:92.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-9e70502f7006","old":"体验目标　·　","at":"scripts/settlement/ui/TermMenu.gd:128.1","n":1}
+{"id":"01-a588e720660e","old":"正在翻开这一天…","at":"scripts/settlement/ui/TermMenu.gd:129.1","n":1}
+{"id":"01-694170d1ad01","old":"进度不可用","at":"scripts/settlement/ui/TermMenu.gd:162.1","n":1}
+{"id":"01-6ee56a6296b3","old":"这一章没有读完，请换一章或回标题。","at":"scripts/settlement/ui/TermMenu.gd:163.1","n":1}
+{"id":"01-b91099c069d8","old":"进度与章节不符","at":"scripts/settlement/ui/TermMenu.gd:168.1","n":1}
+{"id":"01-1adcc085be68","old":"营造","at":"scripts/settlement/ui/TermMenu.gd:202.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-986e62680438","old":"%d 位同学　·　%d 点　·　幸福 %d","at":"scripts/settlement/ui/TermMenu.gd:206.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-6aabb4baecdd","old":"无法复制该进度，原有存档保留。","at":"scripts/settlement/ui/TermMenu.gd:239.1","n":1}
+{"id":"01-3564d1a73ea6","old":"星穗镇  ·  四季篇","at":"scripts/settlement/ui/Welcome.gd:51.1","n":1}
+{"id":"01-186de2ffd6da","old":"新学期","at":"scripts/settlement/ui/Welcome.gd:157.1","n":1}
+{"id":"01-f9a043899ef2","old":"四名学生，两顶帐篷。河湾边的小麦已经熟了，今晚的饭还没有着落。","at":"scripts/settlement/ui/Welcome.gd:157.2","n":1}
+{"id":"01-a15762d87d7c","old":"给小镇起个名字","at":"scripts/settlement/ui/Welcome.gd:158.1","n":1}
+{"id":"01-ff456dba8c80","old":"星穗镇","at":"scripts/settlement/ui/Welcome.gd:159.1","n":1}
+{"id":"01-94f508fea645","old":"填写镇名","at":"scripts/settlement/ui/Welcome.gd:159.2","n":1}
+{"id":"01-dba707c23187","old":"群岛种子","at":"scripts/settlement/ui/Welcome.gd:160.1","n":1}
+{"id":"01-838084abc994","old":"正整数","at":"scripts/settlement/ui/Welcome.gd:161.1","n":1}
+{"id":"01-b98f741c852c","old":"相同的数字会遇见同一片群岛。每座镇独立保存，可在标题页选择继续。","at":"scripts/settlement/ui/Welcome.gd:162.1","n":1}
+{"id":"01-487966c3b5d9","old":"前往河湾","at":"scripts/settlement/ui/Welcome.gd:165.1","n":1}
+{"id":"01-b9288629abbe","old":"写一个喜欢的镇名吧。","at":"scripts/settlement/ui/Welcome.gd:185.2","n":1}
+{"id":"01-276ca78f02d0","old":"群岛种子需要填写 1 至 9 位正整数。","at":"scripts/settlement/ui/Welcome.gd:186.1","n":1}
+{"id":"01-7c8e3029d6b1","old":"小镇存档","at":"scripts/settlement/ui/Welcome.gd:191.1","n":1}
+{"id":"01-1d048bdda825","old":"用「副本」从当前、上一次备份或最近三天的留档开始另一条经营路线。","at":"scripts/settlement/ui/Welcome.gd:191.2","n":1}
+{"id":"01-99dad3c1efbc","old":"%d 份进度未能读取","at":"scripts/settlement/ui/Welcome.gd:196.1","n":1,"params":["%d"]}
+{"id":"01-df1a4c44c0d5","old":"原文件已经保留。可打开存档目录检查副本。","at":"scripts/settlement/ui/Welcome.gd:197.1","n":1}
+{"id":"01-404839f7912e","old":"副本","at":"scripts/settlement/ui/Welcome.gd:203.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-035ca7c92938","old":"恢复","at":"scripts/settlement/ui/Welcome.gd:204.1","n":1,"flags":["短词或逻辑值"]}

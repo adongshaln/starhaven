@@ -1,0 +1,110 @@
+{"id":"01-4f10542b7412","old":"生活与班表共用","at":"scripts/settlement/ui/CarePages.gd:84.2","n":1}
+{"id":"01-2c9ba452f7ea","old":"接下来六班","at":"scripts/settlement/ui/CarePages.gd:94.1","n":1}
+{"id":"01-adc9862c9c1a","old":"%s %d 日　%s","at":"scripts/settlement/ui/CarePages.gd:108.1","n":1,"params":["%s","%d","%s"]}
+{"id":"01-90b3f1cd6853","old":"上","at":"scripts/settlement/ui/CarePages.gd:108.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-f2dd5b6bba17","old":"下","at":"scripts/settlement/ui/CarePages.gd:108.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-8c5dbc46547c","old":"约好休息","at":"scripts/settlement/ui/CarePages.gd:111.2","n":1}
+{"id":"01-9f446ee17164","old":"预计　精力 %d　 心情 %d　 压力 %d","at":"scripts/settlement/ui/CarePages.gd:114.2","n":1,"params":["%d","%d","%d"]}
+{"id":"01-e620303a424a","old":"换人","at":"scripts/settlement/ui/CarePages.gd:117.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-8c086521d1de","old":"调整","at":"scripts/settlement/ui/CarePages.gd:120.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-400112c509cf","old":"预测按现有班表和库存估算。","at":"scripts/settlement/ui/CarePages.gd:121.1","n":1}
+{"id":"01-073afa57e7d8","old":"空班按休息结算。","at":"scripts/settlement/ui/CarePages.gd:121.4","n":1}
+{"id":"01-47921e7632a1","old":"过去 48 小时","at":"scripts/settlement/ui/CarePages.gd:122.1","n":1}
+{"id":"01-70f5fa07b12f","old":"还没有结算过的班次或餐食。","at":"scripts/settlement/ui/CarePages.gd:124.1","n":1}
+{"id":"01-aeb59e42309f","old":"%s%d日  %s","at":"scripts/settlement/ui/CarePages.gd:128.1","n":1,"params":["%s","%d","%s"]}
+{"id":"01-d1ea313de150","old":" · 连续重活","at":"scripts/settlement/ui/CarePages.gd:131.2","n":1}
+{"id":"01-2bcd2f90f491","old":"精力 %+d　 心情 %+d　 压力 %+d","at":"scripts/settlement/ui/CarePages.gd:133.1","n":1,"params":["%+d","%+d","%+d"]}
+{"id":"01-fb25875a415c","old":"个人档案","at":"scripts/settlement/ui/CarePages.gd:134.1","n":1}
+{"id":"01-0f3f6e04581f","old":"听取诉求","at":"scripts/settlement/ui/CarePages.gd:135.1","n":1}
+{"id":"01-4acb53523351","old":"回班表","at":"scripts/settlement/ui/CarePages.gd:136.1","n":1}
+{"id":"01-1cfa4ec35573","old":"请同伴接班","at":"scripts/settlement/ui/CarePages.gd:143.1","n":1}
+{"id":"01-38ab60b8c4d9","old":"这一班已是休息时间。","at":"scripts/settlement/ui/CarePages.gd:145.1","n":1}
+{"id":"01-0cc7efa0e999","old":"这次只转交当前一班，原同学留下休息。接替者必须空闲并有本人资格，换班不会复制重复排程。","at":"scripts/settlement/ui/CarePages.gd:148.1","n":1}
+{"id":"01-084efce13785","old":"请她接班","at":"scripts/settlement/ui/CarePages.gd:155.1","n":1}
+{"id":"01-370a12bf8982","old":"暂不合适","at":"scripts/settlement/ui/CarePages.gd:155.2","n":1}
+{"id":"01-9cb743a1550a","old":"接班后预计　精力 %d　心情 %d　压力 %d","at":"scripts/settlement/ui/CarePages.gd:159.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-60a050374a3c","old":"暂不换人","at":"scripts/settlement/ui/CarePages.gd:161.1","n":1}
+{"id":"01-8478333ac6d7","old":"长桌会议","at":"scripts/settlement/ui/CarePages.gd:167.1","n":2}
+{"id":"01-58f6c1d39386","old":"暂停接班","at":"scripts/settlement/ui/CarePages.gd:167.2","n":1}
+{"id":"01-fe39d74e049a","old":"恢复工作","at":"scripts/settlement/ui/CarePages.gd:167.3","n":1}
+{"id":"01-ce68373f3063","old":"休整结束。复工后的两个班次不安排重活。","at":"scripts/settlement/ui/CarePages.gd:169.1","n":1}
+{"id":"01-eba0fc11b46e","old":"回到班表","at":"scripts/settlement/ui/CarePages.gd:170.1","n":1}
+{"id":"01-e2679b20e781","old":"近 48 小时本岛 %d 人出勤，%d 人停工。","at":"scripts/settlement/ui/CarePages.gd:175.1","n":1,"params":["%d","%d"]}
+{"id":"01-10000cce6e00","old":"已解除 %d 个预约。","at":"scripts/settlement/ui/CarePages.gd:176.2","n":1,"params":["%d"]}
+{"id":"01-6b8c931fc4fc","old":"　·　幸福 −5","at":"scripts/settlement/ui/CarePages.gd:177.1","n":1}
+{"id":"01-fe0d60f6fcc2","old":"老师可以下田。无人喷头继续运行，委托期限顺延，已完成的工程进度保留。","at":"scripts/settlement/ui/CarePages.gd:178.1","n":1}
+{"id":"01-3bf36714a27c","old":"可以这样安排　","at":"scripts/settlement/ui/CarePages.gd:183.1","n":1}
+{"id":"01-0cd66dd9e5a1","old":"实际休息与恢复进度","at":"scripts/settlement/ui/CarePages.gd:184.1","n":1}
+{"id":"01-f3c27f717eb4","old":"已休 %d / 2 班","at":"scripts/settlement/ui/CarePages.gd:189.1","n":1,"params":["%d"]}
+{"id":"01-e7bf662857ee","old":"查看作息","at":"scripts/settlement/ui/CarePages.gd:190.1","n":1}
+{"id":"01-73e2dc67829c","old":"休满 2 班，精力达到 50、心情达到 45、压力回落到 55 或以下。复工后先安排两班普通或轻松的工作。","at":"scripts/settlement/ui/CarePages.gd:192.1","n":1}
+{"id":"01-eed2ad5b7621","old":"今晚给恢复中的同学留免费临时餐。","at":"scripts/settlement/ui/CarePages.gd:194.1","n":1}
+{"id":"01-f9ff54205e32","old":"恢复餐已经送到，再等大家休息好。","at":"scripts/settlement/ui/CarePages.gd:194.2","n":1}
+{"id":"01-2c33a38bd607","old":"回到小镇","at":"scripts/settlement/ui/CarePages.gd:196.1","n":1}
+{"id":"01-3bb3a7866bb9","old":"同意休整，预留临时餐","at":"scripts/settlement/ui/CarePages.gd:199.1","n":1}
+{"id":"01-b30e6f85afd2","old":"晚间互助","at":"scripts/settlement/ui/CarePages.gd:208.1","n":2}
+{"id":"01-8b81cf9b1576","old":"自愿报名  ·  本周限一次","at":"scripts/settlement/ui/CarePages.gd:208.2","n":1}
+{"id":"01-d65d7077c3f9","old":"18:00 至 21:00 可请同学帮忙一小时。每人每周最多一次，每晚最多两人，不会自动安排。也可以由老师预浇，或留到明天。","at":"scripts/settlement/ui/CarePages.gd:210.1","n":1}
+{"id":"01-fcc928698225","old":"每次幸福 −2　·　精力 −15　心情 −5　压力 +10","at":"scripts/settlement/ui/CarePages.gd:211.1","n":1}
+{"id":"01-bba49843b9ff","old":"预警、休养或刚返航的同学不会留下。轮值不计常规班次经验。","at":"scripts/settlement/ui/CarePages.gd:211.2","n":1}
+{"id":"01-7cd8ceb3df28","old":" · 已通水可预浇 4 畦","at":"scripts/settlement/ui/CarePages.gd:214.1","n":1}
+{"id":"01-ca086c10f6e0","old":"上一片","at":"scripts/settlement/ui/CarePages.gd:219.1","n":1}
+{"id":"01-ba193b0fcab6","old":"下一片","at":"scripts/settlement/ui/CarePages.gd:219.2","n":1}
+{"id":"01-851b66c60116","old":"请她帮忙","at":"scripts/settlement/ui/CarePages.gd:225.1","n":1}
+{"id":"01-3e5f40cce77d","old":"不参加","at":"scripts/settlement/ui/CarePages.gd:225.2","n":1}
+{"id":"01-8e918e1cc581","old":"今晚不加班","at":"scripts/settlement/ui/CarePages.gd:227.1","n":1}
+{"id":"01-35a012e95b5c","old":"镇务总览","at":"scripts/settlement/ui/CivicPages.gd:9.1","n":3}
+{"id":"01-90d3db195752","old":"住宅与娱乐","at":"scripts/settlement/ui/CivicPages.gd:9.2","n":1}
+{"id":"01-519f43ad957b","old":"分配住房","at":"scripts/settlement/ui/CivicPages.gd:9.3","n":2}
+{"id":"01-418b818a81d0","old":"设施管理","at":"scripts/settlement/ui/CivicPages.gd:9.4","n":1}
+{"id":"01-a9cba2f00fea","old":"镇务","at":"scripts/settlement/ui/CivicPages.gd:31.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-94cccb871d64","old":"　·　%d 位居民","at":"scripts/settlement/ui/CivicPages.gd:31.2","n":1,"params":["%d"]}
+{"id":"01-6ede8c86b9b8","old":"%d 点　·　木料 %d　·　石料 %d","at":"scripts/settlement/ui/CivicPages.gd:31.3","n":1,"params":["%d","%d","%d"]}
+{"id":"01-aa9091d4bbea","old":"正式建镇","at":"scripts/settlement/ui/CivicPages.gd:51.1","n":1}
+{"id":"01-f86b2a56ae68","old":"从营地到小镇","at":"scripts/settlement/ui/CivicPages.gd:51.2","n":1}
+{"id":"01-a7b092ad9a54","old":" 成立","at":"scripts/settlement/ui/CivicPages.gd:52.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-a2f67d4d6b46","old":"第 %d 晚","at":"scripts/settlement/ui/CivicPages.gd:54.1","n":1,"params":["%d"]}
+{"id":"01-e151420127cf","old":"今晚已达标","at":"scripts/settlement/ui/CivicPages.gd:56.2","n":1}
+{"id":"01-c3394ca9df74","old":"22:00 晚餐后验收","at":"scripts/settlement/ui/CivicPages.gd:56.4","n":1}
+{"id":"01-bb63f6dd7779","old":"每日出勤上限 %d 人","at":"scripts/settlement/ui/CivicPages.gd:57.2","n":1,"params":["%d"]}
+{"id":"01-b87f4b6ce615","old":"连续达标三晚，建设 +8，出勤名额 +2","at":"scripts/settlement/ui/CivicPages.gd:57.3","n":1}
+{"id":"01-a76f7870e3cb","old":"正式入住","at":"scripts/settlement/ui/CivicPages.gd:62.1","n":1}
+{"id":"01-34d483dc09ac","old":"通铺 %d 人　借宿 %d 人","at":"scripts/settlement/ui/CivicPages.gd:62.3","n":1,"params":["%d","%d"]}
+{"id":"01-ee365b41ad11","old":"新建住宅","at":"scripts/settlement/ui/CivicPages.gd:62.4","n":3}
+{"id":"01-5d4b3d80390b","old":"调整分房","at":"scripts/settlement/ui/CivicPages.gd:62.5","n":1}
+{"id":"01-ddf7278106f8","old":"步行可达","at":"scripts/settlement/ui/CivicPages.gd:63.1","n":1}
+{"id":"01-3b0a9d186c2d","old":"娱乐设施 %d 处　今日 %d 座","at":"scripts/settlement/ui/CivicPages.gd:63.3","n":1,"params":["%d","%d"]}
+{"id":"01-6e11eb65a0a8","old":"增设娱乐","at":"scripts/settlement/ui/CivicPages.gd:63.4","n":1}
+{"id":"01-7144615b409e","old":"查看设施","at":"scripts/settlement/ui/CivicPages.gd:63.5","n":1}
+{"id":"01-c8e807d1f04a","old":"生活保障","at":"scripts/settlement/ui/CivicPages.gd:70.1","n":1}
+{"id":"01-488a927b78d4","old":"食堂已开","at":"scripts/settlement/ui/CivicPages.gd:70.3","n":1}
+{"id":"01-62abe6ec1b31","old":"缺食堂","at":"scripts/settlement/ui/CivicPages.gd:70.4","n":1}
+{"id":"01-152809073886","old":"已供水","at":"scripts/settlement/ui/CivicPages.gd:70.6","n":1}
+{"id":"01-bb7e9cb70757","old":"缺水井","at":"scripts/settlement/ui/CivicPages.gd:70.7","n":1}
+{"id":"01-d3ec6e2a3cfd","old":"准备晚餐","at":"scripts/settlement/ui/CivicPages.gd:70.8","n":1}
+{"id":"01-ba82295ad7bd","old":"查看","at":"scripts/settlement/ui/CivicPages.gd:70.9","n":3,"flags":["短词或逻辑值"]}
+{"id":"01-ddfa44b1b391","old":"上次验收　","at":"scripts/settlement/ui/CivicPages.gd:73.1","n":1}
+{"id":"01-b40bac90ec4e","old":"　·　休闲 %d 人　·　","at":"scripts/settlement/ui/CivicPages.gd:73.2","n":1,"params":["%d"]}
+{"id":"01-ab5b4b289745","old":"全员保障，幸福 +2","at":"scripts/settlement/ui/CivicPages.gd:73.4","n":1}
+{"id":"01-3ee84eedd56c","old":"营地可暂住 4 人。建好住宅后自动入住，20:00 结算娱乐，22:00 检查住宿和晚餐。","at":"scripts/settlement/ui/CivicPages.gd:74.1","n":1}
+{"id":"01-1d97327b73a7","old":"施工队列  %d","at":"scripts/settlement/ui/CivicPages.gd:75.1","n":3,"params":["%d"]}
+{"id":"01-568b6eba3e19","old":"挑选建筑","at":"scripts/settlement/ui/CivicPages.gd:76.1","n":2}
+{"id":"01-ba3b8df45b90","old":"正式床位 %d　·　每晨体力 +5，压力 −2","at":"scripts/settlement/ui/CivicPages.gd:91.2","n":1,"params":["%d"]}
+{"id":"01-401bd166b87f","old":"绿化设施，无座位。","at":"scripts/settlement/ui/CivicPages.gd:92.3","n":1}
+{"id":"01-133201ca5c59","old":"室内茶点座位","at":"scripts/settlement/ui/CivicPages.gd:93.3","n":1}
+{"id":"01-305705adbeed","old":"被动环境设施","at":"scripts/settlement/ui/CivicPages.gd:94.2","n":1}
+{"id":"01-aef02340656b","old":"%d 座　·　步行 %d 分钟内　·　心情 +%d，压力 −%d","at":"scripts/settlement/ui/CivicPages.gd:95.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"01-799986b0e640","old":"无座位","at":"scripts/settlement/ui/CivicPages.gd:112.1","n":1}
+{"id":"01-822be52d7129","old":"被动设施","at":"scripts/settlement/ui/CivicPages.gd:113.2","n":1}
+{"id":"01-dbb45fd609f0","old":"%d 床","at":"scripts/settlement/ui/CivicPages.gd:114.2","n":1,"params":["%d"]}
+{"id":"01-8032eb76ffed","old":"%d 座","at":"scripts/settlement/ui/CivicPages.gd:115.2","n":1,"params":["%d"]}
+{"id":"01-8f61b3e324bc","old":"　·　%d 点","at":"scripts/settlement/ui/CivicPages.gd:116.1","n":1,"params":["%d"]}
+{"id":"01-37d7aa64f1df","old":"%d × %d 格　承载 %d 级","at":"scripts/settlement/ui/CivicPages.gd:124.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-0eeb6630a5cc","old":"雨雪天只开放 2 座。","at":"scripts/settlement/ui/CivicPages.gd:129.2","n":1}
+{"id":"01-5ab1be2d32d4","old":"室内阅读，雨雪天照常开放。","at":"scripts/settlement/ui/CivicPages.gd:129.4","n":1}
+{"id":"01-8703887c2f44","old":"需要食堂持续营业。","at":"scripts/settlement/ui/CivicPages.gd:129.6","n":1}
+{"id":"01-bc35f5cf01f1","old":"集中安置，适合靠近娱乐设施的硬地。","at":"scripts/settlement/ui/CivicPages.gd:129.8","n":1}
+{"id":"01-c69824c3e53a","old":"可重复建造，适合小块空地。","at":"scripts/settlement/ui/CivicPages.gd:129.10","n":1}
+{"id":"01-333fe0540461","old":"需食堂启用且正式建镇。","at":"scripts/settlement/ui/CivicPages.gd:130.3","n":1}
+{"id":"01-f29c6a2059ea","old":"食堂启用后可建。","at":"scripts/settlement/ui/CivicPages.gd:131.3","n":1}
+{"id":"01-416b23960dc5","old":"　·　%d 人班","at":"scripts/settlement/ui/CivicPages.gd:134.1","n":2,"params":["%d"]}

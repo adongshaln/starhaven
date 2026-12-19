@@ -1,0 +1,110 @@
+{"id":"02-40bcb8b48215","old":"绿篱","at":"scripts/settlement/ui/Landscape.gd:9.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bb3bbf43f6b0","old":"路灯","at":"scripts/settlement/ui/Landscape.gd:9.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7f7de5ccc17e","old":"庭院树","at":"scripts/settlement/ui/Landscape.gd:9.5","n":1}
+{"id":"02-32bcc37ba6d4","old":"庭园规划　/　","at":"scripts/settlement/ui/Landscape.gd:81.1","n":1}
+{"id":"02-7ffca34b879f","old":"夜景","at":"scripts/settlement/ui/Landscape.gd:82.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-49da73b6da59","old":"撤回","at":"scripts/settlement/ui/Landscape.gd:83.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-330387f1a53d","old":"重做","at":"scripts/settlement/ui/Landscape.gd:84.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eb2b9f845761","old":"退出","at":"scripts/settlement/ui/Landscape.gd:85.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d31f323a31a4","old":"　布置工具","at":"scripts/settlement/ui/Landscape.gd:89.1","n":1}
+{"id":"02-6ef0f08f07e5","old":" %d 点","at":"scripts/settlement/ui/Landscape.gd:92.1","n":1,"params":["%d"]}
+{"id":"02-fdecc405a707","old":"物件","at":"scripts/settlement/ui/Landscape.gd:92.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d711ade6af95","old":"确认布置","at":"scripts/settlement/ui/Landscape.gd:106.1","n":2}
+{"id":"02-853c30d3e44f","old":"拖出一段路，或框出一片广场。已有石板会跳过。","at":"scripts/settlement/ui/Landscape.gd:123.1","n":1}
+{"id":"02-1cb40b8f9356","old":"沿较长的一边拉直线。围栏会顺着拖动方向转向。","at":"scripts/settlement/ui/Landscape.gd:124.1","n":1}
+{"id":"02-d58c18fedada","old":"每两格连栽一丛，横拖或竖拖都可以。","at":"scripts/settlement/ui/Landscape.gd:125.1","n":1}
+{"id":"02-5888c844223e","old":"点击安放一盏路灯。切换夜景查看照明。","at":"scripts/settlement/ui/Landscape.gd:126.1","n":1}
+{"id":"02-0f1648223fe2","old":"点击种树，留好步道和风叶的空间。","at":"scripts/settlement/ui/Landscape.gd:127.1","n":1}
+{"id":"02-bbc47f92294d","old":"框选装饰、石板和空畦。保留建筑、祭坛和有作物的田。","at":"scripts/settlement/ui/Landscape.gd:128.1","n":1}
+{"id":"02-eb8325953ee3","old":"左键选取　·　右键拖动画面　·　滚轮缩放　·　Z 撤回　Y 重做","at":"scripts/settlement/ui/Landscape.gd:130.1","n":1}
+{"id":"02-e1bc83c6ed96","old":"现在","at":"scripts/settlement/ui/Landscape.gd:135.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-821fa13b6398","old":"这次框得太大了，可以分几笔调整。","at":"scripts/settlement/ui/Landscape.gd:177.1","n":1}
+{"id":"02-8b426a7dd298","old":"　·　%d × %d 格","at":"scripts/settlement/ui/Landscape.gd:222.1","n":1,"params":["%d","%d"]}
+{"id":"02-023195ae111f","old":"准备放置 %d 件　·　收纳 %d 件","at":"scripts/settlement/ui/Landscape.gd:224.1","n":1,"params":["%d","%d"]}
+{"id":"02-41f9857238c6","old":"选好工具，试着布置一小片地方","at":"scripts/settlement/ui/Landscape.gd:225.1","n":1}
+{"id":"02-3ce9ded3733a","old":"　·　保留 %d 件","at":"scripts/settlement/ui/Landscape.gd:226.1","n":1,"params":["%d"]}
+{"id":"02-20b934496de8","old":"可用 %s 点","at":"scripts/settlement/ui/Landscape.gd:227.1","n":1,"params":["%s"]}
+{"id":"02-502d2155d284","old":"确认　%d 点","at":"scripts/settlement/ui/Landscape.gd:228.2","n":1,"params":["%d"]}
+{"id":"02-083ed808a8e7","old":"退出不扣点数。石板和装饰优先从收纳取用。","at":"scripts/settlement/ui/Landscape.gd:229.1","n":1}
+{"id":"02-7e053bd96b89","old":"取用库存 %d 件　·　花费 %d 点　·　剩余 %d 点","at":"scripts/settlement/ui/Landscape.gd:232.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-3b130395480b","old":"　·　泥土 ×%d","at":"scripts/settlement/ui/Landscape.gd:233.2","n":1,"params":["%d"]}
+{"id":"02-b5b22cd5c547","old":"　·　腾出 %.2f ㎡","at":"scripts/settlement/ui/Landscape.gd:234.1","n":1,"params":["%.2f"]}
+{"id":"02-e5de65d02410","old":"　松手取消这一笔。","at":"scripts/settlement/ui/Landscape.gd:237.1","n":1}
+{"id":"02-31b920bda71d","old":"　已撤回这笔操作。","at":"scripts/settlement/ui/Landscape.gd:355.1","n":1}
+{"id":"02-a70a4f7a62cf","old":"车道","at":"scripts/settlement/ui/Lanes.gd:7.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1a0d2c0099ad","old":"机播","at":"scripts/settlement/ui/Lanes.gd:7.4","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-789ddf71a4b6","old":"机收","at":"scripts/settlement/ui/Lanes.gd:7.6","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-e16167947e4e","old":"先开垦一片北原农田。","at":"scripts/settlement/ui/Lanes.gd:43.2","n":1}
+{"id":"02-cba52ff89c99","old":"北原车道","at":"scripts/settlement/ui/Lanes.gd:68.1","n":1}
+{"id":"02-ff6287d628a0","old":"往返全程","at":"scripts/settlement/ui/Lanes.gd:86.1","n":1}
+{"id":"02-7754d23d346b","old":"田间路线","at":"scripts/settlement/ui/Lanes.gd:87.1","n":1}
+{"id":"02-812a9132eb7e","old":"看棚门","at":"scripts/settlement/ui/Lanes.gd:89.1","n":1}
+{"id":"02-1c870fb15311","old":"查看阻挡","at":"scripts/settlement/ui/Lanes.gd:90.1","n":1}
+{"id":"02-b3d193af1e30","old":"实地试走","at":"scripts/settlement/ui/Lanes.gd:92.1","n":2}
+{"id":"02-cead318f8bb9","old":"安排机耕","at":"scripts/settlement/ui/Lanes.gd:93.1","n":1}
+{"id":"02-1e8895fcffde","old":"车道可用","at":"scripts/settlement/ui/Lanes.gd:132.1","n":1}
+{"id":"02-22d04aa8c3bf","old":"暂不能机耕","at":"scripts/settlement/ui/Lanes.gd:132.2","n":1}
+{"id":"02-018107af610b","old":"正在","at":"scripts/settlement/ui/Lanes.gd:133.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-6a6773d7d464","old":"%s　%d / %d 畦\n","at":"scripts/settlement/ui/Lanes.gd:135.1","n":1,"params":["%s","%d","%d"]}
+{"id":"02-b43b12679895","old":"全程 %.1f 米，田间 %.1f 米","at":"scripts/settlement/ui/Lanes.gd:137.1","n":1,"params":["%.1f","%.1f"]}
+{"id":"02-60740c402ea5","old":"青色为去程，金色为田间作业，蓝色为返程。","at":"scripts/settlement/ui/Lanes.gd:139.1","n":1}
+{"id":"02-6af752d3b610","old":"这里只检查道路和田框，收成或空畦需单独核对。","at":"scripts/settlement/ui/Lanes.gd:140.2","n":1}
+{"id":"02-2f5c2a2e337f","old":"按当前田况，作业费 %d 点。","at":"scripts/settlement/ui/Lanes.gd:142.1","n":1,"params":["%d"]}
+{"id":"02-19bffc61d44c","old":"种子 %d 点。","at":"scripts/settlement/ui/Lanes.gd:143.2","n":1,"params":["%d"]}
+{"id":"02-8c0bc66a68a3","old":"预计入仓 %d 份。","at":"scripts/settlement/ui/Lanes.gd:144.2","n":1,"params":["%d"]}
+{"id":"02-af5bd5601d4d","old":"车道至少四格宽，棚门外留出调头空间。机耕不通的田仍可手工照料。","at":"scripts/settlement/ui/Lanes.gd:148.1","n":1}
+{"id":"02-676f5b69bc79","old":"持证　","at":"scripts/settlement/ui/Lanes.gd:151.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2017f1c19358","old":"还没有同学取得驾驶证。","at":"scripts/settlement/ui/Lanes.gd:151.3","n":1}
+{"id":"02-83e63d50b02d","old":"\n尚未购入拖拉机。","at":"scripts/settlement/ui/Lanes.gd:152.1","n":1}
+{"id":"02-e401cf8fd502","old":"\n开工前会再次核对田况。","at":"scripts/settlement/ui/Lanes.gd:153.1","n":1}
+{"id":"02-8d54f95840fc","old":"查看农机棚图纸","at":"scripts/settlement/ui/Lanes.gd:154.2","n":1}
+{"id":"02-f4da6adaecfe","old":"学园研修与购车","at":"scripts/settlement/ui/Lanes.gd:155.1","n":1}
+{"id":"02-02efcfe4c8c8","old":"回到排班","at":"scripts/settlement/ui/Lanes.gd:157.1","n":1}
+{"id":"02-534e5f30e7ee","old":"棚","at":"scripts/settlement/ui/Lanes.gd:159.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fb50f2221d69","old":"点击田块切换　·　右键拖动　·　滚轮缩放　·　Q / E 旋转","at":"scripts/settlement/ui/Lanes.gd:169.1","n":1}
+{"id":"02-fbb02b3f3f4a","old":"暂停试走","at":"scripts/settlement/ui/Lanes.gd:175.1","n":1}
+{"id":"02-1905674c7395","old":"继续试走","at":"scripts/settlement/ui/Lanes.gd:175.2","n":2}
+{"id":"02-74da9e2ca7bf","old":"%s　%d%%　·　试走不耗时、不扣费","at":"scripts/settlement/ui/Lanes.gd:189.1","n":1,"params":["%s","%d","%%"]}
+{"id":"02-eff8632fab2a","old":"学园公开课","at":"scripts/settlement/ui/LessonPages.gd:27.1","n":1}
+{"id":"02-ed296afe2c90","old":"课   /   ","at":"scripts/settlement/ui/LessonPages.gd:27.3","n":1}
+{"id":"02-1c2727ba9bf0","old":"教案 %d / 8　·　结业 %d 人次","at":"scripts/settlement/ui/LessonPages.gd:28.1","n":1,"params":["%d","%d"]}
+{"id":"02-a1d9066e3252","old":"八门课程","at":"scripts/settlement/ui/LessonPages.gd:29.1","n":1}
+{"id":"02-5e35aeea2767","old":"教学委托　%d","at":"scripts/settlement/ui/LessonPages.gd:29.2","n":1,"params":["%d"]}
+{"id":"02-d605c0bd84eb","old":"教案柜　%d / 8","at":"scripts/settlement/ui/LessonPages.gd:29.3","n":1,"params":["%d"]}
+{"id":"02-8e54cf9a6fa6","old":"五级同学可以在会堂开课。主讲与学员各用一个轻班，学员在次日或以后独立实作。点课程可以先看看教具，试答课题。","at":"scripts/settlement/ui/LessonPages.gd:63.1","n":1}
+{"id":"02-afed34f3316e","old":"最高 %d 级　/　主讲需 5 级","at":"scripts/settlement/ui/LessonPages.gd:71.1","n":1,"params":["%d"]}
+{"id":"02-2423b03fe4f3","old":"　复盘 %d/2 · 实作 %d/1","at":"scripts/settlement/ui/LessonPages.gd:76.1","n":1,"params":["%d","%d"]}
+{"id":"02-92ce98cdd072","old":"委托","at":"scripts/settlement/ui/LessonPages.gd:77.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-86f5ce162f90","old":"已经预约，查看两人班表","at":"scripts/settlement/ui/LessonPages.gd:79.1","n":1}
+{"id":"02-accc09763996","old":"课表","at":"scripts/settlement/ui/LessonPages.gd:80.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-13310717b956","old":"可主讲　","at":"scripts/settlement/ui/LessonPages.gd:82.1","n":1}
+{"id":"02-bbf6893353b3","old":"等 %d 人","at":"scripts/settlement/ui/LessonPages.gd:82.2","n":1,"params":["%d"]}
+{"id":"02-730f135bf2ed","old":"备课","at":"scripts/settlement/ui/LessonPages.gd:83.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-16a12c4706eb","old":"请先取得本人证照","at":"scripts/settlement/ui/LessonPages.gd:84.1","n":1}
+{"id":"02-72ae41f40e57","old":"　已入柜","at":"scripts/settlement/ui/LessonPages.gd:85.1","n":1}
+{"id":"02-9e3a71c19e44","old":"上课与考证","at":"scripts/settlement/ui/LessonPages.gd:93.1","n":2}
+{"id":"02-2f4f8a586dda","old":"去看班表","at":"scripts/settlement/ui/LessonPages.gd:94.1","n":1}
+{"id":"02-d75826721333","old":"建星穗会堂","at":"scripts/settlement/ui/LessonPages.gd:95.2","n":2}
+{"id":"02-b68df7a99988","old":"教学委托","at":"scripts/settlement/ui/LessonPages.gd:96.1","n":3}
+{"id":"02-7797b3896704","old":"把擅长的事教给下一位同学","at":"scripts/settlement/ui/LessonPages.gd:100.1","n":1}
+{"id":"02-30ca44ac1511","old":"主讲人需要该科五级。机械和航务另需主讲人持证。选好两人后，从未来四天里挑一个共同的空班。","at":"scripts/settlement/ui/LessonPages.gd:100.2","n":1}
+{"id":"02-e0a8da29bdbd","old":"每科同时开一班。复盘与实作可先后完成，没有期限，轮休和出海都不会丢失进度。","at":"scripts/settlement/ui/LessonPages.gd:102.1","n":1}
+{"id":"02-ef4f57fb6749","old":" 教 ","at":"scripts/settlement/ui/LessonPages.gd:108.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e6a2ef4e74f9","old":"课堂复盘 %d / 2　·　实作 %d / 1","at":"scripts/settlement/ui/LessonPages.gd:109.1","n":1,"params":["%d","%d"]}
+{"id":"02-18dd8ec97d6f","old":"查看课表","at":"scripts/settlement/ui/LessonPages.gd:111.2","n":1}
+{"id":"02-421e71638150","old":"选一门课","at":"scripts/settlement/ui/LessonPages.gd:112.1","n":2}
+{"id":"02-351b3227ded6","old":"看同学录","at":"scripts/settlement/ui/LessonPages.gd:113.1","n":1}
+{"id":"02-48cd748e3085","old":"初次结业后，教案永久入柜。其他 0 至 1 级同学第一次做这科实作，经验额外 +1，每人每科一次。集齐八科，小镇幸福 +3。","at":"scripts/settlement/ui/LessonPages.gd:116.1","n":1}
+{"id":"02-f17d4294e8e0","old":"%d 人结业　·　%d 人借阅","at":"scripts/settlement/ui/LessonPages.gd:120.2","n":1,"params":["%d","%d"]}
+{"id":"02-85e3502ff39b","old":"看教具","at":"scripts/settlement/ui/LessonPages.gd:121.1","n":1}
+{"id":"02-1ba74cd147df","old":"%s　%s结业　·　主讲 %s　·　%s","at":"scripts/settlement/ui/LessonPages.gd:126.1","n":1,"params":["%s","%s","%s","%s"]}
+{"id":"02-5b2a0ef5aa0c","old":"第一本笔记","at":"scripts/settlement/ui/LessonPages.gd:129.1","n":1}
+{"id":"02-3ff2c5323251","old":"完成公开课的两道题和下一次实作，回到教学委托签发结业。","at":"scripts/settlement/ui/LessonPages.gd:129.2","n":1}
+{"id":"02-5c588844f01a","old":"同班学习，次日开始实作","at":"scripts/settlement/ui/LessonPages.gd:161.1","n":1}
+{"id":"02-ada084846ee4","old":"。开课前可同时撤下两人的安排。","at":"scripts/settlement/ui/LessonPages.gd:161.3","n":1}
+{"id":"02-f57aec4f25ca","old":"共同空班","at":"scripts/settlement/ui/LessonPages.gd:166.1","n":1}
+{"id":"02-cf843603ec4e","old":"两人各上一个轻班　·　不收学费","at":"scripts/settlement/ui/LessonPages.gd:167.1","n":1}
+{"id":"02-a2be7e4ca0e5","old":"两人都可以上课","at":"scripts/settlement/ui/LessonPages.gd:182.1","n":1}
+{"id":"02-02def590b0e5","old":"安排在","at":"scripts/settlement/ui/LessonPages.gd:184.1","n":1}
+{"id":"02-4d6af5c289f3","old":"。课后会留下两道题。每日带教额外经验只计一次。","at":"scripts/settlement/ui/LessonPages.gd:184.2","n":1}
+{"id":"02-6ac9c5ef36b5","old":"航务","at":"scripts/settlement/ui/LessonPages.gd:186.1","n":6,"flags":["短词或逻辑值"]}

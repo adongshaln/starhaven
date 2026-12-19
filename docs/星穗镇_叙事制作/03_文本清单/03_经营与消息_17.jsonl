@@ -1,0 +1,110 @@
+{"id":"03-155c5e6facba","old":"预留仓位不够，先腾出粮仓。","at":"scripts/settlement/Orchard.gd:132.2","n":1}
+{"id":"03-cde0914830aa","old":"没有需要照料的果树，改为休息。","at":"scripts/settlement/Orchard.gd:166.1","n":1}
+{"id":"03-b5a29672cc74","old":"果园　采果 %d 份，浇树 %d 株，授粉 %d 株","at":"scripts/settlement/Orchard.gd:167.1","n":1,"params":["%d","%d","%d"]}
+{"id":"03-2e739b07fa22","old":"自由休息","at":"scripts/settlement/Outlook.gd:49.4","n":3}
+{"id":"03-c54047630f49","old":"按约定休息了一班","at":"scripts/settlement/Outlook.gd:49.5","n":2}
+{"id":"03-54dfbb7bea39","old":"预估范围超出可排班日期。","at":"scripts/settlement/Outlook.gd:66.1","n":1}
+{"id":"03-eec5ed6cd950","old":"退","at":"scripts/settlement/Outlook.gd:98.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-1aec3bc55ea0","old":"出航","at":"scripts/settlement/Outlook.gd:98.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-50ca7c91523d","old":"果园缺水 %d 株","at":"scripts/settlement/Outlook.gd:106.2","n":1,"params":["%d"]}
+{"id":"03-bf2a176e44d7","old":"缺水 %d 畦","at":"scripts/settlement/Outlook.gd:107.1","n":1,"params":["%d"]}
+{"id":"03-7d5ca5bbf12a","old":"%d 班未开工","at":"scripts/settlement/Outlook.gd:108.1","n":1,"params":["%d"]}
+{"id":"03-dffdacf484d2","old":"缺餐 %d 人","at":"scripts/settlement/Outlook.gd:109.1","n":1,"params":["%d"]}
+{"id":"03-7872aa5a4df8","old":"可能罢工","at":"scripts/settlement/Outlook.gd:110.1","n":1}
+{"id":"03-ef29629a8b26","old":"有人需要停工","at":"scripts/settlement/Outlook.gd:111.1","n":1}
+{"id":"03-95da27ac51f8","old":"有人想换班","at":"scripts/settlement/Outlook.gd:112.1","n":1}
+{"id":"03-b4fd3b15806a","old":"没有出勤","at":"scripts/settlement/Outlook.gd:135.1","n":1}
+{"id":"03-ec8de83b72b4","old":"河堤备料","at":"scripts/settlement/Practicum.gd:7.2","n":1}
+{"id":"03-b512e416f526","old":"各备一份建材，供工程组修屋和铺路。","at":"scripts/settlement/Practicum.gd:7.5","n":1}
+{"id":"03-12162fe6b024","old":"苗圃接力","at":"scripts/settlement/Practicum.gd:8.2","n":1}
+{"id":"03-ad0f5a7953fb","old":"同一田区一人播种，一人给已有苗床浇水。需两组可作业的田。","at":"scripts/settlement/Practicum.gd:8.5","n":1}
+{"id":"03-bb9dec785aa5","old":"田边笔记","at":"scripts/settlement/Practicum.gd:9.2","n":1}
+{"id":"03-79aa76b2c9cb","old":"同一田区护理和浇水，各要有可照管的幼苗。","at":"scripts/settlement/Practicum.gd:9.5","n":1}
+{"id":"03-e501b8d07bff","old":"矿车到炉边","at":"scripts/settlement/Practicum.gd:10.2","n":1}
+{"id":"03-598887fe13ca","old":"一人去浅矿，一人用仓里现有的铜矿和煤开炉。","at":"scripts/settlement/Practicum.gd:10.5","n":1}
+{"id":"03-ad343aa63acc","old":"清早的面包房","at":"scripts/settlement/Practicum.gd:11.2","n":1}
+{"id":"03-14b610edc477","old":"同时开磨和点炉。开班前仓里要有麦子和面粉。","at":"scripts/settlement/Practicum.gd:11.5","n":1}
+{"id":"03-bb47cb9aa3c5","old":"深层矿班","at":"scripts/settlement/Practicum.gd:12.2","n":1}
+{"id":"03-496684bb7522","old":"一人采铁，一人用已有的炉料炼钢。","at":"scripts/settlement/Practicum.gd:12.5","n":1}
+{"id":"03-8fdf3d8969aa","old":"后厨的两张桌","at":"scripts/settlement/Practicum.gd:13.2","n":1}
+{"id":"03-93c62911e1ff","old":"一人煮麦粥，一人磨粉。要备够两人份的原料。","at":"scripts/settlement/Practicum.gd:13.5","n":1}
+{"id":"03-87ee1122e04a","old":"码头实习","at":"scripts/settlement/Practicum.gd:14.2","n":1}
+{"id":"03-55a6c9a64ce6","old":"已达到航务 2 级的同学实习，另一人学习航务。","at":"scripts/settlement/Practicum.gd:14.5","n":1}
+{"id":"03-4e0a11007a89","old":"农机带教","at":"scripts/settlement/Practicum.gd:15.2","n":2}
+{"id":"03-165438bddff2","old":"指导员和新同学一起上课，额外获得 1 点机械经验。","at":"scripts/settlement/Practicum.gd:15.5","n":1}
+{"id":"03-c4ea39057b61","old":"%s第一次独立驾驶，完成了 %d 畦%s。现在可以提名她担任农机指导员，也可以去学园留影。","at":"scripts/settlement/Practicum.gd:50.1","n":1,"params":["%s","%d","%s"]}
+{"id":"03-99bbf557124a","old":" · 驾驶实习","at":"scripts/settlement/Practicum.gd:51.2","n":1}
+{"id":"03-bdef7baebb0b","old":"实习完成 · ","at":"scripts/settlement/Practicum.gd:53.1","n":1}
+{"id":"03-b434342abd13","old":"可以带农机课了","at":"scripts/settlement/Practicum.gd:53.2","n":1}
+{"id":"03-937925b943d2","old":"取得本人的驾驶证并独立完成一次机耕后，才能担任指导员。","at":"scripts/settlement/Practicum.gd:60.2","n":1}
+{"id":"03-080b869f86fa","old":"当前已经是这份安排","at":"scripts/settlement/Practicum.gd:61.1","n":1}
+{"id":"03-ea2ae1efc6ab","old":"指导员还有带教班，请等她下课或先调整班表。","at":"scripts/settlement/Practicum.gd:64.2","n":1}
+{"id":"03-2bc05792301f","old":"接过了农机课的点名册。","at":"scripts/settlement/Practicum.gd:66.2","n":1}
+{"id":"03-581dbeaad33f","old":"指导员已经卸任。","at":"scripts/settlement/Practicum.gd:66.4","n":1}
+{"id":"03-ee1b7a314616","old":"请先提名已独立机耕过的同学负责带教。","at":"scripts/settlement/Practicum.gd:69.1","n":1}
+{"id":"03-cdf33e8e249d","old":"先建好农机棚","at":"scripts/settlement/Practicum.gd:70.2","n":2}
+{"id":"03-c64c1e6a761d","old":"选择一位尚未持证的学员。","at":"scripts/settlement/Practicum.gd:72.1","n":1}
+{"id":"03-1e372e8caf0d","old":"指导员一天只带一班。","at":"scripts/settlement/Practicum.gd:73.1","n":1}
+{"id":"03-f8885a76d531","old":"当天已排过带教课。","at":"scripts/settlement/Practicum.gd:75.2","n":1}
+{"id":"03-d7f83e191b80","old":"选两位在册的同学","at":"scripts/settlement/Practicum.gd:79.1","n":1}
+{"id":"03-2605369617bc","old":"已经到休息时间，明天再约吧。","at":"scripts/settlement/Practicum.gd:80.1","n":1}
+{"id":"03-8079301b3ac2","old":"等大家休息好了再来。","at":"scripts/settlement/Practicum.gd:84.1","n":1}
+{"id":"03-ed5c72a3cc6f","old":"今天已经参加过茶歇了。","at":"scripts/settlement/Practicum.gd:85.1","n":1}
+{"id":"03-3eef898519f2","old":"同桌茶歇","at":"scripts/settlement/Practicum.gd:93.2","n":2}
+{"id":"03-ed89f112376e","old":"一起歇了二十分钟。","at":"scripts/settlement/Practicum.gd:102.2","n":1}
+{"id":"03-92448590d3a3","old":"搭档关系 +%d　·　一起歇了二十分钟","at":"scripts/settlement/Practicum.gd:103.2","n":1,"params":["%d"]}
+{"id":"03-2eaf6f8d3750","old":"完成两种不同的合作，今后可以把两人的合班直接填进空班表。","at":"scripts/settlement/Practicum.gd:140.1","n":1}
+{"id":"03-149c6149b735","old":"搭档排班开放 · ","at":"scripts/settlement/Practicum.gd:143.1","n":1}
+{"id":"03-c73e185d0e26","old":"带","at":"scripts/settlement/Practicum.gd:157.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-09f6822766f2","old":"看懂了农机课的田块图，机械经验额外 +1。","at":"scripts/settlement/Practicum.gd:157.2","n":1}
+{"id":"03-8ceebd47e778","old":"请选择两位在册同学。","at":"scripts/settlement/Practicum.gd:186.1","n":1}
+{"id":"03-b41e36d9afe4","old":"还没有这份合班方案","at":"scripts/settlement/Practicum.gd:187.1","n":1}
+{"id":"03-669671b0e82b","old":"搭档关系达到 60 后，完成两种不同配合就能同时排班。","at":"scripts/settlement/Practicum.gd:188.2","n":1}
+{"id":"03-0cc4a0943d3f","old":"需要两人同一时段都没有安排，已经答应的休息也会保留。","at":"scripts/settlement/Practicum.gd:190.1","n":1}
+{"id":"03-060f175b13b9","old":"有一条换班请求，请先听听她的想法。","at":"scripts/settlement/Practicum.gd:194.1","n":1}
+{"id":"03-9a6521d52166","old":"当天出勤人数已满，先扩建宿舍。","at":"scripts/settlement/Practicum.gd:195.1","n":1}
+{"id":"03-8769253fb466","old":"这班太累了，暂时留空。","at":"scripts/settlement/Practicum.gd:210.3","n":1}
+{"id":"03-a4ae3a1c07ef","old":"，已排入两人班表。","at":"scripts/settlement/Practicum.gd:216.3","n":1}
+{"id":"03-c8f165e09ed1","old":"先选需要调整的物件。","at":"scripts/settlement/Renovation.gd:43.1","n":1}
+{"id":"03-f2e3dc8d90a8","old":"不能同时收纳和搬迁同一件物品。","at":"scripts/settlement/Renovation.gd:58.1","n":1}
+{"id":"03-51615cb7e3fe","old":"现场已发生变化，请重新选择。","at":"scripts/settlement/Renovation.gd:61.1","n":1}
+{"id":"03-37bcc7d62d82","old":"搬迁不可更换建筑图纸。","at":"scripts/settlement/Renovation.gd:69.1","n":1}
+{"id":"03-4ce98b2f3b9e","old":"这件物品需要单独选址。","at":"scripts/settlement/Renovation.gd:85.1","n":1}
+{"id":"03-198eb75c6ed9","old":"祭坛始终留在原位。","at":"scripts/settlement/Renovation.gd:95.1","n":1}
+{"id":"03-a2c0df881a2e","old":"没有在用田畦，可在祭坛借一畦公田。","at":"scripts/settlement/Renovation.gd:165.2","n":1}
+{"id":"03-7b5063a0e3c8","old":"整理 %d 件　·　%s","at":"scripts/settlement/Renovation.gd:166.1","n":1,"params":["%d","%s"]}
+{"id":"03-97ed80cf3c6c","old":"免费","at":"scripts/settlement/Renovation.gd:166.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-bc052cc1236d","old":"　·　泥土 ×%d","at":"scripts/settlement/Renovation.gd:167.1","n":1,"params":["%d"]}
+{"id":"03-3f165d49ffe7","old":"　·　保留祭坛","at":"scripts/settlement/Renovation.gd:168.1","n":1}
+{"id":"03-83e3c0322405","old":"北原全部田区","at":"scripts/settlement/RoadAudit.gd:59.2","n":2}
+{"id":"03-43833cebea7e","old":" 降至 %d 畦","at":"scripts/settlement/RoadAudit.gd:113.1","n":1,"params":["%d"]}
+{"id":"03-52027017b71e","old":"等 %d 处","at":"scripts/settlement/RoadAudit.gd:120.1","n":1,"params":["%d"]}
+{"id":"03-214aceef8cf7","old":"将暂停机耕，仍可手作","at":"scripts/settlement/RoadAudit.gd:121.1","n":1}
+{"id":"03-71fa83e24a69","old":"正在复核 %d 处车道","at":"scripts/settlement/RoadAudit.gd:123.1","n":1,"params":["%d"]}
+{"id":"03-b050f319a0f4","old":"休耕","at":"scripts/settlement/Rotation.gd:19.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-dfd0d83b4a93","old":"每份计划可安排一到六步。","at":"scripts/settlement/Rotation.gd:43.1","n":1}
+{"id":"03-11d028cca4c4","old":"请勾选要种的田区。","at":"scripts/settlement/Rotation.gd:44.1","n":1}
+{"id":"03-6eb762359a3a","old":"请检查田区，收起的田和借田不能登记。","at":"scripts/settlement/Rotation.gd:47.1","n":1}
+{"id":"03-e4a0746b438a","old":"计划相同，各畦的进度照旧。","at":"scripts/settlement/Rotation.gd:55.4","n":1}
+{"id":"03-717b366c835c","old":"已为 %d 处田区记下种植顺序。已有作物先收完，尚未花费种子点数。","at":"scripts/settlement/Rotation.gd:57.2","n":1,"params":["%d"]}
+{"id":"03-a6c3016dd6a5","old":"这里没有轮作计划。","at":"scripts/settlement/Rotation.gd:61.1","n":1}
+{"id":"03-14f28a6b6adb","old":"田里的作物照常生长。","at":"scripts/settlement/Rotation.gd:65.1","n":1}
+{"id":"03-56fc97f7313a","old":"共管改为收获和补浇，已开工的班次照旧。","at":"scripts/settlement/Rotation.gd:69.1","n":1}
+{"id":"03-ad20f197fd45","old":"已取消轮作。","at":"scripts/settlement/Rotation.gd:70.2","n":1}
+{"id":"03-ca84df5374fc","old":"已完成本轮，留空等新安排。","at":"scripts/settlement/Rotation.gd:115.2","n":1}
+{"id":"03-0f57cf3e8004","old":"第 %d 步　","at":"scripts/settlement/Rotation.gd:116.1","n":1,"params":["%d"]}
+{"id":"03-2c7d488999f0","old":"二采中","at":"scripts/settlement/Rotation.gd:117.1","n":1}
+{"id":"03-31bef9d3f033","old":"已种，收完再换茬","at":"scripts/settlement/Rotation.gd:117.2","n":1}
+{"id":"03-46945fe4ce62","old":"收完","at":"scripts/settlement/Rotation.gd:118.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-83a5824d6fb1","old":"再","at":"scripts/settlement/Rotation.gd:118.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ba0aea8688fb","old":"种","at":"scripts/settlement/Rotation.gd:118.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-0d740c6b79de","old":"今天留空，午夜完成休耕","at":"scripts/settlement/Rotation.gd:120.1","n":1}
+{"id":"03-b66e3d2ef7a6","old":"今天不足整日，从明天起休耕一天","at":"scripts/settlement/Rotation.gd:120.2","n":1}
+{"id":"03-88600bbf620a","old":"等","at":"scripts/settlement/Rotation.gd:122.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-27f27bda1eb2","old":"，可先种小麦","at":"scripts/settlement/Rotation.gd:122.3","n":1}
+{"id":"03-3b22079aa94d","old":"，暂时留空","at":"scripts/settlement/Rotation.gd:122.4","n":1}
+{"id":"03-7bb33b663a5c","old":"下一茬种","at":"scripts/settlement/Rotation.gd:123.1","n":1}
+{"id":"03-92983bf4b1b8","old":"的第一轮","at":"scripts/settlement/Rotation.gd:131.2","n":1}
+{"id":"03-4aa4c23843c3","old":"先完成了","at":"scripts/settlement/Rotation.gd:131.3","n":1}
+{"id":"03-337aaaea76ec","old":"第一畦完成轮作。","at":"scripts/settlement/Rotation.gd:132.1","n":1}
+{"id":"03-d0badef51584","old":"需要分岛仓与本岛集货站","at":"scripts/settlement/RouteBook.gd:26.2","n":1}

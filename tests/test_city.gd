@@ -20,6 +20,7 @@ func construction() -> void:
 	check(p.camp==4 and p.housed==0 and p.overflow.is_empty(),"initial shelter")
 	bad(t.build("cottage"),"needs food")
 	var data:=t.save()
+	data.version=3
 	data.erase("city")
 	check(Town.valid(data),"old version 3 save")
 	t.restore(sim,data)

@@ -1,0 +1,110 @@
+{"id":"03-6426417c0342","old":"为明天预浇 %d 畦","at":"scripts/settlement/Evening.gd:39.1","n":1,"params":["%d"]}
+{"id":"03-b448e3f5a7ac","old":"今晚我留下来帮忙，","at":"scripts/settlement/Evening.gd:68.1","n":1}
+{"id":"03-b0c6cc143b1f","old":"完成轮值 · ","at":"scripts/settlement/Evening.gd:69.2","n":1}
+{"id":"03-3d0b73a31357","old":"　幸福 −2","at":"scripts/settlement/Evening.gd:69.3","n":1}
+{"id":"03-45f6c0f9eb8f","old":"只补浇","at":"scripts/settlement/FarmOffice.gd:8.2","n":1}
+{"id":"03-ec429a2895e3","old":"收获和补浇","at":"scripts/settlement/FarmOffice.gd:8.4","n":1}
+{"id":"03-d337172ba2f9","old":"轮作","at":"scripts/settlement/FarmOffice.gd:8.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-db6bd7cfa1c3","old":"指定种子","at":"scripts/settlement/FarmOffice.gd:8.8","n":1}
+{"id":"03-902d38a2b7ec","old":"按种植历","at":"scripts/settlement/FarmOffice.gd:8.10","n":1}
+{"id":"03-2e272c6a2edb","old":" 起　·　共管 %d 天","at":"scripts/settlement/FarmOffice.gd:29.2","n":1,"params":["%d"]}
+{"id":"03-6c5083fd5a59","old":"共管至 ","at":"scripts/settlement/FarmOffice.gd:30.2","n":1}
+{"id":"03-68bf0e63c36f","old":"共管未开启","at":"scripts/settlement/FarmOffice.gd:31.1","n":1}
+{"id":"03-6be69941ba5b","old":"完成「谁来接班」后可把连片田交给同学们。","at":"scripts/settlement/FarmOffice.gd:34.2","n":1}
+{"id":"03-12a1bc331507","old":"这份安排不完整，请重新选择。","at":"scripts/settlement/FarmOffice.gd:60.1","n":1}
+{"id":"03-69ee0e6c4863","old":"先选一处要交托的田。","at":"scripts/settlement/FarmOffice.gd:61.1","n":1}
+{"id":"03-d75d9bcd9a37","old":"至少邀请一位同学。","at":"scripts/settlement/FarmOffice.gd:62.1","n":1}
+{"id":"03-2db38f810c98","old":"出勤名额都预留给了其他岗位。","at":"scripts/settlement/FarmOffice.gd:63.1","n":1}
+{"id":"03-00f673d68467","old":"有同学还没到镇上。","at":"scripts/settlement/FarmOffice.gd:65.1","n":1}
+{"id":"03-368a3b68682e","old":"暂时没有可照料的田。","at":"scripts/settlement/FarmOffice.gd:67.1","n":1}
+{"id":"03-a2a3ab0b6044","old":"还没有种植历。","at":"scripts/settlement/FarmOffice.gd:69.2","n":1}
+{"id":"03-51093e4b915c","old":"尚未解锁。","at":"scripts/settlement/FarmOffice.gd:70.2","n":1}
+{"id":"03-e18d49f516c4","old":"共管 %d 处田区，至 %s。已开工的班次照旧。","at":"scripts/settlement/FarmOffice.gd:83.2","n":1,"params":["%d","%s"]}
+{"id":"03-f735545eb6c8","old":"本期已经结束。","at":"scripts/settlement/FarmOffice.gd:86.2","n":1}
+{"id":"03-af669eba7ef8","old":"已取消下一期共管，没有变动班表。","at":"scripts/settlement/FarmOffice.gd:90.2","n":1}
+{"id":"03-3c2e0893fd9e","old":"已停止安排新班次。已经开工的同学照常收工。","at":"scripts/settlement/FarmOffice.gd:90.3","n":1}
+{"id":"03-2cf0910d5a7f","old":"暂停派班","at":"scripts/settlement/FarmOffice.gd:134.1","n":1}
+{"id":"03-dc7e1727d1c3","old":"想换班","at":"scripts/settlement/FarmOffice.gd:135.1","n":1}
+{"id":"03-66bd02a8b992","old":"休养中","at":"scripts/settlement/FarmOffice.gd:137.1","n":1}
+{"id":"03-96d81c879dc1","old":"需要休息","at":"scripts/settlement/FarmOffice.gd:138.1","n":1}
+{"id":"03-0defd4fc5e11","old":"下午已有工作","at":"scripts/settlement/FarmOffice.gd:139.4","n":1}
+{"id":"03-f03de6ed058b","old":"今日已出勤","at":"scripts/settlement/FarmOffice.gd:140.1","n":1}
+{"id":"03-387c61524990","old":"没有空闲的持证司机","at":"scripts/settlement/FarmOffice.gd:183.1","n":1}
+{"id":"03-1c4293a26e8a","old":"可安全出勤的空班不足","at":"scripts/settlement/FarmOffice.gd:183.2","n":1}
+{"id":"03-04cc925e450a","old":"长桌会议期间暂停农务共管","at":"scripts/settlement/FarmOffice.gd:243.1","n":1}
+{"id":"03-bda42cc5c526","old":"没有可用空班，其余田区保留原状。","at":"scripts/settlement/FarmOffice.gd:251.1","n":1}
+{"id":"03-ccc2719d6572","old":"农务簿 · %d 位同学接下空班","at":"scripts/settlement/FarmOffice.gd:280.1","n":1,"params":["%d"]}
+{"id":"03-f5dbf6429a6c","old":"农务簿 · 补浇 %d 畦，收 %d 畦，播 %d 畦","at":"scripts/settlement/FarmOffice.gd:304.1","n":1,"params":["%d","%d","%d"]}
+{"id":"03-cf4859e7d58b","old":"本期农务共管已结束，可在农务簿里调整后续安排。","at":"scripts/settlement/FarmOffice.gd:305.1","n":1}
+{"id":"03-5d82c9f8672d","old":"种子的来路","at":"scripts/settlement/Festivals.gd:7.1","n":1}
+{"id":"03-6189d4df1243","old":"花田校歌","at":"scripts/settlement/Festivals.gd:7.2","n":1}
+{"id":"03-8750c8992703","old":"三段灯火","at":"scripts/settlement/Festivals.gd:7.3","n":1}
+{"id":"03-2451a1aaee80","old":"银河入水","at":"scripts/settlement/Festivals.gd:7.4","n":1}
+{"id":"03-573bb10135ca","old":"风味长桌","at":"scripts/settlement/Festivals.gd:7.5","n":1}
+{"id":"03-3a791886e789","old":"金色宴席","at":"scripts/settlement/Festivals.gd:7.6","n":1}
+{"id":"03-50c8f786e7d1","old":"一年的作业","at":"scripts/settlement/Festivals.gd:7.7","n":1}
+{"id":"03-7a11c1808972","old":"星光回廊","at":"scripts/settlement/Festivals.gd:7.8","n":1}
+{"id":"03-6f47437836b3","old":"一畦两茬","at":"scripts/settlement/Festivals.gd:11.1","n":1}
+{"id":"03-00d27b02d05e","old":"本季收过一畦轮作作物。先后种不同科的作物，完成第二次收获。","at":"scripts/settlement/Festivals.gd:11.2","n":1}
+{"id":"03-ed87bec5199f","old":"还给土地","at":"scripts/settlement/Festivals.gd:12.1","n":1}
+{"id":"03-789a4610aca2","old":"本季收获青豆，选两份留作下一批豆种。","at":"scripts/settlement/Festivals.gd:12.2","n":1}
+{"id":"03-25a68767e813","old":"春末的篮子","at":"scripts/settlement/Festivals.gd:13.1","n":1}
+{"id":"03-f5f7acb61fd7","old":"保留一份麦子、两份胡萝卜和一份春末菠菜。","at":"scripts/settlement/Festivals.gd:13.2","n":1}
+{"id":"03-92215eeaad0e","old":"渡口的第一盏","at":"scripts/settlement/Festivals.gd:15.1","n":1}
+{"id":"03-2db224d59441","old":"本季靠港带回至少一件货物，给摆渡处做一只新灯座。","at":"scripts/settlement/Festivals.gd:15.2","n":1}
+{"id":"03-58c7cdbff5c6","old":"码头灯列","at":"scripts/settlement/Festivals.gd:16.1","n":1}
+{"id":"03-772e6265f561","old":"本季累计带回 6 件货物，用一块铜锭修好旧灯架。","at":"scripts/settlement/Festivals.gd:16.2","n":1}
+{"id":"03-eb58cfd8764b","old":"外海的回信","at":"scripts/settlement/Festivals.gd:17.1","n":1}
+{"id":"03-61e9a973b9ab","old":"本季累计带回 15 件货物，给最远的航标嵌上石英。","at":"scripts/settlement/Festivals.gd:17.2","n":1}
+{"id":"03-6068b51546a4","old":"南瓜面包盅","at":"scripts/settlement/Festivals.gd:19.1","n":2}
+{"id":"03-6250a44df66a","old":"在烘焙炉坊和同学做一道新菜。留两份南瓜和两个面包。","at":"scripts/settlement/Festivals.gd:19.2","n":1}
+{"id":"03-8b4bebf0a4f1","old":"胡萝卜浓汤","at":"scripts/settlement/Festivals.gd:20.1","n":2}
+{"id":"03-5411dd9f5e9b","old":"食堂备好胡萝卜和面粉，做一锅热汤。","at":"scripts/settlement/Festivals.gd:20.2","n":1}
+{"id":"03-b250dfbf6ba4","old":"玉米烤盘","at":"scripts/settlement/Festivals.gd:21.1","n":1}
+{"id":"03-a7aaeea2305b","old":"由料理 2 级的同学负责菜谱，留三份玉米和两份麦子。","at":"scripts/settlement/Festivals.gd:21.2","n":1}
+{"id":"03-4d57a813d7aa","old":"我的得意作","at":"scripts/settlement/Festivals.gd:23.1","n":1}
+{"id":"03-e88d99712dd0","old":"邀请一位完成个人研修、带教过同伴或取得 4 级技能的同学展出成果。","at":"scripts/settlement/Festivals.gd:23.2","n":1}
+{"id":"03-7904e7057ede","old":"航标纪念架","at":"scripts/settlement/Festivals.gd:24.1","n":1}
+{"id":"03-05a472f9afc2","old":"已记录外岛修复见闻，找一块石英装饰航标模型。","at":"scripts/settlement/Festivals.gd:24.2","n":1}
+{"id":"03-6b72c0795a24","old":"留在这一年的信","at":"scripts/settlement/Festivals.gd:25.1","n":1}
+{"id":"03-a919a72639ed","old":"一位同学的信任达到 80，或已有三位同学和老师一起完成个人活动。","at":"scripts/settlement/Festivals.gd:25.2","n":1}
+{"id":"03-acb57c18651a","old":"还没有收获过轮作作物","at":"scripts/settlement/Festivals.gd:87.1","n":1}
+{"id":"03-41612694a334","old":"本季还没有收获青豆","at":"scripts/settlement/Festivals.gd:88.2","n":1}
+{"id":"03-c0326febb8f9","old":"本季到港 %d / %d 件","at":"scripts/settlement/Festivals.gd:91.1","n":1,"params":["%d","%d"]}
+{"id":"03-9c85e5029996","old":"需要运营中的烘焙炉坊","at":"scripts/settlement/Festivals.gd:93.2","n":1}
+{"id":"03-d110d08f7aa3","old":"需要运营中的露天食堂","at":"scripts/settlement/Festivals.gd:94.2","n":1}
+{"id":"03-26a71c6db851","old":"需要一位料理 2 级的同学","at":"scripts/settlement/Festivals.gd:95.2","n":1}
+{"id":"03-365aeb13b438","old":"还没有符合条件的个人项目","at":"scripts/settlement/Festivals.gd:97.1","n":1}
+{"id":"03-00a77e75965d","old":"先完成一次外岛修复","at":"scripts/settlement/Festivals.gd:98.1","n":1}
+{"id":"03-959b3d4419d0","old":"还缺同学们的回忆","at":"scripts/settlement/Festivals.gd:99.1","n":1}
+{"id":"03-66b2aa715a2c","old":"%s　%s收获%s。这里已经轮作 %d 次。","at":"scripts/settlement/Festivals.gd:106.1","n":1,"params":["%s","%s","%s","%d"]}
+{"id":"03-1acbc9329234","old":"本季运回 %d 件货物，航线经过 %d 座岛。","at":"scripts/settlement/Festivals.gd:107.1","n":1,"params":["%d","%d"]}
+{"id":"03-8e03a4608526","old":"准备了「","at":"scripts/settlement/Festivals.gd:108.1","n":1}
+{"id":"03-b32df57c8bcf","old":"第一次修复的外岛","at":"scripts/settlement/Festivals.gd:111.2","n":1}
+{"id":"03-80006533e91e","old":"小小的航标来自","at":"scripts/settlement/Festivals.gd:112.1","n":1}
+{"id":"03-ca1ed7aaab7c","old":"把今年最喜欢的那一刻夹进了相册。","at":"scripts/settlement/Festivals.gd:114.1","n":1}
+{"id":"03-5c3d2b6e2240","old":" %d 级　·　研修 %d 科","at":"scripts/settlement/Festivals.gd:121.2","n":1,"params":["%d","%d"]}
+{"id":"03-cd8f126b46dc","old":"本季已收获 %d 种作物。","at":"scripts/settlement/Festivals.gd:122.1","n":1,"params":["%d"]}
+{"id":"03-3b8c51a60b9e","old":"没有这处展位","at":"scripts/settlement/Festivals.gd:125.1","n":1}
+{"id":"03-1ccb05410a5b","old":"本季布展已经截止","at":"scripts/settlement/Festivals.gd:127.1","n":1}
+{"id":"03-943059fefd34","old":"这个展位已准备好","at":"scripts/settlement/Festivals.gd:130.1","n":1}
+{"id":"03-1e34a1b257a1","old":"暂无合适的同学","at":"scripts/settlement/Festivals.gd:134.1","n":1}
+{"id":"03-7879ef1ec331","old":"换一位合适的同学吧。","at":"scripts/settlement/Festivals.gd:136.1","n":1}
+{"id":"03-0fa7ee1a2804","old":"这一片还没有轮作记录。","at":"scripts/settlement/Festivals.gd:137.2","n":1}
+{"id":"03-1e337bcfa37b","old":"已留好「","at":"scripts/settlement/Festivals.gd:147.2","n":1}
+{"id":"03-ef6b616d68a5","old":"」所需物资，开幕前可以取回。","at":"scripts/settlement/Festivals.gd:147.3","n":1}
+{"id":"03-7f906cdb3fe2","old":"还没有物资寄存在这里","at":"scripts/settlement/Festivals.gd:152.1","n":1}
+{"id":"03-13bddce2d8af","old":"展位已腾空，原有品质的物资已退回。","at":"scripts/settlement/Festivals.gd:155.2","n":1}
+{"id":"03-09b62e47c3c6","old":"解锁 ","at":"scripts/settlement/Festivals.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f119c59a9e42","old":"　四季集齐，解锁四时花钟","at":"scripts/settlement/Festivals.gd:181.1","n":1}
+{"id":"03-c60bb850d9e0","old":"%s　有 %d 位同学来过会场，留下 %d 份展品。%s","at":"scripts/settlement/Festivals.gd:186.1","n":1,"params":["%s","%d","%d","%s"]}
+{"id":"03-bd37007c1aab","old":"开幕了","at":"scripts/settlement/Festivals.gd:188.1","n":1}
+{"id":"03-f54392fb1e65","old":"　幸福 +%d","at":"scripts/settlement/Festivals.gd:189.1","n":1,"params":["%d"]}
+{"id":"03-9a1aaa39194d","old":"这次没赶上布展。来年仍可以参加。","at":"scripts/settlement/Festivals.gd:203.1","n":1}
+{"id":"03-0a07ed7a1e8e","old":"筹备处把 %d 份展品原样送回了。","at":"scripts/settlement/Festivals.gd:204.1","n":1,"params":["%d"]}
+{"id":"03-452ca9c06e92","old":" · 次日手记","at":"scripts/settlement/Festivals.gd:205.2","n":1}
+{"id":"03-b7eb5e897a81","old":"本季前七天收了 %d 畦、共 %d 种作物。船队带回了 %d 件物资。","at":"scripts/settlement/Festivals.gd:221.1","n":1,"params":["%d","%d","%d"]}
+{"id":"03-755369454bd5","old":"半季碰头会","at":"scripts/settlement/Festivals.gd:222.2","n":1}
+{"id":"03-5a43c26fc774","old":"离","at":"scripts/settlement/Festivals.gd:222.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ca7d78bae753","old":"还有一周，已备好 %d 处展位。","at":"scripts/settlement/Festivals.gd:222.4","n":1,"params":["%d"]}
+{"id":"03-ec327e32d466","old":"这畦已由同学接手，收工再来看看","at":"scripts/settlement/FieldWork.gd:18.1","n":1}

@@ -1,0 +1,101 @@
+{"id":"05-7e68624d24b5","old":"甜食控","at":"assets/data/city/persona.json#/tags/sweet_tooth/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-c1523d7b5a10","old":"静谧书虫","at":"assets/data/city/persona.json#/tags/quiet_bookworm/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-0b164f261b38","old":"户外运动","at":"assets/data/city/persona.json#/tags/outdoor_active/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-8ed97c4899fa","old":"玩乐宅系","at":"assets/data/city/persona.json#/tags/gamer_indoor/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-d847e5238ba8","old":"美食派","at":"assets/data/city/persona.json#/tags/gourmet/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-a9d8c2641b53","old":"工坊实干","at":"assets/data/city/persona.json#/tags/craft_maker/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-69f85fa6b649","old":"sweet_tooth","at":"assets/data/city/persona.json#/dislike_rules/no_sweet_streak/tag","n":1,"flags":["保留变量和键","外文复核"]}
+{"id":"05-b25c78211ac5","old":"连续多日无甜点娱乐","at":"assets/data/city/persona.json#/dislike_rules/no_sweet_streak/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-5d4c082e2cd3","old":"quiet_bookworm","at":"assets/data/city/persona.json#/dislike_rules/high_noise_home/tag","n":2,"flags":["保留变量和键","外文复核"]}
+{"id":"05-ae84ce23f2a0","old":"高噪区域居住或活动","at":"assets/data/city/persona.json#/dislike_rules/high_noise_home/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-5865c41696dc","old":"近期频繁重体力班次","at":"assets/data/city/persona.json#/dislike_rules/frequent_heavy_work/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-886d06197470","old":"outdoor_active","at":"assets/data/city/persona.json#/dislike_rules/indoor_streak/tag","n":1,"flags":["保留变量和键","外文复核"]}
+{"id":"05-27d4fe8fe65a","old":"连续多日缺少户外与公园活动","at":"assets/data/city/persona.json#/dislike_rules/indoor_streak/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-c8011f7a5411","old":"gamer_indoor","at":"assets/data/city/persona.json#/dislike_rules/heavy_farm_streak/tag","n":2,"flags":["保留变量和键","外文复核"]}
+{"id":"05-5eb246095886","old":"连续重体力农活","at":"assets/data/city/persona.json#/dislike_rules/heavy_farm_streak/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-c405b296cab8","old":"早起或额外加班","at":"assets/data/city/persona.json#/dislike_rules/early_overtime/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-6ba7720041bd","old":"gourmet","at":"assets/data/city/persona.json#/dislike_rules/missed_meal/tag","n":1,"flags":["保留变量和键","外文复核"]}
+{"id":"05-35b369d6d94b","old":"22:00 实际缺餐","at":"assets/data/city/persona.json#/dislike_rules/missed_meal/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-698a9da0d378","old":"craft_maker","at":"assets/data/city/persona.json#/dislike_rules/idle_streak/tag","n":1,"flags":["保留变量和键","外文复核"]}
+{"id":"05-649fb7cdffa9","old":"连续多日未安排工坊或工作","at":"assets/data/city/persona.json#/dislike_rules/idle_streak/label","n":1,"flags":["保留变量和键"]}
+{"id":"05-0d3387ecac90","old":"河湾","at":"assets/data/city/ui_21.json#/zone.home/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-7ffd80fb3ef9","old":"北原","at":"assets/data/city/ui_21.json#/zone.north/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-f148f39aac58","old":"区域幸福","at":"assets/data/city/ui_21.json#/zone.happiness/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-c06f19898f94","old":"舒适度","at":"assets/data/city/ui_21.json#/zone.comfort/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-9aa446774787","old":"噪音","at":"assets/data/city/ui_21.json#/zone.noise/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-41b9430a1efd","old":"污染","at":"assets/data/city/ui_21.json#/zone.pollution/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-820757441fbe","old":"绿意","at":"assets/data/city/ui_21.json#/zone.greenery/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-9aa07f0e3fd3","old":"暖意","at":"assets/data/city/ui_21.json#/zone.warm/text","n":1,"flags":["保留变量和键","短词或逻辑值"]}
+{"id":"05-898fed8e2b90","old":"铺路加成","at":"assets/data/city/ui_21.json#/zone.road/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-cd8ed96d5e42","old":"常规片区","at":"assets/data/city/ui_21.json#/zone.neutral/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-331d8c844b5b","old":"宜居慢生活区","at":"assets/data/city/ui_21.json#/zone.livable/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-d52d98d36103","old":"高效工坊区","at":"assets/data/city/ui_21.json#/zone.workshop/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-80311dc85f46","old":"田园风貌区","at":"assets/data/city/ui_21.json#/zone.pastoral/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-a22ae5b23e05","old":"商住混杂区","at":"assets/data/city/ui_21.json#/zone.mixed/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-bd800bc29470","old":"选址环境预览","at":"assets/data/city/ui_21.json#/zone.preview/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-2aea499572e2","old":"正式建镇后开放两区详情，连续三晚全员保障解锁。","at":"assets/data/city/ui_21.json#/zone.locked/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-96f2075dc0e2","old":"绿化无法降噪，把工坊迁往无住宅区可隔区避噪。","at":"assets/data/city/ui_21.json#/zone.noise_hint/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-6151aa317ba3","old":"花房、公园与树灌提供的绿意可等量抵消污染。","at":"assets/data/city/ui_21.json#/zone.pollution_hint/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-cf69ab8508ce","old":"步行可达但已满座，或雨雪减座时请增建室内娱乐。","at":"assets/data/city/ui_21.json#/zone.no_seats/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-17b88b12e33d","old":"家门距设施超步行上限，请铺石板路或就近换房。","at":"assets/data/city/ui_21.json#/zone.no_route/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-c95a89adc4db","old":"奶油蛋糕店","at":"assets/data/city/ui_21.json#/block.bakery/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-d82346f3668d","old":"四季花房","at":"assets/data/city/ui_21.json#/block.flower_shop/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-84661b892312","old":"区域环境","at":"assets/data/city/ui_21.json#/zone.panel_title/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-dded496cf464","old":"建镇后开放","at":"assets/data/city/ui_21.json#/zone.locked_tag/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-768d9160a967","old":"净污染","at":"assets/data/city/ui_21.json#/zone.net_pollution/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-439ba57e96e1","old":"原始污染","at":"assets/data/city/ui_21.json#/zone.raw_pollution/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-4aa7c628b037","old":"装饰封顶","at":"assets/data/city/ui_21.json#/zone.decor_cap/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-1d4c151ea10e","old":"主要来源","at":"assets/data/city/ui_21.json#/zone.sources_title/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-383911f78d99","old":"已有暖意","at":"assets/data/city/ui_21.json#/zone.warm_on/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-458deadf8c74","old":"暂无暖意","at":"assets/data/city/ui_21.json#/zone.warm_off/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-8c6e63ccb878","old":"幸福 {value}","at":"assets/data/city/ui_21.json#/zone.preview_happy/text","n":1,"flags":["保留变量和键"],"params":["{value}"]}
+{"id":"05-3e7efcc3bfaa","old":"舒适 {value}","at":"assets/data/city/ui_21.json#/zone.preview_comfort/text","n":1,"flags":["保留变量和键"],"params":["{value}"]}
+{"id":"05-ee38b352cce0","old":"被动环境设施","at":"assets/data/city/ui_21.json#/block.passive_tag/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-2044d033040a","old":"无固定座位","at":"assets/data/city/ui_21.json#/block.no_seats_tag/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-3add59c1ffe0","old":"环境指标按整张地图汇总，住宅与工坊分图更省心。","at":"assets/data/city/ui_21.json#/zone.rule_map/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-e8768cee02df","old":"娱乐座位仍按家门步行计时，石板每格1分、土路2分。","at":"assets/data/city/ui_21.json#/zone.rule_walk/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-3db126ff11c5","old":"超步行上限时先铺石板路，单格耗时由2分降为1分。","at":"assets/data/city/ui_21.json#/zone.guide_road/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-a22e9c60b3b6","old":"能走到却满座，或雨雪公园减座时，增建书屋蛋糕店。","at":"assets/data/city/ui_21.json#/zone.guide_seats/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-0c28564c28e8","old":"{zone}当前为{value}，点开查看指标与来源。","at":"assets/data/city/ui_21.json#/zone.overview_row/text","n":1,"flags":["保留变量和键"],"params":["{zone}","{value}"]}
+{"id":"05-369b7f795598","old":"建成引水井后开放北原，届时可将住宅与工坊分区规划。","at":"assets/data/city/ui_21.json#/zone.north_locked/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-d84658d8a025","old":"同区同名正面建筑自第2座起衰减，噪音与污染始终全额。","at":"assets/data/city/ui_21.json#/zone.diminish_note/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-e99d48e6faa7","old":"原始污染 {value}，已由本区绿意抵消 {count}。","at":"assets/data/city/ui_21.json#/zone.pollution_detail/text","n":1,"flags":["保留变量和键"],"params":["{value}","{count}"]}
+{"id":"05-ee45c77b6aa1","old":"本区暂无已完工的环境来源，施工中设施暂不计入。","at":"assets/data/city/ui_21.json#/zone.sources_empty/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-79a612e46791","old":"本区尚在起步阶段，可按需要补齐住宅、绿意或工坊。","at":"assets/data/city/ui_21.json#/zone.neutral_desc/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-b027b485f8a8","old":"本区有正式住宅且安静舒适，适合集中布置生活设施。","at":"assets/data/city/ui_21.json#/zone.livable_desc/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-4a35c9d48d77","old":"本区无住宅且集中了多座工坊，可减少对生活区的干扰。","at":"assets/data/city/ui_21.json#/zone.workshop_desc/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-402eef663268","old":"本区农田成片、绿意充足且零净污染，整体风貌清新。","at":"assets/data/city/ui_21.json#/zone.pastoral_desc/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-c6315c7b3518","old":"住宅与高噪或污染源同图，建议补绿缓冲或迁出工坊。","at":"assets/data/city/ui_21.json#/zone.mixed_desc/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-aebd97a5eaad","old":"{building}将拉低{zone}舒适或幸福，建议隔区。","at":"assets/data/city/ui_21.json#/zone.preview_worse/text","n":1,"flags":["保留变量和键"],"params":["{building}","{zone}"]}
+{"id":"05-3e3afde3acde","old":"迁出{zone}后，该区预计变动：{value}。","at":"assets/data/city/ui_21.json#/zone.preview_move_out/text","n":1,"flags":["保留变量和键"],"params":["{zone}","{value}"]}
+{"id":"05-0049783d8d42","old":"迁入{zone}后，该区预计变动：{value}。","at":"assets/data/city/ui_21.json#/zone.preview_move_in/text","n":1,"flags":["保留变量和键"],"params":["{zone}","{value}"]}
+{"id":"05-f207a88eed20","old":"当前落点未通过地质或入口校验，暂不计环境变化。","at":"assets/data/city/ui_21.json#/zone.preview_invalid/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-1218e79369f6","old":"预览按竣工效果估算，实际在建与收纳设施暂不计分。","at":"assets/data/city/ui_21.json#/zone.preview_pending/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-158bbb2c05cd","old":"4座，步行64分内，心情+5、压力减4，提升幸福。","at":"assets/data/city/ui_21.json#/block.bakery_effect/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-d0ce6c0a4b24","old":"需食堂启用且正式建镇，20:00结算室内茶点座位。","at":"assets/data/city/ui_21.json#/block.bakery_hint/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-ae0000fbfcb3","old":"被动绿化设施，无座位，提供绿意并提升区域幸福舒适。","at":"assets/data/city/ui_21.json#/block.flower_shop_effect/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-27ee270721d7","old":"食堂启用后可建，前期单图抵消污染的实用绿化设施。","at":"assets/data/city/ui_21.json#/block.flower_shop_hint/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-256f950493c5","old":"查看详情","at":"assets/data/city/ui_21.json#/zone.btn_detail/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-55c267316b7b","old":"切换片区","at":"assets/data/city/ui_21.json#/zone.btn_switch/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-80f53fb30c6b","old":"定位设施","at":"assets/data/city/ui_21.json#/zone.btn_locate/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-ee33777fcce6","old":"新建花房","at":"assets/data/city/ui_21.json#/zone.btn_build_flower/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-d6cf9623d3f8","old":"建蛋糕店","at":"assets/data/city/ui_21.json#/zone.btn_build_bakery/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-77d7b5a34997","old":"铺石板路","at":"assets/data/city/ui_21.json#/zone.btn_pave/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-4f23f98eb044","old":"调整分房","at":"assets/data/city/ui_21.json#/zone.btn_reassign/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-662a0d9bd255","old":"搬迁工坊","at":"assets/data/city/ui_21.json#/zone.btn_move_out/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-62e8a7f1b3ff","old":"展开余项","at":"assets/data/city/ui_21.json#/zone.btn_expand/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-7492a064ba7c","old":"收起余项","at":"assets/data/city/ui_21.json#/zone.btn_collapse/text","n":1,"flags":["保留变量和键"]}
+{"id":"05-5131d6b9332a","old":"星穗庆典 · FES 双倍招募","at":"assets/data/gacha_students.json#/banners/0/title","n":1,"flags":["保留变量和键"]}
+{"id":"05-4889405e37a8","old":"3★ 概率翻倍至 6.0%！全体 FES 限定学生集结登场","at":"assets/data/gacha_students.json#/banners/0/subtitle","n":1,"flags":["保留变量和键"]}
+{"id":"05-159c5871d8bf","old":"FES 6%","at":"assets/data/gacha_students.json#/banners/0/tag","n":1,"flags":["保留变量和键","外文复核"]}
+{"id":"05-65f091fd7027","old":"千禧年与阿拜多斯精选","at":"assets/data/gacha_students.json#/banners/1/title","n":1,"flags":["保留变量和键"]}
+{"id":"05-0c02a8fcc8d3","old":"热门社团明星概率提升 · 附带 200 招募点数直换保底","at":"assets/data/gacha_students.json#/banners/1/subtitle","n":1,"flags":["保留变量和键"]}
+{"id":"05-b208a8931c6c","old":"UP 招募","at":"assets/data/gacha_students.json#/banners/1/tag","n":2,"flags":["保留变量和键"]}
+{"id":"05-1b7b833df982","old":"崔尼蒂与歌赫娜茶会特招","at":"assets/data/gacha_students.json#/banners/2/title","n":1,"flags":["保留变量和键"]}
+{"id":"05-306d05b3bd78","old":"茶话会与风纪便利屋人气角色概率大幅提升","at":"assets/data/gacha_students.json#/banners/2/subtitle","n":1,"flags":["保留变量和键"]}
+{"id":"05-47287064a7de","old":"山海经与百鬼夜行游园特招","at":"assets/data/gacha_students.json#/banners/3/title","n":1,"flags":["保留变量和键"]}
+{"id":"05-3fd4d280c8d2","old":"东方雅韵与祭典限定角色携手造访河湾小镇","at":"assets/data/gacha_students.json#/banners/3/subtitle","n":1,"flags":["保留变量和键"]}
+{"id":"05-47062782782c","old":"限定 UP","at":"assets/data/gacha_students.json#/banners/3/tag","n":1,"flags":["保留变量和键"]}
+{"id":"05-e18c8e1984b7","old":"星穗镇常驻招募","at":"assets/data/gacha_students.json#/banners/4/title","n":1,"flags":["保留变量和键"]}
+{"id":"05-227ec86dfd95","old":"收录全部常驻与活动伙伴，随时欢迎新同学报到","at":"assets/data/gacha_students.json#/banners/4/subtitle","n":1,"flags":["保留变量和键"]}
+{"id":"05-e5d5bd04cb38","old":"常驻池","at":"assets/data/gacha_students.json#/banners/4/tag","n":1,"flags":["保留变量和键"]}

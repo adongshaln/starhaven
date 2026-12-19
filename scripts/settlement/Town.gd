@@ -2,7 +2,7 @@ extends "res://scripts/settlement/Fellowship.gd"
 
 ## The life simulator owns elapsed time. This class only settles crossed
 ## calendar boundaries, identically on a rendered frame, time skip or sleep.
-const VERSION:=3
+const VERSION:=4
 const BELLS:=[360,480,540,600,660,720,840,880,900,920,960,1000,1020,1040,1080,1200,1320]
 const NUMBERS:=["points","joy","score","harvests","meals","pots","mine_uses"]
 const SWITCHES:=["first_bell","tractor","copper_can","fed","special","pause_at_dawn","guided","manual_save","ambient_talk","signs"]

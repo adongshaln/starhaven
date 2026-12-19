@@ -1,0 +1,110 @@
+{"id":"02-11461fdfdaa6","old":"上一封","at":"scripts/settlement/ui/Noticeboard.gd:275.1","n":1}
+{"id":"02-e5fa955190d7","old":"下一封","at":"scripts/settlement/ui/Noticeboard.gd:278.1","n":1}
+{"id":"02-28b9e3939fda","old":"奖励图纸　","at":"scripts/settlement/ui/Noticeboard.gd:281.2","n":1}
+{"id":"02-f6a11583dd69","old":"照料四畦","at":"scripts/settlement/ui/Noticeboard.gd:286.2","n":1}
+{"id":"02-8e3d4e5c0a1e","old":"签收后信任最多 +4，每天前两份心愿各加 2 幸福。","at":"scripts/settlement/ui/Noticeboard.gd:290.1","n":1}
+{"id":"02-abb21ec5eb8e","old":"可以分批装箱。退回或过期时，托管物资会退还。","at":"scripts/settlement/ui/Noticeboard.gd:291.2","n":1}
+{"id":"02-ddace14a1c7d","old":"接下委托","at":"scripts/settlement/ui/Noticeboard.gd:299.1","n":1}
+{"id":"02-1880283c75ab","old":"领取邻里送汤","at":"scripts/settlement/ui/Noticeboard.gd:299.3","n":1}
+{"id":"02-3a960fd3306b","old":"今天已经接过两份心愿。","at":"scripts/settlement/ui/Noticeboard.gd:309.1","n":1}
+{"id":"02-e506da573456","old":"心愿栏已满，先去签收。","at":"scripts/settlement/ui/Noticeboard.gd:310.2","n":1}
+{"id":"02-359d648b8125","old":"公共栏已满，先完成手上的工程。","at":"scripts/settlement/ui/Noticeboard.gd:311.1","n":1}
+{"id":"02-b91a38c54210","old":"已装箱 %d，仓内可用 %d，合计需要 %d。","at":"scripts/settlement/ui/Noticeboard.gd:330.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-5ce1ae8fbe6e","old":"企划与素材","at":"scripts/settlement/ui/Notices.gd:5.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-8356ab2b53db","old":"音乐与环境声","at":"scripts/settlement/ui/Notices.gd:5.2","n":1,"flags":["留意授权和署名"]}
+{"id":"02-2671f485172b","old":"组件署名","at":"scripts/settlement/ui/Notices.gd:5.4","n":1,"flags":["留意授权和署名"]}
+{"id":"02-e9ee4db5c5ec","old":"许可正文","at":"scripts/settlement/ui/Notices.gd:5.5","n":1,"flags":["留意授权和署名"]}
+{"id":"02-917cc8181e13","old":"四季篇配乐","at":"scripts/settlement/ui/Notices.gd:8.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-6c76d852013b","old":"\n动作音效    /    ","at":"scripts/settlement/ui/Notices.gd:10.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-04a520fb2927","old":" 种","at":"scripts/settlement/ui/Notices.gd:10.2","n":1,"flags":["留意授权和署名","短词或逻辑值"]}
+{"id":"02-93ec2f75c4df","old":"\n招募大厅    /    Connected Sky","at":"scripts/settlement/ui/Notices.gd:11.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-63220a9a7a40","old":"\n原项目收录的配乐和环境声","at":"scripts/settlement/ui/Notices.gd:12.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-6dc7066a5187","old":"星穗镇 · 四季篇\n\n非官方同人企划，供本地试玩。\n\n故事和人物\n项目创作者提供了世界观，以及初到河湾、农机课和初次远航的剧情样稿。游戏使用项目中的角色模型、服装、表情和动作。角色、名称及相关素材的权利归原权利人所有。\n\n模型清单中记录的部分角色素材来源\nhttps://github.com/lihaohong6/BlueArchiveModels\nhttps://github.com/kotonbu/BlueArchiveModels\n招募图鉴资料    /    SchaleDB 中文数据\n\n清单将这些模型标为同人提取素材，供非商业同人项目参考。公开下载不代表开放授权。请勿将试玩包作为素材授权凭证。\n\n小镇和群岛\n河湾主镇沿用项目 A 至 E 组交付的场景和模型。F、G 组的邀请架、活动纪念摆件和八门学园教具由反重力制作。手账的立体物件、部分文案、键帽与翻页组件由反重力与 Gemini 协作交付。四季篇扩展了温室、北原、矿道、航海、节庆、海图室及学园生活。每座镇的海岸、气候和收成都在本地演算。\n\n制作工具\nGodot Engine   /   Blender\n音频素材的曲名、作者及原始页面见「音乐与环境声」。引擎许可、随引擎提供的组件说明和许可正文可在其他栏目查看。","at":"scripts/settlement/ui/Notices.gd:48.1","n":1,"flags":["留意授权和署名"]}
+{"id":"02-8c633586dd8b","old":"田间与镜头","at":"scripts/settlement/ui/PauseBook.gd:7.1","n":1}
+{"id":"02-ecd37a5af9c5","old":"左键","at":"scripts/settlement/ui/PauseBook.gd:7.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5156919673fc","old":"右键","at":"scripts/settlement/ui/PauseBook.gd:7.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e7f789deb0c7","old":"点开详情，按住拖动镜头","at":"scripts/settlement/ui/PauseBook.gd:7.5","n":1}
+{"id":"02-601aa8b4fe2e","old":"WASD","at":"scripts/settlement/ui/PauseBook.gd:7.6","n":1,"flags":["外文复核"]}
+{"id":"02-e5ba50e4b59d","old":"或用方向键移动镜头，滚轮缩放","at":"scripts/settlement/ui/PauseBook.gd:7.7","n":1}
+{"id":"02-97cdd6c3fe95","old":"转动视角","at":"scripts/settlement/ui/PauseBook.gd:7.10","n":1}
+{"id":"02-4ae33736159e","old":"回到全景","at":"scripts/settlement/ui/PauseBook.gd:7.12","n":1}
+{"id":"02-33082205cf70","old":"随手、浇水、播种、收获、查看","at":"scripts/settlement/ui/PauseBook.gd:7.14","n":1}
+{"id":"02-8bf176438188","old":"管理与时间","at":"scripts/settlement/ui/PauseBook.gd:8.1","n":1}
+{"id":"02-fdf801930678","old":"老师的书包，Q 和 E 翻页","at":"scripts/settlement/ui/PauseBook.gd:8.3","n":1}
+{"id":"02-801e6966a2f3","old":"空格","at":"scripts/settlement/ui/PauseBook.gd:8.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eb72fa566315","old":"暂停或继续","at":"scripts/settlement/ui/PauseBook.gd:8.5","n":1}
+{"id":"02-f538fcf3b1de","old":"快进到下个时段","at":"scripts/settlement/ui/PauseBook.gd:8.7","n":1}
+{"id":"02-615f1bddde1e","old":"建设图纸、实景地图","at":"scripts/settlement/ui/PauseBook.gd:8.10","n":1}
+{"id":"02-9b77d9e4fa51","old":"祭坛和仓库、小镇账本","at":"scripts/settlement/ui/PauseBook.gd:8.13","n":1}
+{"id":"02-086831e04dec","old":"委托、镇志","at":"scripts/settlement/ui/PauseBook.gd:8.16","n":1}
+{"id":"02-517e81134db3","old":"经营手册，按斜杠键查找","at":"scripts/settlement/ui/PauseBook.gd:8.18","n":1}
+{"id":"02-15655b5dced5","old":"招募、图鉴与邀请","at":"scripts/settlement/ui/PauseBook.gd:8.20","n":1}
+{"id":"02-0a8066039dbf","old":"同学与农务","at":"scripts/settlement/ui/PauseBook.gd:9.1","n":1}
+{"id":"02-e4b3b8dad8e4","old":"班表、同学录","at":"scripts/settlement/ui/PauseBook.gd:9.4","n":1}
+{"id":"02-d23736304f1b","old":"放学活动、公开课","at":"scripts/settlement/ui/PauseBook.gd:9.7","n":1}
+{"id":"02-af537c66199a","old":"跟随一位同学，左右键换人","at":"scripts/settlement/ui/PauseBook.gd:9.9","n":1}
+{"id":"02-2da2a8a30692","old":"种植历、农务共管","at":"scripts/settlement/ui/PauseBook.gd:9.12","n":1}
+{"id":"02-76959f535530","old":"果园、河湾集市","at":"scripts/settlement/ui/PauseBook.gd:9.15","n":1}
+{"id":"02-60f10984274f","old":"取景留影","at":"scripts/settlement/ui/PauseBook.gd:9.19","n":2}
+{"id":"02-a4ea16c6b37a","old":"选址和阅读","at":"scripts/settlement/ui/PauseBook.gd:10.1","n":1}
+{"id":"02-312da9132f8b","old":"选址旋转、切换地质","at":"scripts/settlement/ui/PauseBook.gd:10.4","n":1}
+{"id":"02-20b79ba1a1a4","old":"方向键","at":"scripts/settlement/ui/PauseBook.gd:10.5","n":1}
+{"id":"02-b996b7058eb8","old":"逐格调整落点","at":"scripts/settlement/ui/PauseBook.gd:10.6","n":1}
+{"id":"02-fce6d677d5b7","old":"选址预览夜景","at":"scripts/settlement/ui/PauseBook.gd:10.8","n":1}
+{"id":"02-9e83a675c6ea","old":"剧情回顾，滚轮向上也能打开","at":"scripts/settlement/ui/PauseBook.gd:10.10","n":1}
+{"id":"02-87f2e6b4d573","old":"自动播放、隐藏台词","at":"scripts/settlement/ui/PauseBook.gd:10.13","n":1}
+{"id":"02-6ada96124125","old":"返回上一页或离开当前剧情","at":"scripts/settlement/ui/PauseBook.gd:10.15","n":1}
+{"id":"02-a0f47d0ff1b8","old":"游戏菜单","at":"scripts/settlement/ui/PauseBook.gd:19.1","n":1}
+{"id":"02-548aaf06d207","old":"小镇时间已暂停","at":"scripts/settlement/ui/PauseBook.gd:19.2","n":1}
+{"id":"02-ba4b71af4031","old":"我的小镇","at":"scripts/settlement/ui/PauseBook.gd:20.1","n":1}
+{"id":"02-7e6ba0dbcfa3","old":"提醒与显示","at":"scripts/settlement/ui/PauseBook.gd:20.2","n":1}
+{"id":"02-9a714e1997c9","old":"操作指南","at":"scripts/settlement/ui/PauseBook.gd:20.3","n":1}
+{"id":"02-811c0d16dd4f","old":"保存并回标题","at":"scripts/settlement/ui/PauseBook.gd:25.1","n":1}
+{"id":"02-08018f841417","old":"群岛种子　","at":"scripts/settlement/ui/PauseBook.gd:35.1","n":1}
+{"id":"02-309dd2a7df4c","old":"立即保存","at":"scripts/settlement/ui/PauseBook.gd:38.1","n":1}
+{"id":"02-2737ab706bdb","old":"另存副本","at":"scripts/settlement/ui/PauseBook.gd:39.1","n":1}
+{"id":"02-55fc8235feb8","old":"经营手册","at":"scripts/settlement/ui/PauseBook.gd:40.1","n":1}
+{"id":"02-8da09464b2a2","old":"画面与阅读","at":"scripts/settlement/ui/PauseBook.gd:40.9","n":2}
+{"id":"02-b44a7f8ab92a","old":"声音与唱片","at":"scripts/settlement/ui/PauseBook.gd:40.13","n":2}
+{"id":"02-8a0b9f76aadd","old":"小镇会自动保存。回标题前会再存一次，离开游戏后时间停止。","at":"scripts/settlement/ui/PauseBook.gd:59.1","n":1}
+{"id":"02-e071eb38176a","old":"晨报","at":"scripts/settlement/ui/PauseBook.gd:63.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0c9ccf1aa326","old":"日出时暂停，查看昨晚的收成、晚饭和今天的安排。","at":"scripts/settlement/ui/PauseBook.gd:63.2","n":1}
+{"id":"02-44d085aa8f24","old":"值日提示","at":"scripts/settlement/ui/PauseBook.gd:64.1","n":1}
+{"id":"02-c1a6be8ac783","old":"在田间跟随今日目标，也能随时打开值日簿。","at":"scripts/settlement/ui/PauseBook.gd:64.2","n":1}
+{"id":"02-9e55274644bb","old":"同学闲谈","at":"scripts/settlement/ui/PauseBook.gd:65.1","n":1}
+{"id":"02-633bf7bf20f5","old":"显示同学路过时说的话。","at":"scripts/settlement/ui/PauseBook.gd:65.2","n":1}
+{"id":"02-47679a5a6225","old":"工作标签","at":"scripts/settlement/ui/PauseBook.gd:66.1","n":1}
+{"id":"02-cf37650d646a","old":"在同学上方显示正在做的工作。","at":"scripts/settlement/ui/PauseBook.gd:66.2","n":1}
+{"id":"02-e7e4defcde03","old":"声音","at":"scripts/settlement/ui/PauseBook.gd:69.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-3df346053fc1","old":"同时关闭背景音乐、环境声和音效。","at":"scripts/settlement/ui/PauseBook.gd:69.2","n":1}
+{"id":"02-bfce2d7a6751","old":" 格","at":"scripts/settlement/ui/PlotRuler.gd:26.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-92e3b0756f5b","old":"入口","at":"scripts/settlement/ui/PlotRuler.gd:35.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4fea288c0bc1","old":"起点","at":"scripts/settlement/ui/PlotRuler.gd:40.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a39adc85c69a","old":"长期记录　·　不占委托栏","at":"scripts/settlement/ui/PracticumPages.gd:32.2","n":1}
+{"id":"02-c4ff8e4123ee","old":"实习驾驶员","at":"scripts/settlement/ui/PracticumPages.gd:33.1","n":1}
+{"id":"02-8747713aa102","old":"搭档日记","at":"scripts/settlement/ui/PracticumPages.gd:34.1","n":1}
+{"id":"02-cdba3f99da2f","old":"同学录","at":"scripts/settlement/ui/PracticumPages.gd:40.1","n":2}
+{"id":"02-324226e4c8a2","old":"学园研修","at":"scripts/settlement/ui/PracticumPages.gd:41.1","n":2}
+{"id":"02-5b116002eed8","old":"独立完成一班机收或机播，可以担任指导员。和另一人共同上一班机械课，学员多获得 1 点经验。一天最多带一班。","at":"scripts/settlement/ui/PracticumPages.gd:50.1","n":1}
+{"id":"02-dacec5dd7b41","old":"指导员   ·   ","at":"scripts/settlement/ui/PracticumPages.gd:51.1","n":1}
+{"id":"02-6416336c08c6","old":"等候提名","at":"scripts/settlement/ui/PracticumPages.gd:51.2","n":1}
+{"id":"02-4be33b988488","old":"安排带教","at":"scripts/settlement/ui/PracticumPages.gd:56.1","n":1}
+{"id":"02-c6cea7f3bf58","old":"全员已经持证。","at":"scripts/settlement/ui/PracticumPages.gd:58.2","n":1}
+{"id":"02-bc7ee9d9fbf8","old":"    机械 %d 级","at":"scripts/settlement/ui/PracticumPages.gd:70.1","n":1,"params":["%d"]}
+{"id":"02-bea7b51b2596","old":"指导员","at":"scripts/settlement/ui/PracticumPages.gd:71.1","n":1}
+{"id":"02-9423d17d40b1","old":"持证","at":"scripts/settlement/ui/PracticumPages.gd:71.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-be886f131038","old":"实习中","at":"scripts/settlement/ui/PracticumPages.gd:71.3","n":1}
+{"id":"02-81e4985ac2c8","old":"未报名","at":"scripts/settlement/ui/PracticumPages.gd:71.4","n":1}
+{"id":"02-0791ac869999","old":"先学两班机械基础，完成模拟练习后可以实考。","at":"scripts/settlement/ui/PracticumPages.gd:72.1","n":1}
+{"id":"02-56b34621bc61","old":"累计 %d 班　%d 畦　·　带教 %d 次","at":"scripts/settlement/ui/PracticumPages.gd:75.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-8ae436cf5724","old":"已通过考核。独立收完或播完一班北原田，就可以留下纪念。","at":"scripts/settlement/ui/PracticumPages.gd:76.1","n":1}
+{"id":"02-94fb19e528b1","old":"有一份考卷等老师批阅。","at":"scripts/settlement/ui/PracticumPages.gd:77.1","n":1}
+{"id":"02-17a8f237418a","old":"已报名    ·    累计参加 %d 次实考，可免费补考。","at":"scripts/settlement/ui/PracticumPages.gd:78.1","n":1,"params":["%d"]}
+{"id":"02-f954370e8aeb","old":"留影","at":"scripts/settlement/ui/PracticumPages.gd:81.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-80da9cb5242c","old":"卸任","at":"scripts/settlement/ui/PracticumPages.gd:82.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-59f5dc0a24c1","old":"提名指导员","at":"scripts/settlement/ui/PracticumPages.gd:82.2","n":1}
+{"id":"02-532055d4a7d8","old":"查看车道","at":"scripts/settlement/ui/PracticumPages.gd:83.1","n":1}
+{"id":"02-d29341d3a0a4","old":"批阅","at":"scripts/settlement/ui/PracticumPages.gd:84.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-dc346fedbda7","old":"去上课","at":"scripts/settlement/ui/PracticumPages.gd:84.2","n":1}
+{"id":"02-81844581f9f8","old":"首班   ","at":"scripts/settlement/ui/PracticumPages.gd:93.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b0db6dffca1d","old":" %d 畦","at":"scripts/settlement/ui/PracticumPages.gd:93.4","n":1,"params":["%d"]}

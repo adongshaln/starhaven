@@ -1,0 +1,110 @@
+{"id":"02-9da2a48fb0a8","old":"   /   空格","at":"scripts/settlement/ui/Cooktop.gd:206.1","n":1}
+{"id":"02-d9ea3005c62e","old":"指针进入绿色区时按空格或点击按钮。每次取最合适的火候。","at":"scripts/settlement/ui/Cooktop.gd:207.1","n":1}
+{"id":"02-ea3eba67c96c","old":"这一轮火候正好。再来一次。","at":"scripts/settlement/ui/Cooktop.gd:227.1","n":1}
+{"id":"02-834a025e9e9a","old":"这一轮火候偏了。等指针转回来再按就好。","at":"scripts/settlement/ui/Cooktop.gd:227.2","n":1}
+{"id":"02-e4867dd07233","old":"正合适　·　现在按下","at":"scripts/settlement/ui/Cooktop.gd:243.1","n":1}
+{"id":"02-a0326b6465ca","old":"偏小　·　再等一等","at":"scripts/settlement/ui/Cooktop.gd:243.2","n":1}
+{"id":"02-3ff1c6a52412","old":"偏大　·　等回落","at":"scripts/settlement/ui/Cooktop.gd:243.3","n":1}
+{"id":"02-d5b5c2ce6c3c","old":"火候","at":"scripts/settlement/ui/Cooktop.gd:244.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ae766acbb52d","old":"　　已经掌握 %d 次，命中两次有额外恢复。","at":"scripts/settlement/ui/Cooktop.gd:244.2","n":1,"params":["%d"]}
+{"id":"02-f16475e7dcfe","old":"下次在河湾码头选择便当，就能替代普通口粮。","at":"scripts/settlement/ui/Cooktop.gd:263.1","n":1}
+{"id":"02-909184b07b66","old":"火候正好，每位食用者心情再 +2、压力再 −1。","at":"scripts/settlement/ui/Cooktop.gd:263.3","n":1}
+{"id":"02-b7bcc1bab8ef","old":"做好的饭已经留好，开饭时每锅可以照顾四人。","at":"scripts/settlement/ui/Cooktop.gd:263.4","n":1}
+{"id":"02-02ffccef7a70","old":"回到镇上","at":"scripts/settlement/ui/Cooktop.gd:266.1","n":2}
+{"id":"02-0c43a6974f84","old":"看看食物柜","at":"scripts/settlement/ui/Cooktop.gd:267.1","n":1}
+{"id":"02-4fd042196629","old":"再做一道","at":"scripts/settlement/ui/Cooktop.gd:268.1","n":1}
+{"id":"02-0c0317d39377","old":"%d 份地契　·　%d 条航线","at":"scripts/settlement/ui/CouncilPages.gd:20.2","n":1,"params":["%d","%d"]}
+{"id":"02-615eaaf155d6","old":"共同目标","at":"scripts/settlement/ui/CouncilPages.gd:21.1","n":1}
+{"id":"02-f3f4cd18ce7f","old":"驻点与轮航","at":"scripts/settlement/ui/CouncilPages.gd:21.3","n":1}
+{"id":"02-cb46fa92b723","old":"发船预报","at":"scripts/settlement/ui/CouncilPages.gd:21.4","n":1}
+{"id":"02-88573ac051b4","old":"调度记录","at":"scripts/settlement/ui/CouncilPages.gd:21.5","n":2}
+{"id":"02-82852f1e4d5e","old":"海图室","at":"scripts/settlement/ui/CouncilPages.gd:29.2","n":2}
+{"id":"02-b6e8c376bfd1","old":"码头","at":"scripts/settlement/ui/CouncilPages.gd:30.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-fc434d48cc22","old":"航线设置","at":"scripts/settlement/ui/CouncilPages.gd:32.1","n":1}
+{"id":"02-978e884e65ab","old":"从第一座分岛仓开始","at":"scripts/settlement/ui/CouncilPages.gd:37.1","n":1}
+{"id":"02-ac381e0e865f","old":"完成会堂，交付「第二个家」的材料后建仓。至少两批货物从同一座分岛仓回到河湾，就能为其他常驻岛申请地契。","at":"scripts/settlement/ui/CouncilPages.gd:37.2","n":1}
+{"id":"02-fbdf4ade2974","old":"同一张海图","at":"scripts/settlement/ui/CouncilPages.gd:39.1","n":1}
+{"id":"02-1cbf2ff1eda2","old":"每座常驻岛都可申请独立地契。在「驻点与轮航」安排补给，实际运回货物后记入海图。","at":"scripts/settlement/ui/CouncilPages.gd:39.2","n":1}
+{"id":"02-8a2d7a69324b","old":" 达成","at":"scripts/settlement/ui/CouncilPages.gd:45.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-700a1e460fbf","old":"群岛灯塔","at":"scripts/settlement/ui/CouncilPages.gd:48.1","n":1}
+{"id":"02-27d608da12a7","old":"已点亮　·　每班自动补给节省一份原粮。","at":"scripts/settlement/ui/CouncilPages.gd:48.2","n":1}
+{"id":"02-a6d5c7c717e9","old":"可以在河湾或北原选址，效果全镇共享。","at":"scripts/settlement/ui/CouncilPages.gd:48.4","n":1}
+{"id":"02-034922bc584a","old":"看图纸","at":"scripts/settlement/ui/CouncilPages.gd:49.1","n":3}
+{"id":"02-f71ec6d12721","old":"各地的第一批货","at":"scripts/settlement/ui/CouncilPages.gd:50.1","n":1}
+{"id":"02-d0642e5c4d31","old":"待运回","at":"scripts/settlement/ui/CouncilPages.gd:64.1","n":1}
+{"id":"02-dbaf397cac10","old":"送往当地　","at":"scripts/settlement/ui/CouncilPages.gd:73.1","n":1}
+{"id":"02-0270244c35e5","old":"　·　已接","at":"scripts/settlement/ui/CouncilPages.gd:75.1","n":1}
+{"id":"02-3dc9ad5dcc4f","old":"查看委托","at":"scripts/settlement/ui/CouncilPages.gd:79.1","n":2}
+{"id":"02-31912429a1e2","old":"驻点","at":"scripts/settlement/ui/CouncilPages.gd:81.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-900f0e11ec65","old":"第二座岛","at":"scripts/settlement/ui/CouncilPages.gd:91.1","n":1}
+{"id":"02-0b50736d8fc7","old":"完成第一座分岛仓的两次运货，再到会堂商议下一份地契。","at":"scripts/settlement/ui/CouncilPages.gd:91.2","n":1}
+{"id":"02-80ba92ea9079","old":"每份地契占用一格公共委托，无期限。通过预约把货送到对应岛屿，上岸亲自交接。已建仓的地方可以分别设定补给线。","at":"scripts/settlement/ui/CouncilPages.gd:93.1","n":1}
+{"id":"02-a8183509c148","old":"可以签约的岛","at":"scripts/settlement/ui/CouncilPages.gd:101.1","n":1}
+{"id":"02-30e84753af98","old":"先恢复岛上设施","at":"scripts/settlement/ui/CouncilPages.gd:104.1","n":1}
+{"id":"02-6b64483f57e7","old":"这片海域都登记过了","at":"scripts/settlement/ui/CouncilPages.gd:107.1","n":1}
+{"id":"02-4db15a3643a2","old":"还可以升级船型，看看更远的岛屿。","at":"scripts/settlement/ui/CouncilPages.gd:107.2","n":1}
+{"id":"02-362f0f12f0e9","old":"所有常驻岛都已经取得了地契。","at":"scripts/settlement/ui/CouncilPages.gd:107.3","n":1}
+{"id":"02-dc76d661358c","old":"等候第一艘补给船","at":"scripts/settlement/ui/CouncilPages.gd:116.1","n":1}
+{"id":"02-4d6f3f5f79b6","old":"先去公共委托里签下「第二个家」。","at":"scripts/settlement/ui/CouncilPages.gd:116.2","n":1}
+{"id":"02-f544c2df1182","old":"每天 6 时按到期顺序检查，共用一艘船。玩家预约优先。遇到库存不足、长风或领航员休息，会检查下一座岛。","at":"scripts/settlement/ui/CouncilPages.gd:118.1","n":1}
+{"id":"02-09ad72b483b4","old":"成熟 %d 畦　缺水 %d 畦　粮仓 %d / %d　可运 %d 件","at":"scripts/settlement/ui/CouncilPages.gd:134.1","n":1,"params":["%d","%d","%d","%d","%d"]}
+{"id":"02-8be7ed74e41d","old":"明晨优先","at":"scripts/settlement/ui/CouncilPages.gd:140.1","n":1}
+{"id":"02-bc243ce8c5bc","old":"%02d　%s　·　%s 复查　·　每 %d 天　·　满 %d 件起运　·　%s优先","at":"scripts/settlement/ui/CouncilPages.gd:141.1","n":1,"params":["%02d","%s","%s","%d","%d","%s"]}
+{"id":"02-d8677499b968","old":"粮食","at":"scripts/settlement/ui/CouncilPages.gd:141.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-6680adc74786","old":"建材","at":"scripts/settlement/ui/CouncilPages.gd:141.8","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-409fa7decd35","old":"候补领航员　","at":"scripts/settlement/ui/CouncilPages.gd:142.2","n":1}
+{"id":"02-a550367a5d59","old":"定期航线会在清晨留下发船或延迟原因。","at":"scripts/settlement/ui/CouncilPages.gd:146.2","n":1}
+{"id":"02-ec6a717246be","old":"还没有轮航计划","at":"scripts/settlement/ui/CouncilPages.gd:155.1","n":1}
+{"id":"02-d965c52a23c1","old":"在设有分岛仓的岛安排补给后，这里会预估船期、领航员与货单。","at":"scripts/settlement/ui/CouncilPages.gd:155.2","n":1}
+{"id":"02-0be76181c654","old":"试排未来 %d 天。沿用当前预约、班表、库存和晚餐安排，假定期间不再手动操作。","at":"scripts/settlement/ui/CouncilPages.gd:158.1","n":1,"params":["%d"]}
+{"id":"02-32f0cf49cc8e","old":"建好测候台后可预估三天。","at":"scripts/settlement/ui/CouncilPages.gd:159.1","n":1}
+{"id":"02-ed90cb28e1c5","old":"傍晚粮仓　%d / %d","at":"scripts/settlement/ui/CouncilPages.gd:164.1","n":1,"params":["%d","%d"]}
+{"id":"02-f26806379005","old":"预约航次","at":"scripts/settlement/ui/CouncilPages.gd:166.2","n":1}
+{"id":"02-a9ce393535f4","old":"预约已占船","at":"scripts/settlement/ui/CouncilPages.gd:167.1","n":1}
+{"id":"02-8e4042e80574","old":"自动补给","at":"scripts/settlement/ui/CouncilPages.gd:167.2","n":1}
+{"id":"02-0a35150e573b","old":"出航前取消","at":"scripts/settlement/ui/CouncilPages.gd:168.1","n":1}
+{"id":"02-3e32ad57ebd2","old":" 预约留船","at":"scripts/settlement/ui/CouncilPages.gd:169.1","n":1}
+{"id":"02-30a504b4b8ed","old":"候补接班","at":"scripts/settlement/ui/CouncilPages.gd:170.1","n":1}
+{"id":"02-65f4b8fd3e16","old":"航程内按预约留船，途中手动采集和交割的物资另计。","at":"scripts/settlement/ui/CouncilPages.gd:176.1","n":1}
+{"id":"02-c9299d0f434e","old":"启航　","at":"scripts/settlement/ui/CouncilPages.gd:178.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cd6417df3ef4","old":"　　 运回　","at":"scripts/settlement/ui/CouncilPages.gd:178.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0e19bdadcab7","old":"空船","at":"scripts/settlement/ui/CouncilPages.gd:178.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1ff05c74bf8c","old":"调整","at":"scripts/settlement/ui/CouncilPages.gd:179.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-d794ec75cea1","old":"暂不出航","at":"scripts/settlement/ui/CouncilPages.gd:180.1","n":1}
+{"id":"02-884473644ea9","old":"当天没有到期的轮航","at":"scripts/settlement/ui/CouncilPages.gd:180.2","n":1}
+{"id":"02-890ed33dec43","old":"船已有预约","at":"scripts/settlement/ui/CouncilPages.gd:184.1","n":1}
+{"id":"02-05cbb69aea9f","old":"船忙，次晨复查　","at":"scripts/settlement/ui/CouncilPages.gd:189.1","n":1}
+{"id":"02-8b7b7df580d5","old":"退还补给","at":"scripts/settlement/ui/CouncilPages.gd:192.1","n":1}
+{"id":"02-78df1c53278f","old":"河湾商廊　/　平日订单","at":"scripts/settlement/ui/CounterPages.gd:24.1","n":1}
+{"id":"02-b3eeefb7bc8b","old":"交付 %d 单　·　累计 %d 点","at":"scripts/settlement/ui/CounterPages.gd:24.2","n":1,"params":["%d","%d"]}
+{"id":"02-bbe4aa7740ce","old":"明天","at":"scripts/settlement/ui/CounterPages.gd:26.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c21901daaa9f","old":"后天","at":"scripts/settlement/ui/CounterPages.gd:26.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-69c56801cb40","old":"三天后","at":"scripts/settlement/ui/CounterPages.gd:26.4","n":1}
+{"id":"02-76f90b946c47","old":"日","at":"scripts/settlement/ui/CounterPages.gd:27.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c42485e5ce27","old":"出货记录","at":"scripts/settlement/ui/CounterPages.gd:29.1","n":1}
+{"id":"02-9a82a07b6226","old":"先建好河湾商廊","at":"scripts/settlement/ui/CounterPages.gd:32.1","n":1}
+{"id":"02-3ea013780987","old":"赶集日摆摊成交，之后建好商廊，就能在平日让同学接单。三张订单中挑一张装箱，收工时结清。","at":"scripts/settlement/ui/CounterPages.gd:32.2","n":1}
+{"id":"02-e2380f89e1f8","old":"商廊图纸","at":"scripts/settlement/ui/CounterPages.gd:33.1","n":2}
+{"id":"02-79076c545c38","old":"这天赶集","at":"scripts/settlement/ui/CounterPages.gd:35.1","n":1}
+{"id":"02-81774c746dd9","old":"商廊要接待到访的客人，平日订单休一天。摊位上架后可以安排同学值摊。","at":"scripts/settlement/ui/CounterPages.gd:35.2","n":1}
+{"id":"02-22a1fbb12e41","old":"查看下个平日","at":"scripts/settlement/ui/CounterPages.gd:36.1","n":1}
+{"id":"02-aa913ecc24b7","old":"今天的货已经发走了。再看看接下来几天的采购单吧。","at":"scripts/settlement/ui/CounterPages.gd:39.1","n":1}
+{"id":"02-08b9fd9bd749","old":"收支明细","at":"scripts/settlement/ui/CounterPages.gd:40.1","n":1}
+{"id":"02-d633cf720cea","old":"今天两班已经开始了。换个日期安排下一单。","at":"scripts/settlement/ui/CounterPages.gd:56.1","n":1}
+{"id":"02-a9a89478d7fd","old":"每天选一单，占用一位同学的一个普通班。现在只预排，货物在开工时取出。","at":"scripts/settlement/ui/CounterPages.gd:56.2","n":1}
+{"id":"02-bec488ff8ada","old":"　·　参考收入 %d 点","at":"scripts/settlement/ui/CounterPages.gd:61.1","n":1,"params":["%d"]}
+{"id":"02-2bbc54d4077c","old":"选择同学","at":"scripts/settlement/ui/CounterPages.gd:63.1","n":2}
+{"id":"02-61f9a6cb4d35","old":"先用低品级库存，预留量不动。缺货时按普通品估价，来不及补齐就整班休息。当天还没交付过，可再选空班。","at":"scripts/settlement/ui/CounterPages.gd:64.1","n":1}
+{"id":"02-f180f5eef241","old":"参考收入按当前库存与商贸 0 级估计。商贸每级加价 3 个百分点，集市声望达到 20 再加 4 个百分点。","at":"scripts/settlement/ui/CounterPages.gd:65.1","n":1}
+{"id":"02-507d27d2c70e","old":"看收工预估","at":"scripts/settlement/ui/CounterPages.gd:66.1","n":1}
+{"id":"02-63d683c39195","old":"查看班表","at":"scripts/settlement/ui/CounterPages.gd:67.1","n":13}
+{"id":"02-08bf8be83977","old":"点一个空班接单。金额按当前库存估计，开工时锁定品级和报价。若上班前缺货，整班改为休息。","at":"scripts/settlement/ui/CounterPages.gd:72.1","n":1}
+{"id":"02-45f24d2939af","old":"   ·   商贸 %d 级","at":"scripts/settlement/ui/CounterPages.gd:79.1","n":1,"params":["%d"]}
+{"id":"02-83646bf6fa0c","old":"商贸","at":"scripts/settlement/ui/CounterPages.gd:79.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-9794f6c6a051","old":"预计 %d 点　·　加价 %d%%","at":"scripts/settlement/ui/CounterPages.gd:80.1","n":1,"params":["%d","%d","%%"]}
+{"id":"02-95f86ba72ace","old":"上午","at":"scripts/settlement/ui/CounterPages.gd:82.1","n":9,"flags":["短词或逻辑值"]}
+{"id":"02-61c825650c67","old":"下午","at":"scripts/settlement/ui/CounterPages.gd:82.2","n":9,"flags":["短词或逻辑值"]}
+{"id":"02-a3fe4935b916","old":"预计过劳，建议留作休息。","at":"scripts/settlement/ui/CounterPages.gd:89.1","n":1}
+{"id":"02-d58a29f61005","old":"　体力 %d","at":"scripts/settlement/ui/CounterPages.gd:91.1","n":1,"params":["%d"]}
+{"id":"02-341c4a8fa527","old":"已排班","at":"scripts/settlement/ui/CounterPages.gd:93.3","n":1}
+{"id":"02-57e7c21ea8b1","old":"不可排","at":"scripts/settlement/ui/CounterPages.gd:93.4","n":1}

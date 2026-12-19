@@ -1,0 +1,110 @@
+{"id":"02-1f866636f248","old":"全员到齐","at":"scripts/settlement/ui/Yearbook.gd:63.1","n":1}
+{"id":"02-0630d98d8030","old":"同学们都已经来镇上报到了。去看看大家今天的安排吧。","at":"scripts/settlement/ui/Yearbook.gd:63.2","n":1}
+{"id":"02-f417fe21c6ff","old":"名册排列","at":"scripts/settlement/ui/Yearbook.gd:79.1","n":1}
+{"id":"02-4cd78a8d1b5d","old":"登记顺序","at":"scripts/settlement/ui/Yearbook.gd:81.1","n":1}
+{"id":"02-2f4f31284b90","old":"信任高低","at":"scripts/settlement/ui/Yearbook.gd:81.2","n":1}
+{"id":"02-02fce693f5a2","old":"兴趣岗位","at":"scripts/settlement/ui/Yearbook.gd:81.3","n":1}
+{"id":"02-19f22f55cf5f","old":"只改同学录的显示顺序","at":"scripts/settlement/ui/Yearbook.gd:82.1","n":1}
+{"id":"02-e5dc063d42b7","old":"%d / %d 页","at":"scripts/settlement/ui/Yearbook.gd:90.1","n":1,"params":["%d","%d"]}
+{"id":"02-2d76e428e648","old":"建好食堂、引水井、宿舍，开出第一块北原田，或兑现第一份心愿，每完成一项就能多邀请两人。","at":"scripts/settlement/ui/Yearbook.gd:102.1","n":1}
+{"id":"02-a22e5a0aee0e","old":"每完成四班兴趣岗位的工作，可额外得到 1 点经验。","at":"scripts/settlement/ui/Yearbook.gd:107.1","n":1}
+{"id":"02-64e9928ce3c5","old":"邀请 ","at":"scripts/settlement/ui/Yearbook.gd:108.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-af756a5dff93","old":" 人","at":"scripts/settlement/ui/Yearbook.gd:108.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d87ac54cc02c","old":"✦ 招募新学生","at":"scripts/settlement/ui/Yearbook.gd:113.1","n":1}
+{"id":"02-effde2346426","old":"活动室   U","at":"scripts/settlement/ui/Yearbook.gd:115.1","n":1}
+{"id":"02-482761f329ea","old":"去班表","at":"scripts/settlement/ui/Yearbook.gd:118.1","n":1}
+{"id":"02-c6a6c66e5e01","old":"　·　信任 ","at":"scripts/settlement/ui/Yearbook.gd:150.1","n":1}
+{"id":"02-7972e109ec50","old":"信任 ","at":"scripts/settlement/ui/Yearbook.gd:167.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e191b361d46b","old":"兴趣　","at":"scripts/settlement/ui/Yearbook.gd:173.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-70cc0ffa880f","old":"驾驶","at":"scripts/settlement/ui/Yearbook.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9bd85d1e8100","old":"领航","at":"scripts/settlement/ui/Yearbook.gd:177.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-87832be4b169","old":"邀请","at":"scripts/settlement/ui/Yearbook.gd:184.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b7bb954ba83d","old":"个人档案","at":"scripts/settlement/ui/Yearbook.gd:188.1","n":1}
+{"id":"02-294d0d35b9a5","old":"的两班安排","at":"scripts/settlement/ui/Yearbook.gd:206.1","n":1}
+{"id":"02-30e8b19e4cc7","old":"同行    Y","at":"scripts/settlement/ui/Yearbook.gd:207.1","n":1}
+{"id":"02-239dfcc7699e","old":"空班休息","at":"scripts/settlement/ui/Yearbook.gd:220.1","n":1}
+{"id":"02-4f999ad228df","old":"已可主讲公开课","at":"scripts/settlement/ui/Yearbook.gd:229.1","n":1}
+{"id":"02-7725169d5d69","old":"再积累 %d 点经验升到 %d 级","at":"scripts/settlement/ui/Yearbook.gd:229.2","n":1,"params":["%d","%d"]}
+{"id":"02-18640dd73a55","old":"学 园 农 机 课     /     排 程 考 核","at":"scripts/settlement/view/ChapterStage.gd:46.1","n":1}
+{"id":"02-e8bb362f6dce","old":"田块适配　　收工时间　　设备占用","at":"scripts/settlement/view/ChapterStage.gd:46.2","n":1}
+{"id":"02-287128270d43","old":" · 轮航","at":"scripts/settlement/view/ChartRoom.gd:101.1","n":1}
+{"id":"02-563c13782819","old":" · 仓","at":"scripts/settlement/view/ChartRoom.gd:104.1","n":1}
+{"id":"02-889d2adb4c20","old":" · 契","at":"scripts/settlement/view/ChartRoom.gd:106.1","n":1}
+{"id":"02-12df077bf45e","old":"放 学 以 后","at":"scripts/settlement/view/ClubStage.gd:97.1","n":1}
+{"id":"02-b63dcb3677fe","old":"空白的一页","at":"scripts/settlement/view/ClubStage.gd:97.4","n":1}
+{"id":"02-e38feac54b89","old":"水域","at":"scripts/settlement/view/Footfall.gd:90.1","n":8,"flags":["短词或逻辑值"]}
+{"id":"02-0d5f333adbbc","old":"硬土","at":"scripts/settlement/view/IslandRoom.gd:12.5","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-002a808d997c","old":"界外","at":"scripts/settlement/view/IslandRoom.gd:12.15","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-36119ea61883","old":"分岛仓预留地","at":"scripts/settlement/view/IslandRoom.gd:211.1","n":1}
+{"id":"02-7f9aa557554c","old":"%s的第一班机耕","at":"scripts/settlement/view/KeepsakeStage.gd:10.1","n":1,"params":["%s"]}
+{"id":"02-6ebd1423cc7d","old":"%s　·　%d 畦","at":"scripts/settlement/view/KeepsakeStage.gd:11.4","n":1,"params":["%s","%d"]}
+{"id":"02-ff393f49a493","old":"与","at":"scripts/settlement/view/KeepsakeStage.gd:16.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-93836fb58d93","old":"学园实作　·　搭档","at":"scripts/settlement/view/KeepsakeStage.gd:17.2","n":1}
+{"id":"02-663386a69e9e","old":"搭 档","at":"scripts/settlement/view/KeepsakeStage.gd:61.1","n":1}
+{"id":"02-2240a72a3f4d","old":"机 耕 实 习","at":"scripts/settlement/view/KeepsakeStage.gd:61.2","n":1}
+{"id":"02-f9a51d037966","old":"出棚","at":"scripts/settlement/view/MachineRun.gd:11.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9cbe18bafba8","old":"前往田区","at":"scripts/settlement/view/MachineRun.gd:158.1","n":1}
+{"id":"02-c48bda024b82","old":"收车回棚","at":"scripts/settlement/view/MachineRun.gd:158.5","n":1}
+{"id":"02-0eb0e2b8eb7c","old":"待补货","at":"scripts/settlement/view/MarketDock.gd:160.2","n":1}
+{"id":"02-2ffb559c9cf6","old":"这道题我们一起算。","at":"scripts/settlement/view/Rounds.gd:21.2","n":1}
+{"id":"02-4b9ee043e085","old":"就拿昨天的工作举例吧。","at":"scripts/settlement/view/Rounds.gd:21.3","n":1}
+{"id":"02-35138b9c2e49","old":"我打算明天自己试试。","at":"scripts/settlement/view/Rounds.gd:22.2","n":1}
+{"id":"02-08c368bb7c46","old":"这一段我记在本子上了。","at":"scripts/settlement/view/Rounds.gd:22.3","n":1}
+{"id":"02-89e3ff114de6","old":"预留的那袋单独放吧。","at":"scripts/settlement/view/Rounds.gd:23.2","n":1}
+{"id":"02-27d06b9d66fb","old":"我来数最后一遍。","at":"scripts/settlement/view/Rounds.gd:23.3","n":1}
+{"id":"02-c9887891a1c2","old":"水管尽头也出水了。","at":"scripts/settlement/view/Rounds.gd:24.2","n":1}
+{"id":"02-dada4e82d74d","old":"先把这桶留给远一点的田。","at":"scripts/settlement/view/Rounds.gd:24.3","n":1}
+{"id":"02-aa61726854ba","old":"根都站稳了。","at":"scripts/settlement/view/Rounds.gd:25.2","n":1}
+{"id":"02-42e024f39c27","old":"这盘壮苗该见见太阳了。","at":"scripts/settlement/view/Rounds.gd:25.3","n":1}
+{"id":"02-768ab359558b","old":"落叶先留给树根。","at":"scripts/settlement/view/Rounds.gd:26.2","n":1}
+{"id":"02-c1d2f7515b50","old":"这捆正好够修长椅。","at":"scripts/settlement/view/Rounds.gd:26.3","n":1}
+{"id":"02-c44b68432adb","old":"筛底这颗是石英。","at":"scripts/settlement/view/Rounds.gd:27.2","n":1}
+{"id":"02-055adb536258","old":"再把砂子过一遍。","at":"scripts/settlement/view/Rounds.gd:27.3","n":1}
+{"id":"02-21fb04a50df1","old":"明早出车前再核对一次。","at":"scripts/settlement/view/Rounds.gd:28.2","n":1}
+{"id":"02-ea41a8590b64","old":"把铜件和铁件分开放。","at":"scripts/settlement/view/Rounds.gd:28.3","n":1}
+{"id":"02-2cedacb43ddd","old":"来船认出我们的旗了。","at":"scripts/settlement/view/Rounds.gd:29.2","n":1}
+{"id":"02-656c7d0c1d2b","old":"风转向了，记一下。","at":"scripts/settlement/view/Rounds.gd:29.3","n":1}
+{"id":"02-56f9bfd1e062","old":"这排还有两畦。","at":"scripts/settlement/view/Rounds.gd:30.2","n":1}
+{"id":"02-d164697000dc","old":"水沿着田埂慢慢渗下去了。","at":"scripts/settlement/view/Rounds.gd:30.3","n":1}
+{"id":"02-921f56e3eb6f","old":"另一行我也看过了。","at":"scripts/settlement/view/Rounds.gd:30.4","n":1}
+{"id":"02-fff38bbbda7b","old":"这篮有点沉哦。","at":"scripts/settlement/view/Rounds.gd:31.2","n":1}
+{"id":"02-e0cde54cf8fd","old":"这一茬正合适。","at":"scripts/settlement/view/Rounds.gd:31.3","n":1}
+{"id":"02-346a3e72c06d","old":"慢慢来，别压坏了。","at":"scripts/settlement/view/Rounds.gd:31.4","n":1}
+{"id":"02-e038f27921e7","old":"留好间隔，再撒下一把。","at":"scripts/settlement/view/Rounds.gd:32.2","n":1}
+{"id":"02-549199aed13c","old":"这一行交给我吧。","at":"scripts/settlement/view/Rounds.gd:32.3","n":1}
+{"id":"02-14838ac951da","old":"从门口就能看见河。","at":"scripts/settlement/view/Rounds.gd:33.2","n":1}
+{"id":"02-81afe070355b","old":"把那块木料递给我吧。","at":"scripts/settlement/view/Rounds.gd:33.3","n":1}
+{"id":"02-caee6240fbcf","old":"这些正好够用。","at":"scripts/settlement/view/Rounds.gd:34.2","n":1}
+{"id":"02-3386258de1df","old":"一起扛回去吧。","at":"scripts/settlement/view/Rounds.gd:34.3","n":1}
+{"id":"02-2d18a4928b5f","old":"先挑平整的。","at":"scripts/settlement/view/Rounds.gd:34.5","n":1}
+{"id":"02-86d118edaae2","old":"石料归到这一边。","at":"scripts/settlement/view/Rounds.gd:34.6","n":1}
+{"id":"02-ed322bb4ea51","old":"新叶真漂亮。","at":"scripts/settlement/view/Rounds.gd:35.2","n":1}
+{"id":"02-82cc5651c73a","old":"原来水珠能挂这么久。","at":"scripts/settlement/view/Rounds.gd:35.3","n":1}
+{"id":"02-9b4d2c0bf124","old":"明早就知道了。","at":"scripts/settlement/view/Rounds.gd:35.5","n":1}
+{"id":"02-765ec6c9ee02","old":"铜矿分在这边。","at":"scripts/settlement/view/Rounds.gd:36.2","n":1}
+{"id":"02-3a15da99ef4c","old":"矿车要回来了。","at":"scripts/settlement/view/Rounds.gd:36.4","n":1}
+{"id":"02-722cf03ec38f","old":"闻到面包香了吗？","at":"scripts/settlement/view/Rounds.gd:36.6","n":1}
+{"id":"02-88ff4655cdb5","old":"慢慢喝，先别急。","at":"scripts/settlement/view/Rounds.gd:37.2","n":1}
+{"id":"02-5b3a22bb52cd","old":"老师也来坐吧。","at":"scripts/settlement/view/Rounds.gd:37.4","n":1}
+{"id":"02-0e727fdda08e","old":"好热，先吹一吹。","at":"scripts/settlement/view/Rounds.gd:37.5","n":1}
+{"id":"02-4fe869a9ff48","old":"原来如此……","at":"scripts/settlement/view/Rounds.gd:38.2","n":1}
+{"id":"02-fbfba1b59760","old":"这页先折个角。","at":"scripts/settlement/view/Rounds.gd:38.3","n":1}
+{"id":"02-e049df8556c3","old":"让我再算一次。","at":"scripts/settlement/view/Rounds.gd:38.5","n":1}
+{"id":"02-bd296d2c6905","old":"今天想歇一会儿。","at":"scripts/settlement/view/Rounds.gd:39.2","n":1}
+{"id":"02-a8fb8414240c","old":"这一班先让我缓一缓。","at":"scripts/settlement/view/Rounds.gd:39.3","n":1}
+{"id":"02-1e317eb43e17","old":"这段和上次不太一样。","at":"scripts/settlement/view/Rounds.gd:40.2","n":1}
+{"id":"02-2e16ce9a0d90","old":"去河边走走？","at":"scripts/settlement/view/Rounds.gd:40.4","n":1}
+{"id":"02-b2eeda9fd3e5","old":"又有新芽了呀。","at":"scripts/settlement/view/Rounds.gd:40.5","n":1}
+{"id":"02-3c4967258066","old":"今天的冒险从哪里开始？","at":"scripts/settlement/view/Rounds.gd:43.2","n":1}
+{"id":"02-ca3adebafd39","old":"风很凉，坐一会儿吧。","at":"scripts/settlement/view/Rounds.gd:43.4","n":1}
+{"id":"02-8e01aaee036c","old":"今日的账，我已经核对过了。","at":"scripts/settlement/view/Rounds.gd:43.6","n":1}
+{"id":"02-feefe38e86f0","old":"唔……晒太阳的好地方。","at":"scripts/settlement/view/Rounds.gd:44.2","n":1}
+{"id":"02-bfafb6104f14","old":"这抹绿，我要记下来。","at":"scripts/settlement/view/Rounds.gd:44.4","n":1}
+{"id":"02-093be4994948","old":"嗯，沿着河跑一圈。","at":"scripts/settlement/view/Rounds.gd:44.6","n":1}
+{"id":"02-6cacda7947ae","old":"还得把明天的份也算上。","at":"scripts/settlement/view/Rounds.gd:45.2","n":1}
+{"id":"02-a38ec0baeb45","old":"这件事，我会记下来的。","at":"scripts/settlement/view/Rounds.gd:45.4","n":1}
+{"id":"02-24f697395446","old":"今晚一起翻翻收藏册吗？","at":"scripts/settlement/view/Rounds.gd:56.2","n":1}
+{"id":"02-ec4740c3a1fb","old":"桌上的小渠还差几段。","at":"scripts/settlement/view/Rounds.gd:56.4","n":1}
+{"id":"02-9b10386dd1d9","old":"来听一段新曲子吧。","at":"scripts/settlement/view/Rounds.gd:56.6","n":1}
+{"id":"02-c75ca30ee5fc","old":"窗边的三排花，怎么摆好呢？","at":"scripts/settlement/view/Rounds.gd:56.8","n":1}
+{"id":"02-ebdca7ed1cc9","old":"老师，我想换一班。","at":"scripts/settlement/view/Rounds.gd:299.1","n":1}

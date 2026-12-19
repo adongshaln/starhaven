@@ -1,0 +1,110 @@
+{"id":"02-4138b6dd2325","old":"选好","at":"scripts/settlement/ui/Desk.gd:794.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-54b16fb9a521","old":"改播","at":"scripts/settlement/ui/Desk.gd:794.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-2f562508e620","old":"先修好食堂，再从河湾或北原进入集市。","at":"scripts/settlement/ui/Desk.gd:829.1","n":1}
+{"id":"02-78b5a4cdf31c","old":"回到镇上再去果园。","at":"scripts/settlement/ui/Desk.gd:838.1","n":1}
+{"id":"02-5e7fe6381b4f","old":"先建好会堂，才能进海图室。","at":"scripts/settlement/ui/Desk.gd:846.1","n":1}
+{"id":"02-a76dfd672f2a","old":"回到河湾或北原后，再进海图室。","at":"scripts/settlement/ui/Desk.gd:849.1","n":1}
+{"id":"02-4ce2c8b1e2bf","old":"画面品质","at":"scripts/settlement/ui/DisplayPanel.gd:4.2","n":1}
+{"id":"02-a4d5039cb42d","old":"场景亮度","at":"scripts/settlement/ui/DisplayPanel.gd:4.4","n":1}
+{"id":"02-335d7e8ef6af","old":"帧率上限","at":"scripts/settlement/ui/DisplayPanel.gd:4.6","n":1}
+{"id":"02-b11c9289537e","old":"雨雪花瓣","at":"scripts/settlement/ui/DisplayPanel.gd:4.8","n":1}
+{"id":"02-a5c06e653a13","old":"动态效果","at":"scripts/settlement/ui/DisplayPanel.gd:4.10","n":1}
+{"id":"02-7b63ee7db8e1","old":"剧情语速","at":"scripts/settlement/ui/DisplayPanel.gd:4.12","n":1}
+{"id":"02-599d8eaea848","old":"减弱动态会固定标题镜头、缩减转场、关闭拍照闪光并降低光晕。隐藏粒子不影响天气和作物。","at":"scripts/settlement/ui/DisplayPanel.gd:35.1","n":1}
+{"id":"02-9391aae86354","old":"在这台设备上共用，调整后立即生效。","at":"scripts/settlement/ui/DisplayPanel.gd:37.2","n":1}
+{"id":"02-6ee83a93527b","old":"恢复默认","at":"scripts/settlement/ui/DisplayPanel.gd:38.1","n":2}
+{"id":"02-4371918ed535","old":"保存失败，此次运行仍有效。","at":"scripts/settlement/ui/DisplayPanel.gd:50.2","n":1}
+{"id":"02-58474d595994","old":"北原六站","at":"scripts/settlement/ui/DistrictPages.gd:33.1","n":2}
+{"id":"02-beeba7950f13","old":"首班实习  %d / 6     ·     %d 点","at":"scripts/settlement/ui/DistrictPages.gd:33.2","n":1,"params":["%d","%d"]}
+{"id":"02-f393618980e6","old":"六站都留下了同学们的名字。","at":"scripts/settlement/ui/DistrictPages.gd:44.1","n":1}
+{"id":"02-c4070618a2b7","old":"布置纪念路标","at":"scripts/settlement/ui/DistrictPages.gd:45.1","n":1}
+{"id":"02-f020836b586d","old":"每站首次实习获得 1 点幸福，实习者好感 +2。集齐六站记录后，可布置纪念路标。","at":"scripts/settlement/ui/DistrictPages.gd:47.1","n":1}
+{"id":"02-27e511cf6a5d","old":"选址中","at":"scripts/settlement/ui/DistrictPages.gd:57.1","n":1}
+{"id":"02-8ecc9c374e81","old":"在建","at":"scripts/settlement/ui/DistrictPages.gd:61.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fc166e75717b","old":"规划图纸","at":"scripts/settlement/ui/DistrictPages.gd:62.2","n":1}
+{"id":"02-702d3b8733c0","old":"已开课","at":"scripts/settlement/ui/DistrictPages.gd:64.1","n":1}
+{"id":"02-eb9bb2c009ee","old":"落成　","at":"scripts/settlement/ui/DistrictPages.gd:65.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eac7e31e9855","old":"进阶　","at":"scripts/settlement/ui/DistrictPages.gd:66.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-29676d64ea8d","old":"首班后　","at":"scripts/settlement/ui/DistrictPages.gd:66.2","n":1}
+{"id":"02-fdc725222012","old":"%s　%s完成首班　·　共 %d 班　·　最近是%s","at":"scripts/settlement/ui/DistrictPages.gd:68.1","n":1,"params":["%s","%s","%d","%s"]}
+{"id":"02-24624bb99bb1","old":" 2 级","at":"scripts/settlement/ui/DistrictPages.gd:74.1","n":1}
+{"id":"02-af23a85fb549","old":"协作设施  ","at":"scripts/settlement/ui/DistrictPages.gd:75.1","n":1}
+{"id":"02-cc38e22f8f4f","old":"普通班","at":"scripts/settlement/ui/DistrictPages.gd:76.1","n":2}
+{"id":"02-30fa21345a0d","old":"开班交付　","at":"scripts/settlement/ui/DistrictPages.gd:77.1","n":1}
+{"id":"02-e08542ace7a1","old":"　　　收工带回　","at":"scripts/settlement/ui/DistrictPages.gd:77.2","n":1}
+{"id":"02-05eec0b4d335","old":"整座放在一片","at":"scripts/settlement/ui/DistrictPages.gd:86.1","n":1}
+{"id":"02-2c9ce7c11325","old":"内　·　%d × %d 格　·　承载 %d 级　·　门前留 3 × 2 格","at":"scripts/settlement/ui/DistrictPages.gd:86.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-c7c7721d1bac","old":"立项需要　","at":"scripts/settlement/ui/DistrictPages.gd:87.1","n":1}
+{"id":"02-9d83a56449b4","old":"　·　%d 人班","at":"scripts/settlement/ui/DistrictPages.gd:87.2","n":2,"params":["%d"]}
+{"id":"02-1c91a787fa6a","old":"选地","at":"scripts/settlement/ui/DistrictPages.gd:93.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ea48a1e1b109","old":"开垦 ","at":"scripts/settlement/ui/DistrictPages.gd:99.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ac80f4fd086c","old":"先在实地调整，确认地质、占地和入口。确认后才扣款。","at":"scripts/settlement/ui/DistrictPages.gd:100.1","n":1}
+{"id":"02-15313ac5cdae","old":"。落成后可登记首班实习。","at":"scripts/settlement/ui/DistrictPages.gd:101.2","n":1}
+{"id":"02-c39619a95fe7","old":"。可以先查看预定用地。","at":"scripts/settlement/ui/DistrictPages.gd:102.2","n":1}
+{"id":"02-dd43868d1a47","old":"建设簿","at":"scripts/settlement/ui/DistrictPages.gd:105.1","n":2}
+{"id":"02-31f191c47c47","old":"预览选址","at":"scripts/settlement/ui/DistrictPages.gd:110.1","n":1}
+{"id":"02-bdf0bc2990fc","old":"施工中 %d 人　·　预排 %d 班　·　","at":"scripts/settlement/ui/DistrictPages.gd:113.1","n":2,"params":["%d","%d"]}
+{"id":"02-a9b04eb85486","old":"查看工程","at":"scripts/settlement/ui/DistrictPages.gd:114.1","n":4}
+{"id":"02-ab257b72e292","old":"安排施工","at":"scripts/settlement/ui/DistrictPages.gd:115.1","n":2}
+{"id":"02-775b93df36f5","old":"设施已收纳，服务暂时中止。重新放置后可继续使用。","at":"scripts/settlement/ui/DistrictPages.gd:117.1","n":1}
+{"id":"02-34fcb469e9e9","old":"查看收纳","at":"scripts/settlement/ui/DistrictPages.gd:118.1","n":1}
+{"id":"02-24c928eae4a9","old":"实习安排","at":"scripts/settlement/ui/DistrictPages.gd:136.1","n":1}
+{"id":"02-192c3379bf68","old":"今","at":"scripts/settlement/ui/DistrictPages.gd:139.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-58bc2ec9af2a","old":"明","at":"scripts/settlement/ui/DistrictPages.gd:139.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c2a64f0be81a","old":"%d日","at":"scripts/settlement/ui/DistrictPages.gd:139.3","n":1,"params":["%d"]}
+{"id":"02-c1f5bf4059cc","old":"已登记这班实习。可从班表调整。","at":"scripts/settlement/ui/DistrictPages.gd:145.1","n":1}
+{"id":"02-b8d0474db9a0","old":"，开工时材料不足会改为休息。","at":"scripts/settlement/ui/DistrictPages.gd:147.1","n":1}
+{"id":"02-390a627001f2","old":"到实地","at":"scripts/settlement/ui/DistrictPages.gd:150.1","n":1}
+{"id":"02-0942cc8ed2f0","old":"完整班表","at":"scripts/settlement/ui/DistrictPages.gd:151.1","n":1}
+{"id":"02-0f2c435a3bd0","old":"%s　·　%s %d 级","at":"scripts/settlement/ui/DistrictPages.gd:185.1","n":1,"params":["%s","%s","%d"]}
+{"id":"02-5dd5cce533c4","old":"收工精力 %d　压力 %d","at":"scripts/settlement/ui/DistrictPages.gd:189.1","n":1,"params":["%d","%d"]}
+{"id":"02-b407bc0852f0","old":"已排","at":"scripts/settlement/ui/DistrictPages.gd:190.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-02dd49d69afa","old":"，点击查看","at":"scripts/settlement/ui/DistrictPages.gd:190.2","n":1}
+{"id":"02-64267ba5e3dd","old":"已登记本班实习","at":"scripts/settlement/ui/DistrictPages.gd:191.1","n":1}
+{"id":"02-fadd7b258fc6","old":"选用","at":"scripts/settlement/ui/DistrictPages.gd:194.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-b4f5b63e8239","old":"档案","at":"scripts/settlement/ui/DistrictPages.gd:195.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-202afd62f9f8","old":"河湾值日簿","at":"scripts/settlement/ui/DutyBook.gd:25.1","n":2}
+{"id":"02-c0591ecb86ac","old":"今天先做什么","at":"scripts/settlement/ui/DutyBook.gd:26.1","n":1}
+{"id":"02-0fe8d934c60a","old":"轮值建议","at":"scripts/settlement/ui/DutyBook.gd:27.1","n":1}
+{"id":"02-61bc59d8444a","old":"五件小事   %d / 5","at":"scripts/settlement/ui/DutyBook.gd:28.1","n":1,"params":["%d"]}
+{"id":"02-b637fb8a96d7","old":"带我去","at":"scripts/settlement/ui/DutyBook.gd:43.1","n":1}
+{"id":"02-646474cceb3c","old":"田间","at":"scripts/settlement/ui/DutyBook.gd:48.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3b135ef8e1f4","old":"今天值日","at":"scripts/settlement/ui/DutyBook.gd:48.3","n":1}
+{"id":"02-1925587b561c","old":"关闭值日提示","at":"scripts/settlement/ui/DutyBook.gd:53.1","n":1}
+{"id":"02-fcba6fa01057","old":"打开值日提示","at":"scripts/settlement/ui/DutyBook.gd:53.2","n":1}
+{"id":"02-bbb153d347a7","old":"按提示前往","at":"scripts/settlement/ui/DutyBook.gd:54.1","n":1}
+{"id":"02-af19d0aad638","old":"田间　·　今天已收 %d 份","at":"scripts/settlement/ui/DutyBook.gd:68.1","n":1,"params":["%d"]}
+{"id":"02-ed9841c36eff","old":"看田况","at":"scripts/settlement/ui/DutyBook.gd:69.1","n":1}
+{"id":"02-8e088f46319c","old":"可收","at":"scripts/settlement/ui/DutyBook.gd:71.1","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-edc8263ab2cb","old":"%s %d 畦","at":"scripts/settlement/ui/DutyBook.gd:79.1","n":1,"params":["%s","%d"]}
+{"id":"02-7565da27b543","old":"试种只要半小时。平常种下的作物要在 18 点前浇透，午夜才会长一天。","at":"scripts/settlement/ui/DutyBook.gd:82.1","n":1}
+{"id":"02-17e25df65120","old":"22:00　晚餐","at":"scripts/settlement/ui/DutyBook.gd:88.1","n":1}
+{"id":"02-09e119ae6c14","old":"去食堂","at":"scripts/settlement/ui/DutyBook.gd:89.1","n":3}
+{"id":"02-5229cdba4e40","old":"还需 %d 锅。每锅用两份同种作物，够四人吃。","at":"scripts/settlement/ui/DutyBook.gd:91.1","n":1,"params":["%d"]}
+{"id":"02-ef83af324589","old":"今晚的饭已经备好。","at":"scripts/settlement/ui/DutyBook.gd:91.2","n":1}
+{"id":"02-9924a4515538","old":"今晚还没有本岛出勤，排班后记得留粮。","at":"scripts/settlement/ui/DutyBook.gd:92.1","n":1}
+{"id":"02-7c8473ed9393","old":"今天值日　·　%d 人","at":"scripts/settlement/ui/DutyBook.gd:101.1","n":1,"params":["%d"]}
+{"id":"02-3c83c95cd9a5","old":"本班没有安排工作，空班自动休息。","at":"scripts/settlement/ui/DutyBook.gd:113.2","n":1}
+{"id":"02-098af55e81da","old":"同一位同学连做两班重活，压力会多涨一些。","at":"scripts/settlement/ui/DutyBook.gd:115.1","n":1}
+{"id":"02-b4d64cebf92b","old":"第一次收麦就会开始早班。可以先看轮值建议。","at":"scripts/settlement/ui/DutyBook.gd:116.1","n":1}
+{"id":"02-b2829989f40c","old":"早班已经开始，还能安排下午班。","at":"scripts/settlement/ui/DutyBook.gd:117.1","n":1}
+{"id":"02-7521ff3ba032","old":"空班也有用","at":"scripts/settlement/ui/DutyBook.gd:141.1","n":1}
+{"id":"02-bb62b88e52cc","old":"已经安排好的工作会保留。可以让大家休息，或打开班表，按需要填入几班。","at":"scripts/settlement/ui/DutyBook.gd:141.2","n":1}
+{"id":"02-9413be7da537","old":"值日的同学晚上要吃饭。想知道今天的安排能完成几畦、还缺几份粮，可以先看收工预估。","at":"scripts/settlement/ui/DutyBook.gd:142.1","n":1}
+{"id":"02-498672653ccc","old":"快速排班","at":"scripts/settlement/ui/DutyBook.gd:144.1","n":3}
+{"id":"02-c478c948a1d3","old":"第一天的轮值","at":"scripts/settlement/ui/DutyBook.gd:147.1","n":1}
+{"id":"02-8c021aec0009","old":"下午还能安排","at":"scripts/settlement/ui/DutyBook.gd:147.2","n":1}
+{"id":"02-6f1642772627","old":"只调整空班。下方是收工后的预估状态，可以逐人取消。","at":"scripts/settlement/ui/DutyBook.gd:148.1","n":1}
+{"id":"02-b82de133a9c0","old":"全选","at":"scripts/settlement/ui/DutyBook.gd:149.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ac85ebb896c7","old":"清空","at":"scripts/settlement/ui/DutyBook.gd:150.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-4647b1e31ee9","old":"只改建议，点击采用时才写进班表。","at":"scripts/settlement/ui/DutyBook.gd:172.1","n":1}
+{"id":"02-08e37925ad14","old":"先给菜园已经播种的田浇水。","at":"scripts/settlement/ui/DutyBook.gd:177.2","n":1}
+{"id":"02-f000ca34d18d","old":"给引水井和开荒备好木料。","at":"scripts/settlement/ui/DutyBook.gd:177.4","n":1}
+{"id":"02-82aff26e3491","old":"为开垦北原存好石料。","at":"scripts/settlement/ui/DutyBook.gd:177.6","n":1}
+{"id":"02-fd2fe38fbb69","old":"班","at":"scripts/settlement/ui/DutyBook.gd:183.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-23f28ed12876","old":"收第一束麦就会开始早班。老师记得收割、补种和照看试种田。","at":"scripts/settlement/ui/DutyBook.gd:191.1","n":1}
+{"id":"02-1e9140fca583","old":"已经开始的工作会保留，没安排工作的同学可以休息。","at":"scripts/settlement/ui/DutyBook.gd:191.2","n":1}
+{"id":"02-559676bb7444","old":"先去田里","at":"scripts/settlement/ui/DutyBook.gd:192.1","n":1}
+{"id":"02-7979b0fedbbc","old":"自行排班","at":"scripts/settlement/ui/DutyBook.gd:193.1","n":1}
+{"id":"02-ebf489051e9a","old":"采用这份轮值","at":"scripts/settlement/ui/DutyBook.gd:194.1","n":1}
+{"id":"02-3a38a6caadac","old":"已选　✓","at":"scripts/settlement/ui/DutyBook.gd:213.1","n":1}

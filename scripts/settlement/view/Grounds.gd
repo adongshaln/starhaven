@@ -34,6 +34,7 @@ var crossing:Crossing
 var farm_gates:=preload("res://scripts/settlement/view/FarmGates.gd").new()
 var machine:=preload("res://scripts/settlement/view/MachineRun.gd").new()
 var _daytime:=-1.0
+var _story_weather:=""
 const FieldLight=preload("res://scripts/settlement/view/FieldLight.gd")
 var skylight:DirectionalLight3D
 var portrait_sun:DirectionalLight3D
@@ -728,7 +729,7 @@ func indoor_stage() -> bool:
 	return interior or zone in ["class","map","mine"]
 
 func _update_light() -> void:
-	var weather:=town.weather
+	var weather:=_story_weather if _story_weather!="" else town.weather
 	var at:=_daytime if _daytime>=0 else town.minute
 	if absf(_last_time_sample-at)<.12 and _weather==weather and _season==C.season(town.day):return
 	_last_time_sample=at

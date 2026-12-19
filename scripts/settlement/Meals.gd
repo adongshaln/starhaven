@@ -68,7 +68,7 @@ func _base(t,pan:Dictionary,new_meal:=true) -> void:
 	if pan.bonus[0]>0:t.special=true
 	if new_meal and not t.flags.has("first_meal"):
 		t.flags.first_meal=t.day
-		t.book.note("ST03",t.day,"再添一双筷子","第一锅热饭端上了桌。星野把最后一只碗往旁边挪了挪，给下一个人留了位置。")
+		t.book.Week.meal(t)
 
 func classic(t,crop:String,n:int,rich:bool) -> void:
 	synchronize(t)

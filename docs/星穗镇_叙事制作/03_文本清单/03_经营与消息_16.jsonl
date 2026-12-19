@@ -1,0 +1,110 @@
+{"id":"03-520aefd33c3f","old":"食物柜有 %d 锅到期","at":"scripts/settlement/Meals.gd:202.1","n":1,"params":["%d"]}
+{"id":"03-7c5dbd556599","old":"，送去做堆肥了。","at":"scripts/settlement/Meals.gd:202.2","n":1}
+{"id":"03-f772c707d575","old":"，已清理。","at":"scripts/settlement/Meals.gd:202.4","n":1}
+{"id":"03-827daaf5f8f3","old":"播种、收割或照料果园","at":"scripts/settlement/OpenLessons.gd:10.2","n":1}
+{"id":"03-db806bdd8811","old":"手浇或安装喷灌","at":"scripts/settlement/OpenLessons.gd:11.2","n":1}
+{"id":"03-97eefa83e1ea","old":"完成模拟练习或持证机耕","at":"scripts/settlement/OpenLessons.gd:12.2","n":1}
+{"id":"03-afb7eb393283","old":"采矿、冶炼或制作铜壶","at":"scripts/settlement/OpenLessons.gd:13.2","n":1}
+{"id":"03-e629eba6ed55","old":"施工、采木或采石","at":"scripts/settlement/OpenLessons.gd:14.2","n":1}
+{"id":"03-eb846fe41e97","old":"磨面、烘焙或值厨","at":"scripts/settlement/OpenLessons.gd:15.2","n":1}
+{"id":"03-aaa42d9fa42c","old":"随船出航或为分岛补给","at":"scripts/settlement/OpenLessons.gd:16.2","n":1}
+{"id":"03-44d22d2ed2c8","old":"值摊并售出货物，或履行商廊订单","at":"scripts/settlement/OpenLessons.gd:17.2","n":1}
+{"id":"03-b58475da2dcb","old":"请选一门课。","at":"scripts/settlement/OpenLessons.gd:39.1","n":1}
+{"id":"03-533902c390ce","old":"请选择在镇上的主讲人。","at":"scripts/settlement/OpenLessons.gd:40.1","n":1}
+{"id":"03-f55cb3a4c6f2","old":"本人需要","at":"scripts/settlement/OpenLessons.gd:41.1","n":1}
+{"id":"03-2cb233dbd70b","old":" 5 级。","at":"scripts/settlement/OpenLessons.gd:41.2","n":1}
+{"id":"03-96ec704d23ee","old":"机械主讲人需持本人的驾驶证。","at":"scripts/settlement/OpenLessons.gd:42.2","n":1}
+{"id":"03-f3600aed12ba","old":"航务主讲人需持本人的领航证。","at":"scripts/settlement/OpenLessons.gd:43.2","n":1}
+{"id":"03-22820712b355","old":"请选一位学员。","at":"scripts/settlement/OpenLessons.gd:47.1","n":1}
+{"id":"03-9b0ba08d8c95","old":"请另选一位同学担任学员。","at":"scripts/settlement/OpenLessons.gd:48.1","n":1}
+{"id":"03-ed75176dc68d","old":"她已完成这门公开课。","at":"scripts/settlement/OpenLessons.gd:49.1","n":1}
+{"id":"03-d0a44a82b66a","old":"她已经能主讲这一科，换一位学员吧。","at":"scripts/settlement/OpenLessons.gd:50.1","n":1}
+{"id":"03-fc2abfa86890","old":"她还有","at":"scripts/settlement/OpenLessons.gd:52.1","n":1}
+{"id":"03-cfc4ce6a37f2","old":"课的实作没有结业。","at":"scripts/settlement/OpenLessons.gd:52.2","n":1}
+{"id":"03-0dd62de7e7d2","old":"还没来镇上。","at":"scripts/settlement/OpenLessons.gd:56.1","n":1}
+{"id":"03-1b1ad111ea1d","old":"有换班请求，先听听她的想法。","at":"scripts/settlement/OpenLessons.gd:57.1","n":1}
+{"id":"03-ac0341901b4e","old":"请先等大家恢复出勤。","at":"scripts/settlement/OpenLessons.gd:58.1","n":1}
+{"id":"03-1a072b211f38","old":"请先建好星穗会堂，腾出一间教室。","at":"scripts/settlement/OpenLessons.gd:62.2","n":1}
+{"id":"03-45823cc23b0e","old":"这一科还有未结业的委托。","at":"scripts/settlement/OpenLessons.gd:63.1","n":1}
+{"id":"03-e7f6489b96c1","old":"请选择四天内尚未开始的班次。","at":"scripts/settlement/OpenLessons.gd:77.1","n":1}
+{"id":"03-735f9f5b6317","old":"已约好一堂","at":"scripts/settlement/OpenLessons.gd:80.1","n":1}
+{"id":"03-a2c6ce6112c0","old":"公开课。","at":"scripts/settlement/OpenLessons.gd:80.2","n":1}
+{"id":"03-193431710a0b","old":"这班教室已有课。","at":"scripts/settlement/OpenLessons.gd:81.1","n":1}
+{"id":"03-30c70dfe6199","old":"学员还有别的公开课要上。","at":"scripts/settlement/OpenLessons.gd:82.2","n":1}
+{"id":"03-15b61f721b6d","old":"这班已有安排，原班次和约好的休息都会保留。","at":"scripts/settlement/OpenLessons.gd:89.1","n":1}
+{"id":"03-1238ded25ba1","old":"可能过劳，另找空班吧。","at":"scripts/settlement/OpenLessons.gd:93.1","n":1}
+{"id":"03-42adf52048c3","old":"两人同时上课会超出当天出勤上限，请另选一天。","at":"scripts/settlement/OpenLessons.gd:96.1","n":1}
+{"id":"03-62b00e2e2645","old":"%s的%s公开课已写入两人班表。","at":"scripts/settlement/OpenLessons.gd:99.2","n":1,"params":["%s","%s"]}
+{"id":"03-dbe2cdb6681c","old":"没有预约这堂课。","at":"scripts/settlement/OpenLessons.gd:112.1","n":1}
+{"id":"03-1f81b303a1c6","old":"这堂课已开始。","at":"scripts/settlement/OpenLessons.gd:113.1","n":1}
+{"id":"03-f50bb98903d0","old":"已撤下双方的公开课班次。","at":"scripts/settlement/OpenLessons.gd:115.2","n":1}
+{"id":"03-9f4f031f6deb","old":"两位同学没能同时到场。","at":"scripts/settlement/OpenLessons.gd:122.1","n":1}
+{"id":"03-5b9f5f8ccd89","old":"今天的出勤人数已经超过上限。","at":"scripts/settlement/OpenLessons.gd:128.2","n":1}
+{"id":"03-2f907e89eeb0","old":"同学还在海上。","at":"scripts/settlement/OpenLessons.gd:132.2","n":1}
+{"id":"03-29e398da20f1","old":"公开课改为休息 · ","at":"scripts/settlement/OpenLessons.gd:135.1","n":1}
+{"id":"03-15c81db64324","old":"同上","at":"scripts/settlement/OpenLessons.gd:159.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b7f30c86d720","old":"讲完了","at":"scripts/settlement/OpenLessons.gd:163.1","n":1}
+{"id":"03-7416c0a1647b","old":"课，","at":"scripts/settlement/OpenLessons.gd:163.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5dc29851b41a","old":"带回两道课题。","at":"scripts/settlement/OpenLessons.gd:163.3","n":1}
+{"id":"03-7bf27ed6367b","old":"带教经验 +1。","at":"scripts/settlement/OpenLessons.gd:164.1","n":1}
+{"id":"03-5a0a4ff74ce4","old":"独立实作。","at":"scripts/settlement/OpenLessons.gd:185.2","n":1}
+{"id":"03-8a229a0bad8c","old":"可以结业了。","at":"scripts/settlement/OpenLessons.gd:185.3","n":1}
+{"id":"03-28ab76b86ea6","old":"还要复盘课堂题。","at":"scripts/settlement/OpenLessons.gd:185.4","n":1}
+{"id":"03-04acda3fb2c1","old":"照着公开课笔记练习，","at":"scripts/settlement/OpenLessons.gd:195.1","n":1}
+{"id":"03-6983251801a7","old":"经验 +1。","at":"scripts/settlement/OpenLessons.gd:195.2","n":1}
+{"id":"03-5622b4a502dd","old":"这道题已经处理过了。","at":"scripts/settlement/OpenLessons.gd:207.1","n":1}
+{"id":"03-24a54d259768","old":"请选择一项做法。","at":"scripts/settlement/OpenLessons.gd:208.1","n":1}
+{"id":"03-d4df3a572232","old":"请先完成这门公开课。","at":"scripts/settlement/OpenLessons.gd:216.1","n":1}
+{"id":"03-4065d6fdebdf","old":"课堂复盘 %d / %d。","at":"scripts/settlement/OpenLessons.gd:218.1","n":1,"params":["%d","%d"]}
+{"id":"03-941a977d7256","old":"要在听课次日或以后完成实作。","at":"scripts/settlement/OpenLessons.gd:219.1","n":1}
+{"id":"03-e58256cd485a","old":"已经记过这一科的结业。","at":"scripts/settlement/OpenLessons.gd:229.1","n":1}
+{"id":"03-1cc2a574c270","old":"整理","at":"scripts/settlement/OpenLessons.gd:237.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ad179cc590c4","old":"课的结业笔记","at":"scripts/settlement/OpenLessons.gd:237.2","n":1}
+{"id":"03-de3aa0b15172","old":"公开课结业","at":"scripts/settlement/OpenLessons.gd:238.1","n":1}
+{"id":"03-6b7f874fc7c0","old":"教给了同学","at":"scripts/settlement/OpenLessons.gd:239.2","n":1}
+{"id":"03-af8c63d93ef2","old":"完成了","at":"scripts/settlement/OpenLessons.gd:240.1","n":1}
+{"id":"03-e3193de205ec","old":"委托，实作是","at":"scripts/settlement/OpenLessons.gd:240.3","n":1}
+{"id":"03-7d76aa42096b","old":"结业，经验 +2。","at":"scripts/settlement/OpenLessons.gd:241.2","n":1}
+{"id":"03-f5b5baa628b0","old":"教案入柜，新手初次实作可获额外经验。","at":"scripts/settlement/OpenLessons.gd:243.1","n":1}
+{"id":"03-b679240e0874","old":"课 · ","at":"scripts/settlement/OpenLessons.gd:244.2","n":1}
+{"id":"03-02fabc267295","old":"满满一柜教案","at":"scripts/settlement/OpenLessons.gd:247.2","n":1}
+{"id":"03-7263edd9896e","old":"会堂里，八门公开课的笔记终于排成了一整行。","at":"scripts/settlement/OpenLessons.gd:247.3","n":1}
+{"id":"03-ac8c63138e71","old":"八科集齐，幸福 +3。","at":"scripts/settlement/OpenLessons.gd:248.1","n":1}
+{"id":"03-7b28182ad8aa","old":"浇树","at":"scripts/settlement/Orchard.gd:5.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-0575c4d50edc","old":"摘果","at":"scripts/settlement/Orchard.gd:5.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2a96ee00cb1c","old":"手工授粉","at":"scripts/settlement/Orchard.gd:5.6","n":1}
+{"id":"03-3d70f51a0af5","old":"追肥","at":"scripts/settlement/Orchard.gd:5.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5f6e672d4c35","old":"整枝","at":"scripts/settlement/Orchard.gd:5.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-725f47698983","old":"装根滴管","at":"scripts/settlement/Orchard.gd:5.12","n":1}
+{"id":"03-6a1a5c3cca80","old":"这株树不在园里。","at":"scripts/settlement/Orchard.gd:8.1","n":1}
+{"id":"03-af506806f1b1","old":"没有这项园艺工作。","at":"scripts/settlement/Orchard.gd:9.1","n":1}
+{"id":"03-81236897bca4","old":"同学正在照料这株树，等她收工再操作。","at":"scripts/settlement/Orchard.gd:10.1","n":1}
+{"id":"03-b2cd9f322f13","old":"果子还没熟。","at":"scripts/settlement/Orchard.gd:15.1","n":1}
+{"id":"03-0b9b6bde8e45","old":"仓位不足，这批果子会保留在树上。","at":"scripts/settlement/Orchard.gd:16.1","n":1}
+{"id":"03-f400eeab06fc","old":"今天已经浇过了。","at":"scripts/settlement/Orchard.gd:18.1","n":1}
+{"id":"03-f9c978890488","old":"休眠、养树或成熟期间无需再浇水。","at":"scripts/settlement/Orchard.gd:19.1","n":1}
+{"id":"03-557228bd7ee6","old":"要等到花期才能授粉。","at":"scripts/settlement/Orchard.gd:21.2","n":1}
+{"id":"03-b57d4381bcbf","old":"这一批果实已经授过粉。","at":"scripts/settlement/Orchard.gd:22.1","n":1}
+{"id":"03-9e65fea0ac17","old":"开花和青果期间可以追肥。","at":"scripts/settlement/Orchard.gd:24.3","n":1}
+{"id":"03-ccb86401ce38","old":"这一批已经施过肥。","at":"scripts/settlement/Orchard.gd:25.1","n":1}
+{"id":"03-f1a301efba4c","old":"缺一份堆肥。","at":"scripts/settlement/Orchard.gd:26.1","n":1}
+{"id":"03-ed4047dbbf5c","old":"幼树还需要养根。","at":"scripts/settlement/Orchard.gd:28.1","n":1}
+{"id":"03-06e819ab464c","old":"长成后趁养树期或冬眠时整枝。","at":"scripts/settlement/Orchard.gd:29.3","n":1}
+{"id":"03-619fcf30c528","old":"树冠已经修好，每批果实多一份。","at":"scripts/settlement/Orchard.gd:30.1","n":1}
+{"id":"03-4e2aabd667d8","old":"根滴管已安装。","at":"scripts/settlement/Orchard.gd:32.1","n":1}
+{"id":"03-eb758405a957","old":"请先放回引水井。","at":"scripts/settlement/Orchard.gd:33.2","n":1}
+{"id":"03-11b034650b8e","old":"先让一位同学学到水利 2 级。","at":"scripts/settlement/Orchard.gd:34.2","n":1}
+{"id":"03-c59458b52e38","old":"这片果园还未接通支渠。","at":"scripts/settlement/Orchard.gd:35.1","n":1}
+{"id":"03-f77bee04e5f0","old":"请在 22 时前完成。","at":"scripts/settlement/Orchard.gd:41.1","n":1}
+{"id":"03-08fc51dceead","old":"请在 18 时前照料，明天也可以继续。","at":"scripts/settlement/Orchard.gd:41.5","n":1}
+{"id":"03-df4e2e6bf03c","old":"快到出航时间了，请先登船。","at":"scripts/settlement/Orchard.gd:43.1","n":1}
+{"id":"03-56dca2c549c6","old":"老师正在作业。","at":"scripts/settlement/Orchard.gd:51.1","n":1}
+{"id":"03-cdf6ddebaded","old":"树浇好了水。","at":"scripts/settlement/Orchard.gd:73.2","n":1}
+{"id":"03-295d97a975a8","old":"花粉已经落在花心，这批果实的品质升一级。","at":"scripts/settlement/Orchard.gd:76.1","n":1}
+{"id":"03-dfac7f9e23ec","old":"树冠修整好了，此后每批能多收一份。","at":"scripts/settlement/Orchard.gd:79.1","n":1}
+{"id":"03-1ea4381719b2","old":"根滴管明早启用，优先保证田畦和温室供水。","at":"scripts/settlement/Orchard.gd:83.1","n":1}
+{"id":"03-61e33a4facda","old":"施下一份堆肥，这批果实的品质升一级。","at":"scripts/settlement/Orchard.gd:87.1","n":1}
+{"id":"03-f7744b4e5c5e","old":"第一篮","at":"scripts/settlement/Orchard.gd:94.2","n":1}
+{"id":"03-5c99a4b6605d","old":"第一次在镇上的果园里收下了 %d 份%s%s。","at":"scripts/settlement/Orchard.gd:94.3","n":1,"params":["%d","%s","%s"]}
+{"id":"03-5746190dba19","old":"摘下%s%s ×%d","at":"scripts/settlement/Orchard.gd:98.1","n":1,"params":["%s","%s","%d"]}
+{"id":"03-94d473885ed7","old":"这里暂时没有可采摘、要补水或要授粉的果树。","at":"scripts/settlement/Orchard.gd:125.1","n":1}

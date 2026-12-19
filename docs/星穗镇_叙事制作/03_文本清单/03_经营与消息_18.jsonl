@@ -1,0 +1,110 @@
+{"id":"03-a4676fdac80f","old":"旧码头还没有投入使用。","at":"scripts/settlement/RouteBook.gd:27.2","n":1}
+{"id":"03-ca8ea0d6721f","old":"请选有领航证的同学。","at":"scripts/settlement/RouteBook.gd:28.1","n":1}
+{"id":"03-d4efc7392f7e","old":"请核对起运件数、间隔和装船顺序。","at":"scripts/settlement/RouteBook.gd:30.1","n":1}
+{"id":"03-af72ad970c32","old":"完成「第二个家」后，才能同时保留多条航线。","at":"scripts/settlement/RouteBook.gd:32.1","n":1}
+{"id":"03-05190c33b1e9","old":" 清晨检查库存。","at":"scripts/settlement/RouteBook.gd:40.3","n":1}
+{"id":"03-c6d280cfcb5f","old":"先设定主领航员和补给间隔。","at":"scripts/settlement/RouteBook.gd:43.1","n":1}
+{"id":"03-06506c2629eb","old":"主领航员和候补需要由不同同学担任。","at":"scripts/settlement/RouteBook.gd:45.1","n":1}
+{"id":"03-dfda50bb1db2","old":"撤下候补，已在途的班次不受影响。","at":"scripts/settlement/RouteBook.gd:48.2","n":1}
+{"id":"03-5aef2dc249f9","old":"候补也需要领航证。","at":"scripts/settlement/RouteBook.gd:49.1","n":1}
+{"id":"03-46d02ae1e725","old":"将为","at":"scripts/settlement/RouteBook.gd:51.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-8b2349b17a2a","old":"候补。主领航员有空就照常值班。","at":"scripts/settlement/RouteBook.gd:51.3","n":1}
+{"id":"03-abe924a6fc16","old":"这条线已经撤下。","at":"scripts/settlement/RouteBook.gd:54.1","n":1}
+{"id":"03-6bbaf3ef2cd4","old":"撤下后续补给，在途船货照常返港。","at":"scripts/settlement/RouteBook.gd:57.2","n":1}
+{"id":"03-ad15f0913684","old":"分岛仓暂停集货","at":"scripts/settlement/RouteBook.gd:80.1","n":1}
+{"id":"03-4a8f23df1332","old":"本岛集货站或码头暂时停用","at":"scripts/settlement/RouteBook.gd:81.3","n":1}
+{"id":"03-077d63077547","old":"停工期间暂停轮航","at":"scripts/settlement/RouteBook.gd:82.1","n":1}
+{"id":"03-5a26f4aef7dd","old":"长风，等下一班再出发","at":"scripts/settlement/RouteBook.gd:83.2","n":1}
+{"id":"03-912024df0b29","old":"目前舱位少于起运量","at":"scripts/settlement/RouteBook.gd:84.2","n":1}
+{"id":"03-333b5fea632e","old":"领航证无效","at":"scripts/settlement/RouteBook.gd:88.1","n":1}
+{"id":"03-57b5bb9154e5","old":"领航员正在休整或申请换班","at":"scripts/settlement/RouteBook.gd:90.1","n":1}
+{"id":"03-49dd90392af3","old":"已有班表或休息安排","at":"scripts/settlement/RouteBook.gd:93.1","n":1}
+{"id":"03-98c3ab1e0c78","old":"普","at":"scripts/settlement/RouteBook.gd:95.1","n":26,"flags":["短词或逻辑值"]}
+{"id":"03-66300a2e5732","old":"连续航行过累，保留休息日","at":"scripts/settlement/RouteBook.gd:96.1","n":1}
+{"id":"03-7d960a8bfb49","old":"船已有预约，明晨优先复查","at":"scripts/settlement/RouteBook.gd:107.1","n":1}
+{"id":"03-2408e4441152","old":"，候补","at":"scripts/settlement/RouteBook.gd:118.1","n":1}
+{"id":"03-745a833893bc","old":"也无法接班","at":"scripts/settlement/RouteBook.gd:118.2","n":1}
+{"id":"03-c9d2f54bb197","old":"候补接班","at":"scripts/settlement/RouteBook.gd:129.1","n":1}
+{"id":"03-14e93b55292c","old":"已登记两班","at":"scripts/settlement/RouteBook.gd:129.2","n":1}
+{"id":"03-2cd82bbde7f8","old":"，8 时发船。","at":"scripts/settlement/RouteBook.gd:130.1","n":1}
+{"id":"03-dbf21ac967cf","old":"补给线 · ","at":"scripts/settlement/RouteBook.gd:132.1","n":1}
+{"id":"03-d22a5add8dfb","old":" 等 %d 项，详见轮航记录。","at":"scripts/settlement/RouteBook.gd:132.2","n":1,"params":["%d"]}
+{"id":"03-e561c58f043c","old":"轻","at":"scripts/settlement/SaveGuard.gd:365.1","n":13,"flags":["短词或逻辑值"]}
+{"id":"03-ccb808a675e1","old":"   中断时的进度","at":"scripts/settlement/SaveShelf.gd:75.1","n":1}
+{"id":"03-904f36183ed7","old":"   上一次备份","at":"scripts/settlement/SaveShelf.gd:75.3","n":1}
+{"id":"03-23b47cf8f2ff","old":"   每日留档","at":"scripts/settlement/SaveShelf.gd:76.2","n":1}
+{"id":"03-d1e10093b4a1","old":"公开课主讲","at":"scripts/settlement/School.gd:7.2","n":1}
+{"id":"03-476700f01e29","old":"公开课学员","at":"scripts/settlement/School.gd:7.6","n":1}
+{"id":"03-31035e271410","old":"休","at":"scripts/settlement/School.gd:8.4","n":12,"flags":["短词或逻辑值"]}
+{"id":"03-cc6a53127644","old":"收割","at":"scripts/settlement/School.gd:8.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2f25697d07e5","old":"播种","at":"scripts/settlement/School.gd:8.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-1d670c082c9c","old":"浇水","at":"scripts/settlement/School.gd:9.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7a5b7dd34107","old":"护理","at":"scripts/settlement/School.gd:9.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3931de185951","old":"照管农田","at":"scripts/settlement/School.gd:9.10","n":1}
+{"id":"03-8bf1db4bf659","old":"商廊装箱","at":"scripts/settlement/School.gd:10.2","n":1}
+{"id":"03-098fde4291ff","old":"集市值摊","at":"scripts/settlement/School.gd:10.6","n":1}
+{"id":"03-54b00c479ceb","old":"北原实习","at":"scripts/settlement/School.gd:10.10","n":1}
+{"id":"03-80c2606c6d81","old":"照料果园","at":"scripts/settlement/School.gd:11.2","n":1}
+{"id":"03-56c06eba5fbd","old":"采木","at":"scripts/settlement/School.gd:12.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-381b74f34920","old":"重","at":"scripts/settlement/School.gd:12.4","n":20,"flags":["短词或逻辑值"]}
+{"id":"03-05295f0b8b55","old":"采石","at":"scripts/settlement/School.gd:12.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4d188da7e976","old":"施工","at":"scripts/settlement/School.gd:12.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4f117803ecf8","old":"采铜","at":"scripts/settlement/School.gd:13.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-d880b6614567","old":"采铁","at":"scripts/settlement/School.gd:13.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-60d66023e216","old":"晶洞采集","at":"scripts/settlement/School.gd:13.10","n":1}
+{"id":"03-0bca23bd7d02","old":"水利研习","at":"scripts/settlement/School.gd:14.6","n":1}
+{"id":"03-778f9095f08a","old":"冶炼铜","at":"scripts/settlement/School.gd:15.2","n":1}
+{"id":"03-8dede24a304f","old":"冶炼铁","at":"scripts/settlement/School.gd:15.6","n":1}
+{"id":"03-e6687e821a01","old":"装喷头","at":"scripts/settlement/School.gd:16.2","n":1}
+{"id":"03-db27dec93fe2","old":"机械基础","at":"scripts/settlement/School.gd:17.2","n":1}
+{"id":"03-9ffb230c17e9","old":"模拟练习","at":"scripts/settlement/School.gd:17.6","n":1}
+{"id":"03-00d95da3f2d0","old":"排程考试","at":"scripts/settlement/School.gd:18.6","n":1}
+{"id":"03-61f6f2648913","old":"老师辅导","at":"scripts/settlement/School.gd:18.10","n":1}
+{"id":"03-aab082515011","old":"机收","at":"scripts/settlement/School.gd:19.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-83c51f706a4d","old":"机播","at":"scripts/settlement/School.gd:19.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2eec64302ea2","old":"磨面","at":"scripts/settlement/School.gd:19.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-87ec91db37ba","old":"烘焙","at":"scripts/settlement/School.gd:20.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-bf0c8a6b272f","old":"食堂值厨","at":"scripts/settlement/School.gd:20.6","n":1}
+{"id":"03-aa07656dc1d4","old":"随船出海","at":"scripts/settlement/School.gd:20.10","n":1}
+{"id":"03-80054816d317","old":"岛间补给","at":"scripts/settlement/School.gd:20.14","n":1}
+{"id":"03-dd5981a9b22f","old":"领航课程","at":"scripts/settlement/School.gd:21.2","n":1}
+{"id":"03-7efdd4fda706","old":"领航实习","at":"scripts/settlement/School.gd:21.6","n":1}
+{"id":"03-06957d622ba6","old":"夜","at":"scripts/settlement/School.gd:27.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-e07dfaf6c404","old":"餐","at":"scripts/settlement/School.gd:27.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-e86a02bd13c0","old":"饿","at":"scripts/settlement/School.gd:27.3","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-8216a45ed2f0","old":"作物适配","at":"scripts/settlement/School.gd:29.2","n":1}
+{"id":"03-fd8d5b6e0f3f","old":"四片田都已成熟。今天拖拉机能在哪一片机收？","at":"scripts/settlement/School.gd:29.4","n":1}
+{"id":"03-4c4577d6e6a6","old":"16 畦连片小麦","at":"scripts/settlement/School.gd:30.2","n":1}
+{"id":"03-d25bb857666e","old":"8 畦连片番茄","at":"scripts/settlement/School.gd:30.3","n":1}
+{"id":"03-6706db6f588c","old":"4 畦胡萝卜和 4 畦南瓜","at":"scripts/settlement/School.gd:30.4","n":1}
+{"id":"03-e72d0f61ee09","old":"机收需要同一块地中至少 8 畦相连的兼容作物。小麦可以机收。","at":"scripts/settlement/School.gd:31.2","n":1}
+{"id":"03-4a363bb0e66e","old":"收工时间","at":"scripts/settlement/School.gd:32.2","n":1}
+{"id":"03-f6ced1b10931","old":"想让新播的麦子今天就长一天，怎样安排？","at":"scripts/settlement/School.gd:32.4","n":1}
+{"id":"03-b1d9fc4140af","old":"傍晚 18 点后再浇水","at":"scripts/settlement/School.gd:33.2","n":1}
+{"id":"03-1aec802009eb","old":"上午预浇，下午班 18 点播完","at":"scripts/settlement/School.gd:33.3","n":1}
+{"id":"03-809a78b5f79e","old":"等明天清晨的喷头","at":"scripts/settlement/School.gd:33.4","n":1}
+{"id":"03-27b3569bbaec","old":"18 点先完成下午班，再检查当天是否有水。晚间浇水算明天的。","at":"scripts/settlement/School.gd:34.2","n":1}
+{"id":"03-d532ee32550c","old":"设备占用","at":"scripts/settlement/School.gd:35.2","n":1}
+{"id":"03-5f77fadc6de1","old":"镇上有两位持证同学，只有一辆拖拉机。怎样排班？","at":"scripts/settlement/School.gd:35.4","n":1}
+{"id":"03-4e204bbe11ae","old":"两人各开半辆，同时开工","at":"scripts/settlement/School.gd:36.2","n":1}
+{"id":"03-240fa71d35cf","old":"请没拿证的老师开第二班","at":"scripts/settlement/School.gd:36.3","n":1}
+{"id":"03-4788e8b3eada","old":"上午一人机收，下午另一人机播","at":"scripts/settlement/School.gd:36.4","n":1}
+{"id":"03-99eabe5351fd","old":"一辆车每班只能接一张单，两位持证人可以轮换。","at":"scripts/settlement/School.gd:37.2","n":1}
+{"id":"03-ecc1a63d3c90","old":"待命","at":"scripts/settlement/School.gd:68.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f83227cea688","old":"上午","at":"scripts/settlement/School.gd:74.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ff47080426ad","old":"下午","at":"scripts/settlement/School.gd:74.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-085ae205c876","old":"%s的%s升到 %d 级","at":"scripts/settlement/School.gd:130.1","n":1,"params":["%s","%s","%d"]}
+{"id":"03-d80ea769d857","old":"按当前余粮自动做饭","at":"scripts/settlement/School.gd:172.1","n":2}
+{"id":"03-58462984c764","old":"未落实的晚餐按缺餐预估","at":"scripts/settlement/School.gd:173.1","n":2}
+{"id":"03-9bb204304df5","old":"暂停工作","at":"scripts/settlement/School.gd:189.1","n":1}
+{"id":"03-e125556b2586","old":"复工观察，先接轻活或普通班","at":"scripts/settlement/School.gd:190.2","n":1}
+{"id":"03-2e39f95673d8","old":"预计精力不足","at":"scripts/settlement/School.gd:191.1","n":1}
+{"id":"03-2629b1255d50","old":"预计需要休养","at":"scripts/settlement/School.gd:192.1","n":1}
+{"id":"03-88e760fdd5f6","old":"先和她聊聊","at":"scripts/settlement/School.gd:193.1","n":1}
+{"id":"03-2971d00f91b5","old":"没有这项安排","at":"scripts/settlement/School.gd:209.1","n":1}
+{"id":"03-d5b31381667d","old":"请从公开课选择主讲人和学员，一起安排班次。","at":"scripts/settlement/School.gd:212.1","n":1}
+{"id":"03-30b9c99135be","old":"两人的课堂信息不完整。","at":"scripts/settlement/School.gd:213.5","n":1}
+{"id":"03-2187130da0b7","old":"完成接班任务后可以重复排班","at":"scripts/settlement/School.gd:214.3","n":1}
+{"id":"03-fd9da80a6e06","old":"学生们正在等一次长桌会议","at":"scripts/settlement/School.gd:216.2","n":1}
+{"id":"03-402dfc0b6055","old":"正在休整","at":"scripts/settlement/School.gd:217.1","n":1}
+{"id":"03-9d956bc3419f","old":"需要农机棚和拖拉机","at":"scripts/settlement/School.gd:220.2","n":1}

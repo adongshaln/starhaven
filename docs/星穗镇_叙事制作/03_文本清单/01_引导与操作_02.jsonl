@@ -1,0 +1,110 @@
+{"id":"01-18e014ff4e6f","old":"下一步","at":"scripts/settlement/ui/Atlas.gd:287.1","n":1}
+{"id":"01-bdaa12483681","old":"完成","at":"scripts/settlement/ui/Atlas.gd:287.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-b1a8b264f7d2","old":"显示标记","at":"scripts/settlement/ui/Atlas.gd:295.2","n":1}
+{"id":"01-b507dc76d9d2","old":"可开垦","at":"scripts/settlement/ui/Atlas.gd:326.4","n":1}
+{"id":"01-33c919612051","old":"前往","at":"scripts/settlement/ui/Atlas.gd:360.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-7dc807a3e721","old":"的步行路线","at":"scripts/settlement/ui/Atlas.gd:433.1","n":1}
+{"id":"01-71f17ad85356","old":"金色可铺路　·　青色保留现状","at":"scripts/settlement/ui/Atlas.gd:434.1","n":1}
+{"id":"01-09ae0d7b353e","old":"放学去处","at":"scripts/settlement/ui/Atlas.gd:455.1","n":1}
+{"id":"01-50254715d7f9","old":"座位 %d / %d","at":"scripts/settlement/ui/Atlas.gd:463.1","n":1,"params":["%d","%d"]}
+{"id":"01-093843f98fdc","old":"下一处　›","at":"scripts/settlement/ui/Atlas.gd:466.1","n":1}
+{"id":"01-44f7a7230d5a","old":"步行 %d 分钟　·　限 %d 分钟","at":"scripts/settlement/ui/Atlas.gd:468.1","n":1,"params":["%d","%d"]}
+{"id":"01-cf2afb0f8a82","old":"已分到座位","at":"scripts/settlement/ui/Atlas.gd:469.1","n":1}
+{"id":"01-5a5bd27305c2","old":"有空位","at":"scripts/settlement/ui/Atlas.gd:469.3","n":1}
+{"id":"01-fe9bb15ac3f6","old":"座位已满","at":"scripts/settlement/ui/Atlas.gd:469.4","n":2}
+{"id":"01-3af4f19d05bc","old":"超出 %d 分钟","at":"scripts/settlement/ui/Atlas.gd:470.1","n":1,"params":["%d"]}
+{"id":"01-44956090ef5a","old":"可铺 %d 格，铺后约 %d 分钟。","at":"scripts/settlement/ui/Atlas.gd:474.1","n":1,"params":["%d","%d"]}
+{"id":"01-13f56853f0d2","old":"仍然太远，可调整住房或另选设施。","at":"scripts/settlement/ui/Atlas.gd:475.1","n":1}
+{"id":"01-62f8e161fe9f","old":"座位已满，铺路不会增加名额。","at":"scripts/settlement/ui/Atlas.gd:476.2","n":1}
+{"id":"01-2216ea72aa69","old":"已有石板和不可施工的地块会保留。","at":"scripts/settlement/ui/Atlas.gd:477.1","n":1}
+{"id":"01-54812fd054ab","old":"沿途已没有可铺的格子。","at":"scripts/settlement/ui/Atlas.gd:478.1","n":1}
+{"id":"01-64c74c20dd4f","old":"持有 %d 点","at":"scripts/settlement/ui/Atlas.gd:480.1","n":1,"params":["%d"]}
+{"id":"01-74653f0c204a","old":"铺设石板路　·　%d 点","at":"scripts/settlement/ui/Atlas.gd:481.1","n":1,"params":["%d"]}
+{"id":"01-0138c2d1783b","old":"返回分房","at":"scripts/settlement/ui/Atlas.gd:482.1","n":1}
+{"id":"01-4fc07075587f","old":"河湾田畦","at":"scripts/settlement/ui/BreezeCopy.gd:5.2","n":1}
+{"id":"01-5698dac3ab91","old":"点开一畦看肥力和水分，傍晚六点前别忘了浇水。","at":"scripts/settlement/ui/BreezeCopy.gd:5.3","n":1}
+{"id":"01-b60e8809f155","old":"种子名录","at":"scripts/settlement/ui/BreezeCopy.gd:6.2","n":1}
+{"id":"01-558a80996bba","old":"先看当季和天数，小麦种子不用花点数。","at":"scripts/settlement/ui/BreezeCopy.gd:6.3","n":1}
+{"id":"01-dfa741a4b83b","old":"种植历","at":"scripts/settlement/ui/BreezeCopy.gd:7.2","n":2}
+{"id":"01-610e6ff7d85f","old":"换着种能养地。排好顺序，再看看下两周的收成。","at":"scripts/settlement/ui/BreezeCopy.gd:7.3","n":1}
+{"id":"01-c612d711d333","old":"水晶祭坛","at":"scripts/settlement/ui/BreezeCopy.gd:8.2","n":1}
+{"id":"01-77458b77d54b","old":"老师，先给晚饭留好粮，剩下的再交给祭坛。","at":"scripts/settlement/ui/BreezeCopy.gd:8.3","n":1}
+{"id":"01-e526d4b8903b","old":"食堂灶台","at":"scripts/settlement/ui/BreezeCopy.gd:9.2","n":1}
+{"id":"01-616d2dc61c9f","old":"一锅够四人吃，晚上十点开饭。","at":"scripts/settlement/ui/BreezeCopy.gd:9.3","n":1}
+{"id":"01-1d374073329e","old":"营造搬迁","at":"scripts/settlement/ui/BreezeCopy.gd:10.2","n":1}
+{"id":"01-d1cd7668b60c","old":"选址时按 G 看地质，按 R 让房子转个方向。","at":"scripts/settlement/ui/BreezeCopy.gd:10.3","n":1}
+{"id":"01-358372015b1e","old":"每日班表","at":"scripts/settlement/ui/BreezeCopy.gd:11.2","n":1}
+{"id":"01-cd4f285f5338","old":"重活别连排两班，记得留空让大伙歇歇。","at":"scripts/settlement/ui/BreezeCopy.gd:11.3","n":1}
+{"id":"01-128e4121b395","old":"同学录","at":"scripts/settlement/ui/BreezeCopy.gd:12.2","n":2}
+{"id":"01-971c23520480","old":"看看谁在忙，谁想找老师谈谈心。","at":"scripts/settlement/ui/BreezeCopy.gd:12.3","n":1}
+{"id":"01-07c428ac0fa9","old":"星穗招募","at":"scripts/settlement/ui/BreezeCopy.gd:13.2","n":1}
+{"id":"01-47a871e28bfc","old":"用青辉石和阿罗娜的招募信，迎接新同学来到星穗镇。","at":"scripts/settlement/ui/BreezeCopy.gd:13.3","n":1}
+{"id":"01-10217e09a2c7","old":"委托栏","at":"scripts/settlement/ui/BreezeCopy.gd:14.2","n":1}
+{"id":"01-00b7228e4c5a","old":"有同学的小心愿，也有全镇一起做的大工程。","at":"scripts/settlement/ui/BreezeCopy.gd:14.3","n":1}
+{"id":"01-c38265fd6cc5","old":"星穗镇志","at":"scripts/settlement/ui/BreezeCopy.gd:15.2","n":1}
+{"id":"01-8b1ee2988784","old":"翻翻老日子。回忆里做的选择不会改动今天。","at":"scripts/settlement/ui/BreezeCopy.gd:15.3","n":1}
+{"id":"01-a7ec09eaba7c","old":"收支账本","at":"scripts/settlement/ui/BreezeCopy.gd:16.2","n":1}
+{"id":"01-1767314188d1","old":"点数花在哪儿，小镇过得怎么样，都记在这里。","at":"scripts/settlement/ui/BreezeCopy.gd:16.3","n":1}
+{"id":"01-28b10a61e101","old":"群岛地图","at":"scripts/settlement/ui/BreezeCopy.gd:17.2","n":1}
+{"id":"01-3f4fbe13e93b","old":"从河湾到北原，点一下就能换个地方看看。","at":"scripts/settlement/ui/BreezeCopy.gd:17.3","n":1}
+{"id":"01-3619ba0a38f2","old":"晚间聚会","at":"scripts/settlement/ui/BreezeCopy.gd:18.2","n":1}
+{"id":"01-33a5cf06f1bc","old":"傍晚六点后，约同学围桌玩一会儿吧。","at":"scripts/settlement/ui/BreezeCopy.gd:18.3","n":1}
+{"id":"01-729dcfb69cec","old":"公开课","at":"scripts/settlement/ui/BreezeCopy.gd:19.2","n":1}
+{"id":"01-69ab7d059c3c","old":"八门课都能试答，建好会堂再约大家来上课。","at":"scripts/settlement/ui/BreezeCopy.gd:19.3","n":1}
+{"id":"01-8c8e3d5230e0","old":"先看采购单，再决定这次带什么去摆摊。","at":"scripts/settlement/ui/BreezeCopy.gd:20.3","n":1}
+{"id":"01-f514906a64fb","old":"看看树下土层和花期，别错过授粉的好日子。","at":"scripts/settlement/ui/BreezeCopy.gd:21.3","n":1}
+{"id":"01-569bdb066c2d","old":"出海航运","at":"scripts/settlement/ui/BreezeCopy.gd:22.2","n":1}
+{"id":"01-e61342403947","old":"带足补给，别忘了给留守的同学排好班。","at":"scripts/settlement/ui/BreezeCopy.gd:22.3","n":1}
+{"id":"01-60fc594c2326","old":"决定哪些田交给同学，先试算，再开工。","at":"scripts/settlement/ui/BreezeCopy.gd:23.3","n":1}
+{"id":"01-b4d6beef0459","old":"把设施建在合适的地块，再请同学来实习。","at":"scripts/settlement/ui/BreezeCopy.gd:24.3","n":1}
+{"id":"01-46a76609125b","old":"游戏菜单","at":"scripts/settlement/ui/BreezeCopy.gd:25.2","n":1}
+{"id":"01-d047cf5097c8","old":"保存小镇、调整声音、画面和阅读习惯。","at":"scripts/settlement/ui/BreezeCopy.gd:25.3","n":1}
+{"id":"01-c08f578bef88","old":"纪念相册","at":"scripts/settlement/ui/BreezeCopy.gd:26.2","n":1}
+{"id":"01-9537e9d08b43","old":"一起拍的照片都收在这台电脑上。","at":"scripts/settlement/ui/BreezeCopy.gd:26.3","n":1}
+{"id":"01-8a72684d56c1","old":"老师手册","at":"scripts/settlement/ui/BreezeCopy.gd:27.2","n":1}
+{"id":"01-808f88edd877","old":"找一找想学的事，查完还能回到原页。","at":"scripts/settlement/ui/BreezeCopy.gd:27.3","n":1}
+{"id":"01-0400780ca7e1","old":"值日簿","at":"scripts/settlement/ui/BreezeCopy.gd:28.2","n":2}
+{"id":"01-07af2adb65ca","old":"今天先做哪一件？翻开便签看看同学的建议。","at":"scripts/settlement/ui/BreezeCopy.gd:28.3","n":1}
+{"id":"01-afef3c33fd70","old":"培训考证","at":"scripts/settlement/ui/BreezeCopy.gd:29.2","n":1}
+{"id":"01-6eddc90f3343","old":"查看技能和证书，挑一位同学来学本领。","at":"scripts/settlement/ui/BreezeCopy.gd:29.3","n":1}
+{"id":"01-bdcc332f451b","old":"群岛历","at":"scripts/settlement/ui/BreezeCopy.gd:30.2","n":3}
+{"id":"01-8a20a5f1dddb","old":"看看明天的天气，也可以直接去下一个时段。","at":"scripts/settlement/ui/BreezeCopy.gd:30.3","n":1}
+{"id":"01-2c7fb92238bb","old":"休息","at":"scripts/settlement/ui/BreezeCopy.gd:31.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-c80e99da262a","old":"晚饭和明天的安排都确认好了吗？","at":"scripts/settlement/ui/BreezeCopy.gd:31.3","n":1}
+{"id":"01-49ec6281381b","old":"工具袋","at":"scripts/settlement/ui/BreezeCopy.gd:32.2","n":2}
+{"id":"01-6a08f551e541","old":"浇水、播种或收获，选好就能回田里用。","at":"scripts/settlement/ui/BreezeCopy.gd:32.3","n":1}
+{"id":"01-ea1689fe790a","old":"供水喷灌","at":"scripts/settlement/ui/BreezeCopy.gd:33.2","n":1}
+{"id":"01-df32317cfe0c","old":"看看水从哪里来，哪些畦明早还得手浇。","at":"scripts/settlement/ui/BreezeCopy.gd:33.3","n":1}
+{"id":"01-93c4da89f29f","old":"北原开垦","at":"scripts/settlement/ui/BreezeCopy.gd:34.2","n":1}
+{"id":"01-8d3fa44d0b71","old":"选一片地，看看开垦要准备哪些材料。","at":"scripts/settlement/ui/BreezeCopy.gd:34.3","n":1}
+{"id":"01-df0d2bb74278","old":"田园装饰","at":"scripts/settlement/ui/BreezeCopy.gd:35.2","n":1}
+{"id":"01-1e34c8920f26","old":"挑一件摆设，找个喜欢的角落安放。","at":"scripts/settlement/ui/BreezeCopy.gd:35.3","n":1}
+{"id":"01-210a6e7e1832","old":"施工簿","at":"scripts/settlement/ui/BreezeCopy.gd:36.2","n":1}
+{"id":"01-20dd11b755d9","old":"看看在建项目还缺多少人手。","at":"scripts/settlement/ui/BreezeCopy.gd:36.3","n":1}
+{"id":"01-f643f0e82426","old":"联岛议事","at":"scripts/settlement/ui/BreezeCopy.gd:37.2","n":2}
+{"id":"01-18067b01f08d","old":"看各岛的物资和往来，商量下一趟去哪里。","at":"scripts/settlement/ui/BreezeCopy.gd:37.3","n":1}
+{"id":"01-4a2a5b499d45","old":"声音唱片","at":"scripts/settlement/ui/BreezeCopy.gd:38.2","n":1}
+{"id":"01-d29dd55580fc","old":"换首曲子，或者静静听一会儿海风。","at":"scripts/settlement/ui/BreezeCopy.gd:38.3","n":1}
+{"id":"01-647dc2bec8b0","old":"取景留影","at":"scripts/settlement/ui/BreezeCopy.gd:39.2","n":1}
+{"id":"01-cea72b0ae91b","old":"调整镜头，给今天留一张照片。","at":"scripts/settlement/ui/BreezeCopy.gd:39.3","n":1}
+{"id":"01-fc160277ee40","old":"同行","at":"scripts/settlement/ui/BreezeCopy.gd:40.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-e37377877617","old":"跟着同学走一段，看看她今天在做什么。","at":"scripts/settlement/ui/BreezeCopy.gd:40.3","n":1}
+{"id":"01-b18326150388","old":"食物柜","at":"scripts/settlement/ui/BreezeCopy.gd:41.2","n":1}
+{"id":"01-43f9793b3643","old":"查一查准备好的饭，给今晚安排分餐。","at":"scripts/settlement/ui/BreezeCopy.gd:41.3","n":1}
+{"id":"01-e7f07a77f7d7","old":"海风吹过新翻的田埂，春学期又开始了。","at":"scripts/settlement/ui/BreezeCopy.gd:44.1","n":1}
+{"id":"01-e85c5f0bc096","old":"夏夜的风正凉，河灯一盏一盏亮起来。","at":"scripts/settlement/ui/BreezeCopy.gd:45.1","n":1}
+{"id":"01-ca66b28a1f06","old":"秋风捎来麦香，林荫道上落满温暖阳光。","at":"scripts/settlement/ui/BreezeCopy.gd:46.1","n":1}
+{"id":"01-9035ac06cfd2","old":"雪落在屋檐上，窗里有人等你回来。","at":"scripts/settlement/ui/BreezeCopy.gd:47.1","n":1}
+{"id":"01-966417d5604c","old":"已达到个人恢复条件，等待大家一起复工。","at":"scripts/settlement/ui/CarePages.gd:34.2","n":1}
+{"id":"01-003b756dbf8b","old":"复工观察还剩 %d 班，只排轻活、普通班或休息。","at":"scripts/settlement/ui/CarePages.gd:36.1","n":1,"params":["%d"]}
+{"id":"01-417359f59caa","old":"换班请求","at":"scripts/settlement/ui/CarePages.gd:59.1","n":1}
+{"id":"01-ec65ef64908e","old":"先听她说说","at":"scripts/settlement/ui/CarePages.gd:59.2","n":1}
+{"id":"01-cb79f1ce4585","old":"压力达到 60 或心情降至 40 会提出请求。承诺休班会保留下一班空档，真正休完才增加信任。","at":"scripts/settlement/ui/CarePages.gd:60.1","n":1}
+{"id":"01-27f2d5b1d9ca","old":"听她说","at":"scripts/settlement/ui/CarePages.gd:66.1","n":1}
+{"id":"01-9651d0f1452d","old":"同意休班","at":"scripts/settlement/ui/CarePages.gd:67.1","n":2}
+{"id":"01-6bfa0094e790","old":"请人接替","at":"scripts/settlement/ui/CarePages.gd:75.1","n":1}
+{"id":"01-42ce2af8843f","old":"商量轻活","at":"scripts/settlement/ui/CarePages.gd:77.1","n":1}
+{"id":"01-c0455bbdba97","old":"目前没有待处理的请求","at":"scripts/settlement/ui/CarePages.gd:78.1","n":1}
+{"id":"01-bb806caf0d22","old":"工作记录","at":"scripts/settlement/ui/CarePages.gd:79.1","n":3}
+{"id":"01-da89a933ce54","old":"查看班表","at":"scripts/settlement/ui/CarePages.gd:80.1","n":1}
+{"id":"01-e1c047b2bef9","old":"的作息","at":"scripts/settlement/ui/CarePages.gd:84.1","n":1}

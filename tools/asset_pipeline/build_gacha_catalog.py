@@ -11,7 +11,7 @@ import os
 import re
 import urllib.request
 
-PROJ = "/Users/mac/Documents/all project/模拟"
+PROJ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 LOCAL_MANIFEST = os.path.join(PROJ, "assets", "library", "characters_all", "manifest_all_students.json")
 OUT_JSON = os.path.join(PROJ, "assets", "data", "gacha_students.json")
 
@@ -103,7 +103,7 @@ DREAM_BY_SKILL = {
     "水利": "把河湾的水渠和喷头调到最顺手",
     "机械": "把镇上的农机与工具保养得像新的一样",
     "矿务": "从矿廊深处带回闪闪发亮的矿石样本",
-    "营造": "把星穗镇的街道和屋檐修得更温暖",
+    "营造": "想让大家回屋有暖灯和软床",
     "料理": "用刚收的食材为大家端上一锅热饭",
     "航务": "乘着清晨的海风去看看更远的外岛",
     "商贸": "把河湾集市的摊位打理得红红火火",

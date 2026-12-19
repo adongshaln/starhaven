@@ -113,6 +113,7 @@ var _controller
 var _active_menu_pages:Dictionary={}
 var _save_needed:=""
 var _pause_for_story:=false
+var _return_story_tab:=-1
 var _studio:=false
 var _open_advice:=false
 var _pause_after_input:=false
@@ -172,7 +173,10 @@ func setup(sim:Sim,scene:World) -> void:
 	root.resized.connect(_on_size)
 	speed=0.0
 	refresh()
-	if not t.book.current.is_empty() or not t.book.unread.is_empty():read_event()
+	if not t.book.current.is_empty() or not t.book.unread.is_empty():
+		if t.book.current.get("props",{}).get("journal_only",false):
+			_return_story_tab=4 if t.book.Week.channel(t.book.current)=="side" else 0
+		read_event()
 	elif not t.mine.is_empty():place_area("mine")
 	elif t.sea.away():place_area("island" if t.sea.landed() else "aboard")
 	elif t.first_bell or t.day>1:toast(C.date(t.day)+"   已暂停，空格继续")
@@ -275,13 +279,27 @@ func _story_ended(review:bool) -> void:
 	context.show()
 	_measured=""
 	_area_buttons()
-	if review:visit_ui("history")
+	var tab:=_return_story_tab
+	_return_story_tab=-1
+	if tab>=0:visit_ui("history",{"tab":tab})
+	elif review:visit_ui("history")
 	elif not t.book.unread.is_empty():read_event()
-	elif not t.first_bell and t.day==1 and not t.flags.get("legacy",false):
+	elif not t.first_bell and t.day==1 and t.harvests==0 and not t.flags.get("legacy",false):
 		land.focus_id("plot0",10.447)
 		speed=0.
 		toast("点金黄色的麦穗收获　·　右键拖动画面")
 	refresh()
+
+func open_alert() -> void:
+	if t.staff.strike or t.papers or t.staff.requests or t.book.unread:
+		visit_ui("updates")
+	elif t.book.pending_main:
+		read_event(t.book.pending_main.front())
+
+func read_from_journal(id:String,tab:int) -> void:
+	_return_story_tab=tab
+	read_event(id)
+	if not reader.visible:_return_story_tab=-1
 
 func read_event(id:="") -> void:
 	close()
@@ -344,6 +362,11 @@ func refresh() -> void:
 	var updated:int=t.staff.requests.size()+t.papers.size()
 	alert_button.visible=updated>0 or not t.staff.strike.is_empty() or not t.book.unread.is_empty()
 	alert_button.text="长桌会议" if not t.staff.strike.is_empty() else ("批阅试卷" if not t.papers.is_empty() else ("新剧情" if not t.book.unread.is_empty() else "换班请求  %d"%updated))
+	if not alert_button.visible and not t.book.pending_main.is_empty():
+		alert_button.visible=true
+		alert_button.text=t.book.Week.UI.main_tab+"  "+t.book.Week.UI.new_badge+"  ›"
+		alert_button.tooltip_text=t.book.Week.UI.journal_hint
+	else:alert_button.tooltip_text=""
 	var needed:=0
 	for plot:Dictionary in t.farm.plots.values():
 		if not plot.locked and not plot.ready and plot.crop!="" and not plot.wet and not plot.prewater:needed+=1

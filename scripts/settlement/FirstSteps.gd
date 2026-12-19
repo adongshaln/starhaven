@@ -7,6 +7,40 @@ const C=preload("res://scripts/settlement/Charter.gd")
 const School=preload("res://scripts/settlement/School.gd")
 const OPENING:=[["arisu_maid","wood",0],["ako_dress","wood",0],["hoshino","stone",0],["hina_dress","water",1]]
 
+## One contextual card alongside the existing five farm milestones. The
+## destination and cost depend on today's inventory and real construction.
+static func week_tip(t) -> Dictionary:
+	if not t.guided or not t.book.Week.during_week(t) or t.eligible_teacher()!="":return {}
+	var labels:Dictionary=t.book.Week.UI
+	if t.day==7 and t.book.has("week/seven"):
+		return _step(labels.week_title,labels.week_end,"history","",{"tab":0},"ui_journal")
+	if not t.active("kitchen"):
+		if t.flags.has("offered") and t.points<30 and not t.achieved("kitchen") and _market(t,0).is_empty():
+			return _step(labels.week_title,labels.low_offer,"field","",{},"sample_wheat")
+		return {}
+	if t.meals==0:
+		return _step(labels.week_title,labels.save_meal,"kitchen","",{},"kitchen")
+	var plan:Dictionary=t.city.plan(t)
+	if plan.housed<plan.total:
+		if plan.beds>plan.housed:
+			return _step(labels.week_title,labels.home_assign,"city","",{"tab":2},"cottage")
+		for id:String in t.projects:
+			if t.layout.pieces.get(id,{}).get("kind","") in ["dorm","apartments","cottage"]:
+				var job:=_jobs(t,id)
+				if job.action=="staff":job.text=labels.home_wait
+				else:
+					job.action="staff"
+					job.args={}
+				return job
+		var line:String=labels.home_more if plan.housed else labels.home_start
+		if t.points<C.BLOCKS.cottage.cost or t.items.wood<C.BLOCKS.cottage.wood or t.items.stone<C.BLOCKS.cottage.stone:line=labels.home_cost
+		return _step(labels.week_title,line,"city","",{"tab":1,"kind":"cottage","zone":"home"},"cottage")
+	if not t.achieved("well") and not t.projects.has("well"):
+		return _step(labels.week_title,labels.well_tip,"build","",{"focus":"well"},"well")
+	if t.day==7:
+		return _step(labels.week_title,labels.week_end,"history","",{"tab":4},"ui_journal")
+	return _step(labels.week_title,labels.rest_tip,"staff","",{},"ui_register")
+
 static func milestones(t) -> Array:
 	return [
 		["从麦田带回第一份粮","点金色麦穗，或把光标移到田上看下一步。",t.harvests>0,"sample_wheat","field"],

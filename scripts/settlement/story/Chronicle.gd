@@ -3,6 +3,7 @@ extends RefCounted
 ## Record a snapshot at the point a fact is settled, not when its page is read.
 ## Playback can only write the reader's position and memories, never the economy.
 const ScriptText = preload("res://scripts/settlement/story/FirstYearLines.gd")
+const Week = preload("res://scripts/settlement/story/FirstWeek.gd")
 const TEXT = ScriptText.EVENTS
 const SPOKEN = ScriptText.VOICES
 const ORIGINAL := {
@@ -10,14 +11,18 @@ const ORIGINAL := {
 	"slot:camp_caretaker":"hoshino","slot:field_spotter":"arisu_maid"
 }
 const KEYS := {
-	"ST01":"风停在麦穗上", "ST02":"第一束麦穗", "ST03":"再添一双筷子",
+	"ST01":Week.Text.PROLOGUE_TITLE, "ST02":"第一束麦穗", "ST03":"再添一双筷子",
 	"ST04":"两条北路", "ST05":"想学的那件事", "ST06":"三张排程表与第一枚印章",
-	"ST07":"田埂上的接力", "ST08":"潮声里的留守日报", "ST09":"旧航标与第一座外岛",
+	"ST07":"田埂上的接力", "ST08":"潮声里的留守日报", "ST09":"海图小记",
 	"ST10":"星穗丰收祭","ST11":"第一车矿","ST12":"清晨的四畦",
 	"ST13":"留一个下午","ST14":"长桌会议",
 }
 var records: Array = []
 var unread: Array = []
+## Player-initiated chapters are kept out of the queue that pauses the clock.
+## Rebuilt from records on load, never stored as a second source of truth.
+var pending_main:Array=[]
+var pending_side:Array=[]
 var tags: Dictionary = {}
 var leads: Dictionary = {}
 var last_main_day := -1
@@ -42,15 +47,23 @@ func log_scene(id: String, day: int, pages: Array, summary: String, key := "", p
 	var entry := {"id":id,"day":day,"key":key,"title":KEYS.get(id,props.get("title",id)),
 			"pages":pages.duplicate(true),"summary":summary,"props":props.duplicate(true),
 			"choice":"","completed":not play,"skipped":false}
+	if props.has("week"):entry.title=props.title
 	records.append(entry)
-	if play:
-		unread.append(key)
+	if play:_queue(entry)
 	return true
+
+func _queue(entry:Dictionary) -> void:
+	if not entry.props.get("journal_only",false):unread.append(entry.key)
+	elif Week.channel(entry)=="side":pending_side.append(entry.key)
+	else:pending_main.append(entry.key)
 
 func note(key: String, day: int, title: String, message: String) -> void:
 	log_scene("letter",day,[_line("letter",message)],message,key,{"title":title},false)
 
 func opening(day: int) -> void:
+	log_scene("ST01",day,_opening_pages(),TEXT.ST01.recap)
+
+func _opening_pages() -> Array:
 	var pages := []
 	for beat: Dictionary in TEXT.ST01.beats:
 		if beat.has("choices"):
@@ -68,7 +81,7 @@ func opening(day: int) -> void:
 			page_data.prop=beat.get("prop","")
 			page_data.sound=beat.get("sfx","")
 			pages.append(page_data)
-	log_scene("ST01",day,pages,TEXT.ST01.recap)
+	return pages
 
 func _voice(key: String, id: String, fallback: String) -> String:
 	return SPOKEN[key].get(id,fallback)
@@ -158,18 +171,23 @@ func homecoming(day: int, data: Dictionary) -> void:
 	log_scene("ST08",day,pages,recap+"\n"+data.report,"ST08",data)
 
 func discovery(day: int, data: Dictionary) -> void:
-	var who: String = data.who
 	var category: String = data.category
 	var text: Dictionary=TEXT.ST09
 	var key: String=text.clues[category]
 	leads[key] = {"island":data.island,"name":data.name,"text":text[category],"day":day}
+	log_scene("ST09",day,_island_pages(data),text.recap.replace("{island_name}",data.name),"ST09",data)
+
+func _island_pages(data: Dictionary) -> Array:
+	var who: String=data.who
+	var category: String=data.category
+	var text: Dictionary=TEXT.ST09
 	var pages := [_line("narrator","最后一根木榫敲紧，"+data.name+"上的第一处旧设施重新运转起来。","island"),
 		_line(who,_voice(category,who,data.benefit),"","greet"),
 		_line("narrator",text[category],"clue","react","question"),
-		_line(who,_voice(category+"_question",who,"老师，和祭坛上的花纹一样！")),
+		_line(who,_voice(category+"_question",who,"海图边角添了行小字，下次登岛刚好对照。")),
 		_choice(text.choices.common),
 		_line(who,_voice("farewell",who,"记下来了，该回家了。"),"","greet")]
-	log_scene("ST09",day,pages,text.recap.replace("{island_name}",data.name),"ST09",data)
+	return pages
 
 func get_entry(key: String) -> Dictionary:
 	for e in records:
@@ -181,6 +199,7 @@ func begin(key := "") -> bool:
 	if key=="" and not unread.is_empty(): key=unread[0]
 	var entry := get_entry(key)
 	if entry.is_empty(): return false
+	Week.prepare(self,entry)
 	replay=entry.completed
 	current=entry.duplicate(true) if replay else entry
 	if replay and current.has("reply_index"):
@@ -215,6 +234,8 @@ func next(answer := -1, skip := false) -> bool:
 		current.completed=true
 		current.skipped=skip
 		unread.erase(current.key)
+		pending_main.erase(current.key)
+		pending_side.erase(current.key)
 	current={}
 	playhead=0
 	replay=false
@@ -224,21 +245,67 @@ func save() -> Dictionary:
 	return {"active":current.get("key","") if not replay else "","records":records.duplicate(true),"unread":unread.duplicate(),"tags":tags.duplicate(),
 			"leads":leads.duplicate(true),"last_main_day":last_main_day}
 
+## Saved pages include dialogue. Refresh only the old edition, using the
+## original cast, island and choice, without re-running game events.
+func _refresh_legacy_text(entry: Dictionary) -> void:
+	var summary:=str(entry.summary)
+	if entry.key=="task/P01" and summary.begins_with("小路穿过了河堤"):
+		entry.summary=preload("res://scripts/settlement/Commissions.gd").NOTES.P01[4]
+		if entry.pages.front() is Dictionary:entry.pages.front().text=entry.summary
+		return
+	var pages:Array
+	if entry.key=="ST01" and summary.begins_with("白光过后，熟悉的"):
+		pages=_opening_pages()
+		entry.title=KEYS.ST01
+		entry.summary=TEXT.ST01.recap
+	elif entry.key=="ST09" and summary.contains("旧构件旁") and entry.props is Dictionary:
+		var scene:Dictionary=entry.props
+		for field in ["who","name","category","benefit"]:
+			if not scene.get(field) is String:return
+		if not TEXT.ST09.clues.has(scene.category):return
+		pages=_island_pages(scene)
+		entry.summary=TEXT.ST09.recap.replace("{island_name}",scene.name)
+		entry.title=KEYS.ST09
+	else:
+		return
+	# Preserve the page count for resumes saved just after a choice.
+	for i in pages.size():
+		var prompt:Dictionary=pages[i]
+		if not prompt.has("choices"):continue
+		for j in prompt.choices.size():
+			var option:Dictionary=prompt.choices[j]
+			if option.id!=entry.choice:continue
+			entry.choice_text=option.label
+			if entry.has("reply_index") and j<prompt.replies.size():
+				entry.reply_index=i+1
+				pages.insert(i+1,prompt.replies[j])
+			break
+		break
+	entry.pages=pages
+
 func restore(raw: Dictionary) -> void:
 	current={}
 	playhead=0
 	replay=false
 	records.clear()
 	unread.clear()
+	pending_main.clear()
+	pending_side.clear()
 	tags=raw.get("tags",{}).duplicate() if raw.get("tags") is Dictionary else {}
 	leads=raw.get("leads",{}).duplicate(true) if raw.get("leads") is Dictionary else {}
+	for kind in TEXT.ST09.clues:
+		var clue:String=TEXT.ST09.clues[kind]
+		if leads.get(clue) is Dictionary and str(leads[clue].get("text","")).contains("祭坛"):
+			leads[clue].text=TEXT.ST09[kind]
 	last_main_day=int(raw.get("last_main_day",-1))
 	if not raw.get("records") is Array: return
 	for r in raw.records:
 		if not r is Dictionary or not r.get("pages") is Array or r.pages.is_empty() or not r.get("key") is String: continue
 		if not r.has_all(["id","day","title","summary","props","choice","completed"]): continue
-		if has(r.key): continue
-		records.append(r.duplicate(true))
-		if not r.completed: unread.append(r.key)
+		if has(r.key) or not r.props is Dictionary: continue
+		var entry:Dictionary=r.duplicate(true)
+		_refresh_legacy_text(entry)
+		records.append(entry)
+		if not r.completed:_queue(entry)
 	var active_key:String=str(raw.get("active",""))
-	if active_key!="" and active_key in unread: begin(active_key)
+	if active_key!="" and (active_key in unread or active_key in pending_main or active_key in pending_side):begin(active_key)

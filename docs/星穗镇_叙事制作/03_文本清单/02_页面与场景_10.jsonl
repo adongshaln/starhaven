@@ -1,0 +1,110 @@
+{"id":"02-8499069a2970","old":"这一班还没有农务簿的安排。","at":"scripts/settlement/ui/FarmOfficePages.gd:436.2","n":1}
+{"id":"02-58a7ae120898","old":"%d 人　·　%d 点","at":"scripts/settlement/ui/FarmOfficePages.gd:440.1","n":1,"params":["%d","%d"]}
+{"id":"02-be566feb6a98","old":"进行中　·　%d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:441.1","n":1,"params":["%d"]}
+{"id":"02-b10adea97e38","old":"这班没有需要补上的田间工作。","at":"scripts/settlement/ui/FarmOfficePages.gd:455.1","n":1}
+{"id":"02-16cbc06c5bbe","old":"暂无合适人选，未完成的工作会在下次开班时重新检查。","at":"scripts/settlement/ui/FarmOfficePages.gd:455.2","n":1}
+{"id":"02-ee92f5c9f833","old":"还有 %d 位同学，详见分工。","at":"scripts/settlement/ui/FarmOfficePages.gd:461.1","n":1,"params":["%d"]}
+{"id":"02-c23ae69e925e","old":"本班没有额外提醒。","at":"scripts/settlement/ui/FarmOfficePages.gd:461.2","n":1}
+{"id":"02-561cdecffef8","old":"分工　·　%d 人","at":"scripts/settlement/ui/FarmOfficePages.gd:462.1","n":1,"params":["%d"]}
+{"id":"02-f6828078c75a","old":"　/　%d 条提醒","at":"scripts/settlement/ui/FarmOfficePages.gd:463.1","n":1,"params":["%d"]}
+{"id":"02-8ddf555270b8","old":"预计压力 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:481.1","n":1,"params":["%d"]}
+{"id":"02-795d06160503","old":"进行中","at":"scripts/settlement/ui/FarmOfficePages.gd:482.1","n":3}
+{"id":"02-38730ae4d83c","old":"未完成","at":"scripts/settlement/ui/FarmOfficePages.gd:483.3","n":1}
+{"id":"02-eb3d014356de","old":"　%d 畦","at":"scripts/settlement/ui/FarmOfficePages.gd:488.1","n":1,"params":["%d"]}
+{"id":"02-d21d96035254","old":"等一次实际交班","at":"scripts/settlement/ui/FarmOfficePages.gd:492.1","n":1}
+{"id":"02-8e21eb899496","old":"首次确认后，农务簿会在每天 8 时和 14 时尝试填补空班。这里保留最近 14 班的结果。","at":"scripts/settlement/ui/FarmOfficePages.gd:492.2","n":1}
+{"id":"02-75f2ad233c7b","old":"　·　实际交班","at":"scripts/settlement/ui/FarmOfficePages.gd:502.1","n":1}
+{"id":"02-ac82df9860a3","old":"最近 %d 班","at":"scripts/settlement/ui/FarmOfficePages.gd:503.1","n":1,"params":["%d"]}
+{"id":"02-95a8a11c87bf","old":"进行中的班次先列出领到的田畦，收工后改为实际完成量。可查看分工了解同学的工作和压力变化。","at":"scripts/settlement/ui/FarmOfficePages.gd:506.1","n":1}
+{"id":"02-420f6067344b","old":"预计分工","at":"scripts/settlement/ui/FarmOfficePages.gd:515.1","n":1}
+{"id":"02-db1dd49ba5b5","old":"收工记录","at":"scripts/settlement/ui/FarmOfficePages.gd:515.2","n":1}
+{"id":"02-cfe950f7b98e","old":"共管班　%d 人　·　%d 点","at":"scripts/settlement/ui/FarmOfficePages.gd:518.1","n":1,"params":["%d","%d"]}
+{"id":"02-37b87b31613d","old":"未安排或有变动　·　%d 条","at":"scripts/settlement/ui/FarmOfficePages.gd:533.1","n":1,"params":["%d"]}
+{"id":"02-da727aa33e0f","old":"返回推演","at":"scripts/settlement/ui/FarmOfficePages.gd:535.1","n":1}
+{"id":"02-71c7ffbcce97","old":"返回交班记录","at":"scripts/settlement/ui/FarmOfficePages.gd:535.2","n":1}
+{"id":"02-4ca81f2af7c5","old":"已退还","at":"scripts/settlement/ui/FarmOfficePages.gd:546.1","n":1}
+{"id":"02-0a4b9710e912","old":"%d 点","at":"scripts/settlement/ui/FarmOfficePages.gd:546.3","n":4,"params":["%d"]}
+{"id":"02-6d93f01eb877","old":"预计精力 %d　心情 %d　压力 %d","at":"scripts/settlement/ui/FarmOfficePages.gd:550.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-2787e95efbd6","old":"精力 %d　心情 %d　压力 %d（%+d）","at":"scripts/settlement/ui/FarmOfficePages.gd:554.1","n":1,"params":["%d","%d","%d","%+d"]}
+{"id":"02-5e6ae2e995b4","old":"整地","at":"scripts/settlement/ui/FarmPages.gd:7.14","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-44739e547003","old":"，按 1 切回随手与种植历。","at":"scripts/settlement/ui/FarmPages.gd:74.2","n":1}
+{"id":"02-ecdb75c53adc","old":"，点击空畦播种","at":"scripts/settlement/ui/FarmPages.gd:74.4","n":1}
+{"id":"02-f9a396d88ecc","old":"　按 1 切回随手","at":"scripts/settlement/ui/FarmPages.gd:83.2","n":1}
+{"id":"02-9bc0d696e5ce","old":"可用 %d / %d 锅","at":"scripts/settlement/ui/FarmPages.gd:94.2","n":1,"params":["%d","%d"]}
+{"id":"02-e5c7f372715d","old":"备好的饭","at":"scripts/settlement/ui/FarmPages.gd:95.1","n":1}
+{"id":"02-467b17deae1f","old":"今晚分餐","at":"scripts/settlement/ui/FarmPages.gd:95.2","n":2}
+{"id":"02-a270c0396a71","old":"过去两周","at":"scripts/settlement/ui/FarmPages.gd:95.3","n":1}
+{"id":"02-d71059128a35","old":"食物从做好的当天起存三天。自动供餐开启后，会先拿出最早做好的饭。到期的食物可送去堆肥站。","at":"scripts/settlement/ui/FarmPages.gd:97.1","n":1}
+{"id":"02-ba20e709c760","old":"正在值厨的同学预留了 %d 个位置。","at":"scripts/settlement/ui/FarmPages.gd:99.1","n":1,"params":["%d"]}
+{"id":"02-0a2c49cb4fb0","old":"还没准备余餐","at":"scripts/settlement/ui/FarmPages.gd:101.1","n":1}
+{"id":"02-f97671a4477a","old":"老师可以去小灶做一份留在柜里，也能给同学安排食堂值厨。","at":"scripts/settlement/ui/FarmPages.gd:101.2","n":1}
+{"id":"02-e1ac99902c50","old":"%s做的　·　%s 前食用\n每锅四份　·　%s","at":"scripts/settlement/ui/FarmPages.gd:104.1","n":1,"params":["%s","%s","%s"]}
+{"id":"02-111908a1bbe9","old":"　·　火候正好","at":"scripts/settlement/ui/FarmPages.gd:105.1","n":1}
+{"id":"02-a6d48ecac971","old":"取出上桌","at":"scripts/settlement/ui/FarmPages.gd:106.1","n":1}
+{"id":"02-56bf08a530b2","old":"今晚不需要再添菜，或老师暂未回镇。","at":"scripts/settlement/ui/FarmPages.gd:108.1","n":1}
+{"id":"02-ec6e1e183fa9","old":"河湾便当　%d 份","at":"scripts/settlement/ui/FarmPages.gd:109.1","n":1,"params":["%d"]}
+{"id":"02-0713cc0da635","old":"耐放便当单独存放。出航时可用一份代替当天的船餐，两日远航用两份。","at":"scripts/settlement/ui/FarmPages.gd:110.1","n":1}
+{"id":"02-85a821d9c782","old":"完成公共委托「校园餐会」，获得耐放便当的食谱。","at":"scripts/settlement/ui/FarmPages.gd:110.3","n":1}
+{"id":"02-9d73062c257d","old":"今晚需要 %d 锅，已备 %d 锅。每锅四人，按实际出勤名单分配。恢复餐和船餐单独提供。","at":"scripts/settlement/ui/FarmPages.gd:113.1","n":1,"params":["%d","%d"]}
+{"id":"02-57bb7c1fe181","old":"优先照顾压力高、精力少的同学。","at":"scripts/settlement/ui/FarmPages.gd:118.1","n":1}
+{"id":"02-f636e9f9726b","old":"今天没有人领这一锅。","at":"scripts/settlement/ui/FarmPages.gd:118.3","n":1}
+{"id":"02-eda1ee5bdb1e","old":"晚餐还没上桌。","at":"scripts/settlement/ui/FarmPages.gd:120.1","n":1}
+{"id":"02-2ecc16ab2960","old":"普通用餐恢复 4 心情、减轻 4 压力。每位同学只结算一次用餐效果。有额外效果的菜只照顾分到的同学。","at":"scripts/settlement/ui/FarmPages.gd:121.1","n":1}
+{"id":"02-f57d53763c27","old":"还没有开过晚餐。","at":"scripts/settlement/ui/FarmPages.gd:123.1","n":1}
+{"id":"02-e2636785a531","old":"没有领用","at":"scripts/settlement/ui/FarmPages.gd:128.3","n":1}
+{"id":"02-50b1ad536d8a","old":"食堂","at":"scripts/settlement/ui/FarmPages.gd:129.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-fa693d6998d1","old":"安排值厨","at":"scripts/settlement/ui/FarmPages.gd:130.1","n":2}
+{"id":"02-d9b9e9e74453","old":"成熟就收，空畦按种植历或当前选种播种，缺水便浇。","at":"scripts/settlement/ui/FarmTray.gd:10.2","n":1}
+{"id":"02-41234e81cfd5","old":"空畦也能提前浇水。18 点后浇水计入次日。","at":"scripts/settlement/ui/FarmTray.gd:11.2","n":1}
+{"id":"02-f97355eebcd6","old":"播下当前选的种子。这次可以临时改种，不会修改种植历。","at":"scripts/settlement/ui/FarmTray.gd:12.2","n":1}
+{"id":"02-41a79718f25f","old":"只收成熟的作物。仓库满了，人工收成可以暂存应急箱。","at":"scripts/settlement/ui/FarmTray.gd:13.2","n":1}
+{"id":"02-4cc7d6cdeb5c","old":"播种前用堆肥养地，每份恢复 1 点肥力。","at":"scripts/settlement/ui/FarmTray.gd:14.2","n":1}
+{"id":"02-a9638c6b44b0","old":"点开土壤和作物情况。右键单击也能查看。","at":"scripts/settlement/ui/FarmTray.gd:15.2","n":1}
+{"id":"02-8d1d0d383ade","old":"点建筑、田框、道路或装饰，安排搬迁或拆除。","at":"scripts/settlement/ui/FarmTray.gd:16.2","n":1}
+{"id":"02-1601674479dd","old":"种子名录","at":"scripts/settlement/ui/FarmTray.gd:36.1","n":1}
+{"id":"02-007d5b0640c6","old":"选好种子，再点空畦播种。已播下的作物可以跨季长完。","at":"scripts/settlement/ui/FarmTray.gd:39.1","n":1}
+{"id":"02-86dacba7f4b4","old":"仅看适种","at":"scripts/settlement/ui/FarmTray.gd:57.1","n":1}
+{"id":"02-72fe98facb77","old":"全部 %d 种","at":"scripts/settlement/ui/FarmTray.gd:57.2","n":1,"params":["%d"]}
+{"id":"02-f98cd70018f3","old":"在用","at":"scripts/settlement/ui/FarmTray.gd:61.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-99caee8f25ed","old":"偏好","at":"scripts/settlement/ui/FarmTray.gd:61.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-378cbc97d798","old":"免费","at":"scripts/settlement/ui/FarmTray.gd:62.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-749d40545011","old":"暂不可种","at":"scripts/settlement/ui/FarmTray.gd:63.1","n":2}
+{"id":"02-fe7ca5ceb134","old":" 天","at":"scripts/settlement/ui/FarmTray.gd:63.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-815c412f3b3d","old":"　·　适合","at":"scripts/settlement/ui/FarmTray.gd:65.2","n":1}
+{"id":"02-0222a72ec290","old":"祭坛今天偏爱","at":"scripts/settlement/ui/FarmTray.gd:68.1","n":1}
+{"id":"02-4f713c11df50","old":"，前 12 份献祭加价 25%。换着种有机会提高品质。","at":"scripts/settlement/ui/FarmTray.gd:68.2","n":1}
+{"id":"02-2a9f8764449e","old":"查看田况","at":"scripts/settlement/ui/FarmTray.gd:73.1","n":3}
+{"id":"02-cea842c0edbb","old":"种植历   C","at":"scripts/settlement/ui/FarmTray.gd:74.1","n":2}
+{"id":"02-9ab6aa1b6705","old":"今日偏好","at":"scripts/settlement/ui/FarmTray.gd:100.1","n":1}
+{"id":"02-3a352c228795","old":"适宜露天播种","at":"scripts/settlement/ui/FarmTray.gd:106.1","n":1}
+{"id":"02-636b061cbac7","old":"露天不适宜，可用温室","at":"scripts/settlement/ui/FarmTray.gd:106.2","n":1}
+{"id":"02-1a1b268c7071","old":"每畦种子","at":"scripts/settlement/ui/FarmTray.gd:109.1","n":1}
+{"id":"02-dd368434f006","old":"首熟天数","at":"scripts/settlement/ui/FarmTray.gd:109.4","n":1}
+{"id":"02-2ddb5da7f28d","old":"%d 至 %d 天","at":"scripts/settlement/ui/FarmTray.gd:109.5","n":1,"params":["%d","%d"]}
+{"id":"02-86f56bb80441","old":"每畦收成","at":"scripts/settlement/ui/FarmTray.gd:109.7","n":1}
+{"id":"02-aa92f14dd7c9","old":" 份","at":"scripts/settlement/ui/FarmTray.gd:109.9","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-1852af84e166","old":"每份基础价","at":"scripts/settlement/ui/FarmTray.gd:109.10","n":1}
+{"id":"02-bca3a52edc47","old":"今天播种，每日浇水，预计 ","at":"scripts/settlement/ui/FarmTray.gd:113.1","n":1}
+{"id":"02-d0dad5796e36","old":" 成熟。","at":"scripts/settlement/ui/FarmTray.gd:113.2","n":1}
+{"id":"02-b6adc76c4be8","old":"肥力至少 2 时，首熟能提前一天。","at":"scripts/settlement/ui/FarmTray.gd:114.1","n":1}
+{"id":"02-8da1a0f59eca","old":"两天后可二采。","at":"scripts/settlement/ui/FarmTray.gd:116.1","n":1}
+{"id":"02-8af489a0955b","old":"露天跨季只能采一次。","at":"scripts/settlement/ui/FarmTray.gd:116.3","n":1}
+{"id":"02-5a394b481295","old":"番茄再收时间不变。","at":"scripts/settlement/ui/FarmTray.gd:116.4","n":1}
+{"id":"02-97cae34ee217","old":"青豆还能养地。","at":"scripts/settlement/ui/FarmTray.gd:117.2","n":1}
+{"id":"02-90e6e03a446b","old":"目前点数不够，播种时需补足。","at":"scripts/settlement/ui/FarmTray.gd:120.1","n":1}
+{"id":"02-14145a76f240","old":"田间工具","at":"scripts/settlement/ui/FarmTray.gd:140.1","n":1}
+{"id":"02-31639697597d","old":"使用","at":"scripts/settlement/ui/FarmTray.gd:143.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-bb97096f8285","old":"使用中","at":"scripts/settlement/ui/FarmTray.gd:150.2","n":1}
+{"id":"02-28b58e9d30ab","old":"铜长嘴壶","at":"scripts/settlement/ui/FarmTray.gd:159.1","n":2}
+{"id":"02-d836341c2d2d","old":"随手模式","at":"scripts/settlement/ui/FarmTray.gd:161.3","n":1}
+{"id":"02-e1ab6fb0d605","old":"水壶","at":"scripts/settlement/ui/FarmTray.gd:161.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f9a3e4e9a4b3","old":"种子袋","at":"scripts/settlement/ui/FarmTray.gd:161.7","n":1}
+{"id":"02-9f5f62b3a6ce","old":"镰刀","at":"scripts/settlement/ui/FarmTray.gd:161.9","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f8a7420403f9","old":"放大镜","at":"scripts/settlement/ui/FarmTray.gd:161.11","n":1}
+{"id":"02-ad7bc1423046","old":"卷尺","at":"scripts/settlement/ui/FarmTray.gd:161.13","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cb83b5037c06","old":"堆肥箱","at":"scripts/settlement/ui/FarmTray.gd:161.15","n":1}
+{"id":"02-311b6c467b2d","old":"木料 %d　·　泥土 %d　·　%d 点","at":"scripts/settlement/ui/Farmyard.gd:54.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-0b1e206ea37b","old":"上个田区","at":"scripts/settlement/ui/Farmyard.gd:56.2","n":3}
+{"id":"02-056f591e87bb","old":"下个田区","at":"scripts/settlement/ui/Farmyard.gd:58.2","n":3}
+{"id":"02-3cd3d8db51a2","old":"登记 %d 畦","at":"scripts/settlement/ui/Farmyard.gd:61.1","n":1,"params":["%d"]}
+{"id":"02-dd80de4c8954","old":"占用 %d / %d 畦","at":"scripts/settlement/ui/Farmyard.gd:61.2","n":1,"params":["%d","%d"]}

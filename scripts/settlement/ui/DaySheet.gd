@@ -2,6 +2,7 @@ extends RefCounted
 
 ## Both ends of the day use the same field addresses. Nothing here advances a
 ## clock or accepts an order until the player chooses the explicit sleep action.
+const HealthPanel=preload("res://scripts/settlement/ui/HealthPanel.gd")
 const U=preload("res://scripts/settlement/ui/Breeze.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const F=preload("res://scripts/settlement/Fields.gd")
@@ -131,6 +132,14 @@ func morning(host) -> void:
 		var names:=PackedStringArray()
 		for id in t.staff.requests:names.append(C.name_of(id))
 		_entry(news,"ui_letter","想换个班次","、".join(names),"调整班表",h.visit_ui.bind("staff"),U.BLUSH,U.DANGER)
+	var tip:=Steps.week_tip(t)
+	var health:=HealthPanel.warning(t)
+	if health:
+		_entry(news,"infirmary",HealthPanel.Text.get_text("sleep.report_title"),health.text,"分配住房",h.visit_ui.bind("city",{"tab":2}),U.BLUSH if health.sick else U.CUSTARD,U.INK)
+		if tip and tip.action=="staff" and tip.args.get("job")=="construct" and health.sick<t.staff.roster.size():
+			_entry(news,tip.icon,tip.title,tip.text,"前往",h.visit_ui.bind(tip.action,tip.args),U.MINT,U.TIDE)
+	elif tip:
+		_entry(news,tip.icon,tip.title,tip.text,"前往",h.visit_ui.bind(tip.action,tip.args),U.MINT,U.TIDE)
 	if not t.sea.trip.is_empty() and t.sea.trip.start==t.day:
 		_entry(news,"ui_boat","08:00　码头发船","目的地　"+t.sea.location(t.sea.trip.target).name,"查航次",h.visit_ui.bind("sea"),U.SOFT)
 	if t.market.held_on(t.day) and t.achieved("kitchen"):

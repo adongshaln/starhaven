@@ -1,0 +1,110 @@
+{"id":"04-5dad71e1ecd6","old":"100 点换 1200","at":"scripts/settlement/ui/RecruitPages.gd:175.1","n":1}
+{"id":"04-138f3f7d4216","old":"用 100 小镇点数兑换 1200 青辉石（10 连）","at":"scripts/settlement/ui/RecruitPages.gd:177.1","n":1}
+{"id":"04-d6df0cd472e6","old":"当期 UP · 3%","at":"scripts/settlement/ui/RecruitPages.gd:203.2","n":1}
+{"id":"04-e57e209ae798","old":"常驻招募 · 3%","at":"scripts/settlement/ui/RecruitPages.gd:203.4","n":1}
+{"id":"04-ffebdf42adf0","old":"3★ %.1f%% · 十连必得 2★+","at":"scripts/settlement/ui/RecruitPages.gd:234.1","n":1,"params":["%.1f","%%"]}
+{"id":"04-594dd9efd553","old":"阿罗娜正在等待老师在招募信封上签字！","at":"scripts/settlement/ui/RecruitPages.gd:236.2","n":1}
+{"id":"04-c947f63f98e0","old":"已入镇","at":"scripts/settlement/ui/RecruitPages.gd:270.1","n":2}
+{"id":"04-e1cdbdf34fe9","old":"未招募","at":"scripts/settlement/ui/RecruitPages.gd:274.1","n":1}
+{"id":"04-184e9e3c407a","old":"擅长 ","at":"scripts/settlement/ui/RecruitPages.gd:281.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-320e58de6693","old":"小镇心愿：想%s。","at":"scripts/settlement/ui/RecruitPages.gd:284.1","n":1,"params":["%s"]}
+{"id":"04-53d1971696f3","old":"当期 UP 角色（点击切换 3D 预览）：","at":"scripts/settlement/ui/RecruitPages.gd:288.1","n":1}
+{"id":"04-ec1ae8a4cb0d","old":"卡池精选预览：","at":"scripts/settlement/ui/RecruitPages.gd:288.2","n":1}
+{"id":"04-9cd8ac7a9936","old":"当前已连续 %d 抽未出 3★（软保底已激活，每抽 +5%% 3★ 概率）","at":"scripts/settlement/ui/RecruitPages.gd:303.1","n":1,"params":["%d","%%"]}
+{"id":"04-2063dfc571b4","old":"当前已垫 %d 抽 · 再 %d 抽触发软保底 · 先收录，再邀请入镇","at":"scripts/settlement/ui/RecruitPages.gd:305.1","n":1,"params":["%d","%d"]}
+{"id":"04-b632b108c9ce","old":"✦ 200 井直换 %s","at":"scripts/settlement/ui/RecruitPages.gd:311.1","n":1,"params":["%s"]}
+{"id":"04-906ac0e7015f","old":"消耗 200 招募点数，收录所选学生，再按名额邀请入镇","at":"scripts/settlement/ui/RecruitPages.gd:319.1","n":1}
+{"id":"04-76d15ce581a5","old":"单抽招募 (120)","at":"scripts/settlement/ui/RecruitPages.gd:322.1","n":1}
+{"id":"04-8ee3670c72c4","old":"✦ 十连招募 (1200 · 必得 2★+)","at":"scripts/settlement/ui/RecruitPages.gd:324.1","n":1}
+{"id":"04-19e1767e9444","old":"同学录 (%d人)","at":"scripts/settlement/ui/RecruitPages.gd:326.1","n":1,"params":["%d"]}
+{"id":"04-91556eb61262","old":"全部 (%d)","at":"scripts/settlement/ui/RecruitPages.gd:370.2","n":1,"params":["%d"]}
+{"id":"04-3448bc6fac04","old":"待邀请 %d","at":"scripts/settlement/ui/RecruitPages.gd:371.2","n":1,"params":["%d"]}
+{"id":"04-05a74ec6eb0b","old":"已收录 %d","at":"scripts/settlement/ui/RecruitPages.gd:372.2","n":1,"params":["%d"]}
+{"id":"04-09e5e09bc932","old":"未收录","at":"scripts/settlement/ui/RecruitPages.gd:373.2","n":1}
+{"id":"04-05e9df894cb3","old":"%d / %d 页","at":"scripts/settlement/ui/RecruitPages.gd:384.1","n":2,"params":["%d","%d"]}
+{"id":"04-db19405dc305","old":"该筛选下暂无同学","at":"scripts/settlement/ui/RecruitPages.gd:389.1","n":1}
+{"id":"04-33d8e44492a3","old":"换一个筛选条件，或者回招募卡池迎接更多同学吧！","at":"scripts/settlement/ui/RecruitPages.gd:389.2","n":1}
+{"id":"04-bfc6c89d0147","old":"回招募卡池","at":"scripts/settlement/ui/RecruitPages.gd:390.1","n":4}
+{"id":"04-bbaba80b6ba7","old":"社团 · ","at":"scripts/settlement/ui/RecruitPages.gd:417.1","n":1}
+{"id":"04-237cdb2d391a","old":"查看个人档案","at":"scripts/settlement/ui/RecruitPages.gd:422.1","n":1}
+{"id":"04-561aaa90f8e0","old":"入镇后可排班，每天最多 %d 人出勤。","at":"scripts/settlement/ui/RecruitPages.gd:426.1","n":1,"params":["%d"]}
+{"id":"04-4b7d11660229","old":"邀请入镇　%d / %d 人","at":"scripts/settlement/ui/RecruitPages.gd:427.1","n":1,"params":["%d","%d"]}
+{"id":"04-c2bcef6ea03b","old":"神名直换 (%d ✦)","at":"scripts/settlement/ui/RecruitPages.gd:431.1","n":1,"params":["%d"]}
+{"id":"04-b2b9504f83a2","old":"同学录","at":"scripts/settlement/ui/RecruitPages.gd:480.1","n":1}
+{"id":"04-d4675ac4ceff","old":"✦ 当前神名文字：%d","at":"scripts/settlement/ui/RecruitPages.gd:493.1","n":1,"params":["%d"]}
+{"id":"04-4178969e40f0","old":"抽到重复学生会自动转化为神名文字（1★+1 / 2★+10 / 3★+50），可兑换未收录的同学，再邀请入镇。","at":"scripts/settlement/ui/RecruitPages.gd:494.1","n":1}
+{"id":"04-2c0688089d82","old":"全部未拥有 (%d)","at":"scripts/settlement/ui/RecruitPages.gd:510.1","n":1,"params":["%d"]}
+{"id":"04-73090db01860","old":"该星级已全部收集完成！","at":"scripts/settlement/ui/RecruitPages.gd:521.1","n":1}
+{"id":"04-eaa7cb38b59d","old":"恭喜老师，所有对应星级的同学都已来到星穗镇！","at":"scripts/settlement/ui/RecruitPages.gd:521.2","n":1}
+{"id":"04-5980a5a231aa","old":"%s · 擅长 %s","at":"scripts/settlement/ui/RecruitPages.gd:542.1","n":1,"params":["%s","%s"]}
+{"id":"04-fb4db6f8ac47","old":"兑换 %d✦","at":"scripts/settlement/ui/RecruitPages.gd:543.1","n":1,"params":["%d"]}
+{"id":"04-a4de28089750","old":"累计招募：%d 抽","at":"scripts/settlement/ui/RecruitPages.gd:556.1","n":1,"params":["%d"]}
+{"id":"04-c646266e1d1a","old":"已收集：%d / %d","at":"scripts/settlement/ui/RecruitPages.gd:557.1","n":1,"params":["%d","%d"]}
+{"id":"04-df555e0cb8c3","old":"3★ 垫抽：%d / %d","at":"scripts/settlement/ui/RecruitPages.gd:558.1","n":1,"params":["%d","%d"]}
+{"id":"04-237bab2a2c04","old":"招募点数：%d / %d","at":"scripts/settlement/ui/RecruitPages.gd:559.1","n":1,"params":["%d","%d"]}
+{"id":"04-4fc8e6b00b87","old":"还没有招募记录","at":"scripts/settlement/ui/RecruitPages.gd:562.1","n":1}
+{"id":"04-1117828241bf","old":"回到「招募卡池」，在阿罗娜的招募信上签下老师的名字吧！","at":"scripts/settlement/ui/RecruitPages.gd:562.2","n":1}
+{"id":"04-5a8e2a5a4c78","old":"最近 %d 条招募记录","at":"scripts/settlement/ui/RecruitPages.gd:564.1","n":1,"params":["%d"]}
+{"id":"04-3b47edcb7f3b","old":"第 %d 天","at":"scripts/settlement/ui/RecruitPages.gd:573.1","n":1,"params":["%d"]}
+{"id":"04-ded52b1e4898","old":"当前无法招募","at":"scripts/settlement/ui/RecruitPages.gd:599.2","n":1}
+{"id":"04-f60e29b0652f","old":"休整","at":"scripts/settlement/ui/StreetTalk.gd:95.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-0069045c5ccb","old":"想换班","at":"scripts/settlement/ui/StreetTalk.gd:96.1","n":1}
+{"id":"04-59e90e7bbf01","old":"把河湾集市的摊位打理得红红火火","at":"assets/data/gacha_students.json#/students/0/dream","n":39,"flags":["人物资料，核事实及来源"]}
+{"id":"04-fa8152ff8d08","old":"最好别看我的盾，不然可是会闪到眼睛的！","at":"assets/data/gacha_students.json#/students/0/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-b45fbbb2518c","old":"SRT特种学园所属，FOX小队的尖兵。呼号「FOX3」。\n身体能力优秀，随机应变力强，专精战斗的尖兵。虽说她情感波动剧烈，性格直来直去，但因此而完成的作战任务也数不胜数。\n虽然她并不常挂在嘴边，她对自己的体型很在意。","at":"assets/data/gacha_students.json#/students/0/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-27610ef9576f","old":"收集贴纸、打扫","at":"assets/data/gacha_students.json#/students/0/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-f3509bb1d64a","old":"把镇上的农机与工具保养得像新的一样","at":"assets/data/gacha_students.json#/students/1/dream","n":38,"flags":["人物资料，核事实及来源"]}
+{"id":"04-5a486cfad4ae","old":"这里是RABBIT 1，\n作战开始。","at":"assets/data/gacha_students.json#/students/1/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-b72b81b59550","old":"SRT特种学院所属，RABBIT小队的队长，呼号【RABBIT 1】。\n憧憬着心怀正义作战的前辈们，宫子加入了SRT特种学院。但学院突然关闭后，她只好与小队队员一起在公园里风餐露宿。因为总是冷着一张脸也很少表达自己的感情，所以会被其他人误以为生性冷漠。但事实上，她一直温柔地关心…","at":"assets/data/gacha_students.json#/students/1/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-e792ee7020e3","old":"观看宠物视频","at":"assets/data/gacha_students.json#/students/1/hobby","n":2,"flags":["人物资料，核事实及来源"]}
+{"id":"04-9f24687fb8e7","old":"这里是RABBIT 1，\n已经抵达海边","at":"assets/data/gacha_students.json#/students/2/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-9fd837fd69fe","old":"SRT特种学院所属，RABBIT小队的队长，为了执行潜入行动来到了偏僻的渔村。\n为了调查便利店便当出现异常的原因而换上泳装，扮成游客来到了海边。尽管潜入的渔村里弥漫着一股腥臭，村民也充满敌意，她依然坚持穿着可爱的泳装。","at":"assets/data/gacha_students.json#/students/2/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-6d6b85e0f76e","old":"想让大家回屋有暖灯和软床","at":"assets/data/gacha_students.json#/students/3/dream","n":56,"flags":["人物资料，核事实及来源"]}
+{"id":"04-6036e6c0c32a","old":"这，这里是RABBIT 4。\n您，您在找我吗？","at":"assets/data/gacha_students.json#/students/3/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-a770daf1b0e9","old":"SRT特种学院所属，RABBIT小队狙击手，呼号【RABBIT 4】。\n憧憬着活用与生俱来的狙击天赋，美游加入了SRT特种学院。但学院突然关闭后，她只好与小队成员一起在公园里风餐露宿。因为自身存在感很弱，所以很擅长执行狙击与潜伏任务。但有时不止是敌人，就连队友也会忘记她。","at":"assets/data/gacha_students.json#/students/3/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-4a1853afc29f","old":"（消极的）妄想，逃避现实，拣小石子","at":"assets/data/gacha_students.json#/students/3/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-065748682e2e","old":"从矿廊深处带回闪闪发亮的矿石样本","at":"assets/data/gacha_students.json#/students/4/dream","n":18,"flags":["人物资料，核事实及来源"]}
+{"id":"04-88a8faad69e2","old":"这里是RABBIT 3。\n下一个轰炸地点在哪里？","at":"assets/data/gacha_students.json#/students/4/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-54cf9c626d8e","old":"SRT特种学院所属，RABBIT小队通信员，呼号【RABBIT 3】。\n憧憬着火力强大的武器，萌绘加入了SRT特种学院。但学院突然关闭后，她只好与小队成员一起在公园里风餐露宿。对爆炸与毁灭有着奇怪的兴趣，但支援能力却是毋庸置疑地优秀。重度依赖糖分，嘴里总是叼着棒棒糖。","at":"assets/data/gacha_students.json#/students/4/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-6a0835ed8c15","old":"烟花","at":"assets/data/gacha_students.json#/students/4/hobby","n":2,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-6669defdfc34","old":"用刚收的食材为大家端上一锅热饭","at":"assets/data/gacha_students.json#/students/5/dream","n":45,"flags":["人物资料，核事实及来源"]}
+{"id":"04-3c6a82531334","old":"这里是RABBIT 3。\n所以，什么时候可以发射导弹？","at":"assets/data/gacha_students.json#/students/5/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-d29ca3284031","old":"SRT特种学院所属，RABBIT小队通信员，为执行潜入任务暂时在偏远渔村驻扎。\n陌生的环境令她兴奋，因为可以在新的环境测试武器。与其他小队队员不同，她的泳衣设计大胆，而她的原话是，“这也是毁灭的一部分”。","at":"assets/data/gacha_students.json#/students/5/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-c89837f0da4a","old":"照料出一片长势最好的试验田","at":"assets/data/gacha_students.json#/students/6/dream","n":25,"flags":["人物资料，核事实及来源"]}
+{"id":"04-ac3fbc08d8fa","old":"FOX2，已完成补给准备。","at":"assets/data/gacha_students.json#/students/6/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-68bc6d1fdeee","old":"SRT特种学园所属，FOX小队的副队长。呼号「FOX2」。\n性格温柔和蔼，能很快和他人打成一片，因此在SRT学园里，还有很多在其他小队也还依赖她的后辈。擅长潜入与伪装工作，还管理着小队的运作。\n特长是做稻荷寿司，经常用在小队成员的便当里，不过还因为味道非常好而在SRT学园中广受…","at":"assets/data/gacha_students.json#/students/6/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-ced5aa2ec9fc","old":"烹饪（尤其是稻荷寿司）","at":"assets/data/gacha_students.json#/students/6/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-fe9890560972","old":"这里是RABBIT2。\n信号良好。","at":"assets/data/gacha_students.json#/students/7/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-01b552fffa1a","old":"SRT特种学院所属，RABBIT小队的尖兵，呼号【RABBIT 2】。\n憧憬着纪律严明的规则与生活方式，咲加入了SRT特种学院。但学院突然关闭后，她只好与小队队员一起在公园里风餐露宿。她总是随身携带着SRT学院的作战教学手册，并强调要按照手册行动。她采集野菜，收集废品的兴趣，也…","at":"assets/data/gacha_students.json#/students/7/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-42248ed35be8","old":"保养枪械、采集食物","at":"assets/data/gacha_students.json#/students/7/hobby","n":2,"flags":["人物资料，核事实及来源"]}
+{"id":"04-1bc2f8d1a988","old":"这里是RABBIT 2，\n开始执行潜入行动","at":"assets/data/gacha_students.json#/students/8/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-5d6b29baa3d5","old":"SRT特种学院所属，RABBIT小队的侦察兵，为了执行潜入行动来到了偏僻的渔村。\n即使在潜入行动中，咲依然维持着重视教学手册的风格，将战斗所需的装备全都装进了背包。就算穿上了泳装，她那一板一眼的性格似乎也没有丝毫改变。","at":"assets/data/gacha_students.json#/students/8/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-9df93809b6d9","old":"请聆听我的歌声吧！","at":"assets/data/gacha_students.json#/students/9/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-ee4ce099cf1a","old":"喜欢唱歌，性格开朗的虚拟歌手。\n本来是没有实体的虚拟存在，借助基沃托斯的科学技术，获得了身体，降临在这个世界。作为虚拟歌手的她，能够超越时间和空间，传递自己的歌声。据说她在基沃托斯也有不少粉丝，粉丝们都期待着她在基沃托斯的第一场演出。","at":"assets/data/gacha_students.json#/students/9/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-cddc9024bc78","old":"唱歌，跳舞","at":"assets/data/gacha_students.json#/students/9/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-d81206c817e5","old":"主人的女仆……\n不对，现在应该说是主人的\n兔兔了吧？","at":"assets/data/gacha_students.json#/students/10/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-f935739924c8","old":"为了执行潜伏任务，换上邦妮制服的C&C的特工。\n虽然处于陌生的环境，但会跟往常一样，提前准备邦妮制服或用C4爆破障碍物等，谨慎地执行任务。可能因为穿着与平常不同的服装，显得有些兴奋，脸上洋溢着抑制不住的兴奋表情。","at":"assets/data/gacha_students.json#/students/10/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-9d4785fad9d0","old":"打扫","at":"assets/data/gacha_students.json#/students/10/hobby","n":2,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-9162d0d53167","old":"可以的话，要一起在千年里散散步吗？","at":"assets/data/gacha_students.json#/students/11/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-71e63ab6b705","old":"千年科学学园所属，当上了千年博览会的向导的「C&C」特工。\n据说是为了潜入作战而换上了制服。能以普通学生的身份，而非女仆或是特工的身份行动，让她的身上的和蔼气质更为强烈。\n但她也并没有忘记，「清扫」的做法。","at":"assets/data/gacha_students.json#/students/11/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-cc0014d99787","old":"清扫","at":"assets/data/gacha_students.json#/students/11/hobby","n":1,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-4dae644b345e","old":"我一直在等待着你的呼唤。","at":"assets/data/gacha_students.json#/students/12/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-c64467f70ffa","old":"千禧年游戏开发部的成员。\n在废墟发现的来历不明的少女，无法查到包括年龄在内的所有情报。\n一直跟着桃和绿打游戏的她，已经成了重度游戏迷。\n原本说话很呆板，但现在常常用复古游戏的台词代替。","at":"assets/data/gacha_students.json#/students/12/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-262047d46879","old":"游戏（RPG）","at":"assets/data/gacha_students.json#/students/12/hobby","n":2,"flags":["人物资料，核事实及来源"]}
+{"id":"04-b4f6930a6226","old":"爱丽丝，想见识更广阔的世界！","at":"assets/data/gacha_students.json#/students/13/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-a4dda1b096a1","old":"千年科学学园所属，「游戏开发部」的成员。\n热爱游戏，稍微有点与众不同的少女。如今正背负着世界的命运。","at":"assets/data/gacha_students.json#/students/13/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-10a5804bbef7","old":"游戏（尤其是RPG）","at":"assets/data/gacha_students.json#/students/13/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-55f5af9ccae5","old":"把第一次收成写进冒险日志","at":"assets/data/gacha_students.json#/students/14/dream","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-dace29e5e86e","old":"邦吧咔邦——！\n爱丽丝转职成女仆勇者了！","at":"assets/data/gacha_students.json#/students/14/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-52cb209e57be","old":"被误认为C&C成员而穿上女仆装的千禧年游戏开发部成员。\n虽然还不太习惯女仆装，但她正在努力克服这一点。她带着开朗阳光的心情，努力完成自己接到的任务。","at":"assets/data/gacha_students.json#/students/14/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-25cefded6cb9","old":"这次也要玩得开心哦，主人！","at":"assets/data/gacha_students.json#/students/15/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-60e91c8fc33d","old":"为了执行潜入作战而换上邦妮装的C&C特工。\n虽然一改平时的女仆装扮，但她跟其他成员不同，依然保持着高涨的情绪。\n不如说，明日奈反倒认为能在新地点接触新事物十分开心。","at":"assets/data/gacha_students.json#/students/15/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-09eb793dbe2c","old":"突袭","at":"assets/data/gacha_students.json#/students/15/hobby","n":3,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-f84b23563406","old":"来点好玩的，尽情享受吧~！","at":"assets/data/gacha_students.json#/students/16/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-68dde99280ef","old":"在千禧年博览会担任向导的C&C特工。\n除此之外，在发生意外之时也兼任学员们的护卫。虽然换上的是普通的制服，但这对她来说反而是平日里出于工作关系很少穿的衣服，因此反而乐在其中。原本对她感到疏远的其他学员们，也被她特有的亲切所吸引，迅速与她打成一片。","at":"assets/data/gacha_students.json#/students/16/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-4c8bbb784c96","old":"似乎发现了一个新的安全漏洞。","at":"assets/data/gacha_students.json#/students/17/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-6d060efb4122","old":"千禧年科技学院黑客集团，真理社的副社长。\n是一名具有优秀黑客实力的天才程序员，同时还是一个行动派黑客，如果业务需要，无论是潜伏还是追击都在所不辞。在怪咖众多的真理社中，是少有的有常识的正常人，一直向社员们强调着黑客的职业道德。","at":"assets/data/gacha_students.json#/students/17/intro","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-c77feaf01f6a","old":"购买电子设备","at":"assets/data/gacha_students.json#/students/17/hobby","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-c93dcbb5324e","old":"把河湾的水渠和喷头调到最顺手","at":"assets/data/gacha_students.json#/students/18/dream","n":20,"flags":["人物资料，核事实及来源"]}
+{"id":"04-0c5d282bd8ab","old":"怎样才可以更有效率地战斗呢……？","at":"assets/data/gacha_students.json#/students/18/quote","n":1,"flags":["人物资料，核事实及来源"]}
+{"id":"04-b16896c4f918","old":"千禧年科技超自然现象调查部的要员。\n她是一个仿佛生活在四次元空间的少女，很少有人能看透她的想法。不仅沉默寡言，而且经常毫无理由地站着发呆。\n但是，执行研讨会委托的任务时，能比任何人都更有效率地行动并达成目标。","at":"assets/data/gacha_students.json#/students/18/intro","n":1,"flags":["人物资料，核事实及来源"]}

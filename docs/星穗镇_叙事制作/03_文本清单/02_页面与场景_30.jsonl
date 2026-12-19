@@ -1,0 +1,26 @@
+{"id":"02-e73f3337b968","old":"检查通路","at":"scripts/settlement/view/RouteRibbon.gd:52.1","n":1}
+{"id":"02-c9fe8becd492","old":"白桦林","at":"scripts/settlement/view/Terrace.gd:237.2","n":1}
+{"id":"02-0b12aa729158","old":"向阳台地","at":"scripts/settlement/view/Terrace.gd:237.3","n":1}
+{"id":"02-677ff302938e","old":"中央平原","at":"scripts/settlement/view/Terrace.gd:237.4","n":1}
+{"id":"02-c4cf4fdb28fa","old":"芦苇湾","at":"scripts/settlement/view/Terrace.gd:237.5","n":1}
+{"id":"02-e3472300dc9c","old":"北风口","at":"scripts/settlement/view/Terrace.gd:237.6","n":1}
+{"id":"02-90745aec3897","old":" · 整地中","at":"scripts/settlement/view/Terrace.gd:239.1","n":1}
+{"id":"02-67214099e300","old":"FFFFCF","at":"scripts/settlement/view/TownView.gd:135.2","n":1,"flags":["外文复核"]}
+{"id":"02-15dda2d59af8","old":"通行受阻","at":"scripts/settlement/view/TownView.gd:173.1","n":1}
+{"id":"02-72c632fa13f0","old":"省电","at":"scripts/settlement/view/VisualPrefs.gd:6.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-40e88959c913","old":"均衡","at":"scripts/settlement/view/VisualPrefs.gd:6.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5bf0ac290d78","old":"精细","at":"scripts/settlement/view/VisualPrefs.gd:6.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-39b137bb0c92","old":"柔暗","at":"scripts/settlement/view/VisualPrefs.gd:6.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9ef2b192426f","old":"偏暗","at":"scripts/settlement/view/VisualPrefs.gd:6.7","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-10afdf457aff","old":"标准","at":"scripts/settlement/view/VisualPrefs.gd:6.8","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-1f02b3fce356","old":"偏亮","at":"scripts/settlement/view/VisualPrefs.gd:6.9","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-108d742c634b","old":"明亮","at":"scripts/settlement/view/VisualPrefs.gd:6.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f85ab54cb3dc","old":"显示","at":"scripts/settlement/view/VisualPrefs.gd:7.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eba9dfb020f7","old":"减弱","at":"scripts/settlement/view/VisualPrefs.gd:7.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c35c34a5e157","old":"跟随屏幕","at":"scripts/settlement/view/VisualPrefs.gd:7.8","n":1}
+{"id":"02-c522b5b856da","old":"慢","at":"scripts/settlement/view/VisualPrefs.gd:8.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-51488ed29f4a","old":"快","at":"scripts/settlement/view/VisualPrefs.gd:8.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-57466e8ed334","old":"整句","at":"scripts/settlement/view/VisualPrefs.gd:8.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-736d976222a2","old":"降低三维分辨率，保留日照、树影和窗灯。","at":"scripts/settlement/view/VisualPrefs.gd:9.1","n":1}
+{"id":"02-38824385a2e1","old":"双倍抗锯齿和环境遮蔽。","at":"scripts/settlement/view/VisualPrefs.gd:9.2","n":1}
+{"id":"02-f9f2d7846163","old":"原分辨率，四倍抗锯齿和环境遮蔽。","at":"scripts/settlement/view/VisualPrefs.gd:9.3","n":1}

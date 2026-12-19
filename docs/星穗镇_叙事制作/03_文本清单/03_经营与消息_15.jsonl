@@ -1,0 +1,110 @@
+{"id":"03-7f1567a9492c","old":"课间茶点","at":"scripts/settlement/Market.gd:10.2","n":1}
+{"id":"03-d1be6539b550","old":"河岸补给","at":"scripts/settlement/Market.gd:10.3","n":1}
+{"id":"03-8d6adbd7d1e0","old":"当季风味","at":"scripts/settlement/Market.gd:10.4","n":1}
+{"id":"03-ffab0a531f0e","old":"码头礼篮","at":"scripts/settlement/Market.gd:10.5","n":1}
+{"id":"03-42ccabd278af","old":"熟面孔","at":"scripts/settlement/Market.gd:19.1","n":1}
+{"id":"03-08c3012e0058","old":"当季风味多买一份。","at":"scripts/settlement/Market.gd:19.2","n":1}
+{"id":"03-4b1aa70f672b","old":"好口碑","at":"scripts/settlement/Market.gd:20.1","n":1}
+{"id":"03-f5c681062050","old":"食堂与补给组各多接纳一档报价。","at":"scripts/settlement/Market.gd:20.2","n":1}
+{"id":"03-e00cb4614150","old":"河湾招牌","at":"scripts/settlement/Market.gd:21.1","n":1}
+{"id":"03-5d96137c9c76","old":"茶点组多买一份，码头礼篮多买两份。","at":"scripts/settlement/Market.gd:21.2","n":1}
+{"id":"03-5d5c8d9d103c","old":"先建好露天食堂，大家才有摊位可用。","at":"scripts/settlement/Market.gd:94.2","n":1}
+{"id":"03-235df71cc9e9","old":"今天的客人已经到齐，18 时收摊退回余货。","at":"scripts/settlement/Market.gd:96.1","n":1}
+{"id":"03-6d2960c0d184","old":"上一场的余货尚未收回。","at":"scripts/settlement/Market.gd:103.1","n":1}
+{"id":"03-9f1e1e2d091b","old":"先建好河湾商廊，才能增加摊位。","at":"scripts/settlement/Market.gd:104.1","n":1}
+{"id":"03-826a865b434c","old":"这件物品不能上架。","at":"scripts/settlement/Market.gd:105.1","n":1}
+{"id":"03-c9472ffb3012","old":"请核对数量、品质和定价。","at":"scripts/settlement/Market.gd:106.1","n":1}
+{"id":"03-5caa9f6b3238","old":"先收回这格的其他货品。","at":"scripts/settlement/Market.gd:111.1","n":1}
+{"id":"03-a1f7b35622a6","old":"每个摊位最多摆 %d 份。","at":"scripts/settlement/Market.gd:113.1","n":1,"params":["%d"]}
+{"id":"03-f4da1a56c760","old":"同一品质的可用库存不足，请核对预留。","at":"scripts/settlement/Market.gd:114.1","n":1}
+{"id":"03-040cad4ab343","old":" ×%d 已送上摊位。","at":"scripts/settlement/Market.gd:120.2","n":1,"params":["%d"]}
+{"id":"03-86384b925fda","old":"请先摆好货物。","at":"scripts/settlement/Market.gd:125.1","n":1}
+{"id":"03-bced5b622b3b","old":"摊位改为","at":"scripts/settlement/Market.gd:128.2","n":1}
+{"id":"03-4a1de2582589","old":"摊位已经空了。","at":"scripts/settlement/Market.gd:139.1","n":1}
+{"id":"03-70d806f591bb","old":"货物已按原品质收回。","at":"scripts/settlement/Market.gd:141.2","n":1}
+{"id":"03-1782240793b6","old":"这轮需要 ","at":"scripts/settlement/Market.gd:167.1","n":1}
+{"id":"03-65a9f64ccbbc","old":" 或替代品。","at":"scripts/settlement/Market.gd:167.2","n":1}
+{"id":"03-370efa3e55d9","old":"这轮采购要求优良或更好的货。","at":"scripts/settlement/Market.gd:178.1","n":1}
+{"id":"03-3f6507b844d6","old":" 超出预算，调到","at":"scripts/settlement/Market.gd:182.1","n":1}
+{"id":"03-fb3d732f904b","old":"可成交。","at":"scripts/settlement/Market.gd:182.2","n":1}
+{"id":"03-6dd1bcd59541","old":"赶集日（每季第 6、13 日）下午才能值摊。","at":"scripts/settlement/Market.gd:225.1","n":1}
+{"id":"03-02d3681e6f6d","old":"先建好露天食堂。","at":"scripts/settlement/Market.gd:226.2","n":1}
+{"id":"03-1cb633304c01","old":"没有上架的货品，改为休息。","at":"scripts/settlement/Market.gd:230.1","n":1}
+{"id":"03-57f55710392b","old":"收摊　成交 %d 轮，入账 %d 点。","at":"scripts/settlement/Market.gd:236.3","n":1,"params":["%d","%d"]}
+{"id":"03-c6036362260b","old":"赶集日下午 14 时开市，17 时 20 分为最后一轮。","at":"scripts/settlement/Market.gd:242.1","n":1}
+{"id":"03-a47a91d5e8f2","old":"请选择有效摊位。","at":"scripts/settlement/Market.gd:243.1","n":1}
+{"id":"03-1f514cea537a","old":"请先把收成或果品摆上货架。","at":"scripts/settlement/Market.gd:244.1","n":1}
+{"id":"03-d9f0de2b1af3","old":"来客还没有到达。","at":"scripts/settlement/Market.gd:253.1","n":1}
+{"id":"03-d7da70a304e3","old":"无人看摊，错过了这轮来客。","at":"scripts/settlement/Market.gd:265.1","n":1}
+{"id":"03-fbb9617c54bb","old":"摊位没有存货。","at":"scripts/settlement/Market.gd:268.1","n":1}
+{"id":"03-bf0cea8cb24f","old":"从下场集市开始，","at":"scripts/settlement/Market.gd:300.1","n":1}
+{"id":"03-3f0c6fc0ac3b","old":"集市声望　","at":"scripts/settlement/Market.gd:302.1","n":1}
+{"id":"03-fbaaa4080ead","old":"河岸的第一张收据","at":"scripts/settlement/Market.gd:309.2","n":1}
+{"id":"03-f5450b5cbac8","old":"第一次赶集，卖出 %d 份货物。建设簿里多了一张商廊图纸，货架和雨棚就有着落了。","at":"scripts/settlement/Market.gd:309.3","n":1,"params":["%d"]}
+{"id":"03-fb1d1f9862b2","old":"集市收摊　成交 %d 轮，收入 %d 点，退回 %d 份。","at":"scripts/settlement/Market.gd:310.1","n":1,"params":["%d","%d","%d"]}
+{"id":"03-0bc93ced72f8","old":"麦香粥","at":"scripts/settlement/Meals.gd:8.3","n":1}
+{"id":"03-e51b0e1691b3","old":"摘下的麦子熬成一锅粥。两份小麦就够四人。","at":"scripts/settlement/Meals.gd:8.12","n":1}
+{"id":"03-9f22dbaf30a5","old":"田园菜汤","at":"scripts/settlement/Meals.gd:9.3","n":1}
+{"id":"03-aca820e1feec","old":"把两种蔬菜一同下锅。适合轮作后的第一餐。","at":"scripts/settlement/Meals.gd:9.13","n":1}
+{"id":"03-813d3e877156","old":"青豆烙饼","at":"scripts/settlement/Meals.gd:10.3","n":1}
+{"id":"03-ffccea06d207","old":"慢慢烙出金黄的饼边。干完重活来吃一块。","at":"scripts/settlement/Meals.gd:10.13","n":1}
+{"id":"03-7755355145a7","old":"先把胡萝卜煮软，最后加磨坊的面粉收浓。","at":"scripts/settlement/Meals.gd:11.13","n":1}
+{"id":"03-5e80cf4d29aa","old":"番茄炖玉米","at":"scripts/settlement/Meals.gd:12.3","n":1}
+{"id":"03-ddc55ba93ff3","old":"番茄熬出汁，再放进一整棒金黄的玉米。","at":"scripts/settlement/Meals.gd:12.13","n":1}
+{"id":"03-67025da2ec8f","old":"面包盅盖在小南瓜上，烘到表面金黄。","at":"scripts/settlement/Meals.gd:13.13","n":1}
+{"id":"03-756f44fb27a4","old":"暖炉萝卜锅","at":"scripts/settlement/Meals.gd:14.3","n":1}
+{"id":"03-0342ef876969","old":"白萝卜焖透后，添一把冬日刚摘的菠菜。","at":"scripts/settlement/Meals.gd:14.14","n":1}
+{"id":"03-6dd4113fea8f","old":"完成校园餐会后，可装成耐放的远航便当，抵一日航行口粮。","at":"scripts/settlement/Meals.gd:15.14","n":1}
+{"id":"03-548c36d2dde8","old":"红樱卷","at":"scripts/settlement/Meals.gd:16.3","n":1}
+{"id":"03-c10629d32116","old":"把果酱薄薄抹在面包上。慢火煎出金黄的边，卷起来切片。","at":"scripts/settlement/Meals.gd:16.13","n":1}
+{"id":"03-17084be365eb","old":"蜜桃麦片","at":"scripts/settlement/Meals.gd:17.3","n":1}
+{"id":"03-a40a7b098f28","old":"连同罐子里的果汁熬煮麦片，等起锅时再放上桃瓣。","at":"scripts/settlement/Meals.gd:17.13","n":1}
+{"id":"03-9c0e31772137","old":"苹果炖根菜","at":"scripts/settlement/Meals.gd:18.3","n":1}
+{"id":"03-bc027a29941d","old":"让苹果干吸足汤汁，和两样根菜一起炖到软糯。","at":"scripts/settlement/Meals.gd:18.14","n":1}
+{"id":"03-92a8149396fe","old":"橘香暖锅","at":"scripts/settlement/Meals.gd:19.3","n":1}
+{"id":"03-ba0231aef642","old":"锅底先熬出橘皮香，再放嫩菠菜和青豆。","at":"scripts/settlement/Meals.gd:19.14","n":1}
+{"id":"03-60e6d9a23097","old":"小火","at":"scripts/settlement/Meals.gd:22.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6e4e443bd6a9","old":"中火","at":"scripts/settlement/Meals.gd:22.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-c3a2b189ded8","old":"大火","at":"scripts/settlement/Meals.gd:22.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-333b1c2956f8","old":"面包配","at":"scripts/settlement/Meals.gd:34.2","n":1}
+{"id":"03-1fa33800b3d7","old":"热汤","at":"scripts/settlement/Meals.gd:36.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f21cca4d7f32","old":"精力","at":"scripts/settlement/Meals.gd:41.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-bc6e6db4efa2","old":"心情","at":"scripts/settlement/Meals.gd:41.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-fbda67bbc55e","old":"压力","at":"scripts/settlement/Meals.gd:41.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-268ecf74053b","old":"普通晚餐","at":"scripts/settlement/Meals.gd:42.1","n":1}
+{"id":"03-1d3de53e5a5f","old":"再添一双筷子","at":"scripts/settlement/Meals.gd:71.2","n":1}
+{"id":"03-37fb6a3117c9","old":"第一锅热饭端上了桌。星野把最后一只碗往旁边挪了挪，给下一个人留了位置。","at":"scripts/settlement/Meals.gd:71.3","n":1}
+{"id":"03-61798061ca8c","old":"没有这份食谱。","at":"scripts/settlement/Meals.gd:94.1","n":1}
+{"id":"03-511d46fccdd0","old":"先把露天食堂放回镇上。","at":"scripts/settlement/Meals.gd:95.2","n":1}
+{"id":"03-485357d6cc34","old":"厨师尚未入镇。","at":"scripts/settlement/Meals.gd:96.2","n":1}
+{"id":"03-ee07c46df33d","old":"完成公共委托「校园餐会」解锁。","at":"scripts/settlement/Meals.gd:99.3","n":1}
+{"id":"03-0d02c877839b","old":"建好林间果坊后开放。","at":"scripts/settlement/Meals.gd:101.1","n":1}
+{"id":"03-ce1602c80dbb","old":"建好磨坊，学会用面粉收汁。","at":"scripts/settlement/Meals.gd:102.3","n":1}
+{"id":"03-0efa0af57704","old":"建好烘焙炉坊后开放。","at":"scripts/settlement/Meals.gd:103.4","n":1}
+{"id":"03-8b45f58403ee","old":"本人","at":"scripts/settlement/Meals.gd:105.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4e1ebd06b44e","old":"有同学","at":"scripts/settlement/Meals.gd:105.3","n":1}
+{"id":"03-5fc530b90778","old":"料理达到 %d 级后开放。","at":"scripts/settlement/Meals.gd:105.4","n":1,"params":["%d"]}
+{"id":"03-a8c00a0fbfd9","old":"值厨同学正在使用灶台。可以先去食堂准备普通餐。","at":"scripts/settlement/Meals.gd:112.4","n":1}
+{"id":"03-27f79a5e60cd","old":"小灶每天 6 点到 22 点开放。","at":"scripts/settlement/Meals.gd:113.2","n":1}
+{"id":"03-6ee981d7f7de","old":"只有便当可以作航行口粮。","at":"scripts/settlement/Meals.gd:115.2","n":1}
+{"id":"03-77d5e41d8f02","old":"请选择上桌或存放。","at":"scripts/settlement/Meals.gd:116.4","n":1}
+{"id":"03-a1af5fa22c9a","old":"今晚已备够，可以留到明天。","at":"scripts/settlement/Meals.gd:117.2","n":1}
+{"id":"03-1fe13f73cd94","old":"这一班最多做 %d 锅。","at":"scripts/settlement/Meals.gd:119.1","n":1,"params":["%d"]}
+{"id":"03-0230813cf1bb","old":"超出今晚的份额。","at":"scripts/settlement/Meals.gd:120.2","n":1}
+{"id":"03-757584df8d3f","old":"食物柜装不下，先取餐或等厨师收工。","at":"scripts/settlement/Meals.gd:121.2","n":1}
+{"id":"03-0f0d344fb46a","old":"。备餐柜和便当只用未预留的材料。","at":"scripts/settlement/Meals.gd:125.2","n":1}
+{"id":"03-d883e06d0634","old":" ×%d 已放入航行补给。","at":"scripts/settlement/Meals.gd:141.2","n":1,"params":["%d"]}
+{"id":"03-da429a4bd028","old":"已经端上桌","at":"scripts/settlement/Meals.gd:147.1","n":1}
+{"id":"03-2e0a02ae72dd","old":"已入食物柜，","at":"scripts/settlement/Meals.gd:147.3","n":1}
+{"id":"03-36f535e3d5ea","old":"晚餐前可取","at":"scripts/settlement/Meals.gd:147.4","n":1}
+{"id":"03-c923f8620b84","old":"　·　火候正好","at":"scripts/settlement/Meals.gd:148.1","n":1}
+{"id":"03-d2336eefba50","old":"食材已经用完。","at":"scripts/settlement/Meals.gd:155.1","n":1}
+{"id":"03-9d5001830a60","old":"备餐材料不足。","at":"scripts/settlement/Meals.gd:164.1","n":1}
+{"id":"03-dcb846ddeb09","old":"已退回失效菜单的食材。","at":"scripts/settlement/Meals.gd:172.1","n":1}
+{"id":"03-aa076c29389c","old":"请先放回露天食堂。","at":"scripts/settlement/Meals.gd:177.2","n":1}
+{"id":"03-b8292def667a","old":"晚餐已经结束。","at":"scripts/settlement/Meals.gd:178.1","n":1}
+{"id":"03-326e727d8301","old":"今晚已经备够了。","at":"scripts/settlement/Meals.gd:179.1","n":1}
+{"id":"03-e32d641f28dc","old":"存放时间已到。","at":"scripts/settlement/Meals.gd:183.1","n":1}
+{"id":"03-e41a005d37ce","old":"取出","at":"scripts/settlement/Meals.gd:187.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-87ef0b4d5d0f","old":"，已端上桌。","at":"scripts/settlement/Meals.gd:187.3","n":1}
+{"id":"03-ba2ed3592efd","old":"这份菜已经取走。","at":"scripts/settlement/Meals.gd:188.1","n":1}

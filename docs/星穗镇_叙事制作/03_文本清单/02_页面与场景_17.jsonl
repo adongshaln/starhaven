@@ -1,0 +1,110 @@
+{"id":"02-3c9d9b020f0d","old":"主讲人要有本人的","at":"scripts/settlement/ui/LessonPages.gd:186.3","n":1}
+{"id":"02-cc82b82d3294","old":"领航证","at":"scripts/settlement/ui/LessonPages.gd:186.4","n":2}
+{"id":"02-377240da3567","old":"驾驶证","at":"scripts/settlement/ui/LessonPages.gd:186.6","n":3}
+{"id":"02-ec08af6808ba","old":"。学员结业仍需另外考证。","at":"scripts/settlement/ui/LessonPages.gd:186.7","n":1}
+{"id":"02-dc55eef73515","old":"课程一览","at":"scripts/settlement/ui/LessonPages.gd:187.1","n":1}
+{"id":"02-b6ee91caf5cc","old":"研修与考证","at":"scripts/settlement/ui/LessonPages.gd:190.1","n":1}
+{"id":"02-af76755aaa56","old":"安排两人上课","at":"scripts/settlement/ui/LessonPages.gd:191.1","n":1}
+{"id":"02-4b4a323b6257","old":"主讲　","at":"scripts/settlement/ui/LessonPages.gd:220.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-044fb2090783","old":"学员　","at":"scripts/settlement/ui/LessonPages.gd:220.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fc483bb6263e","old":"　%d 级","at":"scripts/settlement/ui/LessonPages.gd:220.3","n":1,"params":["%d"]}
+{"id":"02-4f27b2b357ec","old":"预计体力 %d　压力 %d","at":"scripts/settlement/ui/LessonPages.gd:223.1","n":1,"params":["%d","%d"]}
+{"id":"02-5a5fbc66283c","old":"当前经验 %d / 30","at":"scripts/settlement/ui/LessonPages.gd:226.2","n":1,"params":["%d"]}
+{"id":"02-9f76e0da5645","old":"换主讲","at":"scripts/settlement/ui/LessonPages.gd:227.1","n":1}
+{"id":"02-e970fbe288c1","old":"换学员","at":"scripts/settlement/ui/LessonPages.gd:227.2","n":1}
+{"id":"02-1dbded678c23","old":"选择主讲人","at":"scripts/settlement/ui/LessonPages.gd:230.1","n":1}
+{"id":"02-9001b6ca2a7c","old":"选择学员","at":"scripts/settlement/ui/LessonPages.gd:230.2","n":2}
+{"id":"02-3a0f6036315f","old":"%s　%s %d 级　·　经验 %d","at":"scripts/settlement/ui/LessonPages.gd:239.1","n":1,"params":["%s","%s","%d","%d"]}
+{"id":"02-f7099639c82d","old":"当前时段有安排，选中后可换班次。","at":"scripts/settlement/ui/LessonPages.gd:240.1","n":1}
+{"id":"02-b9eeb34053ac","old":"当前时段有空","at":"scripts/settlement/ui/LessonPages.gd:240.2","n":1}
+{"id":"02-5fded8292005","old":"选择","at":"scripts/settlement/ui/LessonPages.gd:244.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6b91a127c756","old":"回到备课","at":"scripts/settlement/ui/LessonPages.gd:246.1","n":1}
+{"id":"02-6daf115a9137","old":"正在上课","at":"scripts/settlement/ui/LessonPages.gd:253.1","n":1}
+{"id":"02-783528c12c11","old":"已预约","at":"scripts/settlement/ui/LessonPages.gd:253.2","n":1}
+{"id":"02-8376b9c506a9","old":"　　 学员　","at":"scripts/settlement/ui/LessonPages.gd:254.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-275b313a6c91","old":"两人都收工后，打开教学委托复盘课题。从听课次日起，学员可独立完成一班","at":"scripts/settlement/ui/LessonPages.gd:256.1","n":1}
+{"id":"02-128fb6c3439c","old":"工作。","at":"scripts/settlement/ui/LessonPages.gd:256.2","n":1}
+{"id":"02-590b5c3c9f0e","old":"撤下这堂课","at":"scripts/settlement/ui/LessonPages.gd:259.1","n":1}
+{"id":"02-1fefbeb476d4","old":"去教室旁听","at":"scripts/settlement/ui/LessonPages.gd:260.1","n":1}
+{"id":"02-927c994575fc","old":"课堂复盘 %d / %d　·　独立实作 %d / 1","at":"scripts/settlement/ui/LessonPages.gd:266.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-097e2e9fc796","old":" 主讲　／　","at":"scripts/settlement/ui/LessonPages.gd:267.2","n":1}
+{"id":"02-ceede0e01c4e","old":" 学习","at":"scripts/settlement/ui/LessonPages.gd:267.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7ebf14c81174","old":"01　课堂复盘","at":"scripts/settlement/ui/LessonPages.gd:269.1","n":1}
+{"id":"02-a4685716c14d","old":"回到课堂看教具、答两道题。每道题都能重试，退出时保留进度。","at":"scripts/settlement/ui/LessonPages.gd:269.2","n":1}
+{"id":"02-4c41f1c4887a","old":"继续答题","at":"scripts/settlement/ui/LessonPages.gd:271.1","n":1}
+{"id":"02-05df1247bfc1","old":"回教室答题","at":"scripts/settlement/ui/LessonPages.gd:271.2","n":1}
+{"id":"02-043a78973933","old":"已经答完","at":"scripts/settlement/ui/LessonPages.gd:274.1","n":1}
+{"id":"02-9da4cbeb44fc","old":"从","at":"scripts/settlement/ui/LessonPages.gd:275.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0671103f72f5","old":"起独立完成一班，任选","at":"scripts/settlement/ui/LessonPages.gd:275.2","n":1}
+{"id":"02-b9df6d899c03","old":"完成了","at":"scripts/settlement/ui/LessonPages.gd:276.2","n":1}
+{"id":"02-79817cbc2c96","old":"02　独立实作","at":"scripts/settlement/ui/LessonPages.gd:277.1","n":1}
+{"id":"02-2026eff0f5b6","old":"已经完成","at":"scripts/settlement/ui/LessonPages.gd:278.1","n":1}
+{"id":"02-c01caab90fc7","old":"安排实作","at":"scripts/settlement/ui/LessonPages.gd:279.1","n":1}
+{"id":"02-095ec38345bd","old":"结业后学员获得 ","at":"scripts/settlement/ui/LessonPages.gd:281.1","n":1}
+{"id":"02-e216b2c50d34","old":" 经验 +2、信任 +2，主讲人信任 +1。首次完成这门课会把教案收入柜中。信任按每日上限结算。","at":"scripts/settlement/ui/LessonPages.gd:281.2","n":1}
+{"id":"02-8ca79024b54f","old":"同学档案","at":"scripts/settlement/ui/LessonPages.gd:283.1","n":1}
+{"id":"02-837a96bc9fcc","old":"签发结业","at":"scripts/settlement/ui/LessonPages.gd:285.1","n":1}
+{"id":"02-bea5db102d65","old":"营造","at":"scripts/settlement/ui/LessonPages.gd:309.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-9354393c5c13","old":"累计 %d 场成交","at":"scripts/settlement/ui/MarketPages.gd:30.1","n":1,"params":["%d"]}
+{"id":"02-ed9569290a20","old":"　·　声望 %d","at":"scripts/settlement/ui/MarketPages.gd:30.2","n":1,"params":["%d"]}
+{"id":"02-4b4a191508fe","old":"本周采购","at":"scripts/settlement/ui/MarketPages.gd:32.1","n":1}
+{"id":"02-77dcf9210c3b","old":"摊位 %d / %d","at":"scripts/settlement/ui/MarketPages.gd:32.2","n":1,"params":["%d","%d"]}
+{"id":"02-2dc8540033cd","old":"收摊账单","at":"scripts/settlement/ui/MarketPages.gd:32.3","n":1}
+{"id":"02-defbfa00fa0a","old":"经营说明","at":"scripts/settlement/ui/MarketPages.gd:32.4","n":1}
+{"id":"02-e85f94f3fa29","old":"集市在每周第六天开放","at":"scripts/settlement/ui/MarketPages.gd:35.1","n":1}
+{"id":"02-8f77691692cf","old":"先修好露天食堂，收到各班的第一批采购单。开市前备货，14 时到 18 时可以自己看摊或安排同学值班。","at":"scripts/settlement/ui/MarketPages.gd:35.2","n":1}
+{"id":"02-896a82f7d072","old":"去建食堂","at":"scripts/settlement/ui/MarketPages.gd:36.1","n":1}
+{"id":"02-bd54c1206fac","old":"平日订单","at":"scripts/settlement/ui/MarketPages.gd:43.2","n":1}
+{"id":"02-6ce5ccdaa0db","old":"安排值摊","at":"scripts/settlement/ui/MarketPages.gd:46.1","n":1}
+{"id":"02-6eb839f98517","old":"调整值摊","at":"scripts/settlement/ui/MarketPages.gd:46.3","n":1}
+{"id":"02-5273e6b5b97d","old":"快进到 14 时","at":"scripts/settlement/ui/MarketPages.gd:48.1","n":2}
+{"id":"02-4910545b7c67","old":"进入集市","at":"scripts/settlement/ui/MarketPages.gd:49.1","n":1}
+{"id":"02-2f6c57085a38","old":"预览摊位","at":"scripts/settlement/ui/MarketPages.gd:49.2","n":1}
+{"id":"02-54492c1f381e","old":"按现有货品，余下 %d 轮可收入 %d 点","at":"scripts/settlement/ui/MarketPages.gd:53.1","n":1,"params":["%d","%d"]}
+{"id":"02-50c3d196bd08","old":"五轮采购已结束，18 时自动退回余货","at":"scripts/settlement/ui/MarketPages.gd:54.1","n":1}
+{"id":"02-538339e0cfbc","old":"值摊","at":"scripts/settlement/ui/MarketPages.gd:55.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-601a0de79654","old":"没有排值摊班，需要老师亲自接待","at":"scripts/settlement/ui/MarketPages.gd:55.3","n":1}
+{"id":"02-c84f359a9fb0","old":"。优先按首选品成交，同类按总价择优。","at":"scripts/settlement/ui/MarketPages.gd:56.1","n":1}
+{"id":"02-64757450cdee","old":"天气未报，暂按晴天估价。","at":"scripts/settlement/ui/MarketPages.gd:57.1","n":1}
+{"id":"02-7d146d68bb13","old":"去摆货","at":"scripts/settlement/ui/MarketPages.gd:59.1","n":1}
+{"id":"02-0946ac2b289f","old":"首选 ","at":"scripts/settlement/ui/MarketPages.gd:65.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b728b59ebe5f","old":"　·　替代 ","at":"scripts/settlement/ui/MarketPages.gd:65.2","n":1}
+{"id":"02-584444209254","old":"常购 %d 份　·　预算 %s 起","at":"scripts/settlement/ui/MarketPages.gd:66.1","n":1,"params":["%d","%s"]}
+{"id":"02-37ac556de9ee","old":"　·　鲜货需优良以上","at":"scripts/settlement/ui/MarketPages.gd:67.1","n":1}
+{"id":"02-c16dbb26e836","old":"　·　回头客","at":"scripts/settlement/ui/MarketPages.gd:68.1","n":1}
+{"id":"02-19d602ce3034","old":"已收 %d 点","at":"scripts/settlement/ui/MarketPages.gd:75.1","n":1,"params":["%d"]}
+{"id":"02-e5a613c4045e","old":"已过","at":"scripts/settlement/ui/MarketPages.gd:75.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d39bb37aaf59","old":"第 %d 摊   +%d 点","at":"scripts/settlement/ui/MarketPages.gd:78.1","n":1,"params":["%d","%d"]}
+{"id":"02-abba0c32e0be","old":"选货","at":"scripts/settlement/ui/MarketPages.gd:81.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0a6b5b3980d0","old":"每季第 6、13 日开市。商贸、幸福、品质、风雨和定价都会影响实际成交。","at":"scripts/settlement/ui/MarketPages.gd:83.1","n":1}
+{"id":"02-c44ecef82536","old":"摊位已满，可先收回一批货物。","at":"scripts/settlement/ui/MarketPages.gd:90.1","n":1}
+{"id":"02-bf190cd1ce51","old":"上架立即取出库存，每摊最多摆 8 份。预留的粮食不摆摊。想换品种或品质，可先收回。","at":"scripts/settlement/ui/MarketPages.gd:102.1","n":1}
+{"id":"02-48bf04269e83","old":"第 %d 摊","at":"scripts/settlement/ui/MarketPages.gd:106.1","n":2,"params":["%d"]}
+{"id":"02-aa0a8b54017a","old":"果坊成品","at":"scripts/settlement/ui/MarketPages.gd:110.1","n":3}
+{"id":"02-130abe9277d6","old":"    %d 点 / 份","at":"scripts/settlement/ui/MarketPages.gd:112.1","n":1,"params":["%d"]}
+{"id":"02-a45a60c27a0f","old":"收回","at":"scripts/settlement/ui/MarketPages.gd:115.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-9f6fe6cc5a59","old":"　·　空摊","at":"scripts/settlement/ui/MarketPages.gd:117.1","n":1}
+{"id":"02-6e71710e4e6f","old":"可上架田间作物、鲜果和果坊成品。","at":"scripts/settlement/ui/MarketPages.gd:118.1","n":1}
+{"id":"02-467bc6f1cd1e","old":"补货","at":"scripts/settlement/ui/MarketPages.gd:119.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-635b40fad4d8","old":"上架","at":"scripts/settlement/ui/MarketPages.gd:119.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-78f986d5b16d","old":"建成商廊后多出一摊，也有了挡风遮雨的地方。","at":"scripts/settlement/ui/MarketPages.gd:121.1","n":1}
+{"id":"02-23e3e6cd4349","old":"按这批货估算成交","at":"scripts/settlement/ui/MarketPages.gd:122.1","n":1}
+{"id":"02-04ba917df2fc","old":"还没有账单","at":"scripts/settlement/ui/MarketPages.gd:134.1","n":1}
+{"id":"02-d0aeecdd9e1d","old":"每次赶集后，账单会记下各轮采购人、实际售价、退货数量和幸福变化。","at":"scripts/settlement/ui/MarketPages.gd:134.2","n":1}
+{"id":"02-2a99298377fe","old":"‹  较新","at":"scripts/settlement/ui/MarketPages.gd:138.1","n":1}
+{"id":"02-4c252cacb36e","old":"　·　市场声望 %d","at":"scripts/settlement/ui/MarketPages.gd:139.1","n":1,"params":["%d"]}
+{"id":"02-28a70724664c","old":"较早  ›","at":"scripts/settlement/ui/MarketPages.gd:140.1","n":1}
+{"id":"02-3f3093a25c36","old":"还在营业，18 时收摊","at":"scripts/settlement/ui/MarketPages.gd:142.1","n":1}
+{"id":"02-818bbfcf9de1","old":"余货 %d 份送回，幸福 +%d。","at":"scripts/settlement/ui/MarketPages.gd:142.3","n":1,"params":["%d","%d"]}
+{"id":"02-a56b582d362b","old":"售出 %d 份　·　%d 轮成交　·　收入 %d 点","at":"scripts/settlement/ui/MarketPages.gd:143.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-856ee5ba45e0","old":"无人值摊","at":"scripts/settlement/ui/MarketPages.gd:145.1","n":1}
+{"id":"02-424b33fb374e","old":"　·　第 %d 摊","at":"scripts/settlement/ui/MarketPages.gd:148.2","n":1,"params":["%d"]}
+{"id":"02-a1ee2955ee24","old":"声望 %d　·　回头客","at":"scripts/settlement/ui/MarketPages.gd:152.1","n":1,"params":["%d"]}
+{"id":"02-8c7b670fb031","old":"每轮成交积 1 点声望，售出首选品再加 1 点。新加成从下一场开始，已经算进采购单。","at":"scripts/settlement/ui/MarketPages.gd:153.1","n":1}
+{"id":"02-a4599899f57e","old":"已达成","at":"scripts/settlement/ui/MarketPages.gd:159.1","n":1}
+{"id":"02-0b86293d4556","old":"摆摊办法","at":"scripts/settlement/ui/MarketPages.gd:160.1","n":1}
+{"id":"02-f79aa20e574b","old":"备摊","at":"scripts/settlement/ui/MarketPages.gd:162.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cee7b19364e4","old":"每季第 6、13 日下午开市。可提前一周备货。每个摊位装一种同品质货品，18 时退回未售库存。","at":"scripts/settlement/ui/MarketPages.gd:162.2","n":1}
+{"id":"02-54cfbcac9d1f","old":"轮流接待","at":"scripts/settlement/ui/MarketPages.gd:163.1","n":1}
+{"id":"02-d3965bd92d99","old":"14 时开市，每隔 40 分钟一轮，最后一轮在 17 时 20 分。老师在现场点击成交会推进时间。手头有事时，提前给同学排下午值摊班，她能自动接待。","at":"scripts/settlement/ui/MarketPages.gd:163.2","n":1}
+{"id":"02-8943b98bbbda","old":"怎么定价","at":"scripts/settlement/ui/MarketPages.gd:164.1","n":1}

@@ -254,7 +254,7 @@ func _credits() -> void:
 	_open("制作手记","星穗镇  ·  四季篇    v"+str(ProjectSettings.get_setting("application/config/version","")))
 	U.place(panel,0.,.5,68,-301,496,602)
 	U.label(form,"河湾边的第一晚",19,U.IRIS,true)
-	U.wrap(form,"连同熟悉的几条街，老师和同学们来到了一个陌生的世界。收成可以换成小镇点数。至于为什么，或许答案就藏在海岛之间。",16,U.INK)
+	U.wrap(form,"老师与同学来到新世界，守着现成的帐篷与田地，从零搭起小镇。收成可在祭坛换点数，大家学着同住过日子。",16,U.INK)
 	U.label(form,"大家一起完成的小镇",18,U.IRIS,true)
 	U.wrap(form,"原作同人企划与剧情样稿由项目创作者提供。主镇沿用 A 至 E 组交付的场景和建筑。反重力制作了活动室摆件、八门课教具和手账的立体物件。",14)
 	U.wrap(form,"角色与音乐沿用项目素材。四季篇另含八首原创配乐和田间音效，使用说明见项目文档。",14)

@@ -1,0 +1,110 @@
+{"id":"03-f7d214bbd7d3","old":"引水井接入温泉后，已解锁的种子四季都能播种。","at":"scripts/settlement/Colony.gd:15.1","n":1}
+{"id":"03-4affacddc6c7","old":"田框材料","at":"scripts/settlement/Colony.gd:17.3","n":1}
+{"id":"03-780f54f8fef8","old":"每两木一石可增建四畦，够做十二畦。","at":"scripts/settlement/Colony.gd:17.8","n":1}
+{"id":"03-dd2361be8345","old":"打井材料","at":"scripts/settlement/Colony.gd:18.3","n":1}
+{"id":"03-4750c892dac4","old":"打井可缩短浇水时间，也是自动灌溉的第一步。","at":"scripts/settlement/Colony.gd:18.8","n":1}
+{"id":"03-5744abc47e81","old":"岛用泵组","at":"scripts/settlement/Colony.gd:19.3","n":1}
+{"id":"03-78f8326d9c34","old":"本人水利 2 级的同行学生接管，次晨起自动浇八畦。","at":"scripts/settlement/Colony.gd:19.8","n":1}
+{"id":"03-78ec279d0a71","old":"分流阀组","at":"scripts/settlement/Colony.gd:20.3","n":1}
+{"id":"03-17b51e80dd5a","old":"需泵组和同行学生水利 4 级，自动浇十六畦。","at":"scripts/settlement/Colony.gd:20.9","n":1}
+{"id":"03-f3e29403398d","old":"田间补肥","at":"scripts/settlement/Colony.gd:21.3","n":1}
+{"id":"03-1620ade7adad","old":"本地空田施肥，肥力上限为 3。","at":"scripts/settlement/Colony.gd:21.7","n":1}
+{"id":"03-1c874189630e","old":"增加四畦","at":"scripts/settlement/Colony.gd:24.3","n":1}
+{"id":"03-b9edcfc6f02d","old":"凿引水井","at":"scripts/settlement/Colony.gd:25.3","n":1}
+{"id":"03-3411b1d6bd30","old":"接通泵组","at":"scripts/settlement/Colony.gd:26.3","n":1}
+{"id":"03-45b5e06e1602","old":"加装分流阀","at":"scripts/settlement/Colony.gd:27.3","n":1}
+{"id":"03-246939649163","old":"请先登上已签地契的岛。","at":"scripts/settlement/Colony.gd:129.1","n":1}
+{"id":"03-2973a25ec8a5","old":"天色已晚，先回营地休息。","at":"scripts/settlement/Colony.gd:130.1","n":1}
+{"id":"03-046439522483","old":"赶不上熄灯，先去营地休息。","at":"scripts/settlement/Colony.gd:136.1","n":1}
+{"id":"03-0b266dcab558","old":"请留出走回栈桥的时间，还剩 %d 分钟。","at":"scripts/settlement/Colony.gd:137.1","n":1,"params":["%d"]}
+{"id":"03-e2694f2d0b80","old":"船上没有待卸的建材。","at":"scripts/settlement/Colony.gd:149.1","n":1}
+{"id":"03-6fee4de9b25c","old":"已卸到驻点。","at":"scripts/settlement/Colony.gd:155.2","n":1}
+{"id":"03-2f554db0e3da","old":"老师一次只能照料一畦田","at":"scripts/settlement/Colony.gd:166.1","n":2}
+{"id":"03-5fa7d59fbba4","old":"没有这种田间操作。","at":"scripts/settlement/Colony.gd:167.5","n":1}
+{"id":"03-bd5acda40b38","old":"收成有 %d 件，田边只剩 %d 位。先把作物装船。","at":"scripts/settlement/Colony.gd:175.1","n":1,"params":["%d","%d"]}
+{"id":"03-87691ebb3ba2","old":" 已存放在田边","at":"scripts/settlement/Colony.gd:191.2","n":1}
+{"id":"03-74e8296d019a","old":"　·　%d 分钟","at":"scripts/settlement/Colony.gd:194.2","n":3,"params":["%d"]}
+{"id":"03-192c95841f1b","old":"没有这项工程","at":"scripts/settlement/Colony.gd:197.1","n":1}
+{"id":"03-da6646ac7616","old":"这块地已经有十六个田框。","at":"scripts/settlement/Colony.gd:205.1","n":1}
+{"id":"03-ea813bbf673b","old":"已经有一口引水井。","at":"scripts/settlement/Colony.gd:207.3","n":1}
+{"id":"03-73a68b094cfb","old":"请选择本岛井位","at":"scripts/settlement/Colony.gd:209.6","n":1}
+{"id":"03-f5aa009b2e4a","old":"这项设备已经接通。","at":"scripts/settlement/Colony.gd:214.2","n":1}
+{"id":"03-db984180f0b5","old":"先给井接上泵组。","at":"scripts/settlement/Colony.gd:215.2","n":1}
+{"id":"03-1290903fe1b6","old":"先把引水井放在含水层上。","at":"scripts/settlement/Colony.gd:216.2","n":1}
+{"id":"03-095c2f52226e","old":"需要先在镇上建成冶炼房。","at":"scripts/settlement/Colony.gd:217.2","n":1}
+{"id":"03-c22741516bac","old":"每趟只能安排一项学生工程，下次再来吧。","at":"scripts/settlement/Colony.gd:218.1","n":1}
+{"id":"03-9999f1f47618","old":"这项工程需要同行同学水利达到 %d 级。","at":"scripts/settlement/Colony.gd:220.2","n":1,"params":["%d"]}
+{"id":"03-d732e2830089","old":"还差 %d 点。","at":"scripts/settlement/Colony.gd:221.1","n":1,"params":["%d"]}
+{"id":"03-f89c3db4caa7","old":"驻点还缺 ","at":"scripts/settlement/Colony.gd:226.1","n":1}
+{"id":"03-52588e11c2e6","old":"。预约时可以选择带货。","at":"scripts/settlement/Colony.gd:226.2","n":1}
+{"id":"03-634546b12ad2","old":"已完成","at":"scripts/settlement/Colony.gd:242.1","n":1}
+{"id":"03-e449155cb6f4","old":"　·　%d 个预定位置有物件，田框已收好。","at":"scripts/settlement/Colony.gd:254.1","n":1,"params":["%d"]}
+{"id":"03-68b56f6d2046","old":"接好了","at":"scripts/settlement/Colony.gd:262.1","n":1}
+{"id":"03-2727bc2c476d","old":"泵组","at":"scripts/settlement/Colony.gd:262.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-79017613382e","old":"阀组","at":"scripts/settlement/Colony.gd:262.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-aa6d4316c6c4","old":"，次日起自动浇水。","at":"scripts/settlement/Colony.gd:262.4","n":1}
+{"id":"03-6dab66851603","old":"这是分岛仓预留的工地，请在建设簿立项。","at":"scripts/settlement/Colony.gd:268.2","n":1}
+{"id":"03-4c3e42c3842e","old":"收完这一茬再搬动田框。","at":"scripts/settlement/Colony.gd:269.2","n":1}
+{"id":"03-a1b3c99999b8","old":"没有这个物件。","at":"scripts/settlement/Colony.gd:270.1","n":1}
+{"id":"03-a4c48dcca174","old":"选择一种装饰。","at":"scripts/settlement/Colony.gd:280.1","n":1}
+{"id":"03-4523529092e4","old":"无法替换物件类型。","at":"scripts/settlement/Colony.gd:286.1","n":1}
+{"id":"03-1f79510edd96","old":"请在本岛范围内选址。","at":"scripts/settlement/Colony.gd:287.3","n":1}
+{"id":"03-98d742e8fbc7","old":"还差 %d 点","at":"scripts/settlement/Colony.gd:292.1","n":1,"params":["%d"]}
+{"id":"03-74141fa16b0e","old":"已安放","at":"scripts/settlement/Colony.gd:305.2","n":1}
+{"id":"03-032ce3131f57","old":"已经在收纳箱里。","at":"scripts/settlement/Colony.gd:311.1","n":1}
+{"id":"03-2ce108176f7b","old":"，集货和补给暂停，库存保留。","at":"scripts/settlement/Colony.gd:322.2","n":1}
+{"id":"03-f65a9b0f6db2","old":"，自动灌溉暂停，泵组留在井里。","at":"scripts/settlement/Colony.gd:323.2","n":1}
+{"id":"03-e2915d4632c5","old":"收好","at":"scripts/settlement/Colony.gd:324.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2fabf89e1d25","old":"有 %d 畦缺水，今天暂停生长。","at":"scripts/settlement/Colony.gd:364.1","n":1,"params":["%d"]}
+{"id":"03-dbf0a8d4149a","old":"陌生的山谷","at":"scripts/settlement/Commissions.gd:5.1","n":1}
+{"id":"03-4c60c9d0fedf","old":"读完或略过序章，收一畦小麦。","at":"scripts/settlement/Commissions.gd:5.2","n":1}
+{"id":"03-73a4efe35970","old":"第一桌饭","at":"scripts/settlement/Commissions.gd:6.1","n":1}
+{"id":"03-62c48268a530","old":"把收成放上镇心祭坛，修食堂，再留两份粮做饭。","at":"scripts/settlement/Commissions.gd:6.2","n":1}
+{"id":"03-5b9ff3f46482","old":"北路尽头","at":"scripts/settlement/Commissions.gd:7.1","n":1}
+{"id":"03-74489b772462","old":"建引水井，在北原选一块荒地并派人施工。","at":"scripts/settlement/Commissions.gd:7.2","n":1}
+{"id":"03-76878c7a85ac","old":"谁来接班","at":"scripts/settlement/Commissions.gd:8.1","n":1}
+{"id":"03-d70341d7f7f8","old":"由同学收割和播种。考取驾照，或两人接力收播同一批四畦。","at":"scripts/settlement/Commissions.gd:8.2","n":1}
+{"id":"03-49acceb1e01e","old":"离岸的第一天","at":"scripts/settlement/Commissions.gd:9.1","n":1}
+{"id":"03-3dfee4ef96bc","old":"修复码头，带同伴完成一次近海工程并回家。","at":"scripts/settlement/Commissions.gd:9.2","n":1}
+{"id":"03-696c212bd8be","old":"灶热仓满的日子","at":"scripts/settlement/Commissions.gd:10.1","n":1}
+{"id":"03-558fc6a54f1c","old":"完成一项公共委托，建好食堂、井、温室、磨坊和谷仓。","at":"scripts/settlement/Commissions.gd:10.2","n":1}
+{"id":"03-f1bf9128a711","old":"第一届丰收祭","at":"scripts/settlement/Commissions.gd:11.1","n":1}
+{"id":"03-3b80f6167e17","old":"建设 72、幸福 75，建成星穗会堂。","at":"scripts/settlement/Commissions.gd:11.2","n":1}
+{"id":"03-511aaea8d99a","old":"第二个家","at":"scripts/settlement/Commissions.gd:12.1","n":2}
+{"id":"03-fff7e2b37078","old":"建分岛仓，从那里带回两次货物。","at":"scripts/settlement/Commissions.gd:12.2","n":1}
+{"id":"03-0a37131025ae","old":"正式建镇","at":"scripts/settlement/Commissions.gd:13.1","n":1}
+{"id":"03-08950ab526a1","old":"让全员有家、有去处，食堂和井连续保障三晚。","at":"scripts/settlement/Commissions.gd:13.2","n":1}
+{"id":"03-1034b2c54140","old":"今天谁浇田","at":"scripts/settlement/Commissions.gd:16.2","n":1}
+{"id":"03-4004c8568ef2","old":"老师和同学在同一天都浇过水。","at":"scripts/settlement/Commissions.gd:16.3","n":1}
+{"id":"03-11bc65c4a99a","old":"第一车矿","at":"scripts/settlement/Commissions.gd:17.2","n":2}
+{"id":"03-1f62a0a397d6","old":"从铜矿带回第一车矿石。","at":"scripts/settlement/Commissions.gd:17.3","n":1}
+{"id":"03-5da5754d07d0","old":"第一炉锭","at":"scripts/settlement/Commissions.gd:18.2","n":1}
+{"id":"03-44886422a88e","old":"在冶炼房炼出第一批铜锭。","at":"scripts/settlement/Commissions.gd:18.3","n":1}
+{"id":"03-97e233680f57","old":"清晨的四畦","at":"scripts/settlement/Commissions.gd:19.2","n":2}
+{"id":"03-5af0c0a2a470","old":"让喷头在清晨实际浇到田。","at":"scripts/settlement/Commissions.gd:19.3","n":1}
+{"id":"03-3256108766e9","old":"轮到我了","at":"scripts/settlement/Commissions.gd:20.2","n":1}
+{"id":"03-3383460483c6","old":"持证同学完成第一班机耕。","at":"scripts/settlement/Commissions.gd:20.3","n":1}
+{"id":"03-09eaa7dd294f","old":"集市开张","at":"scripts/settlement/Commissions.gd:21.2","n":1}
+{"id":"03-b40ddcd99fcf","old":"在集市完成第一笔交易。","at":"scripts/settlement/Commissions.gd:21.3","n":1}
+{"id":"03-9c105c661423","old":"一起教一堂课","at":"scripts/settlement/Commissions.gd:22.2","n":1}
+{"id":"03-43ec91ab82c5","old":"让 4 级学生同班带教另一名同学。","at":"scripts/settlement/Commissions.gd:22.3","n":1}
+{"id":"03-ba886668cb76","old":"第一份配菜","at":"scripts/settlement/Commissions.gd:25.2","n":1}
+{"id":"03-a195c830a95a","old":"给爱丽丝留 2 份胡萝卜。已经用掉了也可以交 2 份小麦。","at":"scripts/settlement/Commissions.gd:25.3","n":1}
+{"id":"03-87751888872b","old":"在教室门口，爱丽丝把第一份配菜单郑重收入了冒险日志。","at":"scripts/settlement/Commissions.gd:25.5","n":1}
+{"id":"03-18238baca69b","old":"一起看新芽","at":"scripts/settlement/Commissions.gd:26.2","n":1}
+{"id":"03-aca8c8738945","old":"安排提出人在农田护理或手浇四畦。","at":"scripts/settlement/Commissions.gd:26.3","n":1}
+{"id":"03-587e28c48d8e","old":"今天学会了分辨新芽上的露水和浇过的水珠。","at":"scripts/settlement/Commissions.gd:26.4","n":1}
+{"id":"03-9795bc36eb71","old":"放学后","at":"scripts/settlement/Commissions.gd:27.2","n":2}
+{"id":"03-07a8ffe9963a","old":"给提出人安排一个休息的下午，14 点到 18 点一起去教室聊聊。","at":"scripts/settlement/Commissions.gd:27.3","n":1}
+{"id":"03-65da45d3f490","old":"下课的铃声响了。我们说好，偶尔也要有一个空白的下午。","at":"scripts/settlement/Commissions.gd:27.4","n":1}
+{"id":"03-1d41051d7f43","old":"修一条去港口的路","at":"scripts/settlement/Commissions.gd:28.2","n":1}
+{"id":"03-5829360bbf46","old":"备好木料和麦子，送交后再派 1 人班施工。","at":"scripts/settlement/Commissions.gd:28.3","n":1}
+{"id":"03-7ad8e00f22cd","old":"河堤小路一直铺到码头，踩上去稳当，连水声都显得近了。","at":"scripts/settlement/Commissions.gd:28.6","n":1}
+{"id":"03-7ec0c9ea0f7d","old":"校园餐会","at":"scripts/settlement/Commissions.gd:29.2","n":1}
+{"id":"03-36d7ac990104","old":"带上四个面包和当季蔬菜，给轮值同学送午餐。","at":"scripts/settlement/Commissions.gd:29.3","n":1}
+{"id":"03-14cf10f089a9","old":"烤箱边多了一张便当食谱。下次出航可以轻松些了。","at":"scripts/settlement/Commissions.gd:29.5","n":1}
+{"id":"03-a23946ca9014","old":"在岛上留下路标","at":"scripts/settlement/Commissions.gd:30.2","n":1}
+{"id":"03-643dce7edd65","old":"预约航次时装上木石，靠岸后请同行学生修复岸边。","at":"scripts/settlement/Commissions.gd:30.3","n":1}
+{"id":"03-50df12104935","old":"小船再也不会认错落脚点。岛仓的集货速度翻倍。","at":"scripts/settlement/Commissions.gd:30.6","n":1}
+{"id":"03-daac72a243bf","old":"将面包和木石带往修好设施的岛，交付后可立项分岛仓。","at":"scripts/settlement/Commissions.gd:31.3","n":1}
+{"id":"03-aab54d9357c8","old":"海对岸也有了我们可以落笔签字的一块地。","at":"scripts/settlement/Commissions.gd:31.7","n":1}

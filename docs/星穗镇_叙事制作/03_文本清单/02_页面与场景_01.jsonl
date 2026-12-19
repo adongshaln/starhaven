@@ -1,0 +1,110 @@
+{"id":"02-072978e892a4","old":"点数净变化","at":"scripts/settlement/ui/Accounts.gd:9.1","n":1}
+{"id":"02-0f7f42ccccb8","old":"收成","at":"scripts/settlement/ui/Accounts.gd:9.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f069c05d4796","old":"幸福度","at":"scripts/settlement/ui/Accounts.gd:9.3","n":2}
+{"id":"02-83bc55db9aa4","old":"漏浇","at":"scripts/settlement/ui/Accounts.gd:9.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-33fc6e62d9ab","old":"点","at":"scripts/settlement/ui/Accounts.gd:10.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d73e69673d0a","old":"份","at":"scripts/settlement/ui/Accounts.gd:10.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4ebf155f392d","old":"畦","at":"scripts/settlement/ui/Accounts.gd:10.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c48685efaeea","old":"小镇账本","at":"scripts/settlement/ui/Accounts.gd:30.1","n":1}
+{"id":"02-b623611bdfca","old":"现有 %d 点","at":"scripts/settlement/ui/Accounts.gd:30.2","n":2,"params":["%d"]}
+{"id":"02-1aaf238a86c0","old":"今日","at":"scripts/settlement/ui/Accounts.gd:32.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6c1c82dfea83","old":"往日","at":"scripts/settlement/ui/Accounts.gd:32.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c42a4512489d","old":"数值影响","at":"scripts/settlement/ui/Accounts.gd:32.3","n":1}
+{"id":"02-e88cb7450892","old":"个人工作记录","at":"scripts/settlement/ui/Accounts.gd:37.1","n":1}
+{"id":"02-c94b47250995","old":"前往祭坛","at":"scripts/settlement/ui/Accounts.gd:38.1","n":4}
+{"id":"02-b1696c04f995","old":"今日净变化","at":"scripts/settlement/ui/Accounts.gd:62.2","n":1}
+{"id":"02-36c5d7a2b5a1","old":"%+d 点","at":"scripts/settlement/ui/Accounts.gd:62.3","n":1,"params":["%+d"]}
+{"id":"02-efe11f1a2ea9","old":"新收成","at":"scripts/settlement/ui/Accounts.gd:63.2","n":1}
+{"id":"02-f0f62ceb3e4c","old":"%d 份","at":"scripts/settlement/ui/Accounts.gd:63.3","n":5,"params":["%d"]}
+{"id":"02-fc9218b7b8dc","old":"晚餐","at":"scripts/settlement/ui/Accounts.gd:64.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-be7975cff7b9","old":"%d / %d 锅","at":"scripts/settlement/ui/Accounts.gd:64.3","n":1,"params":["%d","%d"]}
+{"id":"02-7cc9ee845650","old":"点数收支","at":"scripts/settlement/ui/Accounts.gd:67.1","n":1}
+{"id":"02-b0ae969b48f7","old":"早晨结余","at":"scripts/settlement/ui/Accounts.gd:68.1","n":1}
+{"id":"02-1ea6e57e78d5","old":"祭坛收入","at":"scripts/settlement/ui/Accounts.gd:69.1","n":1}
+{"id":"02-0ccd89bd5c18","old":"集市与商廊","at":"scripts/settlement/ui/Accounts.gd:70.1","n":1}
+{"id":"02-4d339edbc53e","old":"退还点数","at":"scripts/settlement/ui/Accounts.gd:71.1","n":1}
+{"id":"02-771c4469ea79","old":"种子支出","at":"scripts/settlement/ui/Accounts.gd:72.1","n":1}
+{"id":"02-ea1d07bb2d80","old":"建造与作业","at":"scripts/settlement/ui/Accounts.gd:73.1","n":1}
+{"id":"02-e1b0507fd929","old":"预扣与其他变动","at":"scripts/settlement/ui/Accounts.gd:75.1","n":1}
+{"id":"02-a7402a519920","old":"目前结余","at":"scripts/settlement/ui/Accounts.gd:77.1","n":1}
+{"id":"02-4ac95d62b7da","old":"农田用水","at":"scripts/settlement/ui/Accounts.gd:79.1","n":1}
+{"id":"02-ae81a4b77a50","old":"老师手浇","at":"scripts/settlement/ui/Accounts.gd:80.1","n":1}
+{"id":"02-895425d5bfb7","old":"%d 畦","at":"scripts/settlement/ui/Accounts.gd:80.2","n":8,"params":["%d"]}
+{"id":"02-3d98fc3096f8","old":"同学手浇","at":"scripts/settlement/ui/Accounts.gd:81.1","n":1}
+{"id":"02-9277f5779a9a","old":"清晨降雨","at":"scripts/settlement/ui/Accounts.gd:82.1","n":1}
+{"id":"02-88bacb996c2b","old":"设备覆盖","at":"scripts/settlement/ui/Accounts.gd:83.1","n":1}
+{"id":"02-6bad1a82d857","old":"老师下田","at":"scripts/settlement/ui/Accounts.gd:84.1","n":1}
+{"id":"02-db026e53fa8b","old":"%d 分钟","at":"scripts/settlement/ui/Accounts.gd:84.2","n":2,"params":["%d"]}
+{"id":"02-12b8478ecc76","old":"今日出勤","at":"scripts/settlement/ui/Accounts.gd:85.1","n":1}
+{"id":"02-cfb234628f86","old":"%d / %d 人","at":"scripts/settlement/ui/Accounts.gd:85.2","n":1,"params":["%d","%d"]}
+{"id":"02-af8dd3dce1ec","old":"仓库","at":"scripts/settlement/ui/Accounts.gd:87.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-4a088506f694","old":"%d / %d 份","at":"scripts/settlement/ui/Accounts.gd:87.2","n":1,"params":["%d","%d"]}
+{"id":"02-1dd5b661d8eb","old":"商廊订单　+%d 点　·　查看出货记录","at":"scripts/settlement/ui/Accounts.gd:88.2","n":1,"params":["%d"]}
+{"id":"02-21dc3f2fc36f","old":"集市收入　+%d 点　·　查看账单","at":"scripts/settlement/ui/Accounts.gd:89.1","n":1,"params":["%d"]}
+{"id":"02-08ddd036b495","old":"果园  ·  摘果 %d 份","at":"scripts/settlement/ui/Accounts.gd:91.1","n":1,"params":["%d"]}
+{"id":"02-7dbeba159c2b","old":"手浇 %d 株　雨水 %d 株　根滴管 %d 株","at":"scripts/settlement/ui/Accounts.gd:91.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-f068dbd35102","old":"今日入仓　","at":"scripts/settlement/ui/Accounts.gd:92.1","n":1}
+{"id":"02-d654a126eb01","old":"镇上记事　","at":"scripts/settlement/ui/Accounts.gd:93.1","n":1}
+{"id":"02-5019723e335b","old":"需要留意","at":"scripts/settlement/ui/Accounts.gd:95.1","n":1}
+{"id":"02-658ccb3ba78a","old":"午夜结账后，今天的记录会收进「往日」。","at":"scripts/settlement/ui/Accounts.gd:97.1","n":1}
+{"id":"02-2e2bb965feee","old":"还在第一天","at":"scripts/settlement/ui/Accounts.gd:101.1","n":1}
+{"id":"02-33ee0cadd098","old":"明天清晨起，就能在这里逐日查看收成、用水、点数和幸福度。","at":"scripts/settlement/ui/Accounts.gd:101.2","n":1}
+{"id":"02-aa8b151015e0","old":"‹  前七天","at":"scripts/settlement/ui/Accounts.gd:116.1","n":1}
+{"id":"02-81ac198ad4e4","old":"后七天  ›","at":"scripts/settlement/ui/Accounts.gd:122.1","n":1}
+{"id":"02-1bf7f06d7b30","old":"%s %d 日","at":"scripts/settlement/ui/Accounts.gd:168.1","n":1,"params":["%s","%d"]}
+{"id":"02-00d4953afb0b","old":"结余 %d 点　净变化 %+d","at":"scripts/settlement/ui/Accounts.gd:205.1","n":1,"params":["%d","%+d"]}
+{"id":"02-8bbe50277eeb","old":"幸福 %d","at":"scripts/settlement/ui/Accounts.gd:206.1","n":1,"params":["%d"]}
+{"id":"02-5a6776eeea5c","old":"收成 %d 份　手浇 %d 畦　喷灌 %d 畦　雨水 %d 畦　漏浇 %d 畦","at":"scripts/settlement/ui/Accounts.gd:207.1","n":1,"params":["%d","%d","%d","%d","%d"]}
+{"id":"02-c9503519dc8e","old":"清晨达到，今日祭坛加价 10%","at":"scripts/settlement/ui/Accounts.gd:228.1","n":1}
+{"id":"02-a7fd1b69ad12","old":"集市顾客多要一份","at":"scripts/settlement/ui/Accounts.gd:228.2","n":1}
+{"id":"02-1e085c34c237","old":"达到会堂的幸福要求","at":"scripts/settlement/ui/Accounts.gd:228.3","n":1}
+{"id":"02-3616f7d05c46","old":"可选特别庆典","at":"scripts/settlement/ui/Accounts.gd:228.4","n":1}
+{"id":"02-8c8a00c15b91","old":"建设值","at":"scripts/settlement/ui/Accounts.gd:229.2","n":1}
+{"id":"02-7ea4ce2670f4","old":"达到引水井的建设要求","at":"scripts/settlement/ui/Accounts.gd:230.1","n":1}
+{"id":"02-edfdefbf0206","old":"同时接两项公共工程","at":"scripts/settlement/ui/Accounts.gd:230.2","n":1}
+{"id":"02-3312e47f7a83","old":"达到会堂的建设要求","at":"scripts/settlement/ui/Accounts.gd:230.3","n":1}
+{"id":"02-cfd8db08e5a3","old":"今日祭坛","at":"scripts/settlement/ui/Accounts.gd:231.1","n":1}
+{"id":"02-88528a096fa6","old":"已享受幸福加成。","at":"scripts/settlement/ui/Accounts.gd:231.2","n":1}
+{"id":"02-c7bf8d706374","old":"未享受幸福加成。","at":"scripts/settlement/ui/Accounts.gd:231.3","n":1}
+{"id":"02-eb3d45cd960f","old":"幸福按清晨结算。核心建筑首次建成才增加建设值，搬迁会保留进度。","at":"scripts/settlement/ui/Accounts.gd:231.4","n":1}
+{"id":"02-66f13d23b66e","old":"出勤 %d / %d 人　·　备餐 %d / %d 锅","at":"scripts/settlement/ui/Accounts.gd:232.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-38bad5646f6e","old":"每四人一锅。建造和扩建宿舍能提高出勤上限。出海的同学已经带了口粮。","at":"scripts/settlement/ui/Accounts.gd:232.2","n":1}
+{"id":"02-fbf074414106","old":"备晚餐","at":"scripts/settlement/ui/Accounts.gd:233.1","n":1}
+{"id":"02-cef38d2d4d08","old":"工作负荷","at":"scripts/settlement/ui/Accounts.gd:234.1","n":1}
+{"id":"02-f12c5071dc0e","old":"心情降到 40 或压力升到 60 就会预警。轮休、吃饭和聚会都能帮助恢复。","at":"scripts/settlement/ui/Accounts.gd:234.2","n":1}
+{"id":"02-4ba5ea6b3e50","old":"看班表","at":"scripts/settlement/ui/Accounts.gd:235.1","n":3}
+{"id":"02-81a259fcf88d","old":"仓库　%d / %d 份","at":"scripts/settlement/ui/Accounts.gd:236.1","n":1,"params":["%d","%d"]}
+{"id":"02-ccb9eaefc85d","old":"满仓时自动收成留在田里。手动收获可用应急箱，记得及时清仓。","at":"scripts/settlement/ui/Accounts.gd:236.2","n":1}
+{"id":"02-32521f50cb9c","old":"看库存","at":"scripts/settlement/ui/Accounts.gd:237.1","n":1}
+{"id":"02-b4ac252803bb","old":"达到","at":"scripts/settlement/ui/Accounts.gd:252.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-79445e4ef0d6","old":"差 ","at":"scripts/settlement/ui/Accounts.gd:252.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8bdc11dff427","old":"河湾相册","at":"scripts/settlement/ui/AlbumPages.gd:21.1","n":2}
+{"id":"02-f76dfe07b820","old":"%d 张　·　本机照片","at":"scripts/settlement/ui/AlbumPages.gd:21.2","n":1,"params":["%d"]}
+{"id":"02-2fe0442b2b56","old":"所有小镇","at":"scripts/settlement/ui/AlbumPages.gd:22.1","n":1}
+{"id":"02-3a5f1a5ee185","old":"同一片群岛","at":"scripts/settlement/ui/AlbumPages.gd:23.1","n":1}
+{"id":"02-aaf752953cc0","old":"上一页","at":"scripts/settlement/ui/AlbumPages.gd:41.1","n":3}
+{"id":"02-c78a02c166b5","old":"下一页","at":"scripts/settlement/ui/AlbumPages.gd:43.1","n":3}
+{"id":"02-43afa8a6a292","old":"还没有留下照片","at":"scripts/settlement/ui/AlbumPages.gd:45.1","n":1}
+{"id":"02-43097aa611bb","old":"在河湾或北原按 P 取景。持证同学完成第一班机耕、两位同学成为正式搭档后，也可以在实习簿里拍照。","at":"scripts/settlement/ui/AlbumPages.gd:45.2","n":1}
+{"id":"02-e5d5851db1e8","old":"照片目录","at":"scripts/settlement/ui/AlbumPages.gd:46.1","n":2}
+{"id":"02-cf8e43ccd3bb","old":"实作留影","at":"scripts/settlement/ui/AlbumPages.gd:47.1","n":2}
+{"id":"02-4adc918f6909","old":"就地取景","at":"scripts/settlement/ui/AlbumPages.gd:48.1","n":1}
+{"id":"02-c84fd46971df","old":"无法打开本地照片目录。","at":"scripts/settlement/ui/AlbumPages.gd:54.1","n":1}
+{"id":"02-fc0f0d9123f7","old":"文件不可用","at":"scripts/settlement/ui/AlbumPages.gd:64.1","n":1}
+{"id":"02-c3f8da3c3595","old":"上一张","at":"scripts/settlement/ui/AlbumPages.gd:75.1","n":1}
+{"id":"02-e7896a334128","old":"下一张","at":"scripts/settlement/ui/AlbumPages.gd:77.1","n":1}
+{"id":"02-b365c086c428","old":"晨起喷灌","at":"scripts/settlement/ui/Almanac.gd:13.1","n":1}
+{"id":"02-c65f668b081f","old":"上午开工","at":"scripts/settlement/ui/Almanac.gd:13.2","n":1}
+{"id":"02-a23c9a460579","old":"午间交班","at":"scripts/settlement/ui/Almanac.gd:13.3","n":1}
+{"id":"02-1985102f8761","old":"下午开工","at":"scripts/settlement/ui/Almanac.gd:13.4","n":1}
+{"id":"02-e4b4dbc886ba","old":"收工查水","at":"scripts/settlement/ui/Almanac.gd:13.5","n":1}
+{"id":"02-4419effc706e","old":"晚餐结算","at":"scripts/settlement/ui/Almanac.gd:13.6","n":1}
+{"id":"02-30b443ae61bc","old":"群岛历","at":"scripts/settlement/ui/Almanac.gd:43.1","n":1}
+{"id":"02-9eb141da8492","old":"季","at":"scripts/settlement/ui/Almanac.gd:45.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-2fde492667b8","old":"第 %d 年　%s季","at":"scripts/settlement/ui/Almanac.gd:48.1","n":1,"params":["%d","%s"]}
+{"id":"02-9000534119f5","old":"天气预报到 ","at":"scripts/settlement/ui/Almanac.gd:49.1","n":1}
+{"id":"02-7cd4dd3fbfb9","old":"河湾集市","at":"scripts/settlement/ui/Almanac.gd:50.1","n":8}
+{"id":"02-2cfd8e407b24","old":"筹备展品　%d / 3","at":"scripts/settlement/ui/Almanac.gd:52.1","n":1,"params":["%d"]}
+{"id":"02-b17d0ca42ffd","old":"前往会场","at":"scripts/settlement/ui/Almanac.gd:53.1","n":2}
+{"id":"02-fdad0a0027ea","old":"查看回顾","at":"scripts/settlement/ui/Almanac.gd:53.2","n":2}
+{"id":"02-18d9a7328187","old":"四季收藏","at":"scripts/settlement/ui/Almanac.gd:55.1","n":2}

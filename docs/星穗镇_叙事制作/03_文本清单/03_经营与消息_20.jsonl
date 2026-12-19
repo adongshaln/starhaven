@@ -1,0 +1,110 @@
+{"id":"03-17493b1eabc2","old":"找不到这条小径","at":"scripts/settlement/Seaways.gd:87.1","n":1}
+{"id":"03-7807118704c7","old":"采过的物资还需要 %d 天恢复","at":"scripts/settlement/Seaways.gd:90.1","n":1,"params":["%d"]}
+{"id":"03-01078d8dc851","old":"请在清晨到晚上 22:00 之间勘察。可以在营地等待天亮。","at":"scripts/settlement/Seaways.gd:92.1","n":1}
+{"id":"03-5cd3062ef559","old":"返航前仅余 %d 分钟，请留足回码头的时间。","at":"scripts/settlement/Seaways.gd:93.1","n":1,"params":["%d"]}
+{"id":"03-f1902a329d96","old":"同行同学需要休养，先返回码头。","at":"scripts/settlement/Seaways.gd:94.1","n":1}
+{"id":"03-3eb94b138a8b","old":"还缺 %d 个船舱空位","at":"scripts/settlement/Seaways.gd:95.1","n":1,"params":["%d"]}
+{"id":"03-eaa6a00821f3","old":"往返 %d 分钟　·　%s ×%d","at":"scripts/settlement/Seaways.gd:97.2","n":1,"params":["%d","%s","%d"]}
+{"id":"03-4ab7c3cfea69","old":"船舱余量发生变化","at":"scripts/settlement/Seaways.gd:105.1","n":1}
+{"id":"03-a820dcd80a80","old":"，已装船。","at":"scripts/settlement/Seaways.gd:113.2","n":1}
+{"id":"03-d75363795b24","old":"河湾北坡","at":"scripts/settlement/SiteBoard.gd:14.2","n":1}
+{"id":"03-0439cd533b28","old":"风车坡","at":"scripts/settlement/SiteBoard.gd:15.2","n":1}
+{"id":"03-620aa5df97ca","old":"营地南坪","at":"scripts/settlement/SiteBoard.gd:16.2","n":1}
+{"id":"03-63216246b425","old":"东岸上游","at":"scripts/settlement/SiteBoard.gd:17.2","n":1}
+{"id":"03-37caa990ee30","old":"东岸下游","at":"scripts/settlement/SiteBoard.gd:18.2","n":1}
+{"id":"03-97ff3b23e47c","old":"石板铺装，需预制田框","at":"scripts/settlement/SiteBoard.gd:292.1","n":1}
+{"id":"03-d417af928b8b","old":"地基已加固，需预制田框","at":"scripts/settlement/SiteBoard.gd:293.1","n":1}
+{"id":"03-0d15fbb403f4","old":"星穗祭坛是镇心，不能移动或拆除。","at":"scripts/settlement/SiteBoard.gd:364.3","n":1}
+{"id":"03-afa1f5de8f16","old":"整座需落在同一片已开垦的","at":"scripts/settlement/SiteBoard.gd:385.1","n":1}
+{"id":"03-6ddeb4217f1d","old":"公田预留地","at":"scripts/settlement/SiteBoard.gd:386.2","n":1}
+{"id":"03-83ec9cad2abf","old":"占用 · ","at":"scripts/settlement/SiteBoard.gd:388.1","n":1}
+{"id":"03-fc80de3f0ae0","old":"已有铺装","at":"scripts/settlement/SiteBoard.gd:389.3","n":1}
+{"id":"03-17230190a01f","old":"泊位需要水面","at":"scripts/settlement/SiteBoard.gd:390.2","n":1}
+{"id":"03-194a4e44b0e0","old":"井心没有淡水含水层","at":"scripts/settlement/SiteBoard.gd:392.2","n":1}
+{"id":"03-1ccf8a02ca52","old":"果树根系须在同一块已开垦田区内","at":"scripts/settlement/SiteBoard.gd:394.1","n":1}
+{"id":"03-465d78c20076","old":"果树需要露土，先移走铺装","at":"scripts/settlement/SiteBoard.gd:396.1","n":1}
+{"id":"03-b83179fc703b","old":"根系需要天然土层","at":"scripts/settlement/SiteBoard.gd:398.1","n":1}
+{"id":"03-a78b0ee0e6db","old":"承载 %d 级，需要 %d 级","at":"scripts/settlement/SiteBoard.gd:402.1","n":1,"params":["%d","%d"]}
+{"id":"03-392f0fde3e63","old":"高差 %d 厘米，邻差 %d 厘米。请改选平整地面。","at":"scripts/settlement/SiteBoard.gd:415.1","n":1,"params":["%d","%d"]}
+{"id":"03-dada3f357149","old":"矿车站须靠近东岸矿道入口。","at":"scripts/settlement/SiteBoard.gd:417.1","n":1}
+{"id":"03-4b830fb007e5","old":"河桥需要东西方向跨过河道。","at":"scripts/settlement/SiteBoard.gd:418.2","n":1}
+{"id":"03-81b8cdd9bf03","old":"风叶旋转空间不足。","at":"scripts/settlement/SiteBoard.gd:431.1","n":1}
+{"id":"03-2dcdb3e7574f","old":"设施","at":"scripts/settlement/SiteInventory.gd:9.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-8bccc2e19b35","old":"农田","at":"scripts/settlement/SiteInventory.gd:9.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-34ea94c86235","old":"铺装","at":"scripts/settlement/SiteInventory.gd:9.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a5043432c769","old":"装饰","at":"scripts/settlement/SiteInventory.gd:9.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-e2c5d0fa4c8b","old":"果树","at":"scripts/settlement/SiteInventory.gd:9.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f72c5d48c9d2","old":"露地田畦","at":"scripts/settlement/SiteInventory.gd:19.2","n":1}
+{"id":"03-5d293b150336","old":"这里没有可整理的物件。","at":"scripts/settlement/SiteInventory.gd:104.1","n":1}
+{"id":"03-58ef46f481d8","old":"同一物件只需选一次。","at":"scripts/settlement/SiteInventory.gd:106.1","n":1}
+{"id":"03-865d14511874","old":"祭坛是固定的镇心。","at":"scripts/settlement/SiteInventory.gd:108.2","n":1}
+{"id":"03-f557f777bef1","old":"位置发生变化，请重新选择。","at":"scripts/settlement/SiteInventory.gd:109.1","n":1}
+{"id":"03-9f5f80d87c39","old":"现场有变化，请重新核对。","at":"scripts/settlement/SiteInventory.gd:124.3","n":1}
+{"id":"03-da6497c55691","old":"北原南门是设施带，田框放在已开垦的田区。","at":"scripts/settlement/SoilLedger.gd:46.1","n":1}
+{"id":"03-3fd7da6e8729","old":"请先开垦这片土地。","at":"scripts/settlement/SoilLedger.gd:47.1","n":1}
+{"id":"03-0dc54ed393e0","old":"一畦不能横跨两个田区。","at":"scripts/settlement/SoilLedger.gd:49.1","n":1}
+{"id":"03-934839ccb265","old":"田区已满 · %d / %d 畦。先收起一个田框。","at":"scripts/settlement/SoilLedger.gd:61.1","n":1,"params":["%d","%d"]}
+{"id":"03-2e23511215a2","old":"田框名额已用完，先收起一畦。","at":"scripts/settlement/SoilLedger.gd:70.1","n":1}
+{"id":"03-e42ca3deadf2","old":"灯下四拍","at":"scripts/settlement/Soundscape.gd:6.2","n":1}
+{"id":"03-81bb2e571c8d","old":"窗边的余音","at":"scripts/settlement/Soundscape.gd:6.4","n":1}
+{"id":"03-7fffa9c9f76a","old":"航标以南","at":"scripts/settlement/Soundscape.gd:6.6","n":1}
+{"id":"03-521a48b45b55","old":"栗子熟了","at":"scripts/settlement/Soundscape.gd:6.8","n":1}
+{"id":"03-323378814ba9","old":"野花的小径","at":"scripts/settlement/Soundscape.gd:6.10","n":1}
+{"id":"03-b87b011b5388","old":"霜花落在窗上","at":"scripts/settlement/Soundscape.gd:7.2","n":1}
+{"id":"03-a5a3dde686f1","old":"沿河点灯","at":"scripts/settlement/Soundscape.gd:7.4","n":1}
+{"id":"03-6998d9fcd9d1","old":"地下的回声","at":"scripts/settlement/Soundscape.gd:7.6","n":1}
+{"id":"03-1bb4f57ad2aa","old":"营地的第一晚","at":"scripts/settlement/Terms.gd:8.3","n":1}
+{"id":"03-360b383a6c03","old":"灯下河湾","at":"scripts/settlement/Terms.gd:8.5","n":1}
+{"id":"03-2471b3adb335","old":"完成一次放学聚会","at":"scripts/settlement/Terms.gd:8.10","n":1}
+{"id":"03-608ee2e29f14","old":"第一批麦子已经献给祭坛。食堂备好了晚饭，第一天的工作刚刚结束。","at":"scripts/settlement/Terms.gd:9.2","n":1}
+{"id":"03-e2c146750a57","old":"按 U，选两到四位同学。完成一桌后可以按 P 保存合照。21:20 前可开桌，错过了明晚再来。","at":"scripts/settlement/Terms.gd:10.2","n":1}
+{"id":"03-9420b2075063","old":"接受邀请","at":"scripts/settlement/Terms.gd:10.4","n":1}
+{"id":"03-6f71e17f1dfa","old":"第一班机收","at":"scripts/settlement/Terms.gd:11.3","n":1}
+{"id":"03-a102d8804b9e","old":"北原麦浪","at":"scripts/settlement/Terms.gd:11.5","n":1}
+{"id":"03-5f226f056d4b","old":"让爱丽丝收完这班小麦","at":"scripts/settlement/Terms.gd:11.10","n":1}
+{"id":"03-16ac6339d371","old":"驾驶证已经到手。爱丽丝正在北原收麦，河边还有两位同学在修码头。","at":"scripts/settlement/Terms.gd:12.2","n":1}
+{"id":"03-6ca9b0b348c0","old":"跟随爱丽丝观察车道。空格继续，或按 X 到下个时段。12 时收工入仓，下午还有机播班。","at":"scripts/settlement/Terms.gd:13.2","n":1}
+{"id":"03-b67c5725817a","old":"跟着爱丽丝","at":"scripts/settlement/Terms.gd:13.4","n":1}
+{"id":"03-cb56bc0f66c5","old":"潮水退去时","at":"scripts/settlement/Terms.gd:14.3","n":1}
+{"id":"03-c5b616e64707","old":"潮汐港","at":"scripts/settlement/Terms.gd:14.5","n":1}
+{"id":"03-f8c2d2d10445","old":"完成首次外岛往返","at":"scripts/settlement/Terms.gd:14.10","n":1}
+{"id":"03-508de1fde233","old":"小船刚在第一座岛靠岸。日奈随行，镇上的同学已接手今天的农田。","at":"scripts/settlement/Terms.gd:15.2","n":1}
+{"id":"03-57cd38d7fc81","old":"在岸上找修复点，看看还有哪些当地特产可以带走。可以按时返航，留守工作也会正常结算。","at":"scripts/settlement/Terms.gd:16.2","n":1}
+{"id":"03-5372677a2d0f","old":"查看岸上工作","at":"scripts/settlement/Terms.gd:16.4","n":1}
+{"id":"03-b3c271890da9","old":"夏日赶集","at":"scripts/settlement/Terms.gd:17.3","n":1}
+{"id":"03-8ee188ff1d31","old":"果香码头","at":"scripts/settlement/Terms.gd:17.5","n":1}
+{"id":"03-d84999cda246","old":"完成一场有成交的集市","at":"scripts/settlement/Terms.gd:17.10","n":1}
+{"id":"03-f30e094c0ebc","old":"八株果树已经扎根。四个摊位备好了货，亚子会接待今天的五轮客人。","at":"scripts/settlement/Terms.gd:18.2","n":1}
+{"id":"03-1b74fb04e748","old":"选摊位看报价和存货。按空格等下一轮客人，18 时退回余货。按 V 也能为下一场备货。","at":"scripts/settlement/Terms.gd:19.2","n":1}
+{"id":"03-70a63c43ce71","old":"去看摊位","at":"scripts/settlement/Terms.gd:19.4","n":1}
+{"id":"03-a243fb48bfed","old":"北原六站","at":"scripts/settlement/Terms.gd:20.3","n":1}
+{"id":"03-1cc27771306c","old":"六站学园","at":"scripts/settlement/Terms.gd:20.5","n":1}
+{"id":"03-a4e3ca5dcb2b","old":"再完成一班北原实习","at":"scripts/settlement/Terms.gd:20.10","n":1}
+{"id":"03-493e07ac5a57","old":"六种地貌都有了实习站。宿舍能让六位同学同时出勤，两个位置还空着。","at":"scripts/settlement/Terms.gd:21.2","n":1}
+{"id":"03-76c063cce3d5","old":"按 N 选择一个站点。例如请日奈去河湾水车坊。选定空班并安排，12 时或 18 时检查实习产物。","at":"scripts/settlement/Terms.gd:22.2","n":1}
+{"id":"03-f19ae0a5132a","old":"查看实习站","at":"scripts/settlement/Terms.gd:22.4","n":1}
+{"id":"03-cf5dff019f5f","old":"木工课堂","at":"scripts/settlement/Terms.gd:23.5","n":1}
+{"id":"03-e0a2f57054ee","old":"给优香签发营造结业","at":"scripts/settlement/Terms.gd:23.10","n":1}
+{"id":"03-3586d9d64e1f","old":"爱丽丝刚讲完第一堂营造课。优香带回了两道课题，明天就能独立实作。","at":"scripts/settlement/Terms.gd:24.2","n":1}
+{"id":"03-bb82e1f35cc9","old":"在教学委托里完成两道题。请优香明天采木、采石或施工一班，收工后按 I 签发结业。","at":"scripts/settlement/Terms.gd:25.2","n":1}
+{"id":"03-69d9df14263d","old":"回到教学委托","at":"scripts/settlement/Terms.gd:25.4","n":1}
+{"id":"03-23daea4dd995","old":"。这一天记在了镇志里。","at":"scripts/settlement/Terms.gd:67.2","n":1}
+{"id":"03-5d63e597b278","old":"体验目标完成　·　","at":"scripts/settlement/Terms.gd:68.1","n":1}
+{"id":"03-d596f858f6c8","old":"。可以继续经营。","at":"scripts/settlement/Terms.gd:68.2","n":1}
+{"id":"03-7fcef31e37df","old":"已经没有体验目标。","at":"scripts/settlement/Terms.gd:71.2","n":1}
+{"id":"03-a2aa15ce2605","old":"已收起体验提示，小镇可以继续经营。","at":"scripts/settlement/Terms.gd:73.2","n":1}
+{"id":"03-b09c5069b0dc","old":"先把矿车开回去","at":"scripts/settlement/Town.gd:51.1","n":1}
+{"id":"03-8a056747aed1","old":"时间无效","at":"scripts/settlement/Town.gd:52.1","n":1}
+{"id":"03-89bbc8404b36","old":"晨间招募福利 · 青辉石 +%d","at":"scripts/settlement/Town.gd:76.1","n":1,"params":["%d"]}
+{"id":"03-0e13215bd953","old":"檐下雨桶收集了 2 份储水。","at":"scripts/settlement/Town.gd:82.1","n":1}
+{"id":"03-ec4d47172ceb","old":"第一轮喷灌浇透了 %d 畦。有人在班表旁边用铅笔添了两个小字，休息。","at":"scripts/settlement/Town.gd:88.3","n":1,"params":["%d"]}
+{"id":"03-9fc45f7b276c","old":"%d 畦错过今天的水，生长推迟一天","at":"scripts/settlement/Town.gd:104.1","n":1,"params":["%d"]}
+{"id":"03-9ee7e1812810","old":"季来了。已种下的作物可以继续照料。","at":"scripts/settlement/Town.gd:164.1","n":1}
+{"id":"03-3cdfe5edcb39","old":"听一听","at":"scripts/settlement/Town.gd:169.2","n":1}
+{"id":"03-e9c82c9d722e","old":"希望暂停工作。","at":"scripts/settlement/Town.gd:176.4","n":1}
+{"id":"03-59a7ff92059a","old":"完成了一起商量好的任务","at":"scripts/settlement/Town.gd:186.1","n":1}
+{"id":"03-0192639e42e6","old":"%s带着%s练习%s，学员额外经验 +1","at":"scripts/settlement/Town.gd:208.1","n":1,"params":["%s","%s","%s"]}
+{"id":"03-822e8dcfcdc9","old":"收工奖励","at":"scripts/settlement/Town.gd:212.1","n":1}
+{"id":"03-fb337a1ccad2","old":"上午收工","at":"scripts/settlement/Town.gd:213.1","n":1}
+{"id":"03-ad7c16d897b0","old":"下午收工","at":"scripts/settlement/Town.gd:213.2","n":1}
+{"id":"03-9740a01dae0b","old":" · %d 人完成工作","at":"scripts/settlement/Town.gd:214.1","n":1,"params":["%d"]}

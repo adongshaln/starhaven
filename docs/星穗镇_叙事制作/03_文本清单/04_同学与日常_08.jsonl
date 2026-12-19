@@ -1,0 +1,110 @@
+{"id":"04-bed619c3760b","old":"请继续","at":"scripts/settlement/ui/ClubEvening.gd:277.1","n":1}
+{"id":"04-1558376696ca","old":"一起看看接下来怎么做","at":"scripts/settlement/ui/ClubEvening.gd:290.1","n":1}
+{"id":"04-450b5491c3fd","old":"轮到同学示范了。","at":"scripts/settlement/ui/ClubEvening.gd:291.1","n":1}
+{"id":"04-48554b4704af","old":"没关系，再听听这一段。","at":"scripts/settlement/ui/ClubEvening.gd:327.1","n":1}
+{"id":"04-d6a0310cb727","old":"跟上了。听下一段。","at":"scripts/settlement/ui/ClubEvening.gd:330.1","n":1}
+{"id":"04-6a4990c1a50c","old":"这两件不一样，记住它们的位置。","at":"scripts/settlement/ui/ClubEvening.gd:337.1","n":1}
+{"id":"04-519d3158b062","old":"找到了一对。","at":"scripts/settlement/ui/ClubEvening.gd:338.2","n":1}
+{"id":"04-a845308cfd74","old":"选好了第 %d 盆。再点一盆交换，点原位取消。","at":"scripts/settlement/ui/ClubEvening.gd:341.2","n":1,"params":["%d"]}
+{"id":"04-afe08f4b2df2","old":"同学带着大家完成了这一轮。","at":"scripts/settlement/ui/ClubEvening.gd:350.1","n":1}
+{"id":"04-61352cceaa88","old":"大家一起完成了。","at":"scripts/settlement/ui/ClubEvening.gd:364.1","n":1}
+{"id":"04-b3f8bfe620f9","old":"试玩完成。","at":"scripts/settlement/ui/ClubEvening.gd:364.3","n":1}
+{"id":"04-13be1ea077ae","old":"单人试玩","at":"scripts/settlement/ui/ClubEvening.gd:373.3","n":1}
+{"id":"04-5001cfac22e4","old":"试玩完成　·　未推进游戏时间","at":"scripts/settlement/ui/ClubEvening.gd:380.1","n":1}
+{"id":"04-02430843fbfc","old":"再玩一次","at":"scripts/settlement/ui/ClubEvening.gd:381.1","n":1}
+{"id":"04-deba2e242354","old":"　信任 %+d","at":"scripts/settlement/ui/ClubEvening.gd:389.1","n":1,"params":["%+d"]}
+{"id":"04-bfb2301c7d77","old":"心情 %+d    压力 %+d","at":"scripts/settlement/ui/ClubEvening.gd:390.1","n":1,"params":["%+d","%+d"]}
+{"id":"04-18f45da6a550","old":"活动已记入活动簿。","at":"scripts/settlement/ui/ClubEvening.gd:391.1","n":1}
+{"id":"04-5646d015a8cb","old":"晚饭已备好。","at":"scripts/settlement/ui/ClubEvening.gd:391.3","n":1}
+{"id":"04-e4258895ca1f","old":"记得给今晚留一锅饭。","at":"scripts/settlement/ui/ClubEvening.gd:391.4","n":1}
+{"id":"04-c89609a54021","old":"可以添置新家具了　","at":"scripts/settlement/ui/ClubEvening.gd:395.1","n":1}
+{"id":"04-2f4053bba9bf","old":"看看活动簿","at":"scripts/settlement/ui/ClubEvening.gd:398.1","n":1}
+{"id":"04-fcfc5f06fab2","old":"打招呼","at":"scripts/settlement/ui/ClubEvening.gd:399.1","n":1}
+{"id":"04-506f003ff7f1","old":"远一点","at":"scripts/settlement/ui/ClubEvening.gd:400.1","n":2}
+{"id":"04-be26e8cd7f1c","old":"保存合照","at":"scripts/settlement/ui/ClubEvening.gd:401.1","n":1}
+{"id":"04-fcb6797fbeac","old":"看新家具","at":"scripts/settlement/ui/ClubEvening.gd:403.1","n":1}
+{"id":"04-f1d0bbe14e77","old":"回到镇上","at":"scripts/settlement/ui/ClubEvening.gd:404.1","n":1}
+{"id":"04-5c6effd66efb","old":"近一点","at":"scripts/settlement/ui/ClubEvening.gd:410.2","n":1}
+{"id":"04-4f4c4d324ff6","old":"放学后 · ","at":"scripts/settlement/ui/ClubEvening.gd:419.2","n":1}
+{"id":"04-b8155b20eb6e","old":"看书","at":"scripts/settlement/ui/Companion.gd:10.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-a21900001563","old":"喝茶","at":"scripts/settlement/ui/Companion.gd:10.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-e0086e0235fe","old":"和同学聊天","at":"scripts/settlement/ui/Companion.gd:10.6","n":1}
+{"id":"04-902621b4ecb4","old":"写生","at":"scripts/settlement/ui/Companion.gd:10.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-b2474ae33255","old":"练琴","at":"scripts/settlement/ui/Companion.gd:10.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-d224d7e08c9d","old":"分享点心","at":"scripts/settlement/ui/Companion.gd:10.12","n":1}
+{"id":"04-028967aefda4","old":"散步","at":"scripts/settlement/ui/Companion.gd:10.14","n":4,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-014e29cce945","old":"伸展","at":"scripts/settlement/ui/Companion.gd:10.16","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-834e476e7c10","old":"准备吃饭","at":"scripts/settlement/ui/Companion.gd:10.18","n":1}
+{"id":"04-c7555fc7e525","old":"回到镇上就能同行。","at":"scripts/settlement/ui/Companion.gd:31.1","n":1}
+{"id":"04-84078b30bd55","old":"同学们已经休息，清晨六点以后再来吧。","at":"scripts/settlement/ui/Companion.gd:32.1","n":1}
+{"id":"04-04d4fc172e2c","old":"先邀请这位同学。","at":"scripts/settlement/ui/Companion.gd:34.1","n":1}
+{"id":"04-e49290315439","old":"她正在船上，返港后再同行。","at":"scripts/settlement/ui/Companion.gd:35.3","n":1}
+{"id":"04-036ce8922eee","old":"暂时没有可同行的同学。","at":"scripts/settlement/ui/Companion.gd:47.2","n":1}
+{"id":"04-b61337fda169","old":"谈心","at":"scripts/settlement/ui/Companion.gd:87.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-481f92245a75","old":"档案","at":"scripts/settlement/ui/Companion.gd:88.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-48394571fb03","old":"结束同行","at":"scripts/settlement/ui/Companion.gd:90.1","n":1}
+{"id":"04-3536909b6531","old":"← → 换人   ·   右键转动   ·   滚轮缩放   ·   R 自动取景   ·   H 隐藏","at":"scripts/settlement/ui/Companion.gd:93.1","n":1}
+{"id":"04-dc62977593d5","old":"　·　同行","at":"scripts/settlement/ui/Companion.gd:141.1","n":1}
+{"id":"04-3f1a5740a3ed","old":"施工","at":"scripts/settlement/ui/Companion.gd:147.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-50531b236aa6","old":"休整中","at":"scripts/settlement/ui/Companion.gd:157.1","n":1}
+{"id":"04-f0971b781301","old":"等待长桌会议","at":"scripts/settlement/ui/Companion.gd:158.1","n":1}
+{"id":"04-609b82c16c3c","old":"自由活动","at":"scripts/settlement/ui/Companion.gd:160.1","n":1}
+{"id":"04-78459224fe4a","old":"前往 ","at":"scripts/settlement/ui/Companion.gd:161.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-fc97c3520e26","old":"北原","at":"scripts/settlement/ui/Companion.gd:162.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-a545112cc7c3","old":"河湾","at":"scripts/settlement/ui/Companion.gd:162.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-4ca6b3b94d37","old":"精力 %d　 心情 %d　 压力 %d　 信任 %d","at":"scripts/settlement/ui/Companion.gd:165.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"04-c0f82f8d6b83","old":"今天","at":"scripts/settlement/ui/Companion.gd:168.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-8f97c7088d6c","old":"明天","at":"scripts/settlement/ui/Companion.gd:168.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-ea0a993125df","old":"上午","at":"scripts/settlement/ui/Companion.gd:168.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-2034af19096c","old":"下午","at":"scripts/settlement/ui/Companion.gd:168.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-32e15c51ee0d","old":"空班休息","at":"scripts/settlement/ui/Companion.gd:168.6","n":1}
+{"id":"04-f835009f3af7","old":"她希望换一班，打开档案可以同意休息。","at":"scripts/settlement/ui/Companion.gd:169.1","n":1}
+{"id":"04-474e4861be26","old":" %d 日   %s   %s","at":"scripts/settlement/ui/Companion.gd:171.1","n":1,"params":["%d","%s","%s"]}
+{"id":"04-c87b3d3f6e0a","old":"暂停","at":"scripts/settlement/ui/Companion.gd:173.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-7d2ee468c843","old":"继续","at":"scripts/settlement/ui/Companion.gd:173.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-f6fc3f1d8c33","old":"到 ","at":"scripts/settlement/ui/Companion.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-e72da502bab4","old":"S.C.H.A.L.E · 星穗","at":"scripts/settlement/ui/GachaStage.gd:95.1","n":1}
+{"id":"04-efb2817ab9ce","old":"SENSEI SIGNATURE","at":"scripts/settlement/ui/GachaStage.gd:158.1","n":1,"flags":["外文复核"]}
+{"id":"04-63baa17dfcaf","old":"已签收","at":"scripts/settlement/ui/GachaStage.gd:163.1","n":1}
+{"id":"04-8401504cd2af","old":"直接签字","at":"scripts/settlement/ui/GachaStage.gd:477.1","n":1}
+{"id":"04-a580ad247439","old":"跳过演出","at":"scripts/settlement/ui/GachaStage.gd:478.1","n":2}
+{"id":"04-dc758f933be0","old":"星穗虹光信使：感知到极其耀眼的星辉共鸣……老师，请收下这份特别招募信！","at":"scripts/settlement/ui/GachaStage.gd:485.1","n":1}
+{"id":"04-ee391d0b7e87","old":"星穗领航员：老师！新的招募申请书乘着海风送达啦，请查收~","at":"scripts/settlement/ui/GachaStage.gd:487.1","n":1}
+{"id":"04-538bbfa72f4a","old":"星穗招募","at":"scripts/settlement/ui/GachaStage.gd:515.2","n":4}
+{"id":"04-e34e4ab7bd81","old":"星穗虹光信使：3★ 虹光信封已展开——请在下方斜线签字栏签上老师的大名！","at":"scripts/settlement/ui/GachaStage.gd:517.1","n":1}
+{"id":"04-9590ddc84153","old":"星穗领航员：招募申请书已备好，请在下方斜线框内手绘签名~","at":"scripts/settlement/ui/GachaStage.gd:519.1","n":1}
+{"id":"04-ef12d9e371b9","old":"✦ 直接盖章","at":"scripts/settlement/ui/GachaStage.gd:526.1","n":1}
+{"id":"04-3e136bd63345","old":"按住鼠标左键在此手绘签名，松手即刻寄出招募申请书","at":"scripts/settlement/ui/GachaStage.gd:543.1","n":1}
+{"id":"04-d5191b726c60","old":"按住鼠标在申请书斜线框内签名，松手即刻揭晓结果","at":"scripts/settlement/ui/GachaStage.gd:552.1","n":1}
+{"id":"04-7b4d6894baa7","old":"查看全部结果","at":"scripts/settlement/ui/GachaStage.gd:611.1","n":1}
+{"id":"04-69fb324e6e58","old":"NEW · 新报到！","at":"scripts/settlement/ui/GachaStage.gd:621.1","n":1}
+{"id":"04-58056c3db7ae","old":"当期 UP","at":"scripts/settlement/ui/GachaStage.gd:623.1","n":1}
+{"id":"04-29abb3dd0948","old":"擅长 · ","at":"scripts/settlement/ui/GachaStage.gd:651.1","n":1}
+{"id":"04-edf3f5b4e5be","old":"重复转化 · 神名文字 +%d","at":"scripts/settlement/ui/GachaStage.gd:653.1","n":1,"params":["%d"]}
+{"id":"04-a6f8d6c1cb20","old":"已收录，可从图鉴邀请","at":"scripts/settlement/ui/GachaStage.gd:655.1","n":1}
+{"id":"04-8350fa0288ee","old":"下一位 3★ 登场（余 %d）→","at":"scripts/settlement/ui/GachaStage.gd:663.1","n":1,"params":["%d"]}
+{"id":"04-a36f3e8944be","old":"查看完整招募档案 →","at":"scripts/settlement/ui/GachaStage.gd:663.2","n":1}
+{"id":"04-3a5fe15c706d","old":"招募结果 · ","at":"scripts/settlement/ui/GachaStage.gd:703.1","n":1}
+{"id":"04-bc7a59ee0af2","old":"新回信 +%d","at":"scripts/settlement/ui/GachaStage.gd:706.1","n":1,"params":["%d"]}
+{"id":"04-3f13cfc53231","old":"神名文字 +%d","at":"scripts/settlement/ui/GachaStage.gd:708.1","n":1,"params":["%d"]}
+{"id":"04-8d0429e9470f","old":"青辉石余 %d","at":"scripts/settlement/ui/GachaStage.gd:709.1","n":1,"params":["%d"]}
+{"id":"04-0156384eabeb","old":"再来十连 (%d)","at":"scripts/settlement/ui/GachaStage.gd:734.1","n":1,"params":["%d"]}
+{"id":"04-fd584c1219ba","old":"再来一抽 (%d)","at":"scripts/settlement/ui/GachaStage.gd:734.2","n":1,"params":["%d"]}
+{"id":"04-1f1e92962053","old":"查看待邀请","at":"scripts/settlement/ui/GachaStage.gd:738.1","n":1}
+{"id":"04-a2fcf8564aa2","old":"返回招募室","at":"scripts/settlement/ui/GachaStage.gd:739.1","n":1}
+{"id":"04-963ff0e816bb","old":"NEW","at":"scripts/settlement/ui/GachaStage.gd:759.1","n":2,"flags":["外文复核"]}
+{"id":"04-39fdbd7d52de","old":"待邀请","at":"scripts/settlement/ui/GachaStage.gd:773.1","n":3}
+{"id":"04-35176ac58a59","old":"已有×%d","at":"scripts/settlement/ui/GachaStage.gd:773.3","n":1,"params":["%d"]}
+{"id":"04-85957c9a8ac0","old":"点击欣赏 %s 的 3D 登场特写","at":"scripts/settlement/ui/GachaStage.gd:776.1","n":1,"params":["%s"]}
+{"id":"04-a6390427042d","old":"✦ 奇迹反转！！蓝信封绽放出星穗彩虹光——3★ 特别学生降临！！","at":"scripts/settlement/ui/GachaStage.gd:880.1","n":1}
+{"id":"04-e6d2f371b741","old":"青辉石 %d　·　神名文字 %d ✦　·　已收集 %d / %d","at":"scripts/settlement/ui/RecruitPages.gd:127.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"04-fe4e41c9eefa","old":"招募卡池","at":"scripts/settlement/ui/RecruitPages.gd:134.1","n":1}
+{"id":"04-5dbca0246e2c","old":"全员图鉴 (%d/%d)","at":"scripts/settlement/ui/RecruitPages.gd:135.1","n":1,"params":["%d","%d"]}
+{"id":"04-50a74e33fa9d","old":"神名兑换 (%d✦)","at":"scripts/settlement/ui/RecruitPages.gd:136.1","n":1,"params":["%d"]}
+{"id":"04-39749ddb56fa","old":"招募记录 (%d抽)","at":"scripts/settlement/ui/RecruitPages.gd:137.1","n":1,"params":["%d"]}
+{"id":"04-1138e85329df","old":"青辉石 %d","at":"scripts/settlement/ui/RecruitPages.gd:163.1","n":1,"params":["%d"]}
+{"id":"04-8acc2165bb41","old":"✦ 神名文字 %d","at":"scripts/settlement/ui/RecruitPages.gd:164.1","n":1,"params":["%d"]}
+{"id":"04-e39fc5b2fe2c","old":"招募点数 %d / %d","at":"scripts/settlement/ui/RecruitPages.gd:167.1","n":1,"params":["%d","%d"]}
+{"id":"04-d520a7cebe99","old":"小镇点数 %d","at":"scripts/settlement/ui/RecruitPages.gd:171.1","n":1,"params":["%d"]}
+{"id":"04-c870251ca774","old":"10 点换 120","at":"scripts/settlement/ui/RecruitPages.gd:172.1","n":1}
+{"id":"04-1d62db221ccb","old":"用 10 小镇点数兑换 120 青辉石（1 抽）","at":"scripts/settlement/ui/RecruitPages.gd:174.1","n":1}

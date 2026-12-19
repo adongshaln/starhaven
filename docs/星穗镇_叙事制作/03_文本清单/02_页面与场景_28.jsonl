@@ -1,0 +1,110 @@
+{"id":"02-5355ca67e7dc","old":"照料温室","at":"scripts/settlement/ui/WorksPages.gd:16.11","n":1}
+{"id":"02-274369540345","old":"议事与节庆","at":"scripts/settlement/ui/WorksPages.gd:17.2","n":1}
+{"id":"02-8ee25f678cb9","old":"查看收成","at":"scripts/settlement/ui/WorksPages.gd:17.8","n":1}
+{"id":"02-8ba956a5909e","old":"驾照与机耕","at":"scripts/settlement/ui/WorksPages.gd:18.2","n":1}
+{"id":"02-354c0df7308a","old":"前往码头","at":"scripts/settlement/ui/WorksPages.gd:18.5","n":1}
+{"id":"02-97a9dba54954","old":"查看矿道","at":"scripts/settlement/ui/WorksPages.gd:19.5","n":1}
+{"id":"02-4181297c1c61","old":"邀请新同学","at":"scripts/settlement/ui/WorksPages.gd:19.8","n":1}
+{"id":"02-ac5f1fa7f516","old":"天气预报","at":"scripts/settlement/ui/WorksPages.gd:20.2","n":1}
+{"id":"02-ac377741d69d","old":"补给线路","at":"scripts/settlement/ui/WorksPages.gd:20.5","n":1}
+{"id":"02-fed9fb263bfe","old":"加工库存","at":"scripts/settlement/ui/WorksPages.gd:20.8","n":1}
+{"id":"02-f9d76761cb94","old":"田框可以移走。前作和肥力留在原来这块土地。","at":"scripts/settlement/ui/WorksPages.gd:23.2","n":1}
+{"id":"02-e1b75851f83b","old":"建谷仓后才会开放。提前移走后，原位可以另作规划。","at":"scripts/settlement/ui/WorksPages.gd:24.2","n":1}
+{"id":"02-f1d3d732dc3d","old":"连接到东岸的木桥，移动或拆除后可以在建设簿重新放回。","at":"scripts/settlement/ui/WorksPages.gd:25.2","n":1}
+{"id":"02-36c1b963ee76","old":"天色变暗时自动点亮，灯光会和灯座一起搬走。","at":"scripts/settlement/ui/WorksPages.gd:26.2","n":1}
+{"id":"02-4e40a1abd5e7","old":"把路牌放到新岔口。","at":"scripts/settlement/ui/WorksPages.gd:27.2","n":1}
+{"id":"02-9f7b45cddc8a","old":"每片石板都可以独立收纳。","at":"scripts/settlement/ui/WorksPages.gd:28.2","n":1}
+{"id":"02-003c95f0fddc","old":"一格田边的木栅栏，旋转后可以沿另一边延伸。","at":"scripts/settlement/ui/WorksPages.gd:29.2","n":1}
+{"id":"02-78cd47bc6af2","old":"建造","at":"scripts/settlement/ui/WorksPages.gd:58.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-75e81c0af847","old":"施工 %d","at":"scripts/settlement/ui/WorksPages.gd:58.2","n":1,"params":["%d"]}
+{"id":"02-c7d104afddde","old":"收纳 %d","at":"scripts/settlement/ui/WorksPages.gd:58.5","n":1,"params":["%d"]}
+{"id":"02-814b435c4eeb","old":"　·　立即完成","at":"scripts/settlement/ui/WorksPages.gd:65.2","n":1}
+{"id":"02-e98e4bc87f1f","old":"选址要求","at":"scripts/settlement/ui/WorksPages.gd:97.1","n":1}
+{"id":"02-c149492c50b8","old":"占地 %d × %d 格，共 %.2f 平方米。承载至少 %d 级，允许高差 %d 厘米。","at":"scripts/settlement/ui/WorksPages.gd:98.1","n":1,"params":["%d","%d","%.2f","%d","%d"]}
+{"id":"02-726127010569","old":"风叶前方要留出完整的转动空间。","at":"scripts/settlement/ui/WorksPages.gd:99.2","n":1}
+{"id":"02-a79c568b2e25","old":"井心四格都要对准地下含水层，图上以浅蓝色标出。","at":"scripts/settlement/ui/WorksPages.gd:99.4","n":1}
+{"id":"02-3344059534d5","old":"码头入口靠岸，前端四排必须伸入水面。","at":"scripts/settlement/ui/WorksPages.gd:99.6","n":1}
+{"id":"02-e9764cf90bdf","old":"建在东岸矿道入口附近。","at":"scripts/settlement/ui/WorksPages.gd:99.8","n":1}
+{"id":"02-d53296e08a0d","old":"门前需要一条可通行的小路。","at":"scripts/settlement/ui/WorksPages.gd:99.9","n":1}
+{"id":"02-f5c0a703f54c","old":"立项检查","at":"scripts/settlement/ui/WorksPages.gd:101.1","n":1}
+{"id":"02-2b0b9b1e6b53","old":"已经满足条件。选好位置后支出材料和点数。","at":"scripts/settlement/ui/WorksPages.gd:102.3","n":1}
+{"id":"02-906d7997ee64","old":"看施工队列","at":"scripts/settlement/ui/WorksPages.gd:106.1","n":1}
+{"id":"02-ab8e1e4c68e1","old":"施工队列","at":"scripts/settlement/ui/WorksPages.gd:110.1","n":1}
+{"id":"02-6e86750a52bf","old":"每位同学每班完成一份工时。立项已扣材料，开工前撤销可全额退还。","at":"scripts/settlement/ui/WorksPages.gd:112.1","n":1}
+{"id":"02-6a3ef98fd666","old":"完工 %d / %d 人班　·　在建 %d　·　预排 %d　·　","at":"scripts/settlement/ui/WorksPages.gd:120.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-fe12b8496a1a","old":"撤销","at":"scripts/settlement/ui/WorksPages.gd:124.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-39fd5b36adce","old":"排施工班","at":"scripts/settlement/ui/WorksPages.gd:125.1","n":1}
+{"id":"02-72ccb1f0313a","old":"目前没有正在施工的工程","at":"scripts/settlement/ui/WorksPages.gd:126.1","n":1}
+{"id":"02-6758f4b72e23","old":"图纸或荒地选好位置后，会在这里列出需要的班次。","at":"scripts/settlement/ui/WorksPages.gd:126.2","n":1}
+{"id":"02-92b630cfa81e","old":"挑选图纸","at":"scripts/settlement/ui/WorksPages.gd:127.1","n":1}
+{"id":"02-1d58144a8b45","old":"点设施整理，点空地建田　·　按 1 返回耕作","at":"scripts/settlement/ui/WorksPages.gd:137.1","n":1}
+{"id":"02-a9ee2c8bf0f8","old":"点击装饰开始布置。在工具里选「整地」可以重新摆放，也可以把田框改成花园。","at":"scripts/settlement/ui/WorksPages.gd:151.1","n":1}
+{"id":"02-ae9b418f7a2b","old":"泥地可以直接圈田。铺装和岩基要使用预制田框，每畦填六份泥土。","at":"scripts/settlement/ui/WorksPages.gd:152.2","n":1}
+{"id":"02-1291f0d66096","old":"联岛图纸","at":"scripts/settlement/ui/WorksPages.gd:172.4","n":1}
+{"id":"02-4b3dd9aa9cbf","old":"周工程","at":"scripts/settlement/ui/WorksPages.gd:173.3","n":1}
+{"id":"02-4c619caae009","old":"放置","at":"scripts/settlement/ui/WorksPages.gd:176.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cca4e7be3476","old":"选已有设施整理","at":"scripts/settlement/ui/WorksPages.gd:177.1","n":1}
+{"id":"02-4ab459693f78","old":"打开收纳","at":"scripts/settlement/ui/WorksPages.gd:178.1","n":1}
+{"id":"02-e23119014ffb","old":"批量布置","at":"scripts/settlement/ui/WorksPages.gd:179.1","n":1}
+{"id":"02-b3f28bc65c57","old":"露地田畦","at":"scripts/settlement/ui/WorksPages.gd:199.1","n":2}
+{"id":"02-760d5640d414","old":"可以重新放置、收纳，或拆除。","at":"scripts/settlement/ui/WorksPages.gd:200.2","n":1}
+{"id":"02-0b2fc79242b5","old":"占地 %d × %d 格   ·   %.2f 平方米","at":"scripts/settlement/ui/WorksPages.gd:202.1","n":1,"params":["%d","%d","%.2f"]}
+{"id":"02-ed21c7d8b7b5","old":"露地沿外圈设栏，搬到铺装或岩基上会改用预制田框，需要六份泥土。","at":"scripts/settlement/ui/WorksPages.gd:203.1","n":1}
+{"id":"02-7c1d38637adb","old":"镇心的祭坛固定在原地。周围的田框与设施都可以重新布置。","at":"scripts/settlement/ui/WorksPages.gd:206.1","n":1}
+{"id":"02-8f25339ad256","old":"设施管理","at":"scripts/settlement/ui/WorksPages.gd:213.1","n":1}
+{"id":"02-02fa01e40293","old":"区域环境","at":"scripts/settlement/ui/WorksPages.gd:214.1","n":1}
+{"id":"02-ccd6484aac84","old":"分配住房","at":"scripts/settlement/ui/WorksPages.gd:220.1","n":2}
+{"id":"02-854e9e562d36","old":"查看服务","at":"scripts/settlement/ui/WorksPages.gd:220.2","n":1}
+{"id":"02-8233ecb8edc3","old":"入住","at":"scripts/settlement/ui/WorksPages.gd:221.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-06a30230a832","old":"今日可接待","at":"scripts/settlement/ui/WorksPages.gd:221.2","n":1}
+{"id":"02-5ad4f0617300","old":"到树下","at":"scripts/settlement/ui/WorksPages.gd:223.1","n":1}
+{"id":"02-2021e419b5c9","old":"移栽保留树龄、根滴管和果实。收纳时暂停生长。拆除将失去这株果树及未采下的果实。","at":"scripts/settlement/ui/WorksPages.gd:225.1","n":1}
+{"id":"02-6135092c1410","old":"点亮后，自动补给每班只需 1 份原粮。多座灯塔共享效果，收纳后保留已订航次。","at":"scripts/settlement/ui/WorksPages.gd:229.1","n":1}
+{"id":"02-e077364d731b","old":"使用设施","at":"scripts/settlement/ui/WorksPages.gd:233.1","n":1}
+{"id":"02-9348fe740eb3","old":"本站实习","at":"scripts/settlement/ui/WorksPages.gd:235.1","n":1}
+{"id":"02-e82060a25b2c","old":"尚未开课，落成服务生效中。","at":"scripts/settlement/ui/WorksPages.gd:237.1","n":1}
+{"id":"02-835e8749e33b","old":"进阶服务生效中。首班由","at":"scripts/settlement/ui/WorksPages.gd:237.2","n":1}
+{"id":"02-07269f4df34b","old":"完成。","at":"scripts/settlement/ui/WorksPages.gd:237.3","n":1}
+{"id":"02-ec36b8399dea","old":"回顾六站","at":"scripts/settlement/ui/WorksPages.gd:239.1","n":1}
+{"id":"02-ebb5948c6a22","old":"升级为","at":"scripts/settlement/ui/WorksPages.gd:245.1","n":1}
+{"id":"02-9e297d0930f3","old":"撤销退耕","at":"scripts/settlement/ui/WorksPages.gd:250.1","n":1}
+{"id":"02-f9a8956bb9f1","old":"末收后退耕","at":"scripts/settlement/ui/WorksPages.gd:250.2","n":1}
+{"id":"02-29eaa3aea28f","old":"查看预制田框","at":"scripts/settlement/ui/WorksPages.gd:253.1","n":1}
+{"id":"02-3979a546f840","old":"放学活动室","at":"scripts/settlement/ui/WorksPages.gd:256.1","n":1}
+{"id":"02-b343a3025530","old":"去冶炼房看农机","at":"scripts/settlement/ui/WorksPages.gd:265.1","n":1}
+{"id":"02-ab06badfb593","old":"制造农机","at":"scripts/settlement/ui/WorksPages.gd:265.3","n":1}
+{"id":"02-fb7fa832db1c","old":"使用效果　","at":"scripts/settlement/ui/WorksPages.gd:266.1","n":1}
+{"id":"02-b1e9d750588c","old":"地块调整","at":"scripts/settlement/ui/WorksPages.gd:267.1","n":1}
+{"id":"02-6d85798df13a","old":"搬迁费 %d 点，原地旋转免费。","at":"scripts/settlement/ui/WorksPages.gd:270.2","n":1,"params":["%d"]}
+{"id":"02-c64a070cf8d8","old":"搬迁和原地转向免费。","at":"scripts/settlement/ui/WorksPages.gd:270.3","n":1}
+{"id":"02-deda25ab7506","old":"收纳暂停服务，拆除按实际投资返还部分木石。小镇已经获得的建设值会保留。","at":"scripts/settlement/ui/WorksPages.gd:271.1","n":1}
+{"id":"02-363d7f1a0067","old":"搬迁与旋转","at":"scripts/settlement/ui/WorksPages.gd:274.1","n":1}
+{"id":"02-f2ff5201c3bf","old":"已投资的建筑放回时仍需支付搬迁费。","at":"scripts/settlement/ui/WorksPages.gd:287.1","n":1}
+{"id":"02-fa4d4f8ed73f","old":"返还　","at":"scripts/settlement/ui/WorksPages.gd:287.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cffaf391aac3","old":"没有可返还的建材。","at":"scripts/settlement/ui/WorksPages.gd:287.3","n":1}
+{"id":"02-16f990ca91e2","old":"保留原设施","at":"scripts/settlement/ui/WorksPages.gd:288.1","n":1}
+{"id":"02-c2aa60475105","old":"拆除后需重新建造","at":"scripts/settlement/ui/WorksPages.gd:288.2","n":1}
+{"id":"02-8f09cb5c1072","old":"田里的","at":"scripts/settlement/ui/WorksPages.gd:292.1","n":1}
+{"id":"02-c7e8f41f6fa9","old":"将会清除。准备保留收成时，先返回选择末收后退耕。","at":"scripts/settlement/ui/WorksPages.gd:292.2","n":1}
+{"id":"02-71a5457b6822","old":"清除作物并","at":"scripts/settlement/ui/WorksPages.gd:293.1","n":1}
+{"id":"02-d41245e02c75","old":"收纳期间暂停生长，保留果实和滴管。","at":"scripts/settlement/ui/WorksPages.gd:296.1","n":1}
+{"id":"02-5411d15178e9","old":"拆除会失去这株果树和已装的滴管。","at":"scripts/settlement/ui/WorksPages.gd:296.2","n":1}
+{"id":"02-7206e4a79115","old":" 还有 %d 份成熟果实，可先采摘。","at":"scripts/settlement/ui/WorksPages.gd:297.1","n":1,"params":["%d"]}
+{"id":"02-c3e716f2fcbc","old":"井的水量将归零。喷头会暂停，仍能从水边手工提水。","at":"scripts/settlement/ui/WorksPages.gd:299.2","n":1}
+{"id":"02-4b9e31901bbf","old":"温室作物会停止生长，设施恢复后可以继续照料。","at":"scripts/settlement/ui/WorksPages.gd:300.2","n":1}
+{"id":"02-1a7fec728ded","old":"超出容量的作物保存在应急箱中，自动收获会暂停。","at":"scripts/settlement/ui/WorksPages.gd:301.2","n":1}
+{"id":"02-cc5ffa58b0ab","old":"两岸改用一人渡筏。同学们过河要等船，已安排的工作照常进行。","at":"scripts/settlement/ui/WorksPages.gd:302.2","n":1}
+{"id":"02-527e9d24b04a","old":"确认","at":"scripts/settlement/ui/WorksPages.gd:305.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-056f1db11f3c","old":"接入 ","at":"scripts/settlement/ui/WorksPages.gd:319.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-2fbfcff88afa","old":"位于 ","at":"scripts/settlement/ui/WorksPages.gd:320.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e9d17c661d1e","old":"外岛","at":"scripts/settlement/ui/WorksPages.gd:320.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-072df6bd5fcf","old":"确认后派同学在班表中选择施工。","at":"scripts/settlement/ui/WorksPages.gd:321.3","n":1}
+{"id":"02-6cee12babc02","old":"登记工程","at":"scripts/settlement/ui/WorksPages.gd:323.1","n":1}
+{"id":"02-81ad35a74767","old":"矿务","at":"scripts/settlement/ui/Yearbook.gd:8.9","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-506cc4015637","old":"精力 ","at":"scripts/settlement/ui/Yearbook.gd:31.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5a4a83ba22be","old":"心情 ","at":"scripts/settlement/ui/Yearbook.gd:31.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c19a1342c2b1","old":"压力 ","at":"scripts/settlement/ui/Yearbook.gd:31.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6b3e66d8d3c4","old":"在册 %d 人　·　每日出勤上限 %d 人","at":"scripts/settlement/ui/Yearbook.gd:50.2","n":1,"params":["%d","%d"]}
+{"id":"02-713df24d58ed","old":"一起生活　","at":"scripts/settlement/ui/Yearbook.gd:51.1","n":1}
+{"id":"02-ec4664531c9f","old":"邀请入镇　","at":"scripts/settlement/ui/Yearbook.gd:52.1","n":1}
+{"id":"02-9090e7fb52bf","old":" 个名额","at":"scripts/settlement/ui/Yearbook.gd:52.2","n":1}

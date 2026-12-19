@@ -1,0 +1,110 @@
+{"id":"02-217c64a5f234","old":"落款　开","at":"scripts/settlement/ui/CameraClub.gd:120.1","n":1}
+{"id":"02-52ffb55cf7cb","old":"夕照","at":"scripts/settlement/ui/CameraClub.gd:126.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-85a8ac6ad505","old":"灯下","at":"scripts/settlement/ui/CameraClub.gd:126.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e0dbc9b88d8a","old":"景深　开","at":"scripts/settlement/ui/CameraClub.gd:130.1","n":1}
+{"id":"02-f7488511e88d","old":"返回上一页    Esc","at":"scripts/settlement/ui/Chapter.gd:59.1","n":1}
+{"id":"02-2dbbc27bb618","old":"合上手账，回到小镇","at":"scripts/settlement/ui/Chapter.gd:80.1","n":1}
+{"id":"02-d6a8d9ec7659","old":"会堂   /   海图室","at":"scripts/settlement/ui/ChartDesk.gd:41.1","n":1}
+{"id":"02-485185a6629f","old":"先完成","at":"scripts/settlement/ui/ChartDesk.gd:46.1","n":1}
+{"id":"02-c14f31b9ee9c","old":"中海改装","at":"scripts/settlement/ui/ChartDesk.gd:46.2","n":1}
+{"id":"02-292076b24694","old":"远航改装","at":"scripts/settlement/ui/ChartDesk.gd:46.3","n":1}
+{"id":"02-79660a77f674","old":"联岛议事","at":"scripts/settlement/ui/ChartDesk.gd:47.1","n":7}
+{"id":"02-ddf2ddaca36b","old":"轮航表","at":"scripts/settlement/ui/ChartDesk.gd:48.1","n":2}
+{"id":"02-ea2cfc64a897","old":"%d 处岛屿   /   %d 条轮航","at":"scripts/settlement/ui/ChartDesk.gd:55.1","n":1,"params":["%d","%d"]}
+{"id":"02-95ecfcb968ec","old":"点选一座岛，查看收成、修复与补给。","at":"scripts/settlement/ui/ChartDesk.gd:56.1","n":1}
+{"id":"02-6db6d89c6380","old":"先修复本海域的一处设施，再测绘其余三座岛。","at":"scripts/settlement/ui/ChartDesk.gd:57.1","n":1}
+{"id":"02-85f1cfeb8819","old":"逐岛查看  ›","at":"scripts/settlement/ui/ChartDesk.gd:61.1","n":1}
+{"id":"02-07fc97c0542f","old":"已修复","at":"scripts/settlement/ui/ChartDesk.gd:75.1","n":4}
+{"id":"02-44f356078c3e","old":"待修复","at":"scripts/settlement/ui/ChartDesk.gd:75.2","n":3}
+{"id":"02-e1e993dddd14","old":"成熟 %d 畦　缺水 %d 畦　粮仓 %d/%d","at":"scripts/settlement/ui/ChartDesk.gd:83.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-e39bda4e59b3","old":"分岛仓已建成","at":"scripts/settlement/ui/ChartDesk.gd:86.1","n":1}
+{"id":"02-87cf9cf6121d","old":"待建分岛仓","at":"scripts/settlement/ui/ChartDesk.gd:86.2","n":1}
+{"id":"02-d6700710b175","old":"  ·  每 %d 天  ·  满 %d 件起运","at":"scripts/settlement/ui/ChartDesk.gd:87.1","n":1,"params":["%d","%d"]}
+{"id":"02-264c7681668a","old":"已到访 %d 次","at":"scripts/settlement/ui/ChartDesk.gd:90.1","n":1,"params":["%d"]}
+{"id":"02-bfa42b3c942d","old":"尚未到访","at":"scripts/settlement/ui/ChartDesk.gd:90.2","n":1}
+{"id":"02-fcdfa05b18ee","old":"地契所需　","at":"scripts/settlement/ui/ChartDesk.gd:91.2","n":1}
+{"id":"02-dd1fbbdda6d5","old":"预约上岛","at":"scripts/settlement/ui/ChartDesk.gd:93.1","n":4}
+{"id":"02-3175bfbc946a","old":"补给设置","at":"scripts/settlement/ui/ChartDesk.gd:95.1","n":2}
+{"id":"02-5f8f973b19a7","old":"去建仓","at":"scripts/settlement/ui/ChartDesk.gd:95.2","n":2}
+{"id":"02-0a3ab7a14e8f","old":"地契委托","at":"scripts/settlement/ui/ChartDesk.gd:97.1","n":1}
+{"id":"02-e5bc89c2a287","old":"申请地契","at":"scripts/settlement/ui/ChartDesk.gd:99.1","n":3}
+{"id":"02-3a1801e4bf70","old":"公共委托","at":"scripts/settlement/ui/ChartDesk.gd:101.1","n":2}
+{"id":"02-c42aa96b6d13","old":"‹  前一岛","at":"scripts/settlement/ui/ChartDesk.gd:103.1","n":1}
+{"id":"02-befda5b46add","old":"看全景","at":"scripts/settlement/ui/ChartDesk.gd:104.1","n":1}
+{"id":"02-3fcabef14640","old":"后一岛  ›","at":"scripts/settlement/ui/ChartDesk.gd:105.1","n":1}
+{"id":"02-9b0fe19aca27","old":"请选择一门课程。","at":"scripts/settlement/ui/ClassVisit.gd:37.1","n":1}
+{"id":"02-d9d8987b87e7","old":"两道课堂题已经处理完。","at":"scripts/settlement/ui/ClassVisit.gd:38.1","n":1}
+{"id":"02-238db3e40b7a","old":"试答课题","at":"scripts/settlement/ui/ClassVisit.gd:46.1","n":3}
+{"id":"02-16dd2ca15db0","old":"课堂回顾","at":"scripts/settlement/ui/ClassVisit.gd:52.1","n":1}
+{"id":"02-783e9f8702f5","old":"随堂旁听","at":"scripts/settlement/ui/ClassVisit.gd:57.1","n":1}
+{"id":"02-54152d7e571d","old":"教案回顾","at":"scripts/settlement/ui/ClassVisit.gd:60.1","n":1}
+{"id":"02-dc058cb02859","old":"近看教具","at":"scripts/settlement/ui/ClassVisit.gd:78.1","n":2}
+{"id":"02-6fc84cc27857","old":"返回课程","at":"scripts/settlement/ui/ClassVisit.gd:79.1","n":1}
+{"id":"02-9cdb214b411a","old":"整间教室","at":"scripts/settlement/ui/ClassVisit.gd:94.1","n":1}
+{"id":"02-be8576480e30","old":"右键拖动换角度，H 隐藏界面，滚轮拉远。","at":"scripts/settlement/ui/ClassVisit.gd:95.1","n":1}
+{"id":"02-c6f52ce0039b","old":"按 R 或滚轮拉近教具。","at":"scripts/settlement/ui/ClassVisit.gd:95.2","n":1}
+{"id":"02-cc7c5989fef2","old":"复盘","at":"scripts/settlement/ui/ClassVisit.gd:110.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a7c6a7c94117","old":"练习不计成绩","at":"scripts/settlement/ui/ClassVisit.gd:110.2","n":1}
+{"id":"02-9268b4ba03a0","old":" 与 ","at":"scripts/settlement/ui/ClassVisit.gd:111.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ad52059706f9","old":"答对了","at":"scripts/settlement/ui/ClassVisit.gd:131.1","n":1}
+{"id":"02-50c2fc86eac7","old":"再想一想","at":"scripts/settlement/ui/ClassVisit.gd:131.2","n":1}
+{"id":"02-c58ab7f05db3","old":"作答已记录，可以稍后继续。","at":"scripts/settlement/ui/ClassVisit.gd:136.1","n":1}
+{"id":"02-1e67895b04a9","old":"旁听和试答不推进时间，也不改变学生经验。","at":"scripts/settlement/ui/ClassVisit.gd:136.2","n":1}
+{"id":"02-74e26e982510","old":"完成复盘","at":"scripts/settlement/ui/ClassVisit.gd:137.1","n":1}
+{"id":"02-eaa08cb0b79b","old":"查看小结","at":"scripts/settlement/ui/ClassVisit.gd:137.2","n":1}
+{"id":"02-ff339e618d78","old":"再试一次","at":"scripts/settlement/ui/ClassVisit.gd:138.1","n":1}
+{"id":"02-0e2a714c3b8c","old":"下一题","at":"scripts/settlement/ui/ClassVisit.gd:139.1","n":1}
+{"id":"02-9a7957d208c8","old":"复盘完成","at":"scripts/settlement/ui/ClassVisit.gd:147.1","n":1}
+{"id":"02-666aafb91ac3","old":"练习结束","at":"scripts/settlement/ui/ClassVisit.gd:147.2","n":1}
+{"id":"02-9b34f04cd009","old":"已完成实作，回教学委托签发结业。","at":"scripts/settlement/ui/ClassVisit.gd:152.1","n":1}
+{"id":"02-83b751279eb8","old":"下一步从","at":"scripts/settlement/ui/ClassVisit.gd:153.1","n":1}
+{"id":"02-10e250c5510c","old":"开始，请","at":"scripts/settlement/ui/ClassVisit.gd:153.2","n":1}
+{"id":"02-f7626b911b9c","old":"独立完成一班。","at":"scripts/settlement/ui/ClassVisit.gd:153.3","n":1}
+{"id":"02-4861ffa4fa7c","old":"试答完成。五级同学可以在会堂主讲这门课。听完课后独立实作，再完成课题就可以结业。","at":"scripts/settlement/ui/ClassVisit.gd:155.1","n":1}
+{"id":"02-c4831ed082bc","old":"实作任选一项　","at":"scripts/settlement/ui/ClassVisit.gd:156.1","n":3}
+{"id":"02-96f88ff31e5d","old":"R 切换远近　·　右键转动近景　·　H 隐藏界面","at":"scripts/settlement/ui/ClassVisit.gd:159.1","n":1}
+{"id":"02-e448d18ac520","old":"回到教学委托","at":"scripts/settlement/ui/ClassVisit.gd:160.1","n":1}
+{"id":"02-5e92ab8cc7ca","old":"结束练习","at":"scripts/settlement/ui/ClassVisit.gd:160.2","n":1}
+{"id":"02-1d1769080531","old":"没有同行人","at":"scripts/settlement/ui/CoastWalk.gd:45.2","n":1}
+{"id":"02-c4cd6f3dbc11","old":"　/　前往勘察","at":"scripts/settlement/ui/CoastWalk.gd:90.1","n":1}
+{"id":"02-828f67d677d2","old":"快步","at":"scripts/settlement/ui/CoastWalk.gd:91.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-8fe4d0dc18e5","old":"跳过行走","at":"scripts/settlement/ui/CoastWalk.gd:92.1","n":1}
+{"id":"02-095b7d15ebff","old":"带路　·　","at":"scripts/settlement/ui/CoastWalk.gd:96.1","n":1}
+{"id":"02-b87dc4d44348","old":"慢走","at":"scripts/settlement/ui/CoastWalk.gd:122.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-32543ba4e65f","old":"　/　观察","at":"scripts/settlement/ui/CoastWalk.gd:137.1","n":1}
+{"id":"02-e4d121fe3869","old":"　/　返回码头","at":"scripts/settlement/ui/CoastWalk.gd:144.1","n":1}
+{"id":"02-dea7ad222125","old":"下料","at":"scripts/settlement/ui/Cooktop.gd:8.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fd3a58d1dda3","old":"搅拌","at":"scripts/settlement/ui/Cooktop.gd:8.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-939351620694","old":"起锅","at":"scripts/settlement/ui/Cooktop.gd:8.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c3ef59b41be2","old":"请先放回食堂。","at":"scripts/settlement/ui/Cooktop.gd:50.2","n":1}
+{"id":"02-4db43a8d1ce7","old":"河湾小灶","at":"scripts/settlement/ui/Cooktop.gd:72.1","n":3}
+{"id":"02-fb73927e4a71","old":"食物柜","at":"scripts/settlement/ui/Cooktop.gd:74.1","n":2}
+{"id":"02-22751f430601","old":"返回食堂","at":"scripts/settlement/ui/Cooktop.gd:75.1","n":1}
+{"id":"02-3051cab06cbf","old":"　食谱　%d / %d","at":"scripts/settlement/ui/Cooktop.gd:80.1","n":2,"params":["%d","%d"]}
+{"id":"02-38437b6f17c6","old":"选食谱看实物与所需食材。值厨用班表，老师可随时开灶。","at":"scripts/settlement/ui/Cooktop.gd:94.1","n":1}
+{"id":"02-24227aef8306","old":"　%s　·　今天已备 %d / %d 锅　·　食物柜 %d / %d","at":"scripts/settlement/ui/Cooktop.gd:105.1","n":1,"params":["%s","%d","%d","%d","%d"]}
+{"id":"02-56e9dcbc3746","old":"做过 %d 次","at":"scripts/settlement/ui/Cooktop.gd:128.1","n":1,"params":["%d"]}
+{"id":"02-f3aa2819f0c4","old":"好火候 %d 次","at":"scripts/settlement/ui/Cooktop.gd:129.1","n":1,"params":["%d"]}
+{"id":"02-9f7ab0de473d","old":"今晚上桌","at":"scripts/settlement/ui/Cooktop.gd:139.1","n":1}
+{"id":"02-26d197e086f8","old":"存食物柜","at":"scripts/settlement/ui/Cooktop.gd:140.1","n":1}
+{"id":"02-70aaff05abff","old":"每锅四份　·　","at":"scripts/settlement/ui/Cooktop.gd:141.1","n":1}
+{"id":"02-7439864b98cd","old":"现有便当 %d 份。直接装盒，不占用食物柜。","at":"scripts/settlement/ui/Cooktop.gd:142.1","n":1,"params":["%d"]}
+{"id":"02-50b29ca54580","old":"不动用预留的食材。可保存到 ","at":"scripts/settlement/ui/Cooktop.gd:145.2","n":1}
+{"id":"02-a3b7feb97ad0","old":" 晚餐。","at":"scripts/settlement/ui/Cooktop.gd:145.3","n":1}
+{"id":"02-1bed5ecc21f0","old":"优先使用给厨房预留的食材。晚餐时按在镇出勤人数分配。","at":"scripts/settlement/ui/Cooktop.gd:146.2","n":1}
+{"id":"02-698047f28a02","old":"亲手掌火","at":"scripts/settlement/ui/Cooktop.gd:148.2","n":1}
+{"id":"02-196d07cd977d","old":"装好便当","at":"scripts/settlement/ui/Cooktop.gd:149.1","n":1}
+{"id":"02-a83ad4b18514","old":"直接出锅","at":"scripts/settlement/ui/Cooktop.gd:149.3","n":2}
+{"id":"02-d895c77dfb7e","old":"今天自己下厨","at":"scripts/settlement/ui/Cooktop.gd:151.1","n":1}
+{"id":"02-9616a134f53f","old":"值厨　","at":"scripts/settlement/ui/Cooktop.gd:151.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0d93d8da0d0d","old":"试吃　","at":"scripts/settlement/ui/Cooktop.gd:151.7","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bba669c2f37c","old":"在码头预约时可以选择带便当。","at":"scripts/settlement/ui/Cooktop.gd:152.2","n":1}
+{"id":"02-bc92e1837626","old":"掌火成功额外恢复心情 2、减轻压力 1。","at":"scripts/settlement/ui/Cooktop.gd:152.4","n":1}
+{"id":"02-b8387827ca91","old":"小火","at":"scripts/settlement/ui/Cooktop.gd:181.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a7c3ca958921","old":"大火","at":"scripts/settlement/ui/Cooktop.gd:188.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9c84c6228e71","old":"下锅","at":"scripts/settlement/ui/Cooktop.gd:203.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e07880b48882","old":"翻面","at":"scripts/settlement/ui/Cooktop.gd:203.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b6bf5f16d4c4","old":"入炉","at":"scripts/settlement/ui/Cooktop.gd:203.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a1dde8065b99","old":"加热","at":"scripts/settlement/ui/Cooktop.gd:203.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b7453f5fd4ee","old":"出炉","at":"scripts/settlement/ui/Cooktop.gd:203.7","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-25d180b9a71d","old":"慢速　","at":"scripts/settlement/ui/Cooktop.gd:205.1","n":2,"flags":["短词或逻辑值"]}

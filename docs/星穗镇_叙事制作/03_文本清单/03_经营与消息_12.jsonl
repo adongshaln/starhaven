@@ -1,0 +1,110 @@
+{"id":"03-13f2a67bac0c","old":"这一畦正在工作中","at":"scripts/settlement/Homestead.gd:344.1","n":1}
+{"id":"03-8c910847a465","old":"还有作物。可以先收获，或确认清除","at":"scripts/settlement/Homestead.gd:345.2","n":1}
+{"id":"03-5841e0daea56","old":"会堂正在上公开课，收工后再改动。","at":"scripts/settlement/Homestead.gd:348.1","n":1}
+{"id":"03-f6803ba94266","old":"有同学正在实习，收工后再改动","at":"scripts/settlement/Homestead.gd:350.1","n":1}
+{"id":"03-5a811a3dede8","old":"有人正在这里工作，收工后再改动","at":"scripts/settlement/Homestead.gd:353.1","n":1}
+{"id":"03-6b3bf1acbaf6","old":"先修复引水井，打通北原","at":"scripts/settlement/Homestead.gd:380.2","n":1}
+{"id":"03-3c0c000caf97","old":"这里有正在作业的拖拉机，请保留返程路线至收工。","at":"scripts/settlement/Homestead.gd:384.1","n":1}
+{"id":"03-776e8cfa91f0","old":"在北原六站各完成首班实习后获得纪念图纸。","at":"scripts/settlement/Homestead.gd:385.2","n":1}
+{"id":"03-f98c61c97b6b","old":"在联岛议事中完成「六种风土」后解锁灯塔图纸。","at":"scripts/settlement/Homestead.gd:386.3","n":1}
+{"id":"03-31853b614d40","old":"先在委托栏完成对应的周工程。","at":"scripts/settlement/Homestead.gd:387.1","n":1}
+{"id":"03-5fe9993a5888","old":"需先在季节庆典中取得图纸。","at":"scripts/settlement/Homestead.gd:388.2","n":1}
+{"id":"03-39021eeaf49c","old":"已为","at":"scripts/settlement/Homestead.gd:396.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-58d9cd763102","old":"的旧址保留，完工或撤销后可用。","at":"scripts/settlement/Homestead.gd:396.2","n":1}
+{"id":"03-19be9627d073","old":"地基仍在加固中，请收工后再放置。","at":"scripts/settlement/Homestead.gd:400.1","n":1}
+{"id":"03-4218f551e28f","old":"不能用大田替换已有设施。","at":"scripts/settlement/Homestead.gd:405.2","n":1}
+{"id":"03-3e69771a4070","old":"位置无效","at":"scripts/settlement/Homestead.gd:407.6","n":1}
+{"id":"03-24f15db185b7","old":"图纸无效","at":"scripts/settlement/Homestead.gd:408.1","n":1}
+{"id":"03-4cc1b808d9b1","old":"自有田已恢复，借田归还公社","at":"scripts/settlement/Homestead.gd:466.1","n":1}
+{"id":"03-333c0820dce5","old":"已借了一畦公田","at":"scripts/settlement/Homestead.gd:470.2","n":1}
+{"id":"03-a51d724159a5","old":"当前还有可用农田","at":"scripts/settlement/Homestead.gd:471.1","n":1}
+{"id":"03-d67267beacbe","old":"北原南口有一畦免费公田，收完最后一茬再归还","at":"scripts/settlement/Homestead.gd:482.2","n":1}
+{"id":"03-e3bf41aeb3f7","old":"不能在搬迁时变更图纸","at":"scripts/settlement/Homestead.gd:495.3","n":1}
+{"id":"03-cf9fb8308271","old":"搬迁需要 %d 点","at":"scripts/settlement/Homestead.gd:498.1","n":1,"params":["%d"]}
+{"id":"03-1b31a1e2d8f9","old":"%s已放到新位置","at":"scripts/settlement/Homestead.gd:507.2","n":1,"params":["%s"]}
+{"id":"03-b8aade8d4cc6","old":"没有这种装饰","at":"scripts/settlement/Homestead.gd:514.3","n":1}
+{"id":"03-0b8e8e08c843","old":"请移动已有的桥","at":"scripts/settlement/Homestead.gd:515.4","n":1}
+{"id":"03-8a1edb502e52","old":"布置需要 %d 点","at":"scripts/settlement/Homestead.gd:519.1","n":1,"params":["%d"]}
+{"id":"03-45efe26ad0f6","old":"放下","at":"scripts/settlement/Homestead.gd:526.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4fab5afe0e3a","old":"一次可订购 1 至 16 袋。","at":"scripts/settlement/Homestead.gd:539.1","n":1}
+{"id":"03-a0a6d1ca7cdf","old":"订购泥土需要 %d 点。","at":"scripts/settlement/Homestead.gd:541.1","n":1,"params":["%d"]}
+{"id":"03-d96e78246acc","old":"泥土入仓 ×%d　·　花费 %d 点","at":"scripts/settlement/Homestead.gd:544.2","n":1,"params":["%d","%d"]}
+{"id":"03-2a257041ddfc","old":"已经收纳","at":"scripts/settlement/Homestead.gd:558.1","n":1}
+{"id":"03-f39c15d159f9","old":"已收纳","at":"scripts/settlement/Homestead.gd:587.1","n":1}
+{"id":"03-39734769933c","old":"已拆除","at":"scripts/settlement/Homestead.gd:587.2","n":1}
+{"id":"03-62ba96ae338e","old":" · 返还 ","at":"scripts/settlement/Homestead.gd:588.1","n":1}
+{"id":"03-64b53c4e5c3c","old":"菜园已腾空。需要时可在祭坛借用公田。","at":"scripts/settlement/Homestead.gd:589.2","n":1}
+{"id":"03-5945e5dff156","old":"无法预约","at":"scripts/settlement/Homestead.gd:593.2","n":1}
+{"id":"03-bd8a58e29afb","old":"已取消退耕预约","at":"scripts/settlement/Homestead.gd:596.2","n":1}
+{"id":"03-05434b96a2c5","old":"这畦末收后会收起田框","at":"scripts/settlement/Homestead.gd:599.2","n":1}
+{"id":"03-df3cb85de45b","old":"这个田角已有设备","at":"scripts/settlement/Irrigation.gd:22.1","n":1}
+{"id":"03-ecb4b9f948b3","old":"覆盖区内需要一套已安装的","at":"scripts/settlement/Irrigation.gd:26.2","n":1}
+{"id":"03-97f972a47745","old":"接口范围内没有可耕种的田畦","at":"scripts/settlement/Irrigation.gd:38.1","n":1}
+{"id":"03-2f22863f16ea","old":"范围里的田畦已经有喷头覆盖","at":"scripts/settlement/Irrigation.gd:39.2","n":1}
+{"id":"03-4ab0e37f5875","old":"未知水利设备","at":"scripts/settlement/Irrigation.gd:45.1","n":1}
+{"id":"03-97d8eaab00a9","old":"先接通井和支渠，或扩建取水口","at":"scripts/settlement/Irrigation.gd:46.1","n":1}
+{"id":"03-5aa19e2ad414","old":"请先放回温室","at":"scripts/settlement/Irrigation.gd:47.3","n":1}
+{"id":"03-5d21970f5a53","old":"同一块地已有安装班","at":"scripts/settlement/Irrigation.gd:48.1","n":1}
+{"id":"03-c8dcc9e452b4","old":"这片土地没有适配的接口","at":"scripts/settlement/Irrigation.gd:52.1","n":1}
+{"id":"03-5adcab02153f","old":"请重新选取接口","at":"scripts/settlement/Irrigation.gd:53.1","n":1}
+{"id":"03-9fe152cb33df","old":"没有可用的田角","at":"scripts/settlement/Irrigation.gd:61.1","n":1}
+{"id":"03-82fdeeaa7292","old":"%s · 晴天新增 %d 畦","at":"scripts/settlement/Irrigation.gd:86.1","n":1,"params":["%s","%d"]}
+{"id":"03-02597df87d9e","old":"，收回 %d 套旧设备","at":"scripts/settlement/Irrigation.gd:87.1","n":1,"params":["%d"]}
+{"id":"03-6910b3a35c83","old":"找不到这套设备","at":"scripts/settlement/Irrigation.gd:93.1","n":1}
+{"id":"03-de5025b9881b","old":"这片田正在安装设备，收工后再调整","at":"scripts/settlement/Irrigation.gd:94.1","n":1}
+{"id":"03-a241e876db5b","old":"先把设备放回田边","at":"scripts/settlement/Irrigation.gd:105.2","n":1}
+{"id":"03-9489ff4def02","old":"无效操作","at":"scripts/settlement/Irrigation.gd:112.1","n":1}
+{"id":"03-cc8a080f0f7e","old":"次晨启用","at":"scripts/settlement/Irrigation.gd:114.1","n":1}
+{"id":"03-dd1ea6e430e8","old":"已关阀，今天的水分不变","at":"scripts/settlement/Irrigation.gd:114.2","n":1}
+{"id":"03-415ee9dbacdc","old":"优先为这一组田供水","at":"scripts/settlement/Irrigation.gd:115.2","n":1}
+{"id":"03-fc305c15a29c","old":"已恢复按成熟时间分水","at":"scripts/settlement/Irrigation.gd:115.3","n":1}
+{"id":"03-eb161aa3a36e","old":"喷头已收回，可以免费重新布置","at":"scripts/settlement/Irrigation.gd:116.2","n":1}
+{"id":"03-9bea08c2c9fc","old":"目标田有安装班，收工后再调整","at":"scripts/settlement/Irrigation.gd:125.1","n":1}
+{"id":"03-54e2fb41733b","old":"该田角不适用","at":"scripts/settlement/Irrigation.gd:128.1","n":1}
+{"id":"03-e5d886fdd51b","old":"请放回田框后再移装","at":"scripts/settlement/Irrigation.gd:129.1","n":1}
+{"id":"03-9bfdef96ecb8","old":"先接上水源","at":"scripts/settlement/Irrigation.gd:134.1","n":1}
+{"id":"03-064482dbb6ad","old":"选择另一处接口或旋转设备","at":"scripts/settlement/Irrigation.gd:138.1","n":1}
+{"id":"03-c6984fe4bf15","old":"这个田角已经有设备","at":"scripts/settlement/Irrigation.gd:139.1","n":1}
+{"id":"03-d9b414b42bf7","old":"这里没有可覆盖的田畦","at":"scripts/settlement/Irrigation.gd:143.1","n":1}
+{"id":"03-962fff488679","old":"移装后新增 %d 畦，另有 %d 畦失去覆盖","at":"scripts/settlement/Irrigation.gd:147.1","n":1,"params":["%d","%d"]}
+{"id":"03-bf0fc4b39737","old":"。次日清晨生效。","at":"scripts/settlement/Irrigation.gd:151.2","n":1}
+{"id":"03-9f142ae33c16","old":"支渠未建成","at":"scripts/settlement/Irrigation.gd:155.1","n":1}
+{"id":"03-9b7261d39894","old":"已经最先供水","at":"scripts/settlement/Irrigation.gd:156.1","n":1}
+{"id":"03-9e1d972e3299","old":"有安装班正在接水，请收工后再切换。","at":"scripts/settlement/Irrigation.gd:158.1","n":1}
+{"id":"03-e7568813dda3","old":"次日优先通水","at":"scripts/settlement/Irrigation.gd:162.2","n":1}
+{"id":"03-ccb4868a7b1b","old":"海边农场 · %d 号畦","at":"scripts/settlement/IslandFarm.gd:31.1","n":1,"params":["%d"]}
+{"id":"03-e7a0494dae5b","old":"本地堆肥用完了。收获四畦能沤出两份，也能随船带来。","at":"scripts/settlement/IslandFarm.gd:41.3","n":1}
+{"id":"03-b2a4b87df617","old":"实土","at":"scripts/settlement/IslandSite.gd:68.1","n":7,"flags":["短词或逻辑值"]}
+{"id":"03-d81429fd79fe","old":"含水层","at":"scripts/settlement/IslandSite.gd:69.1","n":5}
+{"id":"03-978e9bfa97d1","old":"修复点","at":"scripts/settlement/IslandSite.gd:70.1","n":1}
+{"id":"03-2b8f6a7e0ae6","old":"采集区","at":"scripts/settlement/IslandSite.gd:71.1","n":1}
+{"id":"03-d481f12971fa","old":"登岸通道","at":"scripts/settlement/IslandSite.gd:72.1","n":1}
+{"id":"03-495efd504175","old":"岩基","at":"scripts/settlement/IslandSite.gd:76.1","n":5,"flags":["短词或逻辑值"]}
+{"id":"03-57a626176d8f","old":"松砂","at":"scripts/settlement/IslandSite.gd:77.1","n":7,"flags":["短词或逻辑值"]}
+{"id":"03-969b044d5ca5","old":"硬土","at":"scripts/settlement/IslandSite.gd:79.1","n":7,"flags":["短词或逻辑值"]}
+{"id":"03-b568576092e0","old":"需要保留，选一块空地。","at":"scripts/settlement/IslandSite.gd:117.1","n":1}
+{"id":"03-f5feddd871ea","old":"栈桥外有浅滩挡住航道。把栈桥朝向南面的开阔水面。","at":"scripts/settlement/IslandSite.gd:129.1","n":1}
+{"id":"03-b92785e1341b","old":"近海","at":"scripts/settlement/Isles.gd:6.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-54796c5681c2","old":"中海","at":"scripts/settlement/Isles.gd:6.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f923a131a581","old":"远海","at":"scripts/settlement/Isles.gd:6.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-1a7c7507da76","old":"月牙港","at":"scripts/settlement/Isles.gd:8.1","n":1}
+{"id":"03-5cdbb6c8de0d","old":"慢潮回湾","at":"scripts/settlement/Isles.gd:8.2","n":1}
+{"id":"03-07fae94c3f3a","old":"避风的沙滩像一条浅色缎带。","at":"scripts/settlement/Isles.gd:8.3","n":1}
+{"id":"03-5c6533dc6db8","old":"双子台地","at":"scripts/settlement/Isles.gd:9.1","n":1}
+{"id":"03-73b5e1804188","old":"两片高地","at":"scripts/settlement/Isles.gd:9.2","n":1}
+{"id":"03-e590bfef6767","old":"白鹭在两片崖台间来回筑巢。","at":"scripts/settlement/Isles.gd:9.3","n":1}
+{"id":"03-883dd3366533","old":"环礁泉岛","at":"scripts/settlement/Isles.gd:10.1","n":1}
+{"id":"03-4c7b3b222ef4","old":"中央淡水湖","at":"scripts/settlement/Isles.gd:10.2","n":1}
+{"id":"03-9fdf0d4284b6","old":"潮水退去，石缝里还在涌出清泉。","at":"scripts/settlement/Isles.gd:10.3","n":1}
+{"id":"03-d9999e699682","old":"风车列屿","at":"scripts/settlement/Isles.gd:11.1","n":1}
+{"id":"03-34c458385d48","old":"长风山脊","at":"scripts/settlement/Isles.gd:11.2","n":1}
+{"id":"03-1df527ecd15c","old":"顺着褪色的风旗，可以找到磨坊的遗迹。","at":"scripts/settlement/Isles.gd:11.3","n":1}
+{"id":"03-d24402694080","old":"雾松峡湾","at":"scripts/settlement/Isles.gd:12.1","n":1}
+{"id":"03-03fdb9a0a80f","old":"曲折林岸","at":"scripts/settlement/Isles.gd:12.2","n":1}
+{"id":"03-429043d98cc9","old":"低矮的雾里，有一条运木的小径。","at":"scripts/settlement/Isles.gd:12.3","n":1}
+{"id":"03-1b2f60e46ede","old":"黑岩暖谷","at":"scripts/settlement/Isles.gd:13.1","n":1}
+{"id":"03-e8c0d96822bd","old":"温泉盆地","at":"scripts/settlement/Isles.gd:13.2","n":1}
+{"id":"03-b87daaf65c5a","old":"黑石旁的嫩芽，冬天也不会睡去。","at":"scripts/settlement/Isles.gd:13.3","n":1}
+{"id":"03-6f93ac7bd66c","old":"潮汐木桩","at":"scripts/settlement/Isles.gd:16.2","n":1}
+{"id":"03-ab94045b197a","old":"浅滩","at":"scripts/settlement/Isles.gd:16.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5a3592eb13ad","old":"限本季采集，勘探可带回海玻璃。","at":"scripts/settlement/Isles.gd:16.4","n":1}

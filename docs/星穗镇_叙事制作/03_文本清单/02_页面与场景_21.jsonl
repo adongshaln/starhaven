@@ -1,0 +1,110 @@
+{"id":"02-3d3c9c47fd00","old":"搭档关系 %d　·　合作 %d 班　·　实作 %d / 2","at":"scripts/settlement/ui/PracticumPages.gd:118.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-446121354b1f","old":" 起，两人可以快捷排班。","at":"scripts/settlement/ui/PracticumPages.gd:119.1","n":1}
+{"id":"02-257f6beb2246","old":"关系达到 60 后，完成两种不同的配合工作，即可同时排班。","at":"scripts/settlement/ui/PracticumPages.gd:120.1","n":1}
+{"id":"02-3c81146319d0","old":"同桌茶歇","at":"scripts/settlement/ui/PracticumPages.gd:123.1","n":1}
+{"id":"02-c5a788d1970b","old":"搭档合班","at":"scripts/settlement/ui/PracticumPages.gd:126.1","n":2}
+{"id":"02-3b6eea8de4a7","old":"茶歇 20 分钟，两人关系 +%d，心情各 +2、压力各 −2。每人每天一次。","at":"scripts/settlement/ui/PracticumPages.gd:127.2","n":1,"params":["%d"]}
+{"id":"02-08cad5d45612","old":"第一位 · ","at":"scripts/settlement/ui/PracticumPages.gd:129.1","n":1}
+{"id":"02-c45ca0d6874d","old":"搭档合影","at":"scripts/settlement/ui/PracticumPages.gd:130.1","n":1}
+{"id":"02-ddd1065dd626","old":"第二位 · ","at":"scripts/settlement/ui/PracticumPages.gd:132.1","n":1}
+{"id":"02-98735c1ba562","old":"配合工作","at":"scripts/settlement/ui/PracticumPages.gd:134.1","n":1}
+{"id":"02-d81d17694058","old":"在班表中让她们同一时段各做其中一项。两人都做成才记一班，交换岗位仍属同一种。当天第一次配合额外增加 2 点关系。","at":"scripts/settlement/ui/PracticumPages.gd:135.1","n":1}
+{"id":"02-9f50ddbcc0dd","old":"已盖章","at":"scripts/settlement/ui/PracticumPages.gd:141.1","n":1}
+{"id":"02-239eb8c20fe7","old":"做过","at":"scripts/settlement/ui/PracticumPages.gd:141.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-323c1c31fc3c","old":"未尝试","at":"scripts/settlement/ui/PracticumPages.gd:141.3","n":1}
+{"id":"02-e84b0180ee9e","old":"实习簿","at":"scripts/settlement/ui/PracticumPages.gd:145.2","n":1}
+{"id":"02-4b1d6551c29e","old":"打开河湾相册","at":"scripts/settlement/ui/PracticumPages.gd:160.1","n":1}
+{"id":"02-fa1fa7d1aebc","old":"的第一班机耕","at":"scripts/settlement/ui/PracticumPages.gd:165.1","n":1}
+{"id":"02-069b7f0268a8","old":"拍摄纪念照","at":"scripts/settlement/ui/PracticumPages.gd:166.1","n":2}
+{"id":"02-69de0bc1d0b1","old":"的搭档日","at":"scripts/settlement/ui/PracticumPages.gd:173.2","n":2}
+{"id":"02-b06bc870af84","old":"把第一天留在相纸上","at":"scripts/settlement/ui/PracticumPages.gd:177.1","n":1}
+{"id":"02-08453b0c5298","old":"一名持证同学完成首次机耕，或两位同学成为正式搭档时，就可以在这里拍摄纪念照。","at":"scripts/settlement/ui/PracticumPages.gd:177.2","n":1}
+{"id":"02-06097ebb7fb2","old":"带教排课","at":"scripts/settlement/ui/PracticumPages.gd:191.1","n":1}
+{"id":"02-f767ef02b4a5","old":"搭档实作建议","at":"scripts/settlement/ui/PracticumPages.gd:191.3","n":1}
+{"id":"02-88c905c07b07","old":"精力 %d　压力 %d","at":"scripts/settlement/ui/PracticumPages.gd:199.1","n":1,"params":["%d","%d"]}
+{"id":"02-f06d12cbc535","old":"上午班   8 – 12 时","at":"scripts/settlement/ui/PracticumPages.gd:217.1","n":1}
+{"id":"02-c8ed1e6a701b","old":"下午班   14 – 18 时","at":"scripts/settlement/ui/PracticumPages.gd:217.2","n":1}
+{"id":"02-8f29cff6575e","old":"互换岗位","at":"scripts/settlement/ui/PracticumPages.gd:220.1","n":1}
+{"id":"02-41abd058bf28","old":"合班快捷方式还未解锁。先为两人各安排一项，双方都完成才有记录。","at":"scripts/settlement/ui/PracticumPages.gd:222.1","n":1}
+{"id":"02-5bcbb1a2e3f8","old":"已安排","at":"scripts/settlement/ui/PracticumPages.gd:229.1","n":1}
+{"id":"02-5937cc7e91d7","old":"照现有材料和班表推演","at":"scripts/settlement/ui/PracticumPages.gd:235.1","n":1}
+{"id":"02-51e4c1391c64","old":"同时排入两班","at":"scripts/settlement/ui/PracticumPages.gd:242.1","n":1}
+{"id":"02-ca81cdafc0d1","old":"长期心愿","at":"scripts/settlement/ui/RequestPin.gd:29.1","n":1}
+{"id":"02-42e0f85e84a7","old":"长期工程","at":"scripts/settlement/ui/RequestPin.gd:29.2","n":1}
+{"id":"02-c9e787b3fae2","old":"今天 22:00 前","at":"scripts/settlement/ui/RequestPin.gd:31.1","n":1}
+{"id":"02-e24aad35dee9","old":"明天 22:00 前","at":"scripts/settlement/ui/RequestPin.gd:32.1","n":1}
+{"id":"02-92796c2243ec","old":"还剩 %d 天","at":"scripts/settlement/ui/RequestPin.gd:33.1","n":1,"params":["%d"]}
+{"id":"02-7598f697985f","old":" 22:00 前","at":"scripts/settlement/ui/RequestPin.gd:34.1","n":1}
+{"id":"02-2fa9dc0ec97b","old":"派同学完成施工","at":"scripts/settlement/ui/RequestPin.gd:52.1","n":1}
+{"id":"02-0a984029d688","old":"下午留出休息班","at":"scripts/settlement/ui/RequestPin.gd:55.4","n":1}
+{"id":"02-39f937716ed9","old":"物资已装船 · ","at":"scripts/settlement/ui/RequestPin.gd:58.1","n":1}
+{"id":"02-b89fb9e9c7ee","old":"在途","at":"scripts/settlement/ui/RequestPin.gd:58.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5163f0c6febe","old":"待出航","at":"scripts/settlement/ui/RequestPin.gd:58.3","n":1}
+{"id":"02-85ba8c502d8c","old":"活动","at":"scripts/settlement/ui/RequestPin.gd:60.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-96d722ea8c25","old":"备齐 %d / %d","at":"scripts/settlement/ui/RequestPin.gd:63.1","n":1,"params":["%d","%d"]}
+{"id":"02-187d5e34d9c2","old":"装箱 %d / %d","at":"scripts/settlement/ui/RequestPin.gd:64.1","n":1,"params":["%d","%d"]}
+{"id":"02-7cc5569fb3c0","old":"物资备齐，可装船","at":"scripts/settlement/ui/RequestPin.gd:65.1","n":1}
+{"id":"02-3f1bcec3c0b2","old":"物资备齐，可交付","at":"scripts/settlement/ui/RequestPin.gd:65.2","n":1}
+{"id":"02-e275314d9f65","old":"可签收","at":"scripts/settlement/ui/RequestPin.gd:67.1","n":1}
+{"id":"02-a3abfd69490f","old":"去教室找","at":"scripts/settlement/ui/RequestPin.gd:73.2","n":1}
+{"id":"02-ab58e363be76","old":"，需要 30 分钟。","at":"scripts/settlement/ui/RequestPin.gd:73.3","n":1}
+{"id":"02-08047410b164","old":"请%s照料田地　%d / 4 畦","at":"scripts/settlement/ui/RequestPin.gd:74.2","n":1,"params":["%s","%d"]}
+{"id":"02-e97771fde22e","old":"物资交齐，去班表安排施工。","at":"scripts/settlement/ui/RequestPin.gd:75.1","n":1}
+{"id":"02-86889e98c53f","old":"，去码头查看。","at":"scripts/settlement/ui/RequestPin.gd:77.1","n":1}
+{"id":"02-4095d26caa28","old":"还缺胡萝卜，也能用两份小麦交付。","at":"scripts/settlement/ui/RequestPin.gd:85.4","n":1}
+{"id":"02-12e00a942189","old":"还缺 ","at":"scripts/settlement/ui/RequestPin.gd:86.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-47b54ae4a3cd","old":"。点标题查看委托。","at":"scripts/settlement/ui/RequestPin.gd:87.1","n":1}
+{"id":"02-bfa3f1b05e00","old":"农田","at":"scripts/settlement/ui/SchoolPages.gd:10.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-13edd1cceeef","old":"采集与建设","at":"scripts/settlement/ui/SchoolPages.gd:10.2","n":1}
+{"id":"02-2312e20703a8","old":"加工与设备","at":"scripts/settlement/ui/SchoolPages.gd:10.3","n":1}
+{"id":"02-98cf065b98f2","old":"课程与考证","at":"scripts/settlement/ui/SchoolPages.gd:10.4","n":1}
+{"id":"02-4f9228c1ee19","old":"水利入门课每人两班。其余经验要在田边实作。","at":"scripts/settlement/ui/SchoolPages.gd:18.2","n":1}
+{"id":"02-0340e2c28436","old":"每班机械经验 +1，机械 1 级后可模拟练习。","at":"scripts/settlement/ui/SchoolPages.gd:19.2","n":1}
+{"id":"02-28fd71d29d5a","old":"一次报名 120 点。完成后可以预约考试，补考免费。","at":"scripts/settlement/ui/SchoolPages.gd:20.2","n":1}
+{"id":"02-2d0e715a2784","old":"交卷后请老师批阅三张排程表，答对两题即通过。","at":"scripts/settlement/ui/SchoolPages.gd:21.2","n":1}
+{"id":"02-70fbbe00c714","old":"老师辅导一整班，按辅助模式完成排程考试。","at":"scripts/settlement/ui/SchoolPages.gd:22.2","n":1}
+{"id":"02-5117df2e9534","old":"每班航务经验 +1。2 级可以准备领航实习。","at":"scripts/settlement/ui/SchoolPages.gd:23.2","n":1}
+{"id":"02-d4a0d825e6d7","old":"领航实习需航务 2 级、报名 120 点。结业获得领航证。","at":"scripts/settlement/ui/SchoolPages.gd:24.2","n":1}
+{"id":"02-0d4724f489e3","old":"休整中","at":"scripts/settlement/ui/SchoolPages.gd:48.1","n":1}
+{"id":"02-bc40f7506ca4","old":"复工观察","at":"scripts/settlement/ui/SchoolPages.gd:50.1","n":1}
+{"id":"02-7d93cea6979d","old":"待批阅","at":"scripts/settlement/ui/SchoolPages.gd:51.1","n":1}
+{"id":"02-eaadfb0350da","old":"持双证","at":"scripts/settlement/ui/SchoolPages.gd:52.1","n":1}
+{"id":"02-3cd9e9d92423","old":"驾驶员","at":"scripts/settlement/ui/SchoolPages.gd:53.1","n":1}
+{"id":"02-f977b3666487","old":"领航员","at":"scripts/settlement/ui/SchoolPages.gd:54.1","n":1}
+{"id":"02-adafb6be5afe","old":"兴趣","at":"scripts/settlement/ui/SchoolPages.gd:55.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b3b145cfc518","old":"施工","at":"scripts/settlement/ui/SchoolPages.gd:60.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e3180f2cdfa8","old":" · 装箱","at":"scripts/settlement/ui/SchoolPages.gd:61.2","n":1}
+{"id":"02-d58ed0e1903b","old":"主讲","at":"scripts/settlement/ui/SchoolPages.gd:62.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-5b7ab5f95c57","old":"听课","at":"scripts/settlement/ui/SchoolPages.gd:62.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-52ef28535846","old":" · 实习","at":"scripts/settlement/ui/SchoolPages.gd:63.2","n":1}
+{"id":"02-dc6838870974","old":"全班","at":"scripts/settlement/ui/SchoolPages.gd:103.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6808604646cd","old":"有空班","at":"scripts/settlement/ui/SchoolPages.gd:103.2","n":1}
+{"id":"02-2541fd871f8e","old":"需关照","at":"scripts/settlement/ui/SchoolPages.gd:103.3","n":1}
+{"id":"02-c2d8214cf838","old":"显示所有同学","at":"scripts/settlement/ui/SchoolPages.gd:107.1","n":1}
+{"id":"02-26ce564774a1","old":"还有未开始、未安排的班次","at":"scripts/settlement/ui/SchoolPages.gd:107.2","n":1}
+{"id":"02-632a8c716ed2","old":"想换班、休整、复工观察，或心情、压力需要留意","at":"scripts/settlement/ui/SchoolPages.gd:107.3","n":1}
+{"id":"02-590a40ca2526","old":"上午   08:00 – 12:00","at":"scripts/settlement/ui/SchoolPages.gd:112.1","n":1}
+{"id":"02-f0cb0e238efa","old":"下午   14:00 – 18:00","at":"scripts/settlement/ui/SchoolPages.gd:112.2","n":1}
+{"id":"02-93f5b3bfa0fe","old":"学生班表","at":"scripts/settlement/ui/SchoolPages.gd:132.1","n":1}
+{"id":"02-02d26163352f","old":"出勤 %d / %d 人　·　晚餐 %d 锅","at":"scripts/settlement/ui/SchoolPages.gd:132.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-7a7a667b073a","old":"今天　","at":"scripts/settlement/ui/SchoolPages.gd:136.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3e3c84f52344","old":"明天　","at":"scripts/settlement/ui/SchoolPages.gd:136.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3ea96b7a693a","old":"请选择 ","at":"scripts/settlement/ui/SchoolPages.gd:138.1","n":1}
+{"id":"02-de95a15add94","old":" 的人和班次","at":"scripts/settlement/ui/SchoolPages.gd:138.2","n":1}
+{"id":"02-2f2b7146f782","old":"　·　请选择空班","at":"scripts/settlement/ui/SchoolPages.gd:139.3","n":1}
+{"id":"02-a69d4a4b0295","old":"切回普通排班","at":"scripts/settlement/ui/SchoolPages.gd:149.1","n":1}
+{"id":"02-795858c19feb","old":"同学们提出罢工  ·  到长桌听取意见","at":"scripts/settlement/ui/SchoolPages.gd:152.1","n":1}
+{"id":"02-619231652f35","old":"点空班安排工作，留空就能休息。连排重活会增加压力。","at":"scripts/settlement/ui/SchoolPages.gd:154.1","n":1}
+{"id":"02-11f3a6ef5b84","old":"农务簿    ","at":"scripts/settlement/ui/SchoolPages.gd:156.1","n":1}
+{"id":"02-5a35ce2152e1","old":"，开工时检查空班","at":"scripts/settlement/ui/SchoolPages.gd:156.2","n":1}
+{"id":"02-f1aec5b90eff","old":"农务簿    同时安排多片田区，先看收工推演","at":"scripts/settlement/ui/SchoolPages.gd:156.4","n":1}
+{"id":"02-b4ca79579e3c","old":"未安排会自动休息","at":"scripts/settlement/ui/SchoolPages.gd:173.1","n":1}
+{"id":"02-3ef232d812f2","old":"  ·  已结束","at":"scripts/settlement/ui/SchoolPages.gd:177.3","n":1}
+{"id":"02-c1f877f9a9b3","old":"已结束","at":"scripts/settlement/ui/SchoolPages.gd:179.2","n":1}
+{"id":"02-d51ce3e60c5e","old":"同班","at":"scripts/settlement/ui/SchoolPages.gd:182.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1904903bc77b","old":"约好休息","at":"scripts/settlement/ui/SchoolPages.gd:184.4","n":1}
+{"id":"02-3e5dfe3437a4","old":"在船上","at":"scripts/settlement/ui/SchoolPages.gd:184.6","n":1}
+{"id":"02-a380513384df","old":"预计结算后   精力 %d   心情 %d   压力 %d","at":"scripts/settlement/ui/SchoolPages.gd:188.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-a89e1227aa46","old":"。提议改为 ","at":"scripts/settlement/ui/SchoolPages.gd:189.3","n":1}
+{"id":"02-1210d298393a","old":"打开商廊查看备货，开工前可撤单。","at":"scripts/settlement/ui/SchoolPages.gd:200.1","n":1}
+{"id":"02-8e56306e6f1a","old":"查看公开课安排，开课前可同时撤下两人。","at":"scripts/settlement/ui/SchoolPages.gd:204.1","n":1}

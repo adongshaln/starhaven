@@ -75,7 +75,8 @@ static func _outdoor(stage,person:String,place:String) -> Vector3:
 	stage._dust.hide()
 	var room:Node3D=stage.stage_props
 	stage.art.spawn(room,"bank_path")
-	Terrace.water(room,Vector3(3.,-.182,0),Vector2(6.36,41.),"#38bcb1")
+	Terrace.water(room,Vector3(3.,-.182,0),Vector2(6.36,49. if place=="week" else 41.),"#38bcb1")
+	if place=="week":return Vector3(-2.72,.015,14.75)
 	if person=="hoshino" or person=="kisaki":
 		stage.art.spawn(room,"smooth_stone",Vector3.ZERO)
 		stage.art.spawn(room,"garden_box",Vector3(-1.21,.0,-.142),.923)

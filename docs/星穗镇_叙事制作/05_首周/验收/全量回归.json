@@ -1,0 +1,636 @@
+[
+  {
+    "suite": "smoke",
+    "passed": true,
+    "seconds": 2.66,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "[SMOKE_TEST] ALL CHECKS PASSED"
+    ]
+  },
+  {
+    "suite": "test_activity_tables",
+    "passed": true,
+    "seconds": 0.77,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS tabletop 43355/43355"
+    ]
+  },
+  {
+    "suite": "test_archive",
+    "passed": true,
+    "seconds": 1.68,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS archive 242/242"
+    ]
+  },
+  {
+    "suite": "test_audio_manager",
+    "passed": true,
+    "seconds": 0.72,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "[PHASE55_AUDIO] PASS _test_settings_save_and_load_roundtrip",
+      "[PHASE55_AUDIO] PASS _test_ui_chimes_and_clean_exit",
+      "[PHASE55_AUDIO] 6/6 PASS"
+    ]
+  },
+  {
+    "suite": "test_breeze",
+    "passed": true,
+    "seconds": 15.72,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS Breeze UI　1705 checks　387 pages　0 errors"
+    ]
+  },
+  {
+    "suite": "test_bulletins",
+    "passed": true,
+    "seconds": 1.76,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS bulletins 1297/1297"
+    ]
+  },
+  {
+    "suite": "test_campaign",
+    "passed": true,
+    "seconds": 1.4,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS four seasons 472/472"
+    ]
+  },
+  {
+    "suite": "test_city",
+    "passed": true,
+    "seconds": 1.45,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS city 331/331"
+    ]
+  },
+  {
+    "suite": "test_city_release",
+    "passed": true,
+    "seconds": 1.18,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS city_release 176/176"
+    ]
+  },
+  {
+    "suite": "test_civic_blocks",
+    "passed": true,
+    "seconds": 1.61,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS civic blocks 369/369"
+    ]
+  },
+  {
+    "suite": "test_club",
+    "passed": true,
+    "seconds": 1.06,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS evening activities 445/445"
+    ]
+  },
+  {
+    "suite": "test_cohort",
+    "passed": true,
+    "seconds": 5.14,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS spring 3124/3124 income 7510 work 2120"
+    ]
+  },
+  {
+    "suite": "test_counter_orders",
+    "passed": true,
+    "seconds": 1.16,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS counter orders 3448/3448"
+    ]
+  },
+  {
+    "suite": "test_crop_varieties",
+    "passed": true,
+    "seconds": 0.65,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS crop varieties 98/98"
+    ]
+  },
+  {
+    "suite": "test_cropland",
+    "passed": true,
+    "seconds": 1.28,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS cropland 716/716"
+    ]
+  },
+  {
+    "suite": "test_display",
+    "passed": true,
+    "seconds": 0.99,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS display and notices 521/521"
+    ]
+  },
+  {
+    "suite": "test_districts",
+    "passed": true,
+    "seconds": 1.27,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS north campus 247/247"
+    ]
+  },
+  {
+    "suite": "test_enterprise",
+    "passed": true,
+    "seconds": 3.77,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS spring 2295/2295 income 7510 work 2120"
+    ]
+  },
+  {
+    "suite": "test_faculty",
+    "passed": true,
+    "seconds": 7.33,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS spring 3906/3906 income 7510 work 2120"
+    ]
+  },
+  {
+    "suite": "test_farm_office",
+    "passed": true,
+    "seconds": 2.79,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS farm office 1006/1006"
+    ]
+  },
+  {
+    "suite": "test_fellowship",
+    "passed": true,
+    "seconds": 1.2,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS fellowship 196/196"
+    ]
+  },
+  {
+    "suite": "test_festivals",
+    "passed": true,
+    "seconds": 0.98,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS festivals 160/160"
+    ]
+  },
+  {
+    "suite": "test_first_week",
+    "passed": true,
+    "seconds": 1.06,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS first week 337/337"
+    ]
+  },
+  {
+    "suite": "test_first_year",
+    "passed": true,
+    "seconds": 2.31,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS spring 1286/1286 income 7510 work 2120"
+    ]
+  },
+  {
+    "suite": "test_flow",
+    "passed": true,
+    "seconds": 3.0,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS guidance and previews 347/347"
+    ]
+  },
+  {
+    "suite": "test_gacha",
+    "passed": true,
+    "seconds": 4.51,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "  PASS Case 5: V3 save/restore, SaveGuard & legacy save verified",
+      "  PASS Case 6: RecruitPages 4 tabs + GachaStage full ceremony verified",
+      "=== ALL GACHA TESTS PASSED ==="
+    ]
+  },
+  {
+    "suite": "test_guidance",
+    "passed": true,
+    "seconds": 3.25,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS guidance 1897/1897"
+    ]
+  },
+  {
+    "suite": "test_health_blocks",
+    "passed": true,
+    "seconds": 3.55,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS health blocks 420/420"
+    ]
+  },
+  {
+    "suite": "test_health_migration",
+    "passed": true,
+    "seconds": 1.28,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS health migration 92/92"
+    ]
+  },
+  {
+    "suite": "test_health_ui",
+    "passed": true,
+    "seconds": 3.18,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS health UI 47/47 pages 11"
+    ]
+  },
+  {
+    "suite": "test_irrigation",
+    "passed": true,
+    "seconds": 1.11,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS irrigation 651/651"
+    ]
+  },
+  {
+    "suite": "test_island_generation",
+    "passed": true,
+    "seconds": 57.9,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS 20000 islands 0 problems, 20000 signatures max walk min 105 slope 0.2759971576334 path steps 1247178"
+    ]
+  },
+  {
+    "suite": "test_island_sites",
+    "passed": true,
+    "seconds": 4.56,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS 108 parcels 4225 ms"
+    ]
+  },
+  {
+    "suite": "test_kitchen",
+    "passed": true,
+    "seconds": 1.28,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS cooking 337/337"
+    ]
+  },
+  {
+    "suite": "test_landscape",
+    "passed": true,
+    "seconds": 1.2,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS seasons and landscape 286/286"
+    ]
+  },
+  {
+    "suite": "test_market",
+    "passed": true,
+    "seconds": 1.16,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS exchange 17917/17917"
+    ]
+  },
+  {
+    "suite": "test_mixed_ground",
+    "passed": true,
+    "seconds": 1.7,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS mixed ground 412/412"
+    ]
+  },
+  {
+    "suite": "test_network",
+    "passed": true,
+    "seconds": 2.37,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS ship network 407/407"
+    ]
+  },
+  {
+    "suite": "test_offshore",
+    "passed": true,
+    "seconds": 2.8,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS seaways 337/337"
+    ]
+  },
+  {
+    "suite": "test_open_lessons",
+    "passed": true,
+    "seconds": 1.96,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS open lessons 16089/16089"
+    ]
+  },
+  {
+    "suite": "test_orchard",
+    "passed": true,
+    "seconds": 1.66,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS orchard 1375/1375"
+    ]
+  },
+  {
+    "suite": "test_outlook",
+    "passed": true,
+    "seconds": 1.17,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS outlook 499/499"
+    ]
+  },
+  {
+    "suite": "test_practicum",
+    "passed": true,
+    "seconds": 0.98,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS practicum 152/152"
+    ]
+  },
+  {
+    "suite": "test_prepared_land",
+    "passed": true,
+    "seconds": 0.88,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS prepared land 112/112"
+    ]
+  },
+  {
+    "suite": "test_preserves",
+    "passed": true,
+    "seconds": 1.3,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS fruit preserves 247/247"
+    ]
+  },
+  {
+    "suite": "test_real_opening",
+    "passed": true,
+    "seconds": 1.03,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS real opening 381/381"
+    ]
+  },
+  {
+    "suite": "test_retrofit_mixed",
+    "passed": true,
+    "seconds": 0.99,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS retrofit mixed 208/208"
+    ]
+  },
+  {
+    "suite": "test_retrofit_ui",
+    "passed": true,
+    "seconds": 4.04,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS Retrofit UI　158 checks　9 pages　0 errors"
+    ]
+  },
+  {
+    "suite": "test_river_story",
+    "passed": true,
+    "seconds": 0.57,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS river story 122/122"
+    ]
+  },
+  {
+    "suite": "test_rotation",
+    "passed": true,
+    "seconds": 1.98,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS rotation 981/981"
+    ]
+  },
+  {
+    "suite": "test_sick_roster",
+    "passed": true,
+    "seconds": 1.42,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS sick roster 414/414"
+    ]
+  },
+  {
+    "suite": "test_site_inventory",
+    "passed": true,
+    "seconds": 0.89,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS site inventory 1499/1499"
+    ]
+  },
+  {
+    "suite": "test_sleep_and_illness",
+    "passed": true,
+    "seconds": 1.09,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS sleep_and_illness 405/405"
+    ]
+  },
+  {
+    "suite": "test_student_persona",
+    "passed": true,
+    "seconds": 0.78,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS student_persona 3536/3536"
+    ]
+  },
+  {
+    "suite": "test_survey",
+    "passed": true,
+    "seconds": 1.38,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS survey 227/227"
+    ]
+  },
+  {
+    "suite": "test_terms",
+    "passed": true,
+    "seconds": 2.18,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS six playable terms 200/200"
+    ]
+  },
+  {
+    "suite": "test_tractor",
+    "passed": true,
+    "seconds": 1.57,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS tractor 424/424"
+    ]
+  },
+  {
+    "suite": "test_wagon",
+    "passed": true,
+    "seconds": 1.07,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS wagon 381/381"
+    ]
+  },
+  {
+    "suite": "test_walk_surface",
+    "passed": true,
+    "seconds": 2.38,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS walk surface 9254/9254 · 345168 cells, 393 field destinations"
+    ]
+  },
+  {
+    "suite": "test_week_ui",
+    "passed": true,
+    "seconds": 5.49,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS week UI 260/260 pages 32"
+    ]
+  },
+  {
+    "suite": "test_welfare",
+    "passed": true,
+    "seconds": 0.97,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS welfare 287/287"
+    ]
+  },
+  {
+    "suite": "test_zone_stats",
+    "passed": true,
+    "seconds": 1.64,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS zone_stats 3770/3770"
+    ]
+  },
+  {
+    "suite": "test_zone_ui",
+    "passed": true,
+    "seconds": 9.12,
+    "status": 0,
+    "diagnostics": [],
+    "evidence": [
+      "PASS zone_ui 180/180"
+    ]
+  }
+]

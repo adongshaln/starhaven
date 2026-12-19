@@ -1,0 +1,22 @@
+{"id":"08-f7a0f9abf6d9","old":"升3级需四星、本区舒适24幸福20及已竣工钟楼。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.need_lv3/text","n":1,"flags":["ui_23"]}
+{"id":"08-6a08f044be07","old":"本区环境回落暂缓新升档，建筑已得等级继续保留。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.paused/text","n":1,"flags":["ui_23"]}
+{"id":"08-da6f7d8740b5","old":"{building}已达升档条件，可在镇务免费升至 {count} 级。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.confirm_hint/text","n":1,"flags":["ui_23"],"params":["{building}","{count}"]}
+{"id":"08-cd31d97d9d6c","old":"{building}已确认升至 {count} 级，新加成自本次结算起生效。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.done/text","n":1,"flags":["ui_23"],"params":["{building}","{count}"]}
+{"id":"08-cf597a603bbc","old":"确认升级","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.btn_confirm/text","n":1,"flags":["ui_23"]}
+{"id":"08-af9b13560731","old":"对比升档","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/upgrade.btn_preview/text","n":1,"flags":["ui_23"]}
+{"id":"08-e774073eb264","old":"冬季将至，{zone}暂无暖灯覆盖，住户睡眠分将减2。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.winter_warn/text","n":1,"flags":["ui_23"],"params":["{zone}"]}
+{"id":"08-f10f02cf62be","old":"在{zone}建咖啡馆、汤屋、温室或3盏路灯可覆暖意。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.winter_action/text","n":1,"flags":["ui_23"],"params":["{zone}"]}
+{"id":"08-7f2fd604cdcb","old":"{zone}已具暖意覆盖，冬夜不会因寒冷扣减睡眠分。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.winter_ready/text","n":1,"flags":["ui_23"],"params":["{zone}"]}
+{"id":"08-d5e03f502ee8","old":"冬季有 {count} 处住宅区缺暖灯，请尽快补灯防寒。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.winter_morning/text","n":1,"flags":["ui_23"],"params":["{count}"]}
+{"id":"08-9857ff6aab09","old":"春季花季生效，绿意建筑的正向区域幸福提升两成。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.spring_green/text","n":1,"flags":["ui_23"]}
+{"id":"08-0c776085983b","old":"夏雨湿滑，土路步行增至每格3分，石板与林荫路仍1分。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.summer_rain/text","n":1,"flags":["ui_23"]}
+{"id":"08-ded9d8f3b24a","old":"秋季{zone}区域幸福达15，今日集市成交另获分成。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.autumn_market/text","n":1,"flags":["ui_23"],"params":["{zone}"]}
+{"id":"08-889f3b06372d","old":"喷泉钟楼广场","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/block.plaza_fountain/text","n":1,"flags":["ui_23"]}
+{"id":"08-162b925fb08d","old":"每区限建一座，四星解锁，用于开放本区3级升档。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/block.plaza_fountain_hint/text","n":1,"flags":["ui_23"]}
+{"id":"08-72dcd8ff0e0e","old":"林荫车行道","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/block.boulevard_tile/text","n":1,"flags":["ui_23"]}
+{"id":"08-a8806367a39b","old":"三星且有农机棚解锁，兼顾农机通行与1分步行。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/block.boulevard_tile_hint/text","n":1,"flags":["ui_23"]}
+{"id":"08-3373daeeab66","old":"夜间静音","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/policy.quiet_night/text","n":1,"flags":["ui_23"]}
+{"id":"08-58d72ee2866b","old":"次日起睡眠噪音减2，同时暂缓本区工坊效率加成。","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/policy.quiet_night_hint/text","n":1,"flags":["ui_23"]}
+{"id":"08-1efd11890f21","old":"去补暖灯","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.btn_warm/text","n":1,"flags":["ui_23"]}
+{"id":"08-ecdbf1f56609","old":"铺林荫路","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/season.btn_pave/text","n":1,"flags":["ui_23"]}
+{"id":"08-f1f8e6cb3db7","old":"切换政策","at":"docs/星穗镇_模拟城市设计/内容交付/ui_23.json#/policy.btn_toggle/text","n":1,"flags":["ui_23"]}

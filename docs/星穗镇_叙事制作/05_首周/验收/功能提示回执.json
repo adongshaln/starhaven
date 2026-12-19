@@ -1,0 +1,7 @@
+{
+  "num_turns": 1,
+  "duration_seconds": 65.798091,
+  "status": "SUCCESS",
+  "requested_model": "gemini-4-carbon-medium",
+  "effort": "medium"
+}

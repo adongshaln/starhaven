@@ -1,0 +1,110 @@
+{"id":"03-dccb3fd864f7","old":"从近海、中海和远海各一座设仓的岛运回货物。","at":"scripts/settlement/Council.gd:9.2","n":1}
+{"id":"03-21464035ea8b","old":"六种风土","at":"scripts/settlement/Council.gd:10.1","n":1}
+{"id":"03-aa9f8e40cd2c","old":"从六种地貌的驻点各运回至少一批货。","at":"scripts/settlement/Council.gd:10.2","n":1}
+{"id":"03-b5b0f6dc864e","old":"分岛仓每日多收 1 件当地特产。","at":"scripts/settlement/Council.gd:13.2","n":1}
+{"id":"03-7e1ef63d30c1","old":"可将单条补给线的检查间隔缩短至每天。","at":"scripts/settlement/Council.gd:14.2","n":1}
+{"id":"03-9147cc823ab9","old":"载人航次与补给船都多 4 个货位。","at":"scripts/settlement/Council.gd:15.2","n":1}
+{"id":"03-08403884f15d","old":"获得群岛灯塔图纸。建好后，每班自动补给只耗 1 份原粮。","at":"scripts/settlement/Council.gd:16.2","n":1}
+{"id":"03-2fee41d59e3d","old":"先从首座分岛仓完成两次运货，达成「第二个家」。","at":"scripts/settlement/Council.gd:33.2","n":1}
+{"id":"03-5a4daef33125","old":"把会堂放回镇上，才能商议新地契。","at":"scripts/settlement/Council.gd:34.2","n":1}
+{"id":"03-6471529dbd1a","old":"旧码头暂停运营，请先放回。","at":"scripts/settlement/Council.gd:35.2","n":1}
+{"id":"03-e9f7ff328b58","old":"季节浅滩不能长期定居。","at":"scripts/settlement/Council.gd:36.1","n":1}
+{"id":"03-08e89e8eb9b5","old":"已经取得这座岛的地契。","at":"scripts/settlement/Council.gd:38.1","n":1}
+{"id":"03-1a9084100c6f","old":"先上岛修复本地设施。","at":"scripts/settlement/Council.gd:39.1","n":1}
+{"id":"03-68b88733860b","old":"还没有通往这里的海路。","at":"scripts/settlement/Council.gd:40.1","n":1}
+{"id":"03-7b6055905bda","old":"该岛已受理，去码头装船。","at":"scripts/settlement/Council.gd:41.1","n":1}
+{"id":"03-c23388fbcc13","old":"地契","at":"scripts/settlement/Council.gd:50.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ff1960d3190b","old":"请把建材和食物交到","at":"scripts/settlement/Council.gd:50.5","n":1}
+{"id":"03-6b354567dd61","old":"。签好地契后，挑选新仓的位置，接通补给线。","at":"scripts/settlement/Council.gd:50.6","n":1}
+{"id":"03-5e6d02c5ef29","old":"有了第一页地籍。田地、库存、工程和往返班次都记在这座岛的名下。","at":"scripts/settlement/Council.gd:52.2","n":1}
+{"id":"03-6d58f9740884","old":"联岛议事","at":"scripts/settlement/Council.gd:84.1","n":1}
+{"id":"03-4c68d4593118","old":"六种风土都已记录。去看看轮航班次和各岛收成。","at":"scripts/settlement/Council.gd:84.2","n":1}
+{"id":"03-101a87b6ba2a","old":"磨坊备货","at":"scripts/settlement/CounterOrders.gd:8.1","n":1}
+{"id":"03-fa82af33996f","old":"当季菜篮","at":"scripts/settlement/CounterOrders.gd:8.2","n":1}
+{"id":"03-9a42190fb815","old":"果坊礼盒","at":"scripts/settlement/CounterOrders.gd:8.3","n":1}
+{"id":"03-220aaf36208c","old":"先建好河湾商廊。","at":"scripts/settlement/CounterOrders.gd:54.2","n":1}
+{"id":"03-2f9017b8525c","old":"这是赶集日，请到集市安排值摊。","at":"scripts/settlement/CounterOrders.gd:56.1","n":1}
+{"id":"03-1a41d2ec7491","old":"当天的订单已经发走。","at":"scripts/settlement/CounterOrders.gd:57.1","n":1}
+{"id":"03-9c227c47086c","old":"请先在商廊选择订单。","at":"scripts/settlement/CounterOrders.gd:58.2","n":1}
+{"id":"03-3a09d101fdb7","old":"每天的采购单不同，请单独接单。","at":"scripts/settlement/CounterOrders.gd:59.2","n":1}
+{"id":"03-e161ac7a63ba","old":"一天只能接一份订单。","at":"scripts/settlement/CounterOrders.gd:61.4","n":1}
+{"id":"03-3d92838d1468","old":"没有这张采购单。","at":"scripts/settlement/CounterOrders.gd:66.1","n":1}
+{"id":"03-f303f5e145e4","old":"货物充足。","at":"scripts/settlement/CounterOrders.gd:86.4","n":1}
+{"id":"03-382df9ddb986","old":"今天没有足够的货可装箱。","at":"scripts/settlement/CounterOrders.gd:94.1","n":1}
+{"id":"03-e0e0370f312d","old":"货品的批次有变动，先清点仓库。","at":"scripts/settlement/CounterOrders.gd:97.1","n":1}
+{"id":"03-6430348bf385","old":"这份订单已经处理过。","at":"scripts/settlement/CounterOrders.gd:106.2","n":1}
+{"id":"03-b713102f800e","old":"交付　+","at":"scripts/settlement/CounterOrders.gd:116.1","n":1}
+{"id":"03-8d632efd2ab8","old":" 点","at":"scripts/settlement/CounterOrders.gd:116.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-c7f26a0b3d6a","old":"集市以外的第一单","at":"scripts/settlement/CounterOrders.gd:119.2","n":1}
+{"id":"03-d044880f0086","old":"把","at":"scripts/settlement/CounterOrders.gd:119.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-563384bf2f45","old":"装好，送出了小镇。","at":"scripts/settlement/CounterOrders.gd:119.4","n":1}
+{"id":"03-4b56431d06ef","old":"这一天没有预约的订单。","at":"scripts/settlement/CounterOrders.gd:124.1","n":1}
+{"id":"03-6a3748720e94","old":"货物已拿出仓库，收工后结算。","at":"scripts/settlement/CounterOrders.gd:125.1","n":1}
+{"id":"03-1f5639f18d5c","old":"已撤下该班订单。没有扣除货物。","at":"scripts/settlement/CounterOrders.gd:127.2","n":1}
+{"id":"03-66fe2a594611","old":"这里暂时没有可用田畦。","at":"scripts/settlement/CropOutlook.gd:173.1","n":1}
+{"id":"03-2db91f4048e2","old":"请先选好种植顺序。","at":"scripts/settlement/CropOutlook.gd:174.4","n":1}
+{"id":"03-8242f3f40c0a","old":"最多推演十四天。","at":"scripts/settlement/CropOutlook.gd:175.1","n":1}
+{"id":"03-c537ae75f718","old":"Mixed plots require the board","at":"scripts/settlement/Cropland.gd:71.1","n":1,"flags":["外文复核"]}
+{"id":"03-45ffd1b0d31d","old":"田区尺寸应为 1 至 4 行、1 至 4 列。","at":"scripts/settlement/Cropland.gd:118.1","n":1}
+{"id":"03-c716e8b7889b","old":"整片大田须落在同一个已开垦田区。","at":"scripts/settlement/Cropland.gd:137.1","n":1}
+{"id":"03-fa100afa081d","old":"需预制田框","at":"scripts/settlement/Cropland.gd:151.1","n":1}
+{"id":"03-7eaa62700035","old":"%d 格不合格 · %s","at":"scripts/settlement/Cropland.gd:171.1","n":2,"params":["%d","%s"]}
+{"id":"03-066ba748ee1c","old":"围好 %d 畦大田，已留出田埂入口。","at":"scripts/settlement/Cropland.gd:199.1","n":1,"params":["%d"]}
+{"id":"03-523dcb11ef76","old":"铺好 %d 畦预制田框。","at":"scripts/settlement/Cropland.gd:201.1","n":1,"params":["%d"]}
+{"id":"03-109d16748aee","old":"围好 %d 畦泥地，另铺 %d 畦预制田框。","at":"scripts/settlement/Cropland.gd:201.2","n":1,"params":["%d","%d"]}
+{"id":"03-d4cec4bb3ebe","old":"  用旧框 %d 个。","at":"scripts/settlement/Cropland.gd:202.1","n":1,"params":["%d"]}
+{"id":"03-4c3e1ad65693","old":"  补土 %d 点。","at":"scripts/settlement/Cropland.gd:203.1","n":1,"params":["%d"]}
+{"id":"03-7b7da360a07f","old":"这里不适合拆框圈田。","at":"scripts/settlement/Cropland.gd:212.4","n":3}
+{"id":"03-dafa9d692429","old":"有田框不在现场，请重新检查。","at":"scripts/settlement/Cropland.gd:217.1","n":1}
+{"id":"03-cac4e06a2a6c","old":"同学或农机正在作业，请等收工。","at":"scripts/settlement/Cropland.gd:220.1","n":1}
+{"id":"03-d0dbb955e47d","old":"第 ","at":"scripts/settlement/Cropland.gd:222.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-d5dedc1e3dc8","old":" 畦缺少天然泥地，请先移开铺装或搬走田框。","at":"scripts/settlement/Cropland.gd:222.3","n":1}
+{"id":"03-dfc413be63bd","old":"这里没有可改造的预制田框。","at":"scripts/settlement/Cropland.gd:223.1","n":2}
+{"id":"03-62d65b22f8ae","old":"至少需要两畦相邻的田。","at":"scripts/settlement/Cropland.gd:224.1","n":1}
+{"id":"03-5495504e1a9f","old":"田框之间相距太远，请先把它们排在一起。","at":"scripts/settlement/Cropland.gd:227.1","n":1}
+{"id":"03-36869de1c142","old":"拆下 %d 块旧田框，围成大田。作物和土壤都已保留。","at":"scripts/settlement/Cropland.gd:232.2","n":1,"params":["%d"]}
+{"id":"03-ff361a3e9441","old":"石板铺装","at":"scripts/settlement/Cropland.gd:244.1","n":4}
+{"id":"03-5a239d3138b8","old":"地基已加固","at":"scripts/settlement/Cropland.gd:245.1","n":4}
+{"id":"03-d250a963c64e","old":"水域","at":"scripts/settlement/Cropland.gd:246.1","n":12,"flags":["短词或逻辑值"]}
+{"id":"03-ae8ad2c75986","old":"基础伸入水域","at":"scripts/settlement/Cropland.gd:246.2","n":3}
+{"id":"03-f486ffc19770","old":"软泥","at":"scripts/settlement/Cropland.gd:247.1","n":8,"flags":["短词或逻辑值"]}
+{"id":"03-9b2edffe55b6","old":"软泥承载不足","at":"scripts/settlement/Cropland.gd:247.3","n":4}
+{"id":"03-7a23ef9e4d81","old":"土地未开垦","at":"scripts/settlement/Cropland.gd:248.1","n":6}
+{"id":"03-908241ee5e7f","old":"界外","at":"scripts/settlement/Cropland.gd:249.1","n":9,"flags":["短词或逻辑值"]}
+{"id":"03-81dcd2608f61","old":"，需预制田框","at":"scripts/settlement/Cropland.gd:250.1","n":2}
+{"id":"03-668bf46d290a","old":"，保留预制框","at":"scripts/settlement/Cropland.gd:261.2","n":1}
+{"id":"03-23ed6e741826","old":"非标准田框","at":"scripts/settlement/Cropland.gd:264.4","n":1}
+{"id":"03-bf19c8916b8b","old":"地块占用已变化","at":"scripts/settlement/Cropland.gd:268.1","n":1}
+{"id":"03-28116fba7e51","old":"地基正在加固中","at":"scripts/settlement/Cropland.gd:277.1","n":1}
+{"id":"03-6b7056d157f9","old":"已为在建工程保留","at":"scripts/settlement/Cropland.gd:281.1","n":1}
+{"id":"03-c44838b169fc","old":"同学正在作业，请等收工","at":"scripts/settlement/Cropland.gd:282.1","n":1}
+{"id":"03-2c4e9d6b0570","old":"农机正在通行，请等收工","at":"scripts/settlement/Cropland.gd:283.1","n":1}
+{"id":"03-4266a5b2fa97","old":"田框不在现场","at":"scripts/settlement/Cropland.gd:306.1","n":5}
+{"id":"03-ec268803c162","old":"已是泥地大田","at":"scripts/settlement/Cropland.gd:350.1","n":1}
+{"id":"03-1ace5c496c7e","old":"这个田区还没有田畦。","at":"scripts/settlement/Cropland.gd:379.1","n":1}
+{"id":"03-5bea33f929d2","old":"该区暂无天然泥地预制框（%s）。","at":"scripts/settlement/Cropland.gd:382.1","n":1,"params":["%s"]}
+{"id":"03-1bd66cbd3cc0","old":"田框不在现场，请重新检查。","at":"scripts/settlement/Cropland.gd:383.1","n":1}
+{"id":"03-3ecd2fad0e39","old":"请至少选择一畦可改的预制田框。","at":"scripts/settlement/Cropland.gd:405.1","n":1}
+{"id":"03-113b0a1653c9","old":"选中的田畦清单无效。","at":"scripts/settlement/Cropland.gd:409.1","n":1}
+{"id":"03-ab6cac577235","old":"现场地面、占用或作业已变化，本次未改动，请重新核对。","at":"scripts/settlement/Cropland.gd:421.1","n":1}
+{"id":"03-b6170ef0234a","old":"选中的田畦已不在现场，本次未改动。","at":"scripts/settlement/Cropland.gd:426.1","n":2}
+{"id":"03-b398f1e128c5","old":"第 %d 畦已是泥地大田或状态已变，本次未改动。","at":"scripts/settlement/Cropland.gd:433.1","n":1,"params":["%d"]}
+{"id":"03-3fbfc07a5930","old":"第 %d 畦%s，本次未改动。","at":"scripts/settlement/Cropland.gd:436.1","n":2,"params":["%d","%s"]}
+{"id":"03-4479d2fdc086","old":"拆下 %d 块旧田框围作栅栏，保留 %d 畦预制框。作物与土壤均已留在原地。","at":"scripts/settlement/Cropland.gd:450.1","n":1,"params":["%d","%d"]}
+{"id":"03-b5bf15d4d904","old":"拆下 %d 块旧田框围作栅栏，作物、肥力与畦号均已保留。","at":"scripts/settlement/Cropland.gd:450.2","n":1,"params":["%d"]}
+{"id":"03-ec022df57796","old":"三站直行","at":"scripts/settlement/DailyWork.gd:15.2","n":1}
+{"id":"03-6fc38acc71ba","old":"取土后返镇","at":"scripts/settlement/DailyWork.gd:15.4","n":1}
+{"id":"03-0d641d11ec81","old":"满载加取土","at":"scripts/settlement/DailyWork.gd:15.6","n":1}
+{"id":"03-0cc6c696d173","old":"未发现矿脉","at":"scripts/settlement/DailyWork.gd:18.1","n":1}
+{"id":"03-1cc8dbbfd7bf","old":"首次献祭后开启浅矿","at":"scripts/settlement/DailyWork.gd:19.2","n":1}
+{"id":"03-f3bb2f85b2e6","old":"今天的两个采矿名额已经用完","at":"scripts/settlement/DailyWork.gd:20.1","n":1}
+{"id":"03-278258b65800","old":"带回铜矿并建成冶炼房","at":"scripts/settlement/DailyWork.gd:21.4","n":1}
+{"id":"03-7eb4083f9034","old":"需要矿车站和矿务 2 级","at":"scripts/settlement/DailyWork.gd:22.4","n":1}
+{"id":"03-e439727bad16","old":"请选择现有矿道与路线。","at":"scripts/settlement/DailyWork.gd:38.1","n":1}
+{"id":"03-20d5d08767a8","old":"矿车今晚要归库了，明早再来","at":"scripts/settlement/DailyWork.gd:44.2","n":1}
+{"id":"03-b45c0c66343f","old":"出发时间临近，先调整航次","at":"scripts/settlement/DailyWork.gd:45.2","n":1}
+{"id":"03-2744ccf895c6","old":"矿车驶入","at":"scripts/settlement/DailyWork.gd:54.2","n":1}
+{"id":"03-c89afcb28c41","old":"车轮碾过木轨，铜矿和煤分开码在篷布上。可以着手盖冶炼房了。","at":"scripts/settlement/DailyWork.gd:72.3","n":1}
+{"id":"03-dbfa794ddb35","old":"发现铜矿 · 冶炼房图纸已解锁","at":"scripts/settlement/DailyWork.gd:73.1","n":1}
+{"id":"03-431a98fdbbc4","old":"还未进入矿道","at":"scripts/settlement/DailyWork.gd:77.1","n":1}
+{"id":"03-51b81eb3de89","old":"返回镇上　","at":"scripts/settlement/DailyWork.gd:83.2","n":1}

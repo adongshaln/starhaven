@@ -133,7 +133,7 @@ static func build_profile(id: String) -> Profile:
 		"daily_intention_pool": [
 			str(entry.get("dream", "在星穗镇帮忙")),
 			"去河湾田边看看作物长势",
-			"在街角散步认识新伙伴",
+			"沿河溜达认识新伙伴",
 		],
 	}
 	var p: Profile = Profile.create_custom(cfg)

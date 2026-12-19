@@ -1,0 +1,136 @@
+﻿任务,目标版本,建议角色,标题,直接前置,目标,写入范围,验收,独立提示词
+A,0.21.0,逻辑开发,区域指标与预览计算,现在可发,交付可复算的河湾、北原区域数据和选址前后差值。,"scripts/settlement/ZoneStats.gd
+scripts/settlement/ZoneRules.gd
+scripts/settlement/CityLife.gd
+tests/test_zone_stats.gd",test_zone_stats test_city test_survey test_site_inventory,提示词/01_A_区域指标与预览计算.md
+B,0.21.0,Godot 建筑开发,蛋糕店与花房接入,现在可发,让两张图纸沿用真实施工、地块、退款和渲染流程。,"scripts/settlement/Charter.gd
+scripts/settlement/SiteBoard.gd
+scripts/settlement/Homestead.gd
+scripts/settlement/SiteInventory.gd
+scripts/settlement/view/SeasonModels.gd
+scripts/settlement/view/Grounds.gd
+tools/settlement/check_delivery.gd
+tests/test_civic_blocks.gd",test_civic_blocks test_campaign test_city test_site_inventory test_survey,提示词/02_B_蛋糕店与花房接入.md
+M1,0.21.0,反重力 · 三维建模,蛋糕店与花房模型,现在可发,交付两座有明确入口、屋顶轮廓不同的原创建筑。,模型交付/Z1/,Z1,提示词/03_M1_蛋糕店与花房模型.md
+W,0.21.0,Gemini · 文本策划,功能短句与居民反馈文案,现在可发,为三个版本准备可独立导入的中文文案、占位符和角色核对表。,docs/星穗镇_模拟城市设计/内容交付/,文案,提示词/04_W_功能短句与居民反馈文案.md
+C,0.21.0,Godot 界面开发,区域面板与选址反馈,A、B,让玩家看懂是哪座建筑改变了本区环境，以及下一步能做什么。,"scripts/settlement/ui/CivicPages.gd
+scripts/settlement/ui/WorksPages.gd
+scripts/settlement/ui/Planning.gd
+scripts/settlement/ui/ZonePanel.gd
+scripts/settlement/ui/Handbook.gd
+tests/test_zone_ui.gd",test_zone_ui test_breeze test_city test_survey,提示词/05_C_区域面板与选址反馈.md
+I21,0.21.0,版本集成,集成 0.21 与回归,A、B、M1、W、C,在同一个候选版本跑通开局、选址、竣工、迁区、保存和读档。,"project.godot
+export_presets.cfg
+README.md
+scripts/settlement/ui/CityText.gd
+assets/data/city/ui_21.json
+assets/library/settlement/bakery.glb
+assets/library/settlement/flower_shop.glb
+assets/library/previews.res
+tools/settlement/release_check.gd
+tests/test_city_release.gd",test_city_release test_zone_stats test_civic_blocks test_zone_ui test_city test_breeze test_campaign test_survey test_terms,提示词/06_I21_集成 0.21 与回归.md
+H,0.22.0,模拟逻辑,睡眠评分与健康状态,I21,把住宅、环境、实际到访和缺餐折算为每人一笔可解释的夜休记录。,"scripts/settlement/SleepCare.gd
+scripts/settlement/CityLife.gd
+tests/test_sleep_and_illness.gd",test_sleep_and_illness test_city test_outlook test_welfare,提示词/07_H_睡眠评分与健康状态.md
+K,0.22.0,Godot 建筑开发,保健室与汤屋接入,I21,增加两种健康设施，明确在建、歇业、出席与疗养范围。,"scripts/settlement/Charter.gd
+scripts/settlement/SiteBoard.gd
+scripts/settlement/Homestead.gd
+scripts/settlement/ui/CivicPages.gd
+scripts/settlement/ui/WorksPages.gd
+scripts/settlement/view/SeasonModels.gd
+tools/settlement/check_delivery.gd
+tests/test_health_blocks.gd",test_health_blocks test_civic_blocks test_zone_stats test_city,提示词/08_K_保健室与汤屋接入.md
+M2,0.22.0,反重力 · 三维建模,保健室与汤屋模型,现在可发,交付两栋健康设施的原创源工程、GLB 和验收预览。,模型交付/Z2/,Z2,提示词/09_M2_保健室与汤屋模型.md
+J,0.22.0,排班逻辑,晨间恢复、病假与排班,H、K,保证生病学生能静养，处理未开始的预约，预测和真实结算一致。,"scripts/settlement/School.gd
+scripts/settlement/Welfare.gd
+scripts/settlement/Isles.gd
+scripts/settlement/OpenLessons.gd
+scripts/settlement/CounterOrders.gd
+scripts/settlement/FarmOffice.gd
+scripts/settlement/Outlook.gd
+tests/test_sick_roster.gd",test_sick_roster test_sleep_and_illness test_welfare test_network test_open_lessons test_counter_orders test_farm_office test_outlook,提示词/10_J_晨间恢复、病假与排班.md
+I22,0.22.0,版本集成,健康界面与旧档迁移,J、M2,将病假、晨报、保健室和汤屋接通，保证旧档可玩且不重复结算。,"project.godot
+export_presets.cfg
+README.md
+scripts/settlement/Town.gd
+scripts/settlement/SaveGuard.gd
+scripts/settlement/ui/CivicPages.gd
+scripts/settlement/ui/DaySheet.gd
+scripts/settlement/ui/SchoolPages.gd
+scripts/settlement/ui/HealthPanel.gd
+assets/data/city/ui_22.json
+assets/library/settlement/infirmary.glb
+assets/library/settlement/bathhouse.glb
+assets/library/previews.res
+tests/test_health_migration.gd
+tools/settlement/release_check.gd",test_health_migration test_sick_roster test_health_blocks test_sleep_and_illness test_archive test_terms test_city test_breeze test_outlook,提示词/11_I22_健康界面与旧档迁移.md
+P,0.23.0,数据与逻辑开发,学生偏好与反馈引擎,W,离线覆盖全部 281 条学生记录，交付可解释的个人偏好与反馈。,"scripts/settlement/StudentPersona.gd
+scripts/settlement/TownMessages.gd
+assets/data/city/persona.json
+tests/test_student_persona.gd",test_student_persona test_gacha test_cohort,提示词/12_P_学生偏好与反馈引擎.md
+L,0.23.0,成长系统开发,五级小镇与建筑升档,I22,用既有建镇结果衔接五星成长，升级收益跟随每栋建筑的 ID。,"scripts/settlement/TownGrowth.gd
+scripts/settlement/CityLife.gd
+scripts/settlement/ZoneStats.gd
+scripts/settlement/ZoneRules.gd
+scripts/settlement/SleepCare.gd
+scripts/settlement/Homestead.gd
+scripts/settlement/Commissions.gd
+tests/test_building_upgrade.gd
+tests/test_town_tiers.gd",test_building_upgrade test_town_tiers test_sleep_and_illness test_zone_stats test_city test_first_year,提示词/13_L_五级小镇与建筑升档.md
+M3,0.23.0,反重力 · 三维建模,钟楼、林荫路与升级外观,M1,交付地标、可拼接路面和小型升级组件，复用原有建筑。,模型交付/Z3/,Z3,提示词/14_M3_钟楼、林荫路与升级外观.md
+R,0.23.0,道路和建造开发,林荫路、雨季通行与钟楼施工,L,让新铺装同时进入步行计时、农机校验与地质系统。,"scripts/settlement/Charter.gd
+scripts/settlement/SiteBoard.gd
+scripts/settlement/SiteInventory.gd
+scripts/settlement/Homestead.gd
+scripts/settlement/Renovation.gd
+scripts/settlement/DriveGrid.gd
+scripts/settlement/RoadAudit.gd
+scripts/settlement/AccessGrid.gd
+scripts/settlement/CityLife.gd
+scripts/settlement/ZoneStats.gd
+scripts/settlement/ZoneRules.gd
+scripts/settlement/ui/Atlas.gd
+scripts/settlement/ui/Planning.gd
+scripts/settlement/view/SeasonModels.gd
+scripts/settlement/view/Grounds.gd
+tools/settlement/check_delivery.gd
+tests/test_boulevard.gd",test_boulevard test_tractor test_walk_surface test_survey test_mixed_ground test_city test_building_upgrade,提示词/15_R_林荫路、雨季通行与钟楼施工.md
+E,0.23.0,经营数值开发,工坊、农业与集市收益,L,让区域称号和四季通过可追溯的实际产出与账单影响经营。,"scripts/settlement/TownEconomy.gd
+scripts/settlement/DailyWork.gd
+scripts/settlement/FieldWork.gd
+scripts/settlement/Fields.gd
+scripts/settlement/Market.gd
+scripts/settlement/Festivals.gd
+scripts/settlement/Council.gd
+scripts/settlement/Seaways.gd
+tests/test_zone_economy.gd",test_zone_economy test_enterprise test_first_year test_festivals test_market test_network test_tractor test_crop_varieties,提示词/16_E_工坊、农业与集市收益.md
+U,0.23.0,Godot 界面开发,成长、偏好与经营界面,P、R、E,在现有镇务中展示下一步、可操作的反馈和施工后果。,"scripts/settlement/ui/CivicPages.gd
+scripts/settlement/ui/ZonePanel.gd
+scripts/settlement/ui/WorksPages.gd
+scripts/settlement/ui/StudentFeedback.gd
+scripts/settlement/ui/SchoolPages.gd
+scripts/settlement/ui/DaySheet.gd
+scripts/settlement/ui/CouncilPages.gd
+scripts/settlement/ui/MarketPages.gd
+scripts/settlement/ui/Handbook.gd
+tests/test_civic_growth_ui.gd",test_civic_growth_ui test_breeze test_building_upgrade test_student_persona test_town_tiers test_zone_economy,提示词/17_U_成长、偏好与经营界面.md
+I23,0.23.0,版本集成,整合成长、偏好与四季经营,U、M3,把跨模块事件、资源、存档和真实游戏操作接成一条可玩的发展路线。,"scripts/settlement/Town.gd
+scripts/settlement/SaveGuard.gd
+scripts/settlement/School.gd
+scripts/settlement/AfterClass.gd
+scripts/settlement/Welfare.gd
+scripts/settlement/view/Rounds.gd
+scripts/settlement/view/Grounds.gd
+scripts/settlement/view/SeasonModels.gd
+scripts/settlement/SleepCare.gd
+scripts/settlement/CityLife.gd
+scripts/settlement/ui/Companion.gd
+assets/data/city/ui_23.json
+assets/data/city/anchors.json
+assets/library/previews.res
+tests/test_city_progression.gd
+tools/settlement/release_check.gd
+project.godot
+export_presets.cfg
+README.md",test_city_progression test_building_upgrade test_town_tiers test_student_persona test_boulevard test_zone_economy test_civic_growth_ui test_archive test_city test_first_year test_network,提示词/18_I23_整合成长、偏好与四季经营.md
+Q,0.23.0,只读验收,独立验收与回传,I23,独立复现阶段交付，按证据逐项给出通过、失败和未验证结论。,验收报告（回复或独立附件，不写游戏仓库）,验收,提示词/19_Q_独立验收与回传.md

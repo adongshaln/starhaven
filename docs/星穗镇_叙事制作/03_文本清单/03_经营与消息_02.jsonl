@@ -1,0 +1,110 @@
+{"id":"03-b1aa42f51a77","old":"小旗插在了供水最晚到达的那一端。","at":"scripts/settlement/Bulletins.gd:31.4","n":1}
+{"id":"03-d7a773d78f4f","old":"课间十五分钟","at":"scripts/settlement/Bulletins.gd:32.2","n":1}
+{"id":"03-ed4385fb6fc6","old":"想找个空档，和老师单独说会儿话。","at":"scripts/settlement/Bulletins.gd:32.3","n":1}
+{"id":"03-4d74bce89397","old":"谈话的最后，我们约好了下次见面的时间。","at":"scripts/settlement/Bulletins.gd:32.4","n":1}
+{"id":"03-178cd4bff43b","old":"给同桌留一杯","at":"scripts/settlement/Bulletins.gd:33.2","n":1}
+{"id":"03-0a317386c334","old":"和另一位空闲的同学一起歇一歇。","at":"scripts/settlement/Bulletins.gd:33.3","n":1}
+{"id":"03-34d4300ba327","old":"两个杯子并排晾在食堂的窗沿上。","at":"scripts/settlement/Bulletins.gd:33.4","n":1}
+{"id":"03-c2d8fdf0bd30","old":"给自己留一格","at":"scripts/settlement/Bulletins.gd:34.2","n":1}
+{"id":"03-2b5ee336290c","old":"想有半天空闲。让她在镇上完整休息一班。","at":"scripts/settlement/Bulletins.gd:34.3","n":1}
+{"id":"03-e9ad63fb96ae","old":"今天有一格真正的空白。下次也许可以带本书。","at":"scripts/settlement/Bulletins.gd:34.4","n":1}
+{"id":"03-ce6286d9b57e","old":"会合的地方","at":"scripts/settlement/Bulletins.gd:39.2","n":1}
+{"id":"03-ee7e64c7c6ba","old":"在主路旁立起一块能换告示的留言板。","at":"scripts/settlement/Bulletins.gd:39.3","n":1}
+{"id":"03-27a6469f5a94","old":"同学完成两班采木或采石","at":"scripts/settlement/Bulletins.gd:39.10","n":1}
+{"id":"03-e65f8eba79b9","old":"同时追踪的个人心愿增至三份。","at":"scripts/settlement/Bulletins.gd:39.11","n":1}
+{"id":"03-2a98cd823059","old":"树荫下的两只杯子","at":"scripts/settlement/Bulletins.gd:40.2","n":1}
+{"id":"03-da77935afc8a","old":"在树下留一张遮阳茶桌，邀请不同同学试坐。","at":"scripts/settlement/Bulletins.gd:40.3","n":1}
+{"id":"03-8c651fe4923e","old":"分别和两位同学谈心","at":"scripts/settlement/Bulletins.gd:40.8","n":1}
+{"id":"03-7e18b1e5ba89","old":"茶歇额外增加 2 点搭档关系。","at":"scripts/settlement/Bulletins.gd:40.9","n":1}
+{"id":"03-08e3c54aca3c","old":"屋檐下的水","at":"scripts/settlement/Bulletins.gd:41.2","n":1}
+{"id":"03-c6c661419bf9","old":"补一段接雨槽，把落下的雨水装桶留到晴天。","at":"scripts/settlement/Bulletins.gd:41.3","n":1}
+{"id":"03-8069ea09a037","old":"完成两班采石或水利研习","at":"scripts/settlement/Bulletins.gd:41.9","n":1}
+{"id":"03-56b628f30e81","old":"每个雨天清晨额外收集 2 份储水。","at":"scripts/settlement/Bulletins.gd:41.10","n":1}
+{"id":"03-254bb8aafcd3","old":"小吊架试运","at":"scripts/settlement/Bulletins.gd:42.2","n":1}
+{"id":"03-60f15de509cf","old":"练习把货袋从岸边吊到船舷外。","at":"scripts/settlement/Bulletins.gd:42.3","n":1}
+{"id":"03-db84a1850849","old":"完成两班采木或航务工作","at":"scripts/settlement/Bulletins.gd:42.11","n":1}
+{"id":"03-2d1c36946744","old":"预约的新航次和补给船可多装 4 件。","at":"scripts/settlement/Bulletins.gd:42.12","n":1}
+{"id":"03-37c611c64aeb","old":"分仓过秤","at":"scripts/settlement/Bulletins.gd:43.2","n":1}
+{"id":"03-8baafdd4a391","old":"腾出过秤的位置，给谷仓分一小块周转地。","at":"scripts/settlement/Bulletins.gd:43.3","n":1}
+{"id":"03-d43d4067dabf","old":"收获三畦任意作物","at":"scripts/settlement/Bulletins.gd:43.8","n":1}
+{"id":"03-f81fd63e77e1","old":"本岛作物仓容增加 48 份。","at":"scripts/settlement/Bulletins.gd:43.9","n":1}
+{"id":"03-5946d43245e9","old":"明早也有面包","at":"scripts/settlement/Bulletins.gd:44.2","n":1}
+{"id":"03-4b49c3ea1d86","old":"在食堂外头做一座防潮的存粮柜。","at":"scripts/settlement/Bulletins.gd:44.3","n":1}
+{"id":"03-b0c6b2ee5724","old":"连续或分开两天备好晚餐","at":"scripts/settlement/Bulletins.gd:44.8","n":1}
+{"id":"03-142c599a1317","old":"食堂可以多存放一份料理。","at":"scripts/settlement/Bulletins.gd:44.9","n":1}
+{"id":"03-8def65856f44","old":"晚归的灯","at":"scripts/settlement/Bulletins.gd:45.2","n":1}
+{"id":"03-a9b680d03244","old":"给收工时最黑的那段路点上一盏灯。","at":"scripts/settlement/Bulletins.gd:45.3","n":1}
+{"id":"03-f10095b0d003","old":"完成三班采石或采矿","at":"scripts/settlement/Bulletins.gd:45.10","n":1}
+{"id":"03-ae16a3af7088","old":"晚餐后吃饱的同学额外恢复 1 点心情。","at":"scripts/settlement/Bulletins.gd:45.11","n":1}
+{"id":"03-96baa47e1586","old":"一张公用书桌","at":"scripts/settlement/Bulletins.gd:46.2","n":1}
+{"id":"03-7724254e89cf","old":"把田间的发现装订成册，放在谁都能翻阅的地方。","at":"scripts/settlement/Bulletins.gd:46.3","n":1}
+{"id":"03-2b90e1f3e530","old":"分别和三位同学谈心","at":"scripts/settlement/Bulletins.gd:46.8","n":1}
+{"id":"03-7aad18deac8c","old":"个人研修结业时多获得 1 点学科经验。","at":"scripts/settlement/Bulletins.gd:46.9","n":1}
+{"id":"03-c3c2c1b281fe","old":"仓内有 %d 份可用","at":"scripts/settlement/Bulletins.gd:82.3","n":1,"params":["%d"]}
+{"id":"03-25d597822593","old":"田里已有，照料后约 %d 天可收齐","at":"scripts/settlement/Bulletins.gd:98.3","n":1,"params":["%d"]}
+{"id":"03-04f39b1eb994","old":"已有成熟作物可以收取","at":"scripts/settlement/Bulletins.gd:98.4","n":1}
+{"id":"03-672752dc476e","old":"播种 %d 畦，种子共 %d 点，每天记得浇水。","at":"scripts/settlement/Bulletins.gd:103.3","n":1,"params":["%d","%d"]}
+{"id":"03-89dff4a79007","old":"图纸已收入建设簿。","at":"scripts/settlement/Bulletins.gd:167.2","n":1}
+{"id":"03-1a85a693a05f","old":"大家把图纸夹进了建设簿。","at":"scripts/settlement/Bulletins.gd:173.1","n":1}
+{"id":"03-578605ffa0fd","old":"」刚完成，留到明天签收。","at":"scripts/settlement/Bulletins.gd:225.2","n":1}
+{"id":"03-caf3ccc1775a","old":"」的活动已达成，可以查看交付。","at":"scripts/settlement/Bulletins.gd:226.2","n":1}
+{"id":"03-dc2d733d4a36","old":"建设图纸 · ","at":"scripts/settlement/Bulletins.gd:235.2","n":1}
+{"id":"03-4d7e0b173fa8","old":" 可在建设簿的田园装饰中选址。","at":"scripts/settlement/Bulletins.gd:235.3","n":1}
+{"id":"03-94d5c58bbcd7","old":"本周的活动做完了。原图纸仍可使用，多余的材料换成了 3 份堆肥和 2 份储水。","at":"scripts/settlement/Bulletins.gd:239.1","n":1}
+{"id":"03-a51d11087c36","old":"爱丽丝","at":"scripts/settlement/Charter.gd:5.2","n":1}
+{"id":"03-e7f399ab3dfe","old":"农艺","at":"scripts/settlement/Charter.gd:5.3","n":19,"flags":["短词或逻辑值"]}
+{"id":"03-0489525b7375","old":"把第一次收成写进冒险日志","at":"scripts/settlement/Charter.gd:5.4","n":1}
+{"id":"03-3cdf29d7e450","old":"日奈","at":"scripts/settlement/Charter.gd:6.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5c46712c27f8","old":"水利","at":"scripts/settlement/Charter.gd:6.3","n":18,"flags":["短词或逻辑值"]}
+{"id":"03-054077446a4a","old":"晚饭后安静地听完一首曲子","at":"scripts/settlement/Charter.gd:6.4","n":1}
+{"id":"03-612926590b5a","old":"亚子","at":"scripts/settlement/Charter.gd:7.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-59a2c0e9752b","old":"营造","at":"scripts/settlement/Charter.gd:7.3","n":14,"flags":["短词或逻辑值"]}
+{"id":"03-02cd6625fbc9","old":"把手账和屋里的便签重新分色","at":"scripts/settlement/Charter.gd:7.4","n":1}
+{"id":"03-598e77a5b881","old":"星野","at":"scripts/settlement/Charter.gd:8.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-9ca125cf8872","old":"料理","at":"scripts/settlement/Charter.gd:8.3","n":18,"flags":["短词或逻辑值"]}
+{"id":"03-90cab36cf798","old":"在河边晒着太阳睡一个午觉","at":"scripts/settlement/Charter.gd:8.4","n":1}
+{"id":"03-e8c3453ee2bf","old":"白子","at":"scripts/settlement/Charter.gd:9.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4d8210be5cca","old":"航务","at":"scripts/settlement/Charter.gd:9.3","n":15,"flags":["短词或逻辑值"]}
+{"id":"03-11558f30c086","old":"沿着新河道跑一趟","at":"scripts/settlement/Charter.gd:9.4","n":1}
+{"id":"03-570965a0fc96","old":"优香","at":"scripts/settlement/Charter.gd:10.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5683e934487f","old":"机械","at":"scripts/settlement/Charter.gd:10.3","n":22,"flags":["短词或逻辑值"]}
+{"id":"03-85ef40d496d9","old":"给大家做一本能看懂的账","at":"scripts/settlement/Charter.gd:10.4","n":1}
+{"id":"03-da3653becbc3","old":"诺亚","at":"scripts/settlement/Charter.gd:11.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6e92a6e185d0","old":"矿务","at":"scripts/settlement/Charter.gd:11.3","n":17,"flags":["短词或逻辑值"]}
+{"id":"03-d6ee7a3c21a7","old":"记下每一块带回来的石头","at":"scripts/settlement/Charter.gd:11.4","n":1}
+{"id":"03-86d4691a33e6","old":"桃井","at":"scripts/settlement/Charter.gd:12.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-1fd770ff7d31","old":"设计一张只有自己能过的地图","at":"scripts/settlement/Charter.gd:12.4","n":1}
+{"id":"03-e0d1ed4d5578","old":"绿","at":"scripts/settlement/Charter.gd:13.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-8ccf1690a1ce","old":"留下一页四季叶脉的拓印","at":"scripts/settlement/Charter.gd:13.4","n":1}
+{"id":"03-15235066e56f","old":"未花","at":"scripts/settlement/Charter.gd:14.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ae9af720c056","old":"烤一份可以分给同桌的蛋糕","at":"scripts/settlement/Charter.gd:14.4","n":1}
+{"id":"03-8166c31cb8f1","old":"玛丽","at":"scripts/settlement/Charter.gd:15.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-001b58db83ec","old":"在花架下听一会儿风","at":"scripts/settlement/Charter.gd:15.4","n":1}
+{"id":"03-a10ec4e206c8","old":"和纱","at":"scripts/settlement/Charter.gd:16.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-79c9746c734e","old":"找一处回声好听的排练场","at":"scripts/settlement/Charter.gd:16.4","n":1}
+{"id":"03-200efeb532fc","old":"阿露","at":"scripts/settlement/Charter.gd:17.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7e63a095f9fa","old":"把门牌最上面那一颗星擦亮","at":"scripts/settlement/Charter.gd:17.4","n":1}
+{"id":"03-2a46da90dda8","old":"妃咲","at":"scripts/settlement/Charter.gd:18.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f8470b42cb28","old":"等茶凉一点再看落日","at":"scripts/settlement/Charter.gd:18.4","n":1}
+{"id":"03-3d1e46ec74a3","old":"商贸","at":"scripts/settlement/Charter.gd:22.8","n":9,"flags":["短词或逻辑值"]}
+{"id":"03-556d9f9a83bf","old":"春","at":"scripts/settlement/Charter.gd:24.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6c89369bbae8","old":"夏","at":"scripts/settlement/Charter.gd:24.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b30992063cf9","old":"秋","at":"scripts/settlement/Charter.gd:24.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-95cfbf9926aa","old":"冬","at":"scripts/settlement/Charter.gd:24.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-99f28818dd0b","old":"春耕展","at":"scripts/settlement/Charter.gd:25.1","n":1}
+{"id":"03-7f1c7ebe41a2","old":"河灯会","at":"scripts/settlement/Charter.gd:25.2","n":1}
+{"id":"03-9d2aa548eca0","old":"百家长桌","at":"scripts/settlement/Charter.gd:25.3","n":1}
+{"id":"03-7f91b62d70ea","old":"冬夜校展","at":"scripts/settlement/Charter.gd:25.4","n":1}
+{"id":"03-a033935cf3cf","old":"晴朗","at":"scripts/settlement/Charter.gd:26.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-d44263d1ce34","old":"薄云","at":"scripts/settlement/Charter.gd:26.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-07c692a2595a","old":"细雨","at":"scripts/settlement/Charter.gd:26.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-bc3780c9b545","old":"落樱","at":"scripts/settlement/Charter.gd:26.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-1181ff7e2d41","old":"长风","at":"scripts/settlement/Charter.gd:26.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7d0747c5ff09","old":"小雪","at":"scripts/settlement/Charter.gd:26.12","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a5d8ab066cbb","old":"小麦","at":"scripts/settlement/Charter.gd:28.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b8a744005e59","old":"胡萝卜","at":"scripts/settlement/Charter.gd:29.3","n":2}
+{"id":"03-0f2e6eed13ce","old":"青豆","at":"scripts/settlement/Charter.gd:30.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-dbc458670ce8","old":"番茄","at":"scripts/settlement/Charter.gd:31.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-6f25ccb1c983","old":"玉米","at":"scripts/settlement/Charter.gd:32.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3327d72dda30","old":"南瓜","at":"scripts/settlement/Charter.gd:33.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-1b7b0e1cf760","old":"白萝卜","at":"scripts/settlement/Charter.gd:34.3","n":1}

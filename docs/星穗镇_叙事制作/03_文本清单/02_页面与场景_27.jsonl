@@ -1,0 +1,110 @@
+{"id":"02-55d2757ea26c","old":"安排手浇","at":"scripts/settlement/ui/WaterLedger.gd:86.1","n":1}
+{"id":"02-f2f6965406a3","old":"接通支渠","at":"scripts/settlement/ui/WaterLedger.gd:94.1","n":1}
+{"id":"02-e53b39e156a6","old":"取水口扩容","at":"scripts/settlement/ui/WaterLedger.gd:96.1","n":1}
+{"id":"02-be69b026faa5","old":"优先供水","at":"scripts/settlement/ui/WaterLedger.gd:97.2","n":1}
+{"id":"02-0b2440bd3a68","old":"建引水井","at":"scripts/settlement/ui/WaterLedger.gd:99.2","n":1}
+{"id":"02-9a7f15af7343","old":"放回水井","at":"scripts/settlement/ui/WaterLedger.gd:100.1","n":1}
+{"id":"02-d128dfb8cbb5","old":"明早 06:00　·　","at":"scripts/settlement/ui/WaterLedger.gd:110.1","n":1}
+{"id":"02-a8d32002a6db","old":"　温室不接雨","at":"scripts/settlement/ui/WaterLedger.gd:110.2","n":1}
+{"id":"02-98ce32d9e096","old":"按现有作物、水分和设备推算，不含之后的作业。","at":"scripts/settlement/ui/WaterLedger.gd:111.1","n":1}
+{"id":"02-1dc17cb9d2c0","old":"暂未通水。请老师或同学手浇，远途提水属于重活。","at":"scripts/settlement/ui/WaterLedger.gd:112.1","n":1}
+{"id":"02-7ae9571a6a3e","old":"共用井水","at":"scripts/settlement/ui/WaterLedger.gd:119.1","n":1}
+{"id":"02-0db05ccc710c","old":"支渠配额","at":"scripts/settlement/ui/WaterLedger.gd:119.2","n":1}
+{"id":"02-5edd79e90121","old":"未接井水","at":"scripts/settlement/ui/WaterLedger.gd:120.1","n":1}
+{"id":"02-e0cc2a93a462","old":"支渠未通水","at":"scripts/settlement/ui/WaterLedger.gd:120.2","n":1}
+{"id":"02-56d8c5e01a2c","old":"逐畦预估","at":"scripts/settlement/ui/WaterLedger.gd:126.1","n":1}
+{"id":"02-4c717b4de76e","old":"需手浇 %d 畦","at":"scripts/settlement/ui/WaterLedger.gd:127.1","n":1,"params":["%d"]}
+{"id":"02-0118448334f2","old":"这里还没有可以浇水的田。","at":"scripts/settlement/ui/WaterLedger.gd:135.1","n":1}
+{"id":"02-78c383a7aa8a","old":"本区设备 %d 套","at":"scripts/settlement/ui/WaterLedger.gd:141.1","n":1,"params":["%d"]}
+{"id":"02-f42fe4ebc3ff","old":"晴天可喷","at":"scripts/settlement/ui/WaterLedger.gd:142.1","n":1}
+{"id":"02-2578ea7fda81","old":"预计喷灌","at":"scripts/settlement/ui/WaterLedger.gd:143.1","n":1}
+{"id":"02-653e9e9d8f18","old":"供水配额不足","at":"scripts/settlement/ui/WaterLedger.gd:147.1","n":1}
+{"id":"02-4799a9db98a2","old":"河湾各处和温室共用井水。优先设备先分水，再按作物成熟时间排序。","at":"scripts/settlement/ui/WaterLedger.gd:148.1","n":1}
+{"id":"02-2d12f0c431a9","old":"要让喷头出水，先接好支渠。调高优先级会影响其他田区。","at":"scripts/settlement/ui/WaterLedger.gd:148.2","n":1}
+{"id":"02-05909d9ae595","old":"管理设备","at":"scripts/settlement/ui/WaterLedger.gd:150.1","n":1}
+{"id":"02-d15f284ba895","old":"查看安装图纸","at":"scripts/settlement/ui/WaterLedger.gd:150.2","n":1}
+{"id":"02-45f5fb66007c","old":"储水浇这一畦","at":"scripts/settlement/ui/WaterLedger.gd:154.1","n":1}
+{"id":"02-518f164f271b","old":"换一畦","at":"scripts/settlement/ui/WaterLedger.gd:158.1","n":1}
+{"id":"02-29710ca8ac26","old":"只切换预览，不消耗储水。","at":"scripts/settlement/ui/WaterLedger.gd:158.2","n":1}
+{"id":"02-1e58bbb1d048","old":"消耗 1 份储水，现有 %d 份。","at":"scripts/settlement/ui/WaterLedger.gd:166.1","n":1,"params":["%d"]}
+{"id":"02-edbe4ba35d5b","old":"现在浇","at":"scripts/settlement/ui/WaterLedger.gd:167.1","n":1}
+{"id":"02-ada4579f7ae3","old":"为明天预浇","at":"scripts/settlement/ui/WaterLedger.gd:167.2","n":1}
+{"id":"02-3b2dd23ff365","old":"用 1 份","at":"scripts/settlement/ui/WaterLedger.gd:168.1","n":1}
+{"id":"02-196fc1d978d6","old":"，含 %d 畦空地。","at":"scripts/settlement/ui/WaterLedger.gd:168.5","n":1,"params":["%d"]}
+{"id":"02-998da89ed02a","old":"%d / %d 畦","at":"scripts/settlement/ui/WaterLedger.gd:174.1","n":1,"params":["%d","%d"]}
+{"id":"02-3ce5da57d083","old":"未播","at":"scripts/settlement/ui/WaterLedger.gd:180.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-391ff2e4f2de","old":"　·　设备重叠","at":"scripts/settlement/ui/WaterLedger.gd:198.2","n":1}
+{"id":"02-053002f6b4e1","old":"　·　配额不足","at":"scripts/settlement/ui/WaterLedger.gd:198.4","n":1}
+{"id":"02-a2c1fc373ea7","old":"本区还没有喷头","at":"scripts/settlement/ui/WaterLedger.gd:202.1","n":1}
+{"id":"02-76dee6e15382","old":"先把水源接到田边。图纸可以预览实际范围，选择安装班后才安排施工。","at":"scripts/settlement/ui/WaterLedger.gd:202.2","n":1}
+{"id":"02-83de046f126e","old":"明早负责 ","at":"scripts/settlement/ui/WaterLedger.gd:209.1","n":1}
+{"id":"02-96378442b93f","old":" 号","at":"scripts/settlement/ui/WaterLedger.gd:210.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7c810861c10c","old":"　%d 列 %d 行","at":"scripts/settlement/ui/WaterLedger.gd:211.1","n":1,"params":["%d","%d"]}
+{"id":"02-f26bf021e11c","old":"优先中","at":"scripts/settlement/ui/WaterLedger.gd:214.1","n":2}
+{"id":"02-a13bf91044c3","old":"优先","at":"scripts/settlement/ui/WaterLedger.gd:214.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3be782b8af37","old":"关阀","at":"scripts/settlement/ui/WaterLedger.gd:214.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-89af68028d41","old":"启用","at":"scripts/settlement/ui/WaterLedger.gd:214.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-76df289babae","old":"移装","at":"scripts/settlement/ui/WaterLedger.gd:214.10","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c2fd0d89a71f","old":"仓内喷头　·　%d 套","at":"scripts/settlement/ui/WaterLedger.gd:221.1","n":1,"params":["%d"]}
+{"id":"02-e88be061b2df","old":"免费移装到","at":"scripts/settlement/ui/WaterLedger.gd:225.1","n":1}
+{"id":"02-eecd434fec1f","old":"，明早通水。","at":"scripts/settlement/ui/WaterLedger.gd:225.2","n":1}
+{"id":"02-f7ba4ba5aae0","old":"暂时没有适用的田区。","at":"scripts/settlement/ui/WaterLedger.gd:225.4","n":1}
+{"id":"02-914b5c4d21d9","old":"免费放回","at":"scripts/settlement/ui/WaterLedger.gd:227.1","n":1}
+{"id":"02-bbcfa6ae3a2b","old":"移装、关阀和收纳只改变后续供水。今天已经浇透的田仍会保持湿润。","at":"scripts/settlement/ui/WaterLedger.gd:228.1","n":1}
+{"id":"02-b55d62954fcd","old":"水利 %d","at":"scripts/settlement/ui/WaterLedger.gd:247.1","n":1,"params":["%d"]}
+{"id":"02-a387079695f0","old":"最早能用的喷头。可以同时安装两套。","at":"scripts/settlement/ui/WaterLedger.gd:254.2","n":1}
+{"id":"02-cdd2762c63f4","old":"升级一套田角喷头，另需机械 2 级。","at":"scripts/settlement/ui/WaterLedger.gd:254.4","n":1}
+{"id":"02-9dc39e7454b0","old":"升级一套带状喷灌，另需机械 3 级和一次首航。","at":"scripts/settlement/ui/WaterLedger.gd:254.6","n":1}
+{"id":"02-be275c3fc5d3","old":"本田区可预览","at":"scripts/settlement/ui/WaterLedger.gd:257.1","n":1}
+{"id":"02-ed6036651401","old":"改在","at":"scripts/settlement/ui/WaterLedger.gd:257.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-709b4388a685","old":"预览","at":"scripts/settlement/ui/WaterLedger.gd:257.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1bcf9d49cd22","old":"没有适用的田区","at":"scripts/settlement/ui/WaterLedger.gd:257.5","n":1}
+{"id":"02-971214dc9a53","old":"预览布置","at":"scripts/settlement/ui/WaterLedger.gd:259.1","n":1}
+{"id":"02-3a3bf290474f","old":"先在田里比较覆盖，确认后选择合格的同学安装。开工时扣工料，完工后的次晨开始供水。","at":"scripts/settlement/ui/WaterLedger.gd:261.1","n":1}
+{"id":"02-76cc61d474a7","old":"请先开垦适合这套设备的田区。","at":"scripts/settlement/ui/WaterPlan.gd:66.2","n":1}
+{"id":"02-0abb807ba847","old":"水利规划","at":"scripts/settlement/ui/WaterPlan.gd:90.1","n":1}
+{"id":"02-6b79315937f0","old":"水利 %d 级　·　%s","at":"scripts/settlement/ui/WaterPlan.gd:105.1","n":1,"params":["%d","%s"]}
+{"id":"02-3ffe39779b05","old":"同时安装两套","at":"scripts/settlement/ui/WaterPlan.gd:110.1","n":2}
+{"id":"02-fed087a2ee19","old":"接口","at":"scripts/settlement/ui/WaterPlan.gd:124.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-80b143918c73","old":"选择安装班","at":"scripts/settlement/ui/WaterPlan.gd:126.1","n":2}
+{"id":"02-00fb97cd14cb","old":"新增供水","at":"scripts/settlement/ui/WaterPlan.gd:130.1","n":1}
+{"id":"02-e14a794a8f37","old":"原有覆盖","at":"scripts/settlement/ui/WaterPlan.gd:130.2","n":1}
+{"id":"02-a2654905e6dc","old":"重复覆盖","at":"scripts/settlement/ui/WaterPlan.gd:130.3","n":1}
+{"id":"02-28cc874a5e6f","old":"失去供水","at":"scripts/settlement/ui/WaterPlan.gd:130.4","n":1}
+{"id":"02-121799e45d9b","old":"同一班装两套  ✓","at":"scripts/settlement/ui/WaterPlan.gd:182.2","n":1}
+{"id":"02-083c458255ab","old":"转为横向  R","at":"scripts/settlement/ui/WaterPlan.gd:184.1","n":1}
+{"id":"02-20cb44ce92ab","old":"转为纵向  R","at":"scripts/settlement/ui/WaterPlan.gd:184.2","n":1}
+{"id":"02-03e0cde387b7","old":"西北","at":"scripts/settlement/ui/WaterPlan.gd:188.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3e91b22d8a58","old":"东北","at":"scripts/settlement/ui/WaterPlan.gd:188.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ea3c7bc1ea84","old":"西南","at":"scripts/settlement/ui/WaterPlan.gd:188.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5c08c1c588c6","old":"东南","at":"scripts/settlement/ui/WaterPlan.gd:188.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5b87183d801c","old":"西侧","at":"scripts/settlement/ui/WaterPlan.gd:189.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1999db0cc350","old":"东侧","at":"scripts/settlement/ui/WaterPlan.gd:189.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e42a38409319","old":"北侧","at":"scripts/settlement/ui/WaterPlan.gd:189.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3d2d1f739f60","old":"南侧","at":"scripts/settlement/ui/WaterPlan.gd:189.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f6a21d7fc876","old":"中央接口","at":"scripts/settlement/ui/WaterPlan.gd:190.1","n":1}
+{"id":"02-93b52ddb6614","old":"请先建好冶炼房","at":"scripts/settlement/ui/WaterPlan.gd:199.2","n":1}
+{"id":"02-827405ea7634","old":"还需水利 %d 级。上课或亲手为干田浇水可以积累经验。","at":"scripts/settlement/ui/WaterPlan.gd:200.2","n":1,"params":["%d"]}
+{"id":"02-72e1a2f9ca60","old":"还需机械 %d 级","at":"scripts/settlement/ui/WaterPlan.gd:201.3","n":1,"params":["%d"]}
+{"id":"02-d45a59282562","old":"还需完成首次出航","at":"scripts/settlement/ui/WaterPlan.gd:202.2","n":1}
+{"id":"02-8ca050488e61","old":"移装免费，次晨生效。","at":"scripts/settlement/ui/WaterPlan.gd:222.1","n":1}
+{"id":"02-f4222fbffb27","old":"工料　","at":"scripts/settlement/ui/WaterPlan.gd:222.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-12c381ff6e6c","old":"\n另收回 %d 套旧设备","at":"scripts/settlement/ui/WaterPlan.gd:223.1","n":1,"params":["%d"]}
+{"id":"02-c35c6bc1d8e0","old":"晴天覆盖    %d / %d 畦","at":"scripts/settlement/ui/WaterPlan.gd:224.1","n":1,"params":["%d","%d"]}
+{"id":"02-af9573a0c08f","old":"新增 %d　失去 %d　重叠 %d","at":"scripts/settlement/ui/WaterPlan.gd:225.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-c8353f71217c","old":"此处暂时无法接入","at":"scripts/settlement/ui/WaterPlan.gd:227.1","n":1}
+{"id":"02-760b4f20a1eb","old":"查看下方原因，或切换接口","at":"scripts/settlement/ui/WaterPlan.gd:228.1","n":1}
+{"id":"02-b30ecc20116e","old":"井水共用","at":"scripts/settlement/ui/WaterPlan.gd:229.1","n":1}
+{"id":"02-c2bfe6365f73","old":"支渠流量","at":"scripts/settlement/ui/WaterPlan.gd:229.3","n":1}
+{"id":"02-5fa5399209f4","old":"\n%s　%s　06:00\n喷头浇 %d 畦，作物缺水 %d 畦","at":"scripts/settlement/ui/WaterPlan.gd:231.1","n":1,"params":["%s","%s","%d","%d"]}
+{"id":"02-80f9ff52ad6a","old":"\n按现有作物预计省 %d 班","at":"scripts/settlement/ui/WaterPlan.gd:232.1","n":1,"params":["%d"]}
+{"id":"02-94aeb7ddf87c","old":"\n露天有雨，预留给棚内。","at":"scripts/settlement/ui/WaterPlan.gd:233.1","n":1}
+{"id":"02-d565c38da124","old":"移装后原址将空出。","at":"scripts/settlement/ui/WaterPlan.gd:234.1","n":1}
+{"id":"02-33d77fde0301","old":"水利最高 %d 级　·　机械最高 %d 级","at":"scripts/settlement/ui/WaterPlan.gd:234.2","n":1,"params":["%d","%d"]}
+{"id":"02-29f133e9d651","old":"点选接口，安装班收工后装好。","at":"scripts/settlement/ui/WaterPlan.gd:235.2","n":1}
+{"id":"02-39b2df93d5cd","old":"今天浇过的水会保留。","at":"scripts/settlement/ui/WaterPlan.gd:235.3","n":1}
+{"id":"02-d4e6fc96257a","old":"确认移装","at":"scripts/settlement/ui/WaterPlan.gd:238.1","n":1}
+{"id":"02-b4baeea13db1","old":"先排安装班","at":"scripts/settlement/ui/WaterPlan.gd:238.2","n":1}
+{"id":"02-993c20ee737d","old":"建设","at":"scripts/settlement/ui/WaterPlan.gd:240.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b543c03af927","old":"果品加工","at":"scripts/settlement/ui/WorksPages.gd:16.2","n":1}
+{"id":"02-231c859a9e76","old":"供水与喷头","at":"scripts/settlement/ui/WorksPages.gd:16.5","n":1}

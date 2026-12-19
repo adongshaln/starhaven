@@ -1,0 +1,110 @@
+{"id":"02-310c3099a2d7","old":"大家都好","at":"scripts/settlement/ui/SchoolPages.gd:221.1","n":1}
+{"id":"02-2ace00c06939","old":"这一页排满了","at":"scripts/settlement/ui/SchoolPages.gd:221.2","n":1}
+{"id":"02-ee570a2a2608","old":"目前没有同学需要特别关照。","at":"scripts/settlement/ui/SchoolPages.gd:221.3","n":1}
+{"id":"02-870e549247e2","old":"看看下一天，或切回全班调整已排的工作。","at":"scripts/settlement/ui/SchoolPages.gd:221.4","n":1}
+{"id":"02-dfb4b18d8148","old":"按「开工」开始上午班。收割、播种、采矿和快进也会推进时间。","at":"scripts/settlement/ui/SchoolPages.gd:223.1","n":1}
+{"id":"02-6a5fe0ee18b9","old":"‹   返回","at":"scripts/settlement/ui/SchoolPages.gd:231.1","n":1}
+{"id":"02-de9ac71b75b5","old":"工作记录","at":"scripts/settlement/ui/SchoolPages.gd:232.1","n":2}
+{"id":"02-449821c2a9ae","old":"课程与资格","at":"scripts/settlement/ui/SchoolPages.gd:233.1","n":1}
+{"id":"02-a15b4f8164d5","old":"搭档","at":"scripts/settlement/ui/SchoolPages.gd:234.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-db3550bf3b5f","old":"完成排班","at":"scripts/settlement/ui/SchoolPages.gd:236.1","n":1}
+{"id":"02-b24225cfbb86","old":"开工  ›","at":"scripts/settlement/ui/SchoolPages.gd:237.1","n":1}
+{"id":"02-7a15bcf25d3e","old":"上午班已经开始，12 点收工","at":"scripts/settlement/ui/SchoolPages.gd:246.1","n":1}
+{"id":"02-c3d5c48ee40c","old":"的安排","at":"scripts/settlement/ui/SchoolPages.gd:296.1","n":1}
+{"id":"02-c0fe35d0ea49","old":"选择实习站","at":"scripts/settlement/ui/SchoolPages.gd:301.1","n":1}
+{"id":"02-1d59b60e0ced","old":"选择果园","at":"scripts/settlement/ui/SchoolPages.gd:305.1","n":1}
+{"id":"02-3eac28748853","old":"还没有果树，去看苗圃","at":"scripts/settlement/ui/SchoolPages.gd:306.1","n":1}
+{"id":"02-4c42fe71e143","old":"没有可工作的田，先放回田框。","at":"scripts/settlement/ui/SchoolPages.gd:310.1","n":1}
+{"id":"02-7768d261b531","old":"没有待建工程，去建设簿立项","at":"scripts/settlement/ui/SchoolPages.gd:316.1","n":1}
+{"id":"02-2895b4d8611a","old":"接口位置","at":"scripts/settlement/ui/SchoolPages.gd:321.1","n":1}
+{"id":"02-a90a5154b672","old":"自动选择","at":"scripts/settlement/ui/SchoolPages.gd:322.2","n":1}
+{"id":"02-b8c06f053991","old":"第 %d 组","at":"scripts/settlement/ui/SchoolPages.gd:322.3","n":1,"params":["%d"]}
+{"id":"02-16f44a388f45","old":"方向　","at":"scripts/settlement/ui/SchoolPages.gd:323.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c3afc4c36a41","old":"纵向","at":"scripts/settlement/ui/SchoolPages.gd:323.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8d4dacaeabdf","old":"横向","at":"scripts/settlement/ui/SchoolPages.gd:323.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1931e41f2003","old":"收工后放进食物柜，便当直接装盒","at":"scripts/settlement/ui/SchoolPages.gd:325.1","n":1}
+{"id":"02-696a1610dfde","old":"料理","at":"scripts/settlement/ui/SchoolPages.gd:327.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-71d83ebd6c28","old":"制作数量","at":"scripts/settlement/ui/SchoolPages.gd:330.1","n":1}
+{"id":"02-921e85078af0","old":" 锅","at":"scripts/settlement/ui/SchoolPages.gd:331.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-69fb5905f38c","old":"加工数量","at":"scripts/settlement/ui/SchoolPages.gd:334.1","n":1}
+{"id":"02-a049ca536eb8","old":" 批","at":"scripts/settlement/ui/SchoolPages.gd:338.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-489ec0acd1d0","old":"重","at":"scripts/settlement/ui/SchoolPages.gd:349.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-065474c502f8","old":"重体力","at":"scripts/settlement/ui/SchoolPages.gd:349.2","n":1}
+{"id":"02-1ab7877aa1e1","old":"普","at":"scripts/settlement/ui/SchoolPages.gd:349.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eaee63f04d9c","old":"轻","at":"scripts/settlement/ui/SchoolPages.gd:349.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9db23e0676c0","old":"轻负荷","at":"scripts/settlement/ui/SchoolPages.gd:349.6","n":1}
+{"id":"02-fab26b1b5911","old":"休","at":"scripts/settlement/ui/SchoolPages.gd:349.7","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-913cfdecd665","old":"休息","at":"scripts/settlement/ui/SchoolPages.gd:349.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a333097de8de","old":"    /    %s %d 级","at":"scripts/settlement/ui/SchoolPages.gd:350.1","n":1,"params":["%s","%d"]}
+{"id":"02-4a004671d4ff","old":"精力 %d → %d       心情 %d → %d       压力 %d → %d","at":"scripts/settlement/ui/SchoolPages.gd:351.1","n":1,"params":["%d","%d","%d","%d","%d","%d"]}
+{"id":"02-a607329101fa","old":"查看机耕路线","at":"scripts/settlement/ui/SchoolPages.gd:354.2","n":1}
+{"id":"02-c446ada8eda8","old":"连续两个重班，下午额外心情 −4，压力 +6。","at":"scripts/settlement/ui/SchoolPages.gd:357.1","n":1}
+{"id":"02-5b655415507a","old":"，开工前按实际状态再确认。","at":"scripts/settlement/ui/SchoolPages.gd:360.2","n":1}
+{"id":"02-da3f27128f40","old":"预计负担偏高。压力达到 80 或心情降到 25 可能停工。可以换人、改上课或留一班休息。","at":"scripts/settlement/ui/SchoolPages.gd:361.1","n":1}
+{"id":"02-2a1e3684b542","old":"预计数值包含前面的班次。实际开工时再查设备、天气、材料和个人状态。","at":"scripts/settlement/ui/SchoolPages.gd:362.1","n":1}
+{"id":"02-20ca60129801","old":"每日重复　","at":"scripts/settlement/ui/SchoolPages.gd:364.1","n":1}
+{"id":"02-046c7335de7c","old":"找人接班","at":"scripts/settlement/ui/SchoolPages.gd:367.1","n":1}
+{"id":"02-5731f3a07e82","old":"改为休息","at":"scripts/settlement/ui/SchoolPages.gd:368.1","n":1}
+{"id":"02-f21cccc4906f","old":"确认后会替换原安排「","at":"scripts/settlement/ui/SchoolPages.gd:371.1","n":1}
+{"id":"02-7773b82ea026","old":"改为北原实习","at":"scripts/settlement/ui/SchoolPages.gd:372.1","n":1}
+{"id":"02-0c753f0f4a09","old":"　·　开班交 ","at":"scripts/settlement/ui/SchoolPages.gd:380.1","n":1}
+{"id":"02-e39d50973c81","old":"，收工带回 ","at":"scripts/settlement/ui/SchoolPages.gd:380.2","n":1}
+{"id":"02-e30b62ceb086","old":"首班后","at":"scripts/settlement/ui/SchoolPages.gd:381.1","n":1}
+{"id":"02-69b9ece24752","old":"目前","at":"scripts/settlement/ui/SchoolPages.gd:382.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5484a26afd3d","old":"，不足会改为休息。","at":"scripts/settlement/ui/SchoolPages.gd:382.3","n":1}
+{"id":"02-f3f1c222668e","old":"赶集日下午 14 至 18 时接待五轮来客。商贸 2 级可多谈一档售价，4 级时每轮多售一份。开工前先上架。","at":"scripts/settlement/ui/SchoolPages.gd:384.2","n":1}
+{"id":"02-fa878bb49ccd","old":"本班可照料 %d 株，预计采果 %d 份。","at":"scripts/settlement/ui/SchoolPages.gd:387.1","n":1,"params":["%d","%d"]}
+{"id":"02-a0d2395603f2","old":" 开工时先采果、再补水和授粉，农艺 2 级可在浇水时同时授粉。","at":"scripts/settlement/ui/SchoolPages.gd:387.2","n":1}
+{"id":"02-aa9767d2c704","old":"按当前田况可做 %d 畦，种子费 %d 点，机具费 %d 点。","at":"scripts/settlement/ui/SchoolPages.gd:390.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-9dd4bc6ad3c8","old":"按当前田况　","at":"scripts/settlement/ui/SchoolPages.gd:391.1","n":1}
+{"id":"02-5817b58a42b3","old":"。可先预约，开工时再核对。","at":"scripts/settlement/ui/SchoolPages.gd:391.2","n":1}
+{"id":"02-9ade72b5635c","old":"开工时取 ","at":"scripts/settlement/ui/SchoolPages.gd:395.1","n":1}
+{"id":"02-d7e51c612c44","old":"，收工后完成 %d 份。","at":"scripts/settlement/ui/SchoolPages.gd:395.2","n":1,"params":["%d"]}
+{"id":"02-20d7cf98b560","old":"料理 4 级保证好火候。","at":"scripts/settlement/ui/SchoolPages.gd:395.3","n":1}
+{"id":"02-28444f6956ff","old":"每升两级多做一锅。","at":"scripts/settlement/ui/SchoolPages.gd:395.5","n":1}
+{"id":"02-8e9ab74514df","old":"每趟带回 ","at":"scripts/settlement/ui/SchoolPages.gd:399.1","n":1}
+{"id":"02-5dac3a2a3577","old":"。老师和同学每天共用两个矿位。","at":"scripts/settlement/ui/SchoolPages.gd:399.2","n":1}
+{"id":"02-2269eb40438d","old":"　·　排入本班后","at":"scripts/settlement/ui/SchoolPages.gd:403.1","n":1}
+{"id":"02-5887d382b078","old":"。开工时会再检查出勤。","at":"scripts/settlement/ui/SchoolPages.gd:403.2","n":1}
+{"id":"02-9fdf9a7309f1","old":"选择要施工的工程。","at":"scripts/settlement/ui/SchoolPages.gd:404.1","n":1}
+{"id":"02-6a631c0fe161","old":"本班结束时取得 %d 份%s。","at":"scripts/settlement/ui/SchoolPages.gd:405.3","n":1,"params":["%d","%s"]}
+{"id":"02-a83b6c558969","old":"休息一班，精力 +25、心情 +6、压力 −10。","at":"scripts/settlement/ui/SchoolPages.gd:406.1","n":1}
+{"id":"02-ebb09cb3c0b5","old":"备木石","at":"scripts/settlement/ui/SchoolPages.gd:433.2","n":1}
+{"id":"02-8cce9e82426f","old":"田间接力","at":"scripts/settlement/ui/SchoolPages.gd:433.4","n":1}
+{"id":"02-64d5f16bbab1","old":"赶工程","at":"scripts/settlement/ui/SchoolPages.gd:433.6","n":1}
+{"id":"02-66094121da8d","old":"抢收","at":"scripts/settlement/ui/SchoolPages.gd:433.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-54f1a1dd798d","old":"只填空白班。按学生的特长和预计压力安排，保留你手动指定的工作和休息。","at":"scripts/settlement/ui/SchoolPages.gd:434.1","n":1}
+{"id":"02-492b0260e7d8","old":"没有能填的班次。检查余下空班、田况和同学们的意愿。","at":"scripts/settlement/ui/SchoolPages.gd:451.1","n":1}
+{"id":"02-7a57da98f2ca","old":"回到班表","at":"scripts/settlement/ui/SchoolPages.gd:452.1","n":1}
+{"id":"02-bbe6cf1ed5a3","old":"多田区共管　K","at":"scripts/settlement/ui/SchoolPages.gd:453.1","n":1}
+{"id":"02-a0db0abc0aeb","old":"使用这 %d 班安排","at":"scripts/settlement/ui/SchoolPages.gd:454.1","n":1,"params":["%d"]}
+{"id":"02-ac96d0ec4fef","old":"相识","at":"scripts/settlement/ui/SchoolPages.gd:469.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0e5218fe7323","old":"信赖","at":"scripts/settlement/ui/SchoolPages.gd:469.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-27e2a96dfcec","old":"挚友","at":"scripts/settlement/ui/SchoolPages.gd:469.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-96e03ef817d8","old":"知己","at":"scripts/settlement/ui/SchoolPages.gd:469.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d7539d85464f","old":"的档案","at":"scripts/settlement/ui/SchoolPages.gd:470.1","n":1}
+{"id":"02-7730c584cdb3","old":"　·　出勤 %d 班","at":"scripts/settlement/ui/SchoolPages.gd:475.1","n":1,"params":["%d"]}
+{"id":"02-9cacc3f990eb","old":"想","at":"scripts/settlement/ui/SchoolPages.gd:476.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-6f47cb7f0b69","old":"精力 %d      心情 %d      压力 %d","at":"scripts/settlement/ui/SchoolPages.gd:478.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-a1d330ed3a1c","old":"同行  Y","at":"scripts/settlement/ui/SchoolPages.gd:481.1","n":1}
+{"id":"02-7455d8b1bcbd","old":"同意休班","at":"scripts/settlement/ui/SchoolPages.gd:482.1","n":1}
+{"id":"02-4974d431e043","old":"已实际休息 %d 班，复工观察剩余 %d 班。恢复要求精力 50、心情 45、压力不高于 55。","at":"scripts/settlement/ui/SchoolPages.gd:484.1","n":1,"params":["%d","%d"]}
+{"id":"02-ae598fda1c2f","old":"个人能力","at":"scripts/settlement/ui/SchoolPages.gd:486.1","n":1}
+{"id":"02-1018dac6efe7","old":"已取得","at":"scripts/settlement/ui/SchoolPages.gd:489.2","n":1}
+{"id":"02-d53ccededdf8","old":"未取得","at":"scripts/settlement/ui/SchoolPages.gd:489.3","n":1}
+{"id":"02-ff7298779507","old":"开课","at":"scripts/settlement/ui/SchoolPages.gd:515.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-23b1d36c7dfe","old":"教学委托  ·  ","at":"scripts/settlement/ui/SchoolPages.gd:519.1","n":1}
+{"id":"02-167cf4037eef","old":"学员","at":"scripts/settlement/ui/SchoolPages.gd:519.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f3e77d4d5161","old":"搭档关系　","at":"scripts/settlement/ui/SchoolPages.gd:524.1","n":1}
+{"id":"02-9e570cfb9a66","old":"负责田区　","at":"scripts/settlement/ui/SchoolPages.gd:525.2","n":1}
+{"id":"02-c4309b0e7795","old":"兴趣岗位每完成四班额外获得 1 点经验。4 级可带教，5 级可主讲公开课。信任来自共同工作、谈心和兑现心愿。","at":"scripts/settlement/ui/SchoolPages.gd:526.1","n":1}
+{"id":"02-a7b83a190eca","old":"最近的班次","at":"scripts/settlement/ui/SchoolPages.gd:528.1","n":1}
+{"id":"02-c7d19b275ef4","old":"一起聊聊","at":"scripts/settlement/ui/SchoolPages.gd:532.1","n":1}
+{"id":"02-df367527fa39","old":"作息与预报","at":"scripts/settlement/ui/SchoolPages.gd:533.1","n":1}
+{"id":"02-c8d39c877b70","old":"个人研修","at":"scripts/settlement/ui/SchoolPages.gd:534.1","n":2}
+{"id":"02-f5e3605d7333","old":"安排下一班","at":"scripts/settlement/ui/SchoolPages.gd:535.1","n":1}
+{"id":"02-ca08992559fc","old":"晚间","at":"scripts/settlement/ui/SchoolPages.gd:545.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7baa5bfe9463","old":"心情 %+d   压力 %+d","at":"scripts/settlement/ui/SchoolPages.gd:549.1","n":1,"params":["%+d","%+d"]}
+{"id":"02-ad2f3b32ba91","old":"按收工时间排列","at":"scripts/settlement/ui/SchoolPages.gd:552.2","n":1}
+{"id":"02-dea26635d78b","old":"工作","at":"scripts/settlement/ui/SchoolPages.gd:554.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0123fc8ebd05","old":"全部班次","at":"scripts/settlement/ui/SchoolPages.gd:555.1","n":1}

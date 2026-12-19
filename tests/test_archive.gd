@@ -34,7 +34,8 @@ func load_progress(wanted:int,extension:String) -> void:
 
 func damaged_data(source:Dictionary) -> void:
 	var tests:=[
-		["registered_spaces",[]],["version","3"],["seasons/version","3"],["seasons/farm/plots/plot1/crop",3],["current_day",0],["game_minutes",1440],
+		["seasons/city/health",{}],["seasons/city/health/morning_day",99999],["seasons/city/health/states/hoshino",{"debt":3,"sick_days":-1}],
+		["seasons/staff/wake_day",99999],["seasons/version",5],["registered_spaces",[]],["version","3"],["seasons/version","3"],["seasons/farm/plots/plot1/crop",3],["current_day",0],["game_minutes",1440],
 		["profiles/hoshino",[]],["residents/hoshino",false],["rel_graph",null],
 		["seasons",null],["seasons/points",{}],["seasons/joy","30"],
 		["seasons/layout/pieces/altar/turn",1],["seasons/layout/pieces/altar/x",-9],

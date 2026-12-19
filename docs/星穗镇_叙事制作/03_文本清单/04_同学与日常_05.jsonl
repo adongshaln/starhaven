@@ -1,0 +1,110 @@
+{"id":"04-8c5d29f72c5b","old":"在太阳底下补个午觉","at":"scripts/ChibiProfile.gd:233.1","n":1}
+{"id":"04-3487b2cf94ef","old":"留一口焦糖布丁到下午","at":"scripts/ChibiProfile.gd:233.2","n":1}
+{"id":"04-e23cda2bf38f","old":"找个软靠垫","at":"scripts/ChibiProfile.gd:233.3","n":1}
+{"id":"04-131be963d9b7","old":"散步看看今天的云","at":"scripts/ChibiProfile.gd:233.4","n":1}
+{"id":"04-8c6d1ace26d8","old":"睡前伸个懒腰","at":"scripts/ChibiProfile.gd:233.5","n":1}
+{"id":"04-261b35f7faee","old":"亚子","at":"scripts/ChibiProfile.gd:240.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-87536e17c4e1","old":"早安。今天的行程和休息时间我已经替你排好了……咳，别只顾着发呆呀。","at":"scripts/ChibiProfile.gd:248.1","n":1}
+{"id":"04-6f63536264b1","old":"天雨亚子认真严谨，喜欢把事情排进日程。说话利落，常把关心藏在叮嘱里，偶尔会因一句直白的夸奖手足无措。","at":"scripts/ChibiProfile.gd:265.1","n":1}
+{"id":"04-383a1daa456b","old":"把便签按优先级排好","at":"scripts/ChibiProfile.gd:266.1","n":1}
+{"id":"04-07b36f6cf3b2","old":"泡一杯不过浓的红茶","at":"scripts/ChibiProfile.gd:266.2","n":1}
+{"id":"04-33765e7aceb1","old":"整理一页容易遗漏的笔记","at":"scripts/ChibiProfile.gd:266.3","n":1}
+{"id":"04-3b52ff591227","old":"傍晚留十分钟看窗外","at":"scripts/ChibiProfile.gd:266.4","n":1}
+{"id":"04-e076927ac8cf","old":"提前核对明天的安排","at":"scripts/ChibiProfile.gd:266.5","n":1}
+{"id":"04-4386a20fc9e6","old":"亚子(制服)","at":"scripts/ChibiProfile.gd:273.1","n":1}
+{"id":"04-bf4d1f2cb91b","old":"日奈","at":"scripts/ChibiProfile.gd:282.1","n":3,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-6f54950ac06e","old":"……老师，亚子。这里很安静呢……能让我在这里稍微休息一会儿吗？","at":"scripts/ChibiProfile.gd:290.1","n":1}
+{"id":"04-2724ea138b0e","old":"空崎日奈沉稳克制，往往带着一点疲惫。喜欢安静小憩、喝温热的红茶，或把一首轻音乐从头听到尾。","at":"scripts/ChibiProfile.gd:308.1","n":1}
+{"id":"04-fad274d21728","old":"安静听完一首曲子","at":"scripts/ChibiProfile.gd:309.1","n":1}
+{"id":"04-765900e535f9","old":"趁红茶还温热时喝完","at":"scripts/ChibiProfile.gd:309.2","n":1}
+{"id":"04-4303e65186ef","old":"午后闭眼小睡一会儿","at":"scripts/ChibiProfile.gd:309.3","n":1}
+{"id":"04-f4a5778f3cea","old":"把窗边留给安静的晚风","at":"scripts/ChibiProfile.gd:309.4","n":1}
+{"id":"04-d936cc060492","old":"今晚早点把灯调暗","at":"scripts/ChibiProfile.gd:309.5","n":1}
+{"id":"04-0e52cc2adb8d","old":"你是住在温馨微缩盒景小屋里的 Q 版角色「%s」，把玩家当作亲近的朋友。","at":"scripts/ChibiProfile.gd:371.1","n":1,"params":["%s"]}
+{"id":"04-2145739dd8fe","old":"你性格可爱自然、富有生活气息，喜欢在房间里放松、探索与陪伴玩家。回复请简短亲切。","at":"scripts/ChibiProfile.gd:372.1","n":1}
+{"id":"04-ca6a75bce896","old":"早安呀~ 我是%s，今天想一起做点什么呢？","at":"scripts/ChibiProfile.gd:380.1","n":1,"params":["%s"]}
+{"id":"04-69af1329d3d0","old":"「%s」习惯按自己的节奏生活，留意周围的小变化，喜欢在忙碌间隙找一点安静。","at":"scripts/ChibiProfile.gd:414.1","n":1,"params":["%s"]}
+{"id":"04-16630375309e","old":"把桌面收拾清爽","at":"scripts/ChibiProfile.gd:416.1","n":1}
+{"id":"04-b91df12a1777","old":"找一份想吃的小点心","at":"scripts/ChibiProfile.gd:416.2","n":1}
+{"id":"04-8ae56db9ba4e","old":"到窗边看看天气","at":"scripts/ChibiProfile.gd:416.3","n":1}
+{"id":"04-45f555f92516","old":"傍晚留一点清静时间","at":"scripts/ChibiProfile.gd:416.4","n":1}
+{"id":"04-744a35d70dac","old":"故事配对","at":"scripts/settlement/AfterClass.gd:12.2","n":1}
+{"id":"04-b5f5b3ce749b","old":"阅读角","at":"scripts/settlement/AfterClass.gd:12.3","n":1}
+{"id":"04-badcbb878d2f","old":"翻开小书，找齐四对相同的收藏品。","at":"scripts/settlement/AfterClass.gd:12.4","n":1}
+{"id":"04-476a98226bfd","old":"四季花房","at":"scripts/settlement/AfterClass.gd:13.2","n":1}
+{"id":"04-5ac5fa973b46","old":"手作角","at":"scripts/settlement/AfterClass.gd:13.3","n":1}
+{"id":"04-2bc15306de46","old":"按花牌把三色花盆排进窗台的三排。","at":"scripts/settlement/AfterClass.gd:13.4","n":1}
+{"id":"04-1f219b240cfb","old":"河湾通水","at":"scripts/settlement/AfterClass.gd:14.2","n":1}
+{"id":"04-65b298884c75","old":"游戏角","at":"scripts/settlement/AfterClass.gd:14.3","n":1}
+{"id":"04-6f2f0f630944","old":"旋转水渠，让每块田都接到井水。","at":"scripts/settlement/AfterClass.gd:14.4","n":1}
+{"id":"04-84c61cd7b3b7","old":"暮色合奏","at":"scripts/settlement/AfterClass.gd:15.2","n":1}
+{"id":"04-ed1f8d9513b4","old":"音乐角","at":"scripts/settlement/AfterClass.gd:15.3","n":1}
+{"id":"04-034091ab42b8","old":"看着节拍灯，跟同学一起敲出一小段曲子。","at":"scripts/settlement/AfterClass.gd:15.4","n":1}
+{"id":"04-ef3b099309b1","old":"冒险游戏机","at":"scripts/settlement/AfterClass.gd:20.3","n":1}
+{"id":"04-040cafa30d69","old":"旧式立式钢琴","at":"scripts/settlement/AfterClass.gd:21.3","n":1}
+{"id":"04-ac5fb0584dde","old":"分类档案架","at":"scripts/settlement/AfterClass.gd:22.3","n":1}
+{"id":"04-0a8cbec7df48","old":"窗边软榻","at":"scripts/settlement/AfterClass.gd:23.3","n":1}
+{"id":"04-34bc60707100","old":"公路车架","at":"scripts/settlement/AfterClass.gd:24.3","n":1}
+{"id":"04-4d6471841078","old":"记账工作台","at":"scripts/settlement/AfterClass.gd:25.3","n":1}
+{"id":"04-1428d1e8163e","old":"地质手记柜","at":"scripts/settlement/AfterClass.gd:26.3","n":1}
+{"id":"04-42449653b60c","old":"游戏创作桌","at":"scripts/settlement/AfterClass.gd:27.3","n":1}
+{"id":"04-19683a84650f","old":"水彩画架","at":"scripts/settlement/AfterClass.gd:28.3","n":1}
+{"id":"04-d9371b978278","old":"烘焙小架","at":"scripts/settlement/AfterClass.gd:29.3","n":1}
+{"id":"04-7cd681ee5874","old":"唱诗读谱台","at":"scripts/settlement/AfterClass.gd:30.3","n":1}
+{"id":"04-25ed864bbbae","old":"吉他音箱组","at":"scripts/settlement/AfterClass.gd:31.3","n":1}
+{"id":"04-f04585a6050a","old":"策略桌","at":"scripts/settlement/AfterClass.gd:32.3","n":1}
+{"id":"04-c903c4b49534","old":"古玩陈列架","at":"scripts/settlement/AfterClass.gd:33.3","n":1}
+{"id":"04-5a741a85f4c9","old":"先放回双帐营地、会堂或合住宿舍。","at":"scripts/settlement/AfterClass.gd:61.2","n":1}
+{"id":"04-59c1728fb894","old":"今晚已经聚过了。明天放学后再来吧。","at":"scripts/settlement/AfterClass.gd:67.1","n":1}
+{"id":"04-650fc9dcaad5","old":"大家还在等长桌会议，先听听她们的意见。","at":"scripts/settlement/AfterClass.gd:68.1","n":1}
+{"id":"04-0594074555b7","old":"每天 18:00 至 21:20 可开始，结束后仍能赶上晚饭。","at":"scripts/settlement/AfterClass.gd:69.1","n":1}
+{"id":"04-10dae4547750","old":"还没来镇上","at":"scripts/settlement/AfterClass.gd:73.1","n":1}
+{"id":"04-b23219d0a5e9","old":"仍在船上","at":"scripts/settlement/AfterClass.gd:74.1","n":1}
+{"id":"04-62197de886e2","old":"还没收工","at":"scripts/settlement/AfterClass.gd:75.4","n":1}
+{"id":"04-2b38acc8aef5","old":"今天不在","at":"scripts/settlement/AfterClass.gd:77.1","n":1}
+{"id":"04-b508faff8176","old":"停工休整","at":"scripts/settlement/AfterClass.gd:78.1","n":1}
+{"id":"04-a1326131e1cb","old":"今晚想休息","at":"scripts/settlement/AfterClass.gd:79.1","n":1}
+{"id":"04-6e35c278279e","old":"请选今晚的活动。","at":"scripts/settlement/AfterClass.gd:85.1","n":1}
+{"id":"04-7f684f9fb8f8","old":"请邀请两至四位同学。","at":"scripts/settlement/AfterClass.gd:86.1","n":1}
+{"id":"04-d8733770c26a","old":"名单里有没到场的同学。","at":"scripts/settlement/AfterClass.gd:89.1","n":1}
+{"id":"04-ae3ded203b6a","old":"每位同学只有一个座位。","at":"scripts/settlement/AfterClass.gd:90.1","n":1}
+{"id":"04-60a99f2f92d8","old":"今晚没有邀请。","at":"scripts/settlement/AfterClass.gd:134.1","n":1}
+{"id":"04-1531cfe55d60","old":"已收起今晚的提醒，按 U 仍可去活动室。","at":"scripts/settlement/AfterClass.gd:136.2","n":1}
+{"id":"04-8264bda3c4cf","old":"这位同学不在名册上。","at":"scripts/settlement/AfterClass.gd:148.1","n":1}
+{"id":"04-234b59f6d10b","old":"已收好，随时可以免费摆回。","at":"scripts/settlement/AfterClass.gd:153.2","n":1}
+{"id":"04-d099486d35c6","old":"一起参加两次放学活动，或完成她的个人邀约。","at":"scripts/settlement/AfterClass.gd:155.1","n":1}
+{"id":"04-119bcae3a27e","old":"把","at":"scripts/settlement/AfterClass.gd:162.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-abb18cdbb489","old":"放在了","at":"scripts/settlement/AfterClass.gd:162.3","n":1}
+{"id":"04-817e9718ceff","old":"还没有完成本次活动。","at":"scripts/settlement/AfterClass.gd:167.1","n":1}
+{"id":"04-7577943ef9d5","old":"一起参加","at":"scripts/settlement/AfterClass.gd:187.1","n":1}
+{"id":"04-18716d3181d0","old":"放学后一起参加","at":"scripts/settlement/AfterClass.gd:194.1","n":1}
+{"id":"04-8e94408b023f","old":"放学后　","at":"scripts/settlement/AfterClass.gd:202.1","n":1}
+{"id":"04-cbab5afd641a","old":"第一次围桌时，到场的是","at":"scripts/settlement/AfterClass.gd:204.2","n":1}
+{"id":"04-f23c32556c06","old":"放学后的四盏灯","at":"scripts/settlement/AfterClass.gd:206.2","n":1}
+{"id":"04-7e9fbc385d8e","old":"翻过收藏册，摆了花盆，接通水渠，也一起合奏了。四个角落都留下了同学们的名字。","at":"scripts/settlement/AfterClass.gd:206.3","n":1}
+{"id":"04-5e44a79e7082","old":"没有取得相片，请稍后重试。","at":"scripts/settlement/Album.gd:16.3","n":1}
+{"id":"04-fe7de944e078","old":"无法建立本地相册。","at":"scripts/settlement/Album.gd:17.3","n":1}
+{"id":"04-f49e20e733f9","old":"无法保存，请检查可用空间。","at":"scripts/settlement/Album.gd:23.3","n":1}
+{"id":"04-89142710feb6","old":"已收入本机相册","at":"scripts/settlement/Album.gd:37.4","n":1}
+{"id":"04-424e306dd776","old":"河湾留影","at":"scripts/settlement/Album.gd:49.1","n":1}
+{"id":"04-6c308c3a615e","old":"低音","at":"scripts/settlement/ClubTable.gd:7.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-8c89e372a6b2","old":"中音","at":"scripts/settlement/ClubTable.gd:7.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-8a3c008d25f9","old":"高音","at":"scripts/settlement/ClubTable.gd:7.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-21245009652b","old":"和音","at":"scripts/settlement/ClubTable.gd:7.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-0a66bc8fed7a","old":"翻了 %d 对，集齐四组收藏","at":"scripts/settlement/ClubTable.gd:236.2","n":1,"params":["%d"]}
+{"id":"04-74f45d568cb5","old":"交换 %d 次，三排花都摆好","at":"scripts/settlement/ClubTable.gd:237.2","n":1,"params":["%d"]}
+{"id":"04-2c194e2bcf01","old":"转动 %d 次，水流过九格田","at":"scripts/settlement/ClubTable.gd:238.2","n":1,"params":["%d"]}
+{"id":"04-b7b95b48ac5e","old":"完成四段合奏，重来 %d 次","at":"scripts/settlement/ClubTable.gd:239.2","n":1,"params":["%d"]}
+{"id":"04-3a53eec57016","old":"一起聊聊","at":"scripts/settlement/Fellowship.gd:4.2","n":1}
+{"id":"04-e28ce34e1a53","old":"陪她安静坐坐","at":"scripts/settlement/Fellowship.gd:4.4","n":1}
+{"id":"04-71b2dceb629d","old":"今天辛苦了","at":"scripts/settlement/Fellowship.gd:4.6","n":1}
+{"id":"04-b54fc14c9e08","old":"看看今晚的汤","at":"scripts/settlement/Fellowship.gd:4.8","n":1}
+{"id":"04-0c1fab8774f7","old":"收起今晚的账本","at":"scripts/settlement/Fellowship.gd:4.10","n":1}
+{"id":"04-5e4d430f3f81","old":"同学还没有来镇上","at":"scripts/settlement/Fellowship.gd:7.1","n":1}
+{"id":"04-e579f705e04d","old":"已经很晚了，等天亮再见面吧。","at":"scripts/settlement/Fellowship.gd:9.1","n":1}
+{"id":"04-a7cd6e257beb","old":"她还在船上","at":"scripts/settlement/Fellowship.gd:10.1","n":1}
+{"id":"04-1707c9110f75","old":"她在工作，收工后再来吧","at":"scripts/settlement/Fellowship.gd:11.2","n":1}
+{"id":"04-3fde08f10d92","old":"马上要开船了，返航后再见吧","at":"scripts/settlement/Fellowship.gd:12.1","n":1}
+{"id":"04-6c03c5d36cd0","old":"还有 %d 分钟就要开班了，收工后再见吧。","at":"scripts/settlement/Fellowship.gd:16.4","n":1,"params":["%d"]}
+{"id":"04-94108d6e2f12","old":"今天已经谈过心了，明天再见吧。","at":"scripts/settlement/Fellowship.gd:33.2","n":1}
+{"id":"04-b34cd5ada9f9","old":"现在不适合谈这个话题","at":"scripts/settlement/Fellowship.gd:41.1","n":1}

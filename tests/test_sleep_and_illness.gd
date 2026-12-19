@@ -131,6 +131,9 @@ func capture_contract_and_idempotence():
 	check(int(h.capture(t,t.city.plan(t),t.city.visits).captured)==0,"capture guard survives load")
 	var old:=t.save()
 	old.city.erase("health")
+	check(not Town.valid(old),"missing health in a V4 save is corruption")
+	old.version=3
+	old.staff.erase("wake_day")
 	check(Town.valid(old),"old save without health remains valid")
 	t.restore(sim,old)
 	h=t.city.health
@@ -430,6 +433,9 @@ func legacy_compatibility():
 	check(not current_report.is_empty(),"new health snapshot exists before deleting it")
 	var old:=t.save()
 	old.city.erase("health")
+	check(not Town.valid(old),"missing health in a V4 save is corruption")
+	old.version=3
+	old.staff.erase("wake_day")
 	check(Town.valid(old),"pre-health city payload remains valid")
 	t.restore(sim,old)
 	var h=t.city.health

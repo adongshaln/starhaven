@@ -1,0 +1,110 @@
+{"id":"02-f274c54fed5f","old":"按实际空地和田区余量选址","at":"scripts/settlement/ui/Farmyard.gd:62.1","n":1}
+{"id":"02-18a65d0dd626","old":"选址时会查找河湾其他空地","at":"scripts/settlement/ui/Farmyard.gd:63.1","n":1}
+{"id":"02-031f87cf46e9","old":"先收起空畦，或原地改造","at":"scripts/settlement/ui/Farmyard.gd:63.2","n":1}
+{"id":"02-e172f17b651b","old":"整理地块","at":"scripts/settlement/ui/Farmyard.gd:65.1","n":1}
+{"id":"02-6700cfead338","old":"已有田框也能就地改造","at":"scripts/settlement/ui/Farmyard.gd:73.1","n":1}
+{"id":"02-680ac8bfa720","old":"原地改造","at":"scripts/settlement/ui/Farmyard.gd:73.2","n":2}
+{"id":"02-6b5ce3a27c73","old":"可拆下 %d 个木框围作栅栏","at":"scripts/settlement/ui/Farmyard.gd:76.1","n":1,"params":["%d"]}
+{"id":"02-4561bd6f2398","old":"，另有 %d 畦保留预制框。","at":"scripts/settlement/ui/Farmyard.gd:77.1","n":1,"params":["%d"]}
+{"id":"02-ae91e47ecd3a","old":"，保留作物、肥力、喷灌与原来的畦号。","at":"scripts/settlement/ui/Farmyard.gd:78.1","n":1}
+{"id":"02-5dbbebcd285e","old":"派人采木","at":"scripts/settlement/ui/Farmyard.gd:82.1","n":2}
+{"id":"02-731c0ef0296e","old":"挖矿取土","at":"scripts/settlement/ui/Farmyard.gd:83.1","n":1}
+{"id":"02-331065abb90a","old":"订购泥土","at":"scripts/settlement/ui/Farmyard.gd:84.1","n":2}
+{"id":"02-1e3a00473284","old":"泥地大田","at":"scripts/settlement/ui/Farmyard.gd:92.1","n":1}
+{"id":"02-46f19c7ff366","old":"预制田框","at":"scripts/settlement/ui/Farmyard.gd:92.2","n":1}
+{"id":"02-2aa26d2ce2fe","old":"免填土","at":"scripts/settlement/ui/Farmyard.gd:93.1","n":1}
+{"id":"02-590fffb94121","old":"泥土 ×%d / 畦","at":"scripts/settlement/ui/Farmyard.gd:93.2","n":1,"params":["%d"]}
+{"id":"02-bba8eb753f6b","old":"天然泥地可直接围栏。每四畦需一份木料，不满四畦按一份算。按 M 可给遇到铺装的畦单独配框。","at":"scripts/settlement/ui/Farmyard.gd:97.1","n":1}
+{"id":"02-00cc37fb8d87","old":"每畦 6 × 5 格，可成排铺设。石板、岩基和加固地面需要填土。搬走田框后，原来的路面会露出来。","at":"scripts/settlement/ui/Farmyard.gd:98.1","n":1}
+{"id":"02-fc2013d2f085","old":"选址圈田","at":"scripts/settlement/ui/Farmyard.gd:101.1","n":2}
+{"id":"02-94a256a12468","old":"放置预制田框","at":"scripts/settlement/ui/Farmyard.gd:101.2","n":1}
+{"id":"02-34c5ea86585d","old":"原地改成大田","at":"scripts/settlement/ui/Farmyard.gd:153.1","n":1}
+{"id":"02-4a0f9a0f7d14","old":"对比现场","at":"scripts/settlement/ui/Farmyard.gd:164.2","n":2}
+{"id":"02-9c5e30e7ea75","old":"改后围栏","at":"scripts/settlement/ui/Farmyard.gd:165.2","n":2}
+{"id":"02-501a5b316a29","old":"点击沙盘田畦可切换或查看保留原因，拖动旋转，双击还原。","at":"scripts/settlement/ui/Farmyard.gd:171.1","n":4}
+{"id":"02-fa6e0a29f957","old":"全选可改","at":"scripts/settlement/ui/Farmyard.gd:175.1","n":1}
+{"id":"02-3af1782fb1ca","old":"清空选择","at":"scripts/settlement/ui/Farmyard.gd:176.1","n":1}
+{"id":"02-dec3bf8b3a59","old":"%02d 号畦　%s","at":"scripts/settlement/ui/Farmyard.gd:196.1","n":3,"params":["%02d","%s"]}
+{"id":"02-1f3c7afdbbeb","old":"%02d 号畦　已是泥地大田","at":"scripts/settlement/ui/Farmyard.gd:207.1","n":1,"params":["%02d"]}
+{"id":"02-db7828ec9ea4","old":"复用拆下木框作围栏，不返材料。保留作物、肥力、畦号、喷灌、铺装与排班，提交时复核现场。","at":"scripts/settlement/ui/Farmyard.gd:208.1","n":1}
+{"id":"02-07820905b0ee","old":"保留田框","at":"scripts/settlement/ui/Farmyard.gd:209.1","n":1}
+{"id":"02-fab53f8110ee","old":"确认改造","at":"scripts/settlement/ui/Farmyard.gd:210.1","n":2}
+{"id":"02-59c521e20e3a","old":"第 %d 号畦，%s。","at":"scripts/settlement/ui/Farmyard.gd:269.1","n":3,"params":["%d","%s"]}
+{"id":"02-0212ea18ea3e","old":"已选作泥地大田，拆下木框围栏","at":"scripts/settlement/ui/Farmyard.gd:269.2","n":1}
+{"id":"02-a2dce6e31d98","old":"暂保留预制田框","at":"scripts/settlement/ui/Farmyard.gd:269.3","n":1}
+{"id":"02-3520d1cbab8e","old":"第 %d 号畦，已是泥地大田。","at":"scripts/settlement/ui/Farmyard.gd:278.1","n":1,"params":["%d"]}
+{"id":"02-15b12fd791b7","old":"%s　露地 %d 畦　预制 %d 畦","at":"scripts/settlement/ui/Farmyard.gd:301.1","n":1,"params":["%s","%d","%d"]}
+{"id":"02-8c2745b19596","old":"已选 %d / %d 畦改作大田","at":"scripts/settlement/ui/Farmyard.gd:302.1","n":1,"params":["%d","%d"]}
+{"id":"02-342e4628003f","old":"%02d 号畦　%s　·　%s","at":"scripts/settlement/ui/Farmyard.gd:308.1","n":1,"params":["%02d","%s","%s"]}
+{"id":"02-c0bba4abc163","old":"拆框围栏","at":"scripts/settlement/ui/Farmyard.gd:308.2","n":1}
+{"id":"02-7b1593d319e9","old":"保留预制","at":"scripts/settlement/ui/Farmyard.gd:308.3","n":1}
+{"id":"02-48ef8bed3f29","old":"确认改造　%d 畦","at":"scripts/settlement/ui/Farmyard.gd:310.1","n":1,"params":["%d"]}
+{"id":"02-d69286c8e7c1","old":"一袋 %d 份　·　刚好填一畦","at":"scripts/settlement/ui/Farmyard.gd:335.1","n":1,"params":["%d"]}
+{"id":"02-122be1e25a34","old":"泥土 %d → %d 份。还可以在矿道岔路取土，或开垦北原时带回一袋。","at":"scripts/settlement/ui/Farmyard.gd:336.1","n":1,"params":["%d","%d"]}
+{"id":"02-57e4567d8f9c","old":"%d 袋","at":"scripts/settlement/ui/Farmyard.gd:339.1","n":1,"params":["%d"]}
+{"id":"02-99b6bdbbe89f","old":"支出 %d 点，购买后还剩 %d 点。","at":"scripts/settlement/ui/Farmyard.gd:341.1","n":1,"params":["%d","%d"]}
+{"id":"02-2d13e7e840b7","old":"还差 %d 点，可以先去祭坛献祭。","at":"scripts/settlement/ui/Farmyard.gd:341.2","n":1,"params":["%d"]}
+{"id":"02-e05339b41c8e","old":"确认订购　%d 点","at":"scripts/settlement/ui/Farmyard.gd:344.1","n":1,"params":["%d"]}
+{"id":"02-12a085045a0f","old":"本季筹备","at":"scripts/settlement/ui/FestivalPages.gd:9.1","n":2}
+{"id":"02-4e9ee826c96a","old":"历届会场","at":"scripts/settlement/ui/FestivalPages.gd:9.3","n":1}
+{"id":"02-f6c6c6a505e5","old":"四季庆典","at":"scripts/settlement/ui/FestivalPages.gd:38.1","n":2}
+{"id":"02-3b6665dbf336","old":"第%d年　·　%s季","at":"scripts/settlement/ui/FestivalPages.gd:38.2","n":1,"params":["%d","%s"]}
+{"id":"02-938e91cb64a9","old":"今天 22:00 截止","at":"scripts/settlement/ui/FestivalPages.gd:48.1","n":1}
+{"id":"02-f6bb159c4828","old":"距离布展还有 %d 天","at":"scripts/settlement/ui/FestivalPages.gd:48.2","n":1,"params":["%d"]}
+{"id":"02-4fd3cb1d36f3","old":"正在举行","at":"scripts/settlement/ui/FestivalPages.gd:51.1","n":1}
+{"id":"02-18e4ba9d49a6","old":"已经落幕","at":"scripts/settlement/ui/FestivalPages.gd:52.1","n":1}
+{"id":"02-63e05e5d7ab2","old":"完成第一处展位，开幕时解锁","at":"scripts/settlement/ui/FestivalPages.gd:55.1","n":1}
+{"id":"02-8b6599461a13","old":"图纸。三个展位齐备会获得本季印章。","at":"scripts/settlement/ui/FestivalPages.gd:55.2","n":1}
+{"id":"02-3d963ad0fd98","old":"已有 %d 处轮作记录","at":"scripts/settlement/ui/FestivalPages.gd:56.1","n":1,"params":["%d"]}
+{"id":"02-69db0e012fa5","old":"本季到港物资共 %d 件","at":"scripts/settlement/ui/FestivalPages.gd:56.2","n":1,"params":["%d"]}
+{"id":"02-9c7612b8642a","old":"已备好 %d 道菜","at":"scripts/settlement/ui/FestivalPages.gd:57.1","n":1,"params":["%d"]}
+{"id":"02-b0b53e536ee2","old":"已选好 %d 件展品","at":"scripts/settlement/ui/FestivalPages.gd:57.2","n":1,"params":["%d"]}
+{"id":"02-554de8e1ba55","old":"本季筹备已结束。可以看看历届手记，错过的外观来年还能再拿。","at":"scripts/settlement/ui/FestivalPages.gd:60.1","n":1}
+{"id":"02-09dbc54e0c2d","old":"准备","at":"scripts/settlement/ui/FestivalPages.gd:73.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-35160bd979be","old":"已备好","at":"scripts/settlement/ui/FestivalPages.gd:73.2","n":1}
+{"id":"02-86d4d1e54903","old":"开幕之前可以撤回。会场不动用已预留的作物。开幕时每处展位幸福 +1，最多 +3。","at":"scripts/settlement/ui/FestivalPages.gd:76.1","n":1}
+{"id":"02-a50049ddead2","old":"历届手记","at":"scripts/settlement/ui/FestivalPages.gd:77.1","n":1}
+{"id":"02-4b32ed50bba4","old":"预览会场","at":"scripts/settlement/ui/FestivalPages.gd:78.2","n":1}
+{"id":"02-3d04f027dc48","old":"准备好的展品都在会场里。","at":"scripts/settlement/ui/FestivalPages.gd:81.6","n":1}
+{"id":"02-e35a72551af1","old":"去会场看看","at":"scripts/settlement/ui/FestivalPages.gd:82.1","n":1}
+{"id":"02-e39409220359","old":"　/　%s季 14 日","at":"scripts/settlement/ui/FestivalPages.gd:88.1","n":1,"params":["%s"]}
+{"id":"02-bfc02469f45b","old":"展位 %02d","at":"scripts/settlement/ui/FestivalPages.gd:89.1","n":1,"params":["%02d"]}
+{"id":"02-70749316e2b9","old":"已准备好","at":"scripts/settlement/ui/FestivalPages.gd:91.1","n":1}
+{"id":"02-29ff1e6e806c","old":"寄存物资　","at":"scripts/settlement/ui/FestivalPages.gd:93.1","n":1}
+{"id":"02-b06abccaf410","old":"取回展品","at":"scripts/settlement/ui/FestivalPages.gd:94.1","n":1}
+{"id":"02-89b1c53855c0","old":"回筹备处","at":"scripts/settlement/ui/FestivalPages.gd:95.1","n":3}
+{"id":"02-1e195cc4a9df","old":"选择一处轮作记录","at":"scripts/settlement/ui/FestivalPages.gd:99.1","n":1}
+{"id":"02-70145b63991e","old":"从可用库存取出","at":"scripts/settlement/ui/FestivalPages.gd:107.1","n":1}
+{"id":"02-09db12fb3147","old":"展品署名","at":"scripts/settlement/ui/FestivalPages.gd:116.1","n":1}
+{"id":"02-190c14fecdab","old":"署名不会占用她的班次。休养或出航时，同伴可以代为展出。","at":"scripts/settlement/ui/FestivalPages.gd:124.1","n":1}
+{"id":"02-ab897a0f066e","old":"寄存展品","at":"scripts/settlement/ui/FestivalPages.gd:128.1","n":1}
+{"id":"02-9195b4205855","old":"　22:00 之前","at":"scripts/settlement/ui/FestivalPages.gd:146.1","n":1}
+{"id":"02-8e80da91218c","old":"完成第一处展位后解锁图纸","at":"scripts/settlement/ui/FestivalPages.gd:148.1","n":1}
+{"id":"02-5c0c5b2368e9","old":"解锁","at":"scripts/settlement/ui/FestivalPages.gd:148.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-cf808866d593","old":"本季图纸已收藏","at":"scripts/settlement/ui/FestivalPages.gd:149.1","n":1}
+{"id":"02-cc2ecb5acc72","old":"　·　获得本季印章","at":"scripts/settlement/ui/FestivalPages.gd:150.1","n":1}
+{"id":"02-bb7373123596","old":"已备 %d / 3　·　幸福 +%d","at":"scripts/settlement/ui/FestivalPages.gd:151.1","n":1,"params":["%d","%d"]}
+{"id":"02-62cb07b9c4a1","old":"可到场的同学","at":"scripts/settlement/ui/FestivalPages.gd:154.1","n":1}
+{"id":"02-ab357579d193","old":"同学们正忙，老师也可以自己逛逛。","at":"scripts/settlement/ui/FestivalPages.gd:155.2","n":1}
+{"id":"02-b07ab7a85260","old":"确认开幕后展品将用于庆典，本季不能再撤回或补交。","at":"scripts/settlement/ui/FestivalPages.gd:156.1","n":1}
+{"id":"02-610774c8750a","old":"正式活动在季末当天，今天可以看看布展效果。","at":"scripts/settlement/ui/FestivalPages.gd:156.2","n":1}
+{"id":"02-aaae899f7b5f","old":"特别主题需要幸福达到 90。","at":"scripts/settlement/ui/FestivalPages.gd:157.1","n":1}
+{"id":"02-2b8df2960f78","old":"看预览","at":"scripts/settlement/ui/FestivalPages.gd:159.1","n":1}
+{"id":"02-e3375e0d764a","old":"确认开幕","at":"scripts/settlement/ui/FestivalPages.gd:161.1","n":1}
+{"id":"02-9d4f3286b70b","old":"每季第一项展品带来一张专属图纸。三个展位都备齐可盖本季印章。历年的印章可以合并。","at":"scripts/settlement/ui/FestivalPages.gd:170.1","n":1}
+{"id":"02-3e4c1c9dd5c7","old":"在","at":"scripts/settlement/ui/FestivalPages.gd:174.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0963f52adb52","old":"展出「","at":"scripts/settlement/ui/FestivalPages.gd:174.2","n":1}
+{"id":"02-affcd9ac68fb","old":"获得于 ","at":"scripts/settlement/ui/FestivalPages.gd:175.1","n":1}
+{"id":"02-b324b33172d8","old":"印　","at":"scripts/settlement/ui/FestivalPages.gd:177.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ea8a0fcb03f0","old":"已盖","at":"scripts/settlement/ui/FestivalPages.gd:177.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-60fc46e80fcb","old":"待收集","at":"scripts/settlement/ui/FestivalPages.gd:177.3","n":1}
+{"id":"02-131f1c158962","old":"四时花钟　·　%d / 4","at":"scripts/settlement/ui/FestivalPages.gd:178.1","n":1,"params":["%d"]}
+{"id":"02-30e38f99cc5b","old":"收齐四季印章，解锁会随时间转动的庭园钟。","at":"scripts/settlement/ui/FestivalPages.gd:178.2","n":1}
+{"id":"02-31147325f9b9","old":"使用图纸","at":"scripts/settlement/ui/FestivalPages.gd:179.1","n":1}
+{"id":"02-03ca37097efe","old":"第一场活动结束后，这里会留下当时的展品和到场名单。","at":"scripts/settlement/ui/FestivalPages.gd:182.1","n":1}
+{"id":"02-4803a4dfee75","old":"上次没有布展。筹备物资已返还。","at":"scripts/settlement/ui/FestivalPages.gd:184.1","n":1}
+{"id":"02-cdd3005df9d3","old":"%d 份展品　·　%d 位同学","at":"scripts/settlement/ui/FestivalPages.gd:184.3","n":1,"params":["%d","%d"]}
+{"id":"02-2cf35c622157","old":"重访会场","at":"scripts/settlement/ui/FestivalPages.gd:186.2","n":1}
+{"id":"02-1958005e3a78","old":"回到主岛后再去会场吧。","at":"scripts/settlement/ui/FestivalPages.gd:190.3","n":1}
+{"id":"02-b88c6eabcc74","old":"　·　预览","at":"scripts/settlement/ui/FestivalPages.gd:203.1","n":1}
+{"id":"02-cebd4d1bd3b5","old":"　·　重访","at":"scripts/settlement/ui/FestivalPages.gd:203.2","n":1}

@@ -1,5 +1,6 @@
 extends RefCounted
 
+const HealthPanel=preload("res://scripts/settlement/ui/HealthPanel.gd")
 const U=preload("res://scripts/settlement/ui/Breeze.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const S=preload("res://scripts/settlement/School.gd")
@@ -44,6 +45,7 @@ func render(desk,key:String,args:Dictionary) -> void:
 		"routine":routine(args)
 
 func _tag_status(id:String) -> String:
+	if t.city.health.is_sick(id):return HealthPanel.status(t,id)
 	var p:Dictionary=s.pupils[id]
 	if p.stop:return "休整中"
 	if p.warn:return "想换班"
@@ -83,10 +85,11 @@ func _head(id:String,parent:Node,px:=67) -> VBoxContainer:
 
 func _match_day(id:String,d:int,filter_by:int) -> bool:
 	if filter_by==0:return true
+	if t.city.health.is_sick(id):return filter_by==2
 	var person:Dictionary=s.pupils[id]
 	if filter_by==2:
 		var now:=S.state_of(t.resident(id))
-		return person.stop or person.warn or person.observe>0 or now.y<=40 or now.z>=60
+		return t.city.health.debt_of(id)>=2 or person.stop or person.warn or person.observe>0 or now.y<=40 or now.z>=60
 	var first:=S.next_slot(t)
 	for half in 2:
 		if S.time_slot(d,half)>=S.time_slot(first.x,first.y) and s.entry(id,d,half).is_empty():return true
@@ -104,7 +107,7 @@ func _filter_day(d:int,settings:Dictionary) -> int:
 		var new_args:=settings.duplicate(true)
 		new_args.visible=i
 		var hit:=U.button(band,words+" "+str(count),h.visit_ui.bind("staff",new_args,false),U.LILAC if i==current else U.PAPER,0,34,14)
-		hit.tooltip_text=["显示所有同学","还有未开始、未安排的班次","想换班、休整、复工观察，或心情、压力需要留意"][i]
+		hit.tooltip_text=["显示所有同学","还有未开始、未安排的班次","静养、缺觉、换班、休整或复工观察"][i]
 		if i==current:
 			hit.add_theme_stylebox_override("normal",U.frame(U.LILAC,10,3,17,Color(U.IRIS,.46)))
 			hit.add_theme_color_override("font_color",U.IRIS)
@@ -129,6 +132,8 @@ func calendar(args:Dictionary) -> void:
 		args.erase("target")
 	var group:String=args.get("group",h.target_group)
 	var crew:=s.workers_in(day)
+	var health:=HealthPanel.warning(t)
+	var everyone_off:bool=health.get("sick",0)>0 and health.sick==s.roster.size()
 	h.panel_page("学生班表","出勤 %d / %d 人　·　晚餐 %d 锅"%[crew.size(),t.staff_limit(),ceili(crew.size()/4.)],963,693)
 	for d in range(t.day,t.day+4):
 		var new_args:=args.duplicate()
@@ -150,6 +155,8 @@ func calendar(args:Dictionary) -> void:
 		else:U.tag(h.body,caption,U.SUN,U.INK,15)
 	elif not s.strike.is_empty():
 		U.button(h.body,"同学们提出罢工  ·  到长桌听取意见",h.visit_ui.bind("meeting"),U.BLUSH)
+	elif health:
+		U.button(h.body,health.text+"　›",h.visit_ui.bind("city",{"tab":2}),U.BLUSH if health.sick else U.CUSTARD,0,39,15)
 	else:
 		h.paragraph("点空班安排工作，留空就能休息。连排重活会增加压力。")
 	if "3" in t.tasks.milestones:
@@ -202,6 +209,11 @@ func calendar(args:Dictionary) -> void:
 				open=h.visit_ui.bind("lessons",{"skill":entry.target})
 				disabled=false
 				tooltip="查看公开课安排，开课前可同时撤下两人。"
+			if not now and t.city.health.is_sick(id):
+				title=HealthPanel.status(t,id)
+				disabled=true
+				bg=U.BLUSH
+				tooltip=HealthPanel.roster(t,id)
 			var empty:=not disabled and entry.is_empty()
 			var btn:=U.button(item,title,open,bg,210,54,15 if title.length()<=11 else 14)
 			if empty:
@@ -226,7 +238,8 @@ func calendar(args:Dictionary) -> void:
 	if menu.more:
 		h.footer("更多   ›",h.visit_ui.bind("staff",menu,false),U.SOFT,122)
 		h.footer("收工预估",h.visit_ui.bind("outlook",{"day":day}),U.MINT)
-		h.footer("快速排班",h.visit_ui.bind("routine",{"day":day,"group":group}),U.MINT)
+		if everyone_off:h.footer("分配住房",h.visit_ui.bind("city",{"tab":2}),U.MINT)
+		else:h.footer("快速排班",h.visit_ui.bind("routine",{"day":day,"group":group}),U.MINT)
 	else:
 		h.footer("‹   返回",h.visit_ui.bind("staff",menu,false),U.SOFT,122)
 		h.footer("工作记录",h.visit_ui.bind("log"),U.MINT)
@@ -268,6 +281,12 @@ func _list(parent:Node,items:Array,current,options:Dictionary,attr:String,displa
 
 func edit(args:Dictionary) -> void:
 	var id:String=args.id
+	if t.city.health.is_sick(id):
+		h.panel_page(C.name_of(id),HealthPanel.status(t,id),686,410)
+		h.paragraph(HealthPanel.roster(t,id))
+		HealthPanel.summary(h,id)
+		h.footer("查看班表",h.visit_ui.bind("staff"))
+		return
 	var d:=int(args.day)
 	var half:=int(args.half)
 	var g:String=args.get("group","garden")

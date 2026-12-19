@@ -1,0 +1,110 @@
+{"id":"02-02ea62394a5a","old":"安排","at":"scripts/settlement/ui/CounterPages.gd:96.2","n":9,"flags":["短词或逻辑值"]}
+{"id":"02-3e93448bd2fc","old":"装箱，预计入账 %d 点。","at":"scripts/settlement/ui/CounterPages.gd:96.3","n":1,"params":["%d"]}
+{"id":"02-2073469fdd0e","old":"换一单","at":"scripts/settlement/ui/CounterPages.gd:97.1","n":1}
+{"id":"02-1531bb24843e","old":"装箱中","at":"scripts/settlement/ui/CounterPages.gd:107.1","n":1}
+{"id":"02-25711cb310db","old":"已预排","at":"scripts/settlement/ui/CounterPages.gd:107.2","n":1}
+{"id":"02-f7f129026dd7","old":"已取货。%s 收工结算 %d 点。","at":"scripts/settlement/ui/CounterPages.gd:111.1","n":1,"params":["%s","%d"]}
+{"id":"02-52b630ac248f","old":"作物品级　","at":"scripts/settlement/ui/CounterPages.gd:112.1","n":1}
+{"id":"02-07b38c765d0e","old":"预计入账 %d 点。%s","at":"scripts/settlement/ui/CounterPages.gd:114.1","n":1,"params":["%d","%s"]}
+{"id":"02-f9714181eb28","old":"装箱时优先使用普通品，不动预留量。开工前撤单不扣库存。","at":"scripts/settlement/ui/CounterPages.gd:115.1","n":1}
+{"id":"02-281fe65a7e44","old":"撤下订单","at":"scripts/settlement/ui/CounterPages.gd:116.1","n":1}
+{"id":"02-3487375a02c5","old":"+%d 点","at":"scripts/settlement/ui/CounterPages.gd:132.1","n":1,"params":["%d"]}
+{"id":"02-f83d3de6c88c","old":"　　加价 %d%%","at":"scripts/settlement/ui/CounterPages.gd:133.1","n":1,"params":["%d","%%"]}
+{"id":"02-548db3bac6eb","old":"还没有出货记录","at":"scripts/settlement/ui/CounterPages.gd:138.1","n":1}
+{"id":"02-97f0320ce969","old":"同学收工后会自动结清货款，留下明细。","at":"scripts/settlement/ui/CounterPages.gd:138.2","n":1}
+{"id":"02-3f555e571427","old":"保留最近 %d 次装箱的品级、加价和收入。总单数与收入长期保留。","at":"scripts/settlement/ui/CounterPages.gd:140.1","n":1,"params":["%d"]}
+{"id":"02-59c8192c24a0","old":"采购单","at":"scripts/settlement/ui/CounterPages.gd:142.1","n":2}
+{"id":"02-21de67a9cbee","old":"星穗镇","at":"scripts/settlement/ui/Cover.gd:44.1","n":1}
+{"id":"02-df79c4bac933","old":"S T A R H A V E N     ·     四 季 篇","at":"scripts/settlement/ui/Cover.gd:60.1","n":1}
+{"id":"02-5edf8dae37ab","old":"开始新学期","at":"scripts/settlement/ui/Cover.gd:105.1","n":1}
+{"id":"02-addec8dafdf1","old":"检查存档","at":"scripts/settlement/ui/Cover.gd:106.1","n":2}
+{"id":"02-ea9c9c36e9b5","old":"继续经营","at":"scripts/settlement/ui/Cover.gd:108.1","n":3}
+{"id":"02-203a3d1a387f","old":"选择存档","at":"scripts/settlement/ui/Cover.gd:114.1","n":1}
+{"id":"02-74a810930e61","old":"开一座新镇","at":"scripts/settlement/ui/Cover.gd:115.1","n":1}
+{"id":"02-b14338d63466","old":"四季选章","at":"scripts/settlement/ui/Cover.gd:116.1","n":2}
+{"id":"02-1cdbc56a7a2a","old":"制作手记","at":"scripts/settlement/ui/Cover.gd:120.1","n":1}
+{"id":"02-c5aa6960f076","old":"画面设置","at":"scripts/settlement/ui/Cover.gd:121.1","n":1}
+{"id":"02-0190b2f225e4","old":"退出游戏","at":"scripts/settlement/ui/Cover.gd:122.1","n":1}
+{"id":"02-73bdbcf301cc","old":"四季篇    v","at":"scripts/settlement/ui/Cover.gd:123.1","n":1}
+{"id":"02-80b2b6db897a","old":"春日  ·  风吹麦浪","at":"scripts/settlement/ui/Cover.gd:147.1","n":1}
+{"id":"02-8ddca66dce78","old":"夏夜  ·  河灯初上","at":"scripts/settlement/ui/Cover.gd:147.2","n":1}
+{"id":"02-e12774022161","old":"秋日  ·  层林尽染","at":"scripts/settlement/ui/Cover.gd:147.3","n":1}
+{"id":"02-83a15a489c85","old":"冬日  ·  小雪落下","at":"scripts/settlement/ui/Cover.gd:147.4","n":1}
+{"id":"02-6624ad7c1694","old":"已登记","at":"scripts/settlement/ui/CropPages.gd:40.1","n":1}
+{"id":"02-c91bd3104e06","old":"草稿","at":"scripts/settlement/ui/CropPages.gd:40.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-eb9cf16899c7","old":"实际田况","at":"scripts/settlement/ui/CropPages.gd:41.1","n":1}
+{"id":"02-cb08d598893d","old":"已记 %d 处","at":"scripts/settlement/ui/CropPages.gd:42.1","n":1,"params":["%d"]}
+{"id":"02-a87b7276fcd5","old":"种植历","at":"scripts/settlement/ui/CropPages.gd:43.1","n":2}
+{"id":"02-66ccd9703b6c","old":"种植顺序","at":"scripts/settlement/ui/CropPages.gd:46.1","n":1}
+{"id":"02-90179b0d18fe","old":"十四天推演","at":"scripts/settlement/ui/CropPages.gd:46.2","n":3}
+{"id":"02-bb69e21a20fe","old":"今天要做","at":"scripts/settlement/ui/CropPages.gd:46.3","n":2}
+{"id":"02-89ecf8660931","old":"田区与套用","at":"scripts/settlement/ui/CropPages.gd:46.4","n":1}
+{"id":"02-93498f9c0e55","old":"　·　%d 畦","at":"scripts/settlement/ui/CropPages.gd:50.1","n":2,"params":["%d"]}
+{"id":"02-68bc6a09a5dc","old":"切换田区","at":"scripts/settlement/ui/CropPages.gd:51.1","n":1}
+{"id":"02-88193f876c73","old":"撤销草稿","at":"scripts/settlement/ui/CropPages.gd:52.1","n":1}
+{"id":"02-38cf8375afe3","old":"这里暂时没有可用田畦。原计划仍保留，放回田框后可以继续。","at":"scripts/settlement/ui/CropPages.gd:54.1","n":1}
+{"id":"02-089c83598144","old":"取消计划","at":"scripts/settlement/ui/CropPages.gd:55.1","n":2}
+{"id":"02-452f6556aa48","old":"换田区","at":"scripts/settlement/ui/CropPages.gd:56.1","n":1}
+{"id":"02-b0dea09395a2","old":"快速填入","at":"scripts/settlement/ui/CropPages.gd:109.1","n":1}
+{"id":"02-359029d5ac2b","old":"当季轮作","at":"scripts/settlement/ui/CropPages.gd:110.1","n":1}
+{"id":"02-70765c15120a","old":"主粮田","at":"scripts/settlement/ui/CropPages.gd:110.2","n":1}
+{"id":"02-6ec78f97853d","old":"养一养地","at":"scripts/settlement/ui/CropPages.gd:110.3","n":1}
+{"id":"02-edcebf888ca4","old":"当前种子","at":"scripts/settlement/ui/CropPages.gd:110.4","n":1}
+{"id":"02-785305bef01b","old":"选中后替换、移动或删除这一步。","at":"scripts/settlement/ui/CropPages.gd:129.1","n":1}
+{"id":"02-45b22637048d","old":"下一步从下面选一种作物。","at":"scripts/settlement/ui/CropPages.gd:129.2","n":1}
+{"id":"02-0a87ec0f2c1b","old":"替换第 %d 步","at":"scripts/settlement/ui/CropPages.gd:131.1","n":1,"params":["%d"]}
+{"id":"02-2bbe0fba8a10","old":"追加下一步　·　每一畦收完各自的作物后再换茬","at":"scripts/settlement/ui/CropPages.gd:131.2","n":1}
+{"id":"02-fb8b61a0f12a","old":"前移","at":"scripts/settlement/ui/CropPages.gd:132.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6c1d29e04f37","old":"后移","at":"scripts/settlement/ui/CropPages.gd:133.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-52b024ae6153","old":"删除","at":"scripts/settlement/ui/CropPages.gd:134.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b2ad35a05de6","old":"删末步","at":"scripts/settlement/ui/CropPages.gd:134.2","n":1}
+{"id":"02-8d091c73fa41","old":"让地完整空一天，肥力 +1。","at":"scripts/settlement/ui/CropPages.gd:144.1","n":1}
+{"id":"02-688499b3bb00","old":"季　·　每畦种子 %d 点","at":"scripts/settlement/ui/CropPages.gd:144.2","n":1,"params":["%d"]}
+{"id":"02-7045e94f17b9","old":"，可提前写入计划。","at":"scripts/settlement/ui/CropPages.gd:144.3","n":1}
+{"id":"02-3de6ecc7124b","old":"循环种植　开","at":"scripts/settlement/ui/CropPages.gd:147.1","n":1}
+{"id":"02-05611b0789ca","old":"只种一轮","at":"scripts/settlement/ui/CropPages.gd:147.2","n":1}
+{"id":"02-259735c00957","old":"不适种时先种小麦","at":"scripts/settlement/ui/CropPages.gd:148.1","n":2}
+{"id":"02-96741d4607c6","old":"不适种时留空等待","at":"scripts/settlement/ui/CropPages.gd:148.2","n":1}
+{"id":"02-85b5b9fc097c","old":"随手工具会照计划选种。专门的播种工具可临时改种。要自动派人，登记后还要在农务簿里确认共管。","at":"scripts/settlement/ui/CropPages.gd:149.1","n":1}
+{"id":"02-dba6883dee7d","old":"先种小麦，到下一次适种时再接着种。","at":"scripts/settlement/ui/CropPages.gd:154.3","n":1}
+{"id":"02-a66eed096543","old":"轮到这一步时会留空等待。","at":"scripts/settlement/ui/CropPages.gd:154.4","n":1}
+{"id":"02-cb30c3bf2cc3","old":"补齐水 · 十四天","at":"scripts/settlement/ui/CropPages.gd:161.1","n":1}
+{"id":"02-732b98e9e86b","old":"收 %d 份    需补水 %d 畦次    种子 %d 点","at":"scripts/settlement/ui/CropPages.gd:162.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-b4961466cd87","old":"估算净额 %+d 点","at":"scripts/settlement/ui/CropPages.gd:163.1","n":1,"params":["%+d"]}
+{"id":"02-8446e6694199","old":"按计划及时播种预计至少需垫付 %d 点，当前只有 %d 点。","at":"scripts/settlement/ui/CropPages.gd:165.1","n":1,"params":["%d","%d"]}
+{"id":"02-34033d94102f","old":"先写下第一步。","at":"scripts/settlement/ui/CropPages.gd:186.1","n":1}
+{"id":"02-626811589673","old":"选择作物","at":"scripts/settlement/ui/CropPages.gd:187.1","n":1}
+{"id":"02-a9a840c3fa35","old":"　·　循环","at":"scripts/settlement/ui/CropPages.gd:197.1","n":1}
+{"id":"02-5095fe3b9575","old":"　·　一次","at":"scripts/settlement/ui/CropPages.gd:197.2","n":1}
+{"id":"02-0af95fe54161","old":"　·　不适种时种小麦","at":"scripts/settlement/ui/CropPages.gd:197.3","n":1}
+{"id":"02-af0879095ef7","old":"　·　不适种时等候","at":"scripts/settlement/ui/CropPages.gd:197.4","n":1}
+{"id":"02-b20477631d1c","old":"每天补齐水","at":"scripts/settlement/ui/CropPages.gd:204.1","n":1}
+{"id":"02-066a5eb0bbe0","old":"只靠雨水与喷头","at":"scripts/settlement/ui/CropPages.gd:204.2","n":1}
+{"id":"02-11620f08cb43","old":"正在查看","at":"scripts/settlement/ui/CropPages.gd:205.1","n":1}
+{"id":"02-2ed99f830fab","old":"看这份","at":"scripts/settlement/ui/CropPages.gd:205.2","n":1}
+{"id":"02-5afb212d04cc","old":"净额 %+d 点   ·   收 %d 份   ·   特优 %d","at":"scripts/settlement/ui/CropPages.gd:206.1","n":1,"params":["%+d","%d","%d"]}
+{"id":"02-8509a23f679b","old":"需补水 %d 畦次","at":"scripts/settlement/ui/CropPages.gd:207.1","n":1,"params":["%d"]}
+{"id":"02-e683e01af784","old":"缺水 %d 畦次","at":"scripts/settlement/ui/CropPages.gd:207.2","n":1,"params":["%d"]}
+{"id":"02-68c2b91c4be2","old":"　·　种子 %d 点","at":"scripts/settlement/ui/CropPages.gd:208.1","n":1,"params":["%d"]}
+{"id":"02-d471e33d433f","old":"期内没有成熟批次","at":"scripts/settlement/ui/CropPages.gd:209.1","n":1}
+{"id":"02-8d42d3b1f5c8","old":"最早 ","at":"scripts/settlement/ui/CropPages.gd:209.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-59eb94d468b0","old":" 采收","at":"scripts/settlement/ui/CropPages.gd:209.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-caa446153500","old":"%s。平均肥力 %.1f → %.1f，期末次晨另有 %d 畦成熟。峰值垫资 %d 点。","at":"scripts/settlement/ui/CropPages.gd:210.1","n":1,"params":["%s","%.1f","%.1f","%d","%d"]}
+{"id":"02-e7eb29ca37ae","old":"假定可及时收种并把本区新增收成当天献祭，先售普通品。不含人班和农机费，未扣口粮。","at":"scripts/settlement/ui/CropPages.gd:211.1","n":1}
+{"id":"02-cb5a624d48f9","old":"已开工的班次先收工，再算后续。","at":"scripts/settlement/ui/CropPages.gd:212.1","n":1}
+{"id":"02-0c0270a1a8d4","old":" 之后按无雨估计。","at":"scripts/settlement/ui/CropPages.gd:213.2","n":1}
+{"id":"02-0ca62abee4c4","old":"日期　·　天气","at":"scripts/settlement/ui/CropPages.gd:216.1","n":1}
+{"id":"02-8cc11cf0f745","old":"播 / 收","at":"scripts/settlement/ui/CropPages.gd:216.2","n":1}
+{"id":"02-f2837736de05","old":"需补水","at":"scripts/settlement/ui/CropPages.gd:216.3","n":1}
+{"id":"02-364fefb8ebe8","old":"缺水","at":"scripts/settlement/ui/CropPages.gd:216.4","n":10,"flags":["短词或逻辑值"]}
+{"id":"02-39a20f2016e4","old":"种子费","at":"scripts/settlement/ui/CropPages.gd:216.5","n":1}
+{"id":"02-6c338781f83e","old":"献祭","at":"scripts/settlement/ui/CropPages.gd:216.6","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-fef0a4aae21d","old":"净额","at":"scripts/settlement/ui/CropPages.gd:216.7","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ba55cb1b93e9","old":"%s %d 日   ·   ","at":"scripts/settlement/ui/CropPages.gd:222.1","n":1,"params":["%s","%d"]}
+{"id":"02-3cbf9529b1d0","old":"未报","at":"scripts/settlement/ui/CropPages.gd:223.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-458078457ba8","old":"打开逐畦日历","at":"scripts/settlement/ui/CropPages.gd:225.1","n":1}
+{"id":"02-5fe2c457de47","old":"%d 畦 / %d 份","at":"scripts/settlement/ui/CropPages.gd:226.1","n":1,"params":["%d","%d"]}
+{"id":"02-fe4f8b889e3b","old":"逐畦","at":"scripts/settlement/ui/CropPages.gd:228.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-add906ee7d51","old":"现有点数少于预计垫资。可换成小麦或减少面积。","at":"scripts/settlement/ui/CropPages.gd:229.1","n":1}
+{"id":"02-5f4dbe76ec1f","old":"调整顺序","at":"scripts/settlement/ui/CropPages.gd:230.1","n":3}
+{"id":"02-588b1fbed686","old":"看喷灌","at":"scripts/settlement/ui/CropPages.gd:231.1","n":1}

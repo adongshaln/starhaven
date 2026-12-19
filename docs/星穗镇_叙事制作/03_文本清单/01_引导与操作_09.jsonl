@@ -1,0 +1,62 @@
+{"id":"01-9ebea3e64bb3","old":"进入","at":"scripts/settlement/ui/Welcome.gd:204.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-1b6ccbe8e27b","old":"%d 点　幸福 %d　建设 %d","at":"scripts/settlement/ui/Welcome.gd:206.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-3cea442af8d6","old":"   ·   群岛 ","at":"scripts/settlement/ui/Welcome.gd:207.1","n":1}
+{"id":"01-e9b1e0f78682","old":"打开存档目录","at":"scripts/settlement/ui/Welcome.gd:209.1","n":1}
+{"id":"01-89ab7f3bbb1b","old":"存档目录","at":"scripts/settlement/ui/Welcome.gd:214.1","n":1}
+{"id":"01-2621cea69fd6","old":"目录位置已复制。","at":"scripts/settlement/ui/Welcome.gd:214.2","n":1}
+{"id":"01-abefdb2ddb66","old":"从哪一天开始？","at":"scripts/settlement/ui/Welcome.gd:219.1","n":1}
+{"id":"01-1dfda70a37e8","old":"从「","at":"scripts/settlement/ui/Welcome.gd:219.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-2381168fc1c6","old":"」复制进度。副本有独立的自动保存，不会覆盖原镇。","at":"scripts/settlement/ui/Welcome.gd:219.3","n":1}
+{"id":"01-1bd6f19c7801","old":"·副本","at":"scripts/settlement/ui/Welcome.gd:220.1","n":1}
+{"id":"01-522c7985f606","old":"给副本起个名字","at":"scripts/settlement/ui/Welcome.gd:220.2","n":1}
+{"id":"01-c9d95f08fb1d","old":"从当前进度进入","at":"scripts/settlement/ui/Welcome.gd:223.1","n":1}
+{"id":"01-e8fdbba7ead2","old":"复制这份可用进度","at":"scripts/settlement/ui/Welcome.gd:223.2","n":1}
+{"id":"01-7ba1ed8493b3","old":"从上次备份进入","at":"scripts/settlement/ui/Welcome.gd:225.1","n":1}
+{"id":"01-9243df859ce4","old":"从 ","at":"scripts/settlement/ui/Welcome.gd:228.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-936083d22043","old":" 留档进入","at":"scripts/settlement/ui/Welcome.gd:228.2","n":1}
+{"id":"01-c752b15a88fe","old":"回到存档列表","at":"scripts/settlement/ui/Welcome.gd:230.1","n":1}
+{"id":"01-c895fb544d43","old":"%d 点  ·  幸福 %d","at":"scripts/settlement/ui/Welcome.gd:235.1","n":1,"params":["%d","%d"]}
+{"id":"01-d3b286410c20","old":"给这份副本起个名字吧。","at":"scripts/settlement/ui/Welcome.gd:240.1","n":1}
+{"id":"01-949db426997a","old":"画面与阅读","at":"scripts/settlement/ui/Welcome.gd:245.1","n":1}
+{"id":"01-441e808da268","old":"可以切换右下角的季节，预览四季的光线。","at":"scripts/settlement/ui/Welcome.gd:245.2","n":1}
+{"id":"01-9c20d65d8d7c","old":"制作手记","at":"scripts/settlement/ui/Welcome.gd:254.1","n":1}
+{"id":"01-0fbf8e9effbc","old":"星穗镇  ·  四季篇    v","at":"scripts/settlement/ui/Welcome.gd:254.2","n":1}
+{"id":"01-b469487f90ef","old":"河湾边的第一晚","at":"scripts/settlement/ui/Welcome.gd:256.1","n":1}
+{"id":"01-7aee6c2584d4","old":"老师与同学来到新世界，守着现成的帐篷与田地，从零搭起小镇。收成可在祭坛换点数，大家学着同住过日子。","at":"scripts/settlement/ui/Welcome.gd:257.1","n":1}
+{"id":"01-bf83104ee857","old":"大家一起完成的小镇","at":"scripts/settlement/ui/Welcome.gd:258.1","n":1}
+{"id":"01-683ff8a091ff","old":"原作同人企划与剧情样稿由项目创作者提供。主镇沿用 A 至 E 组交付的场景和建筑。反重力制作了活动室摆件、八门课教具和手账的立体物件。","at":"scripts/settlement/ui/Welcome.gd:259.1","n":1}
+{"id":"01-4913f5b087b9","old":"角色与音乐沿用项目素材。四季篇另含八首原创配乐和田间音效，使用说明见项目文档。","at":"scripts/settlement/ui/Welcome.gd:260.1","n":1}
+{"id":"01-799da34db91c","old":"素材与许可","at":"scripts/settlement/ui/Welcome.gd:262.1","n":2}
+{"id":"01-24858e20fcf6","old":"可在正文中选择和复制文字。","at":"scripts/settlement/ui/Welcome.gd:267.2","n":1}
+{"id":"01-913c1c109cd4","old":"回制作手记","at":"scripts/settlement/ui/Welcome.gd:287.1","n":1}
+{"id":"01-db5db5e8a26d","old":"·恢复","at":"scripts/settlement/ui/Welcome.gd:304.1","n":1}
+{"id":"01-c7324412f427","old":"区域幸福","at":"scripts/settlement/ui/ZonePanel.gd:11.2","n":1}
+{"id":"01-54628ff93506","old":"舒适度","at":"scripts/settlement/ui/ZonePanel.gd:11.4","n":1}
+{"id":"01-2acb7436a1cf","old":"噪音","at":"scripts/settlement/ui/ZonePanel.gd:11.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-9208cc8ef931","old":"净污染","at":"scripts/settlement/ui/ZonePanel.gd:11.8","n":1}
+{"id":"01-37c002e9c775","old":"常规片区","at":"scripts/settlement/ui/ZonePanel.gd:26.2","n":1}
+{"id":"01-e87942909bae","old":"舒适 %d　·　设施与铺路 %d　−　噪音 %d　−　净污染 %d","at":"scripts/settlement/ui/ZonePanel.gd:54.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"01-820c834e90a2","old":"区域幸福 %d　·　设施与装饰 %d　−　污染扣分 %d","at":"scripts/settlement/ui/ZonePanel.gd:61.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-9b968c1eec97","old":"绿化无法降噪。","at":"scripts/settlement/ui/ZonePanel.gd:62.3","n":2}
+{"id":"01-150786062c07","old":"污染 %d，抵消 %d。","at":"scripts/settlement/ui/ZonePanel.gd:65.4","n":1,"params":["%d","%d"]}
+{"id":"01-6659f9ccc0f6","old":"　绿意 %d","at":"scripts/settlement/ui/ZonePanel.gd:65.5","n":1,"params":["%d"]}
+{"id":"01-f540d7a9a64c","old":"区域环境","at":"scripts/settlement/ui/ZonePanel.gd:70.2","n":2}
+{"id":"01-77525e13e7e4","old":"连续三晚达标后解锁。","at":"scripts/settlement/ui/ZonePanel.gd:72.2","n":1}
+{"id":"01-710bc0694fd0","old":"建镇后开放","at":"scripts/settlement/ui/ZonePanel.gd:73.2","n":1}
+{"id":"01-c162807eff9e","old":"查看详情","at":"scripts/settlement/ui/ZonePanel.gd:80.2","n":1}
+{"id":"01-17c81f9e9da2","old":"有暖意","at":"scripts/settlement/ui/ZonePanel.gd:94.3","n":1}
+{"id":"01-c5b9c11cd9cf","old":"暂无暖意","at":"scripts/settlement/ui/ZonePanel.gd:94.4","n":1}
+{"id":"01-e509d749da4c","old":"切换片区","at":"scripts/settlement/ui/ZonePanel.gd:97.2","n":1}
+{"id":"01-fec7d068a45d","old":"点指标查看主要来源","at":"scripts/settlement/ui/ZonePanel.gd:108.1","n":1}
+{"id":"01-b850df2f869c","old":"环境按整张地图计算。","at":"scripts/settlement/ui/ZonePanel.gd:109.2","n":1}
+{"id":"01-b79b44f63b99","old":"座位按步行距离分配。","at":"scripts/settlement/ui/ZonePanel.gd:110.2","n":1}
+{"id":"01-ebdd9f9959cf","old":"同类设施的环境收益逐次降低。","at":"scripts/settlement/ui/ZonePanel.gd:111.2","n":1}
+{"id":"01-d6ff90667283","old":"补充绿意可抵消污染。","at":"scripts/settlement/ui/ZonePanel.gd:113.2","n":1}
+{"id":"01-c209bde335e2","old":"新建花房","at":"scripts/settlement/ui/ZonePanel.gd:115.2","n":1}
+{"id":"01-08d851d2974a","old":"建蛋糕店","at":"scripts/settlement/ui/ZonePanel.gd:117.2","n":1}
+{"id":"01-5eac1407254b","old":"主要来源","at":"scripts/settlement/ui/ZonePanel.gd:122.2","n":1}
+{"id":"01-c9df3e1f0905","old":"收起余项","at":"scripts/settlement/ui/ZonePanel.gd:124.2","n":1}
+{"id":"01-99a844310d72","old":"展开余项","at":"scripts/settlement/ui/ZonePanel.gd:124.4","n":1}
+{"id":"01-e1eb3cf38309","old":"本区暂无影响这项指标的设施。","at":"scripts/settlement/ui/ZonePanel.gd:128.1","n":1}
+{"id":"01-a092f65db183","old":"区域合计","at":"scripts/settlement/ui/ZonePanel.gd:137.4","n":1}
+{"id":"01-01ddfdf590a9","old":"定位设施","at":"scripts/settlement/ui/ZonePanel.gd:146.2","n":1}

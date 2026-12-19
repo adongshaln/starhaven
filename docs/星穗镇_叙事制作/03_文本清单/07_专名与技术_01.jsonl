@@ -1,0 +1,110 @@
+{"id":"07-9ad20cae1b49","old":"Apple Cider","at":"assets/audio/CREDITS.json#/tracks/0/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-5e24dd6597ca","old":"Hot Springs Town","at":"assets/audio/CREDITS.json#/tracks/1/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-d12984b8945d","old":"Chill lofi inspired","at":"assets/audio/CREDITS.json#/tracks/2/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-4609a312412a","old":"Yoiyami Core Theme - Deep Blue Ambient Piano","at":"assets/audio/CREDITS.json#/tracks/3/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-44a4c67162bc","old":"Rain (loopable) #2","at":"assets/audio/CREDITS.json#/tracks/4/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-61e03a0fa28a","old":"Park Ambiences - Wind","at":"assets/audio/CREDITS.json#/tracks/5/title","n":1,"flags":["专名、元数据或匹配词，保护","外文复核"]}
+{"id":"07-ad6acfd39c60","old":"放学后甜点部","at":"assets/data/city/persona.json#/club_aliases/放学后甜点部@key","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-796c0456d638","old":"甜点部","at":"assets/data/city/persona.json#/club_aliases/放学后甜点部","n":10,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-cd2d448c12fc","old":"图书委员会","at":"assets/data/city/persona.json#/club_aliases/图书委员会@key","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4e87e10ec3e0","old":"图书管理部","at":"assets/data/city/persona.json#/club_aliases/图书委员会","n":6,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-59aff951c246","old":"训练部","at":"assets/data/city/persona.json#/club_aliases/训练部@key","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-0221d7361725","old":"健身部","at":"assets/data/city/persona.json#/club_aliases/训练部","n":5,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-3dff9492c502","old":"供给部","at":"assets/data/city/persona.json#/club_aliases/供给部@key","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-8011e8c8e0ec","old":"供餐部","at":"assets/data/city/persona.json#/club_aliases/供给部","n":6,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-1e8e7c6997f5","old":"真理部","at":"assets/data/city/persona.json#/club_aliases/真理部@key","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-278e4a202624","old":"真理社","at":"assets/data/city/persona.json#/club_aliases/真理部","n":9,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-235454a9419f","old":"无","at":"assets/data/city/persona.json#/empty_clubs/1","n":9,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-b708eee12edd","old":"正在寻找","at":"assets/data/city/persona.json#/empty_hobbies/2","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-87bfd9f6c0d5","old":"寻找中","at":"assets/data/city/persona.json#/empty_hobbies/3","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6fe587e59522","old":"もうすぐ決まる……と思う","at":"assets/data/city/persona.json#/empty_hobbies/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6a715f81f588","old":"设计总纲 5.1（放学后甜点部 -> 实测字段「甜点部」）","at":"assets/data/city/persona.json#/club_profiles/甜点部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e0a502b22f3c","old":"设计总纲 5.1（图书委员会 -> 实测字段「图书管理部」）","at":"assets/data/city/persona.json#/club_profiles/图书管理部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6093b28747b3","old":"补习部","at":"assets/data/city/persona.json#/club_profiles/补习部@key","n":11,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-7c79fa1b0c5d","old":"设计总纲 5.1（补习部）","at":"assets/data/city/persona.json#/club_profiles/补习部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b05eccdafc1c","old":"对策委员会","at":"assets/data/city/persona.json#/club_profiles/对策委员会@key","n":13,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-680f7b969a28","old":"设计总纲 5.1（对策委员会）","at":"assets/data/city/persona.json#/club_profiles/对策委员会/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-0d05a9d45568","old":"设计总纲 5.1（训练部 -> 实测字段「健身部」）","at":"assets/data/city/persona.json#/club_profiles/健身部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-47ace7fde377","old":"游戏开发部","at":"assets/data/city/persona.json#/club_profiles/游戏开发部@key","n":11,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-f7945d9ccb6e","old":"设计总纲 5.1（游戏开发部）","at":"assets/data/city/persona.json#/club_profiles/游戏开发部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-7d476e498bca","old":"美食研究会","at":"assets/data/city/persona.json#/club_profiles/美食研究会@key","n":11,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-467eda43f876","old":"设计总纲 5.1（美食研究会）","at":"assets/data/city/persona.json#/club_profiles/美食研究会/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4c61cc2ad5f1","old":"设计总纲 5.1（供给部 -> 实测字段「供餐部」）","at":"assets/data/city/persona.json#/club_profiles/供餐部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e218e52d7660","old":"工程部","at":"assets/data/city/persona.json#/club_profiles/工程部@key","n":7,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9565a15db980","old":"设计总纲 5.1（工程部）","at":"assets/data/city/persona.json#/club_profiles/工程部/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-7dd13243c5b0","old":"设计总纲 5.1（真理部 -> 实测字段「真理社」）","at":"assets/data/city/persona.json#/club_profiles/真理社/source_doc","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4749e7d56f3a","old":"甜品","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-4e5ae50288cb","old":"甜点","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-13ab0c2b83e3","old":"甜食","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/2","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-3b3e54ac4b55","old":"蛋糕","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/3","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-269f25858a42","old":"下午茶","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-f5c026ff5fe6","old":"点心","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/5","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-4ad69488e621","old":"零食","at":"assets/data/city/persona.json#/hobby_rules/sweet_tooth/contains/6","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-1c27d36b93cd","old":"读书","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-1d55a6ccc1c6","old":"阅读","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-c8bf36ac9559","old":"読書","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/2","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-802f3cc29ae6","old":"读哲学书","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/3","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c9bdcdf158c6","old":"读童话书","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c88400361361","old":"读兵法书","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/5","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-976d5eeaddd0","old":"读轻小说","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/6","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-d497938dde38","old":"读言情小说","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/7","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b01560d9cc43","old":"书籍","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/8","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-ffee5b2dfbd8","old":"古书","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/9","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-3c7b8d197fe3","old":"安静","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/10","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-071cad148e58","old":"冥想","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/11","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-9bf0d7a91b3e","old":"茶道","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/12","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-a5340cde651a","old":"独处","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/13","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-293574334b0f","old":"一人消磨时间","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/14","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-424dd6860a20","old":"俳句","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/15","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-3d58af8a369a","old":"睡午觉","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/16","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-86cfe9c3767e","old":"睡眠","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/17","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-cdfe1ed74eda","old":"思考","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/18","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-beb92ce32a1a","old":"思索","at":"assets/data/city/persona.json#/hobby_rules/quiet_bookworm/contains/19","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-d9ddce1255aa","old":"跑步","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-2f6a9f0b2ae6","old":"慢跑","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-e1725b38586c","old":"骑行","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/2","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-95f2ce06d93a","old":"骑自行车","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/3","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9b99205597e8","old":"锻炼","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/4","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-ae3f17ca55be","old":"体能训练","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/5","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6686b03998d6","old":"运动","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/6","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-cf16e5a8b62e","old":"散步","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/7","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-bd1f4fc1aadb","old":"潜水","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/8","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-a8f4f1302b37","old":"巡逻","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/9","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-8a84d46a86fd","old":"登高","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/10","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-c358c60d77c8","old":"打雪仗","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/11","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4934cc7d335c","old":"随性旅行","at":"assets/data/city/persona.json#/hobby_rules/outdoor_active/contains/12","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-3fd3320d98d2","old":"游戏","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-a2d315139fe0","old":"漫画","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-3eee7d74430f","old":"电影","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/2","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-7ceb72a0caa1","old":"麻将","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/3","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-9fdced630cca","old":"宠物视频","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-227a8528d0e4","old":"视频","at":"assets/data/city/persona.json#/hobby_rules/gamer_indoor/contains/5","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-58b47bf68aa8","old":"美食","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-42c6768abf40","old":"烹饪","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-8fc22e6a80d1","old":"料理","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/2","n":48,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-fe5c719f2fec","old":"便当","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/3","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-9209f7c36e2b","old":"暴饮暴食","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6a5641f20001","old":"自制饮品","at":"assets/data/city/persona.json#/hobby_rules/gourmet/contains/5","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9343903c3022","old":"发明","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-6c9ae6868632","old":"修理","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/1","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-da0d4e07cdc2","old":"机械","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/2","n":41,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-b4f67f019ff0","old":"电子设备","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/3","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-904a730e985f","old":"无线通讯","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/4","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e146524d41fd","old":"无线电通信","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/5","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-8b5b40f13e39","old":"改造","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/6","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-549265469c3f","old":"温泉开发","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/7","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-1d7462d3377d","old":"拆除","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/8","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-db19b51596db","old":"施工","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/9","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-f23d5a7bcdae","old":"做研究","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/10","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-72278e5333a5","old":"天文观测","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/11","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-2bb5b3625b7d","old":"制作奖状框","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/12","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-fcba2bf457b2","old":"制作服装/饰品","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/contains/13","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c16b69580bfc","old":"设计","at":"assets/data/city/persona.json#/hobby_rules/craft_maker/exact/0","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-956eb9653d1a","old":"ba_toki(正在寻找) 与 ba_toki_bunny_girl(寻找中) 均无稳定偏好，ba_toki_battle 仅标注「（暂时）」；按换装只继承可解释共性统一回退中性，待策划确认。","at":"assets/data/city/persona.json#/base_policies/Toki/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4ccdcf194318","old":"成年形态 ba_shun/ba_shun_swimsuit_1(和孩子们玩耍) 无甜食共性，仅幼年形态 ba_shun_kid(吃甜食) 分歧；按同 base 保守共性暂统一回退中性，待策划确认是否对幼年形态单列覆写。","at":"assets/data/city/persona.json#/base_policies/Shun/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-bf243aa0b666","old":"gacha_students(club=游戏开发部, hobby=游戏（RPG）); CharacterCatalog(game_affinity=1.75); ui_23(student.arisu_maid.*)","at":"assets/data/city/persona.json#/student_overrides/arisu_maid/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-5461a3b0121e","old":"gacha_students(club=游戏开发部, hobby=绘画); CharacterCatalog(game_affinity=1.45, study_affinity=1.10, 文静画画); ui_23(student.midori_maid.* 提及安静构思与周围偏吵)","at":"assets/data/city/persona.json#/student_overrides/midori_maid/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-d6b375c5eda8","old":"gacha_students(club=游戏开发部, hobby=打游戏); CharacterCatalog(game_affinity=1.65); ui_23(student.momoi_maid.*); 姓名口径 桃/桃井 按 id 联接","at":"assets/data/city/persona.json#/student_overrides/momoi_maid/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6e3a9b7d77d4","old":"gacha_students(club=研讨会, hobby=读书、背诵); CharacterCatalog(study_affinity=1.25, tea_coffee_affinity=1.38); ui_23(student.noa_pajama.*)","at":"assets/data/city/persona.json#/student_overrides/noa_pajama/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-811086a0eee4","old":"gacha_students(intro 明确提及失眠困扰, hobby=计算); CharacterCatalog(study_affinity=1.40, game_affinity=0.72); ui_23(student.yuuka_pajama.*); 显式覆写避免误判为低噪敏感 craft_maker","at":"assets/data/city/persona.json#/student_overrides/yuuka_pajama/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-275001b9df6e","old":"gacha_students(club=玄龙门, hobby=茶道、私访, dream=等茶凉一点再看落日); CharacterCatalog(nap_affinity=1.35, tea_coffee_affinity=1.50, 体弱喜静); ui_23(student.kisaki.*)","at":"assets/data/city/persona.json#/student_overrides/kisaki/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}

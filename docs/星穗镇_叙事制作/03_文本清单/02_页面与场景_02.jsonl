@@ -1,0 +1,110 @@
+{"id":"02-f1d2fb1e740b","old":"今天的时间","at":"scripts/settlement/ui/Almanac.gd:68.1","n":1}
+{"id":"02-54aba829d4bc","old":"点选时刻快进，午夜结束当天。","at":"scripts/settlement/ui/Almanac.gd:69.1","n":1}
+{"id":"02-4ce888cf56f9","old":"收工预估","at":"scripts/settlement/ui/Almanac.gd:76.1","n":6}
+{"id":"02-5c3062a52db5","old":"打开今日班表","at":"scripts/settlement/ui/Almanac.gd:77.1","n":1}
+{"id":"02-34aad1ae4d87","old":"下个时段    ","at":"scripts/settlement/ui/Almanac.gd:78.1","n":1}
+{"id":"02-5ff20ce37d81","old":"休息到明早","at":"scripts/settlement/ui/Almanac.gd:79.1","n":2}
+{"id":"02-f493bf35a877","old":"半季聚会","at":"scripts/settlement/ui/Almanac.gd:90.1","n":1}
+{"id":"02-8bae46ed134d","old":"新周工程","at":"scripts/settlement/ui/Almanac.gd:92.1","n":1}
+{"id":"02-175ffe9cf3f0","old":"%d 份到期","at":"scripts/settlement/ui/Almanac.gd:93.1","n":1,"params":["%d"]}
+{"id":"02-17ed609ff5d7","old":" 日","at":"scripts/settlement/ui/Almanac.gd:99.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-536d5a01f500","old":"今天","at":"scripts/settlement/ui/Almanac.gd:108.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-6ca7df5a9b91","old":"尚无预报","at":"scripts/settlement/ui/Almanac.gd:127.2","n":1}
+{"id":"02-d76b2369bf53","old":"待预报","at":"scripts/settlement/ui/Almanac.gd:144.1","n":1}
+{"id":"02-a1d80a8b7049","old":"暂无记录","at":"scripts/settlement/ui/Almanac.gd:144.2","n":2}
+{"id":"02-dbc4398f0d3c","old":"自由安排","at":"scripts/settlement/ui/Almanac.gd:145.2","n":1}
+{"id":"02-6424e1c5eefb","old":"%s %d 日　%s　·　%s","at":"scripts/settlement/ui/Almanac.gd:146.1","n":1,"params":["%s","%d","%s","%s"]}
+{"id":"02-7e3ed01cd1fc","old":"露天可种 ","at":"scripts/settlement/ui/Almanac.gd:150.1","n":1}
+{"id":"02-a5841c2f45db","old":"。在田作物可跨季成熟。","at":"scripts/settlement/ui/Almanac.gd:150.3","n":1}
+{"id":"02-5e54a62fe098","old":"查看到期委托","at":"scripts/settlement/ui/Almanac.gd:151.1","n":1}
+{"id":"02-167baa2360ad","old":"安排这天","at":"scripts/settlement/ui/Almanac.gd:153.1","n":1}
+{"id":"02-88a96d5c311a","old":"查看记录","at":"scripts/settlement/ui/Almanac.gd:155.1","n":1}
+{"id":"02-d1f7048b8aab","old":"去选种","at":"scripts/settlement/ui/Almanac.gd:156.1","n":1}
+{"id":"02-21758f7ae1cf","old":"播种","at":"scripts/settlement/ui/BeachDesk.gd:9.2","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-342dd86ddb19","old":"浇水","at":"scripts/settlement/ui/BeachDesk.gd:9.4","n":5,"flags":["短词或逻辑值"]}
+{"id":"02-33787de21abf","old":"收获","at":"scripts/settlement/ui/BeachDesk.gd:9.6","n":6,"flags":["短词或逻辑值"]}
+{"id":"02-b7ccc5527930","old":"施肥","at":"scripts/settlement/ui/BeachDesk.gd:9.8","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-b17cbaf0abf5","old":"农场","at":"scripts/settlement/ui/BeachDesk.gd:10.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1c3120d4c507","old":"扩建","at":"scripts/settlement/ui/BeachDesk.gd:10.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-9fcd74c159f0","old":"布置","at":"scripts/settlement/ui/BeachDesk.gd:10.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-063b22008947","old":"装船","at":"scripts/settlement/ui/BeachDesk.gd:10.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d07d7ab04356","old":"请先交付「第二个家」。","at":"scripts/settlement/ui/BeachDesk.gd:61.1","n":1}
+{"id":"02-d1e3f444214e","old":"全景","at":"scripts/settlement/ui/BeachDesk.gd:88.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-f71cda9b043d","old":"保存","at":"scripts/settlement/ui/BeachDesk.gd:89.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-fff283fa94e0","old":"回营地","at":"scripts/settlement/ui/BeachDesk.gd:90.1","n":1}
+{"id":"02-771f562f2003","old":"　%s　·　%s%s 返　·　%d 点","at":"scripts/settlement/ui/BeachDesk.gd:100.1","n":1,"params":["%s","%s","%s","%d"]}
+{"id":"02-c5df0d30d127","old":"次日 ","at":"scripts/settlement/ui/BeachDesk.gd:100.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-11f2184bfb80","old":"船舱  %d / %d","at":"scripts/settlement/ui/BeachDesk.gd:101.1","n":2,"params":["%d","%d"]}
+{"id":"02-5da639f79aa3","old":"已保存，读档时会回到岛上营地。","at":"scripts/settlement/ui/BeachDesk.gd:107.1","n":1}
+{"id":"02-a602ae65dfa5","old":"　·　种子袋","at":"scripts/settlement/ui/BeachDesk.gd:150.2","n":1}
+{"id":"02-1f74bc27f76b","old":"　%d 点","at":"scripts/settlement/ui/BeachDesk.gd:156.1","n":3,"params":["%d"]}
+{"id":"02-b057d06929c8","old":"　留种","at":"scripts/settlement/ui/BeachDesk.gd:156.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-030f0f84b51a","old":"老师每次只照料一畦。","at":"scripts/settlement/ui/BeachDesk.gd:169.1","n":1}
+{"id":"02-0dc75c077e42","old":"回到田边","at":"scripts/settlement/ui/BeachDesk.gd:172.1","n":1}
+{"id":"02-304829a9b0de","old":"随手","at":"scripts/settlement/ui/BeachDesk.gd:177.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-91da67a83439","old":"左键照料　·　右键查看或拖动　·　滚轮缩放　·　Q / E 转向","at":"scripts/settlement/ui/BeachDesk.gd:185.1","n":1}
+{"id":"02-7476b8c0eed7","old":"船上有","at":"scripts/settlement/ui/BeachDesk.gd:186.4","n":1}
+{"id":"02-678ac88b6f75","old":"。打开「扩建」卸下物资。","at":"scripts/settlement/ui/BeachDesk.gd:186.5","n":1}
+{"id":"02-53cdca1d2033","old":"选取物件可搬动或收纳。按住右键拖动，滚轮缩放。","at":"scripts/settlement/ui/BeachDesk.gd:187.2","n":1}
+{"id":"02-12d0292b6604","old":"建材在河湾码头预约船期时选择。外岛不直接取用主镇物资。","at":"scripts/settlement/ui/BeachDesk.gd:188.2","n":1}
+{"id":"02-37bdb0ce45e8","old":"优先装入高品质作物。没有带走的东西会留在岛上。","at":"scripts/settlement/ui/BeachDesk.gd:189.1","n":1}
+{"id":"02-9c21b90cf0f3","old":"%s　·　%d 天收 %d 份\n适种%s季","at":"scripts/settlement/ui/BeachDesk.gd:212.1","n":1,"params":["%s","%d","%d","%s"]}
+{"id":"02-941cf4f8aa8a","old":"空畦","at":"scripts/settlement/ui/BeachDesk.gd:215.3","n":22,"flags":["短词或逻辑值"]}
+{"id":"02-8d7922c99d92","old":"可播种","at":"scripts/settlement/ui/BeachDesk.gd:216.1","n":2}
+{"id":"02-fe3a133976c7","old":"成熟可收","at":"scripts/settlement/ui/BeachDesk.gd:216.3","n":1}
+{"id":"02-86c07b21e89d","old":"生长 %d / %d 天","at":"scripts/settlement/ui/BeachDesk.gd:216.4","n":2,"params":["%d","%d"]}
+{"id":"02-c94386263b5f","old":"肥力 %d / 3　·　%s\n%s","at":"scripts/settlement/ui/BeachDesk.gd:217.1","n":1,"params":["%d","%s","%s"]}
+{"id":"02-7ea333de3da9","old":"明日已浇","at":"scripts/settlement/ui/BeachDesk.gd:217.2","n":1}
+{"id":"02-29bc14d56a3a","old":"湿润","at":"scripts/settlement/ui/BeachDesk.gd:217.3","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-0a20af65b350","old":"干燥","at":"scripts/settlement/ui/BeachDesk.gd:217.4","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-c32c5eaafd55","old":"照料","at":"scripts/settlement/ui/BeachDesk.gd:222.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-4084065715e7","old":"这一畦　%d 分钟","at":"scripts/settlement/ui/BeachDesk.gd:222.2","n":1,"params":["%d"]}
+{"id":"02-672e180ad4a7","old":"作物正在生长","at":"scripts/settlement/ui/BeachDesk.gd:222.3","n":2}
+{"id":"02-4c4989a6b5d9","old":"暂不可用","at":"scripts/settlement/ui/BeachDesk.gd:222.5","n":2}
+{"id":"02-368980f1f7c3","old":"还没有田畦","at":"scripts/settlement/ui/BeachDesk.gd:225.1","n":1}
+{"id":"02-c0f0e37827c9","old":"打开布置页，\n放回收好的田框。","at":"scripts/settlement/ui/BeachDesk.gd:226.1","n":1}
+{"id":"02-59d991d22798","old":"无田可用","at":"scripts/settlement/ui/BeachDesk.gd:228.1","n":1}
+{"id":"02-5d374e002ae7","old":"田边存粮 %d / %d　·　堆肥 %d\n明晨%s","at":"scripts/settlement/ui/BeachDesk.gd:231.1","n":1,"params":["%d","%d","%d","%s"]}
+{"id":"02-9e81d00c29cc","old":"有雨，露天田会浇透。","at":"scripts/settlement/ui/BeachDesk.gd:232.1","n":1}
+{"id":"02-10ec8a4d8854","old":"可自动浇 %d 畦。","at":"scripts/settlement/ui/BeachDesk.gd:232.3","n":1,"params":["%d"]}
+{"id":"02-cdd041a58c36","old":"需要手浇。","at":"scripts/settlement/ui/BeachDesk.gd:232.4","n":1}
+{"id":"02-34666d8d6406","old":"本地建设　·　%d / 16 畦","at":"scripts/settlement/ui/BeachDesk.gd:254.1","n":1,"params":["%d"]}
+{"id":"02-d1f3d2b3223d","old":"已完工","at":"scripts/settlement/ui/BeachDesk.gd:266.1","n":1}
+{"id":"02-ad281683195b","old":"%d 点  ·  %d 分钟","at":"scripts/settlement/ui/BeachDesk.gd:266.2","n":1,"params":["%d","%d"]}
+{"id":"02-d2edc5d45e57","old":"选择井位","at":"scripts/settlement/ui/BeachDesk.gd:270.1","n":1}
+{"id":"02-930fe918db4b","old":"卸货与物资","at":"scripts/settlement/ui/BeachDesk.gd:276.1","n":1}
+{"id":"02-be917d323eb2","old":"卸下","at":"scripts/settlement/ui/BeachDesk.gd:282.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-10b45b353654","old":"本次没有待卸的物资。下次预约时可选择一包建材。","at":"scripts/settlement/ui/BeachDesk.gd:283.1","n":1}
+{"id":"02-4356a6dc9283","old":"存放在岛上","at":"scripts/settlement/ui/BeachDesk.gd:285.1","n":1}
+{"id":"02-887aac99741d","old":"暂时没有建材。","at":"scripts/settlement/ui/BeachDesk.gd:286.1","n":1}
+{"id":"02-2f724635cb80","old":"　水利 ","at":"scripts/settlement/ui/BeachDesk.gd:289.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bf0d61dbc3ec","old":"水利","at":"scripts/settlement/ui/BeachDesk.gd:289.2","n":11,"flags":["短词或逻辑值"]}
+{"id":"02-99740324a139","old":" 级","at":"scripts/settlement/ui/BeachDesk.gd:289.3","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-a54bdcafd5df","old":"学生工程本航次已用完。","at":"scripts/settlement/ui/BeachDesk.gd:291.1","n":1}
+{"id":"02-6c8e87bef922","old":"还可做一项学生工程。","at":"scripts/settlement/ui/BeachDesk.gd:291.2","n":1}
+{"id":"02-d4f3b638fdc5","old":"看井位","at":"scripts/settlement/ui/BeachDesk.gd:294.1","n":1}
+{"id":"02-5a3e34429860","old":"看分拣棚","at":"scripts/settlement/ui/BeachDesk.gd:295.1","n":1}
+{"id":"02-5cef0282ac95","old":"等待装船","at":"scripts/settlement/ui/BeachDesk.gd:320.1","n":1}
+{"id":"02-0608ee0e157e","old":"粮食 %d / %d 份   ·   本岛可接 %d 份","at":"scripts/settlement/ui/BeachDesk.gd:322.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-62a5b1689f54","old":"目前没有可带回的货物。采收后可以在这里装船。","at":"scripts/settlement/ui/BeachDesk.gd:325.1","n":1}
+{"id":"02-9d9a7e61822f","old":"装 %d","at":"scripts/settlement/ui/BeachDesk.gd:337.1","n":1,"params":["%d"]}
+{"id":"02-b1b44cf3f453","old":"尽量装","at":"scripts/settlement/ui/BeachDesk.gd:337.2","n":1}
+{"id":"02-cada9f947b70","old":"装满空舱","at":"scripts/settlement/ui/BeachDesk.gd:340.1","n":1}
+{"id":"02-dfee511528e4","old":"返航清单","at":"scripts/settlement/ui/BeachDesk.gd:343.1","n":1}
+{"id":"02-b200922e6ccc","old":"余舱 %d 件","at":"scripts/settlement/ui/BeachDesk.gd:344.1","n":2,"params":["%d"]}
+{"id":"02-7847ae92067f","old":"还没有带回的东西。","at":"scripts/settlement/ui/BeachDesk.gd:346.1","n":1}
+{"id":"02-6b311cf59b1c","old":"未卸的","at":"scripts/settlement/ui/BeachDesk.gd:348.1","n":1}
+{"id":"02-f549979b75ab","old":"会随船返还。","at":"scripts/settlement/ui/BeachDesk.gd:348.2","n":1}
+{"id":"02-01e942182fa8","old":"现在卸下","at":"scripts/settlement/ui/BeachDesk.gd:349.1","n":1}
+{"id":"02-709949d71ed2","old":"委托物资尚未交付。","at":"scripts/settlement/ui/BeachDesk.gd:350.1","n":1}
+{"id":"02-bdc221b7e184","old":"分岛仓暂停运转，暂时只能亲自运回作物。","at":"scripts/settlement/ui/BeachDesk.gd:353.1","n":1}
+{"id":"02-d050eba333a6","old":"回镇立项分岛仓后，可请领航员定期运货。","at":"scripts/settlement/ui/BeachDesk.gd:353.2","n":1}
+{"id":"02-d46c2a87800a","old":"查看栈桥","at":"scripts/settlement/ui/BeachDesk.gd:354.1","n":1}
+{"id":"02-723b1d1e05f5","old":"回到营地","at":"scripts/settlement/ui/BeachDesk.gd:355.1","n":1}
+{"id":"02-80eb57a64619","old":"驻点布置","at":"scripts/settlement/ui/BeachDesk.gd:367.1","n":1}
+{"id":"02-ef311f2bfbe7","old":"布置一处%s需要 %d 点。","at":"scripts/settlement/ui/BeachDesk.gd:375.1","n":1,"params":["%s","%d"]}
+{"id":"02-86c8a355d092","old":"收纳箱　%d 件","at":"scripts/settlement/ui/BeachDesk.gd:377.1","n":1,"params":["%d"]}
+{"id":"02-61623d907434","old":"点击现场的田框或设施可以移动和收纳。","at":"scripts/settlement/ui/BeachDesk.gd:379.1","n":1}
+{"id":"02-35cad068710c","old":" %02d 号","at":"scripts/settlement/ui/BeachDesk.gd:383.2","n":1,"params":["%02d"]}
+{"id":"02-4dc41f688f54","old":"放回","at":"scripts/settlement/ui/BeachDesk.gd:384.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f63a252da549","old":"全田","at":"scripts/settlement/ui/BeachDesk.gd:387.1","n":1,"flags":["短词或逻辑值"]}

@@ -1,0 +1,110 @@
+{"id":"03-553d1e3a5592","old":"今晚暂停，水留给明天","at":"scripts/settlement/LessonCases.gd:13.2","n":1}
+{"id":"03-cb9ecbc1fb6f","old":"今晚照常生长","at":"scripts/settlement/LessonCases.gd:13.3","n":1}
+{"id":"03-1b490dcb9baa","old":"整畦作物枯死","at":"scripts/settlement/LessonCases.gd:13.4","n":1}
+{"id":"03-0156c3457880","old":"每天 18 时决定当晚的生长，晚间补水可以留到次日。","at":"scripts/settlement/LessonCases.gd:13.5","n":1}
+{"id":"03-1afe9ca2e3dc","old":"小镇刚刚修好水井。今天新播的田还干着，该怎么做？","at":"scripts/settlement/LessonCases.gd:16.1","n":1}
+{"id":"03-f24567ff20a3","old":"老师或同学去浇水","at":"scripts/settlement/LessonCases.gd:16.2","n":1}
+{"id":"03-c23ae9497fd5","old":"让水井自己灌完全田","at":"scripts/settlement/LessonCases.gd:16.3","n":1}
+{"id":"03-3e94fb110dd1","old":"等午夜自动补水","at":"scripts/settlement/LessonCases.gd:16.4","n":1}
+{"id":"03-0f28af5ae89b","old":"井能减轻提水负担。自动浇水要另装喷头，保证供水。","at":"scripts/settlement/LessonCases.gd:16.5","n":1}
+{"id":"03-0e96fd5e6612","old":"晴天 17 时刚装好喷头，地里的苗还缺水。要保住今晚的生长，该做什么？","at":"scripts/settlement/LessonCases.gd:17.1","n":1}
+{"id":"03-1b2d4ae40240","old":"18 时前人工浇水","at":"scripts/settlement/LessonCases.gd:17.2","n":1}
+{"id":"03-9c3fb71be1b7","old":"等新喷头马上启动","at":"scripts/settlement/LessonCases.gd:17.3","n":1}
+{"id":"03-7431efc77836","old":"入夜后补一次就算今天","at":"scripts/settlement/LessonCases.gd:17.4","n":1}
+{"id":"03-442d72ba14ec","old":"喷灌在清晨运行。当日新装的喷头从次晨起工作。","at":"scripts/settlement/LessonCases.gd:17.5","n":1}
+{"id":"03-7066614ff9e4","old":"一位同学已经上满两班水利入门课。水利经验接下来从哪里来？","at":"scripts/settlement/LessonCases.gd:18.1","n":1}
+{"id":"03-8c11638e5295","old":"给缺水的田浇水","at":"scripts/settlement/LessonCases.gd:18.2","n":1}
+{"id":"03-6821643b3d09","old":"再报同样的第三班","at":"scripts/settlement/LessonCases.gd:18.3","n":1}
+{"id":"03-e3093c7864f6","old":"给水井换个位置","at":"scripts/settlement/LessonCases.gd:18.4","n":1}
+{"id":"03-0c1818d57fca","old":"入门课只开放两次。实作才会继续累积水利经验。","at":"scripts/settlement/LessonCases.gd:18.5","n":1}
+{"id":"03-c8b3d30af43e","old":"两位同学都上完了机械课。只有一人通过了实考，今天谁能机收？","at":"scripts/settlement/LessonCases.gd:21.1","n":1}
+{"id":"03-1ea9b3c36610","old":"持证的那一位","at":"scripts/settlement/LessonCases.gd:21.2","n":1}
+{"id":"03-2237db21fcb0","old":"等级更高的那一位","at":"scripts/settlement/LessonCases.gd:21.3","n":1}
+{"id":"03-effbb9cc73cf","old":"同班两人都可以","at":"scripts/settlement/LessonCases.gd:21.4","n":1}
+{"id":"03-50d8848a9c52","old":"驾驶证登记在本人名下。课程、跟班、听讲都不能替代实考。","at":"scripts/settlement/LessonCases.gd:21.5","n":1}
+{"id":"03-8cc7ef38f0be","old":"只有一辆拖拉机。上午已派去机播，另一片田今天还要机收。怎么排？","at":"scripts/settlement/LessonCases.gd:22.1","n":1}
+{"id":"03-9d7314254759","old":"把机收排到空闲的下午","at":"scripts/settlement/LessonCases.gd:22.2","n":1}
+{"id":"03-de5f801f44e4","old":"再找一人同时开车","at":"scripts/settlement/LessonCases.gd:22.3","n":1}
+{"id":"03-a78a26ff3e4c","old":"用公开课预留第二辆车","at":"scripts/settlement/LessonCases.gd:22.4","n":1}
+{"id":"03-1bcb2fb09ed4","old":"同一辆机器同一班只能接一张工单。","at":"scripts/settlement/LessonCases.gd:22.5","n":1}
+{"id":"03-64bb7cf2d83f","old":"都在同一地块，哪一片适合交给拖拉机机收？","at":"scripts/settlement/LessonCases.gd:23.1","n":1}
+{"id":"03-ca870e7764e2","old":"相连的 16 畦成熟小麦","at":"scripts/settlement/LessonCases.gd:23.2","n":1}
+{"id":"03-304274f2a9a0","old":"相连的 8 畦成熟番茄","at":"scripts/settlement/LessonCases.gd:23.3","n":1}
+{"id":"03-5e8c38275d6d","old":"分散的 4 畦胡萝卜","at":"scripts/settlement/LessonCases.gd:23.4","n":1}
+{"id":"03-1eac119e6937","old":"机收需要同一地块中至少八畦相连、可机收的作物。","at":"scripts/settlement/LessonCases.gd:23.5","n":1}
+{"id":"03-709586da62ff","old":"只够加工一批，炉边有 4 份铜矿和 1 份煤。应该得到什么？","at":"scripts/settlement/LessonCases.gd:26.1","n":1}
+{"id":"03-ea702041e898","old":"1 份铜锭","at":"scripts/settlement/LessonCases.gd:26.2","n":1}
+{"id":"03-b89b67a448fb","old":"4 份铜锭","at":"scripts/settlement/LessonCases.gd:26.3","n":1}
+{"id":"03-9e5d5f7a9308","old":"1 份铁锭","at":"scripts/settlement/LessonCases.gd:26.4","n":1}
+{"id":"03-de20aed3e7ec","old":"每批用铜矿 4、煤 1，冶炼出铜锭 1。","at":"scripts/settlement/LessonCases.gd:26.5","n":1}
+{"id":"03-f4c697498f6c","old":"今天老师已经下过两次矿，下午又想开一班采铜。应该怎么安排？","at":"scripts/settlement/LessonCases.gd:27.1","n":1}
+{"id":"03-0b341e663277","old":"留到明天再采","at":"scripts/settlement/LessonCases.gd:27.2","n":1}
+{"id":"03-d28faa213091","old":"让另一位同学多采一班","at":"scripts/settlement/LessonCases.gd:27.3","n":1}
+{"id":"03-4d9618cca20e","old":"换条矿脉重新算次数","at":"scripts/settlement/LessonCases.gd:27.4","n":1}
+{"id":"03-277f3cb163a8","old":"小镇每天共享两个采矿名额。换人和换矿脉都不能多拿名额。","at":"scripts/settlement/LessonCases.gd:27.5","n":1}
+{"id":"03-45263a4ae80a","old":"上午冶炼炉已有一班炼铜，还需要炼铁。怎样避免两张工单互相冲突？","at":"scripts/settlement/LessonCases.gd:28.1","n":1}
+{"id":"03-e4ada3fd3ac6","old":"另选一个空班炼铁","at":"scripts/settlement/LessonCases.gd:28.2","n":1}
+{"id":"03-ddd96c8dd7d5","old":"同一班再派一人炼铁","at":"scripts/settlement/LessonCases.gd:28.3","n":1}
+{"id":"03-5ad21765b51d","old":"同一班顺便制作铜壶","at":"scripts/settlement/LessonCases.gd:28.4","n":1}
+{"id":"03-1ec19e97aeea","old":"冶炼铜、冶炼铁和做铜壶共用一座炉。","at":"scripts/settlement/LessonCases.gd:28.5","n":1}
+{"id":"03-746996ccd5ba","old":"建材和点数都已付清，可工地还差 2 人班。下一步应当做什么？","at":"scripts/settlement/LessonCases.gd:31.1","n":1}
+{"id":"03-8dc226c9c54c","old":"在班表里派人施工","at":"scripts/settlement/LessonCases.gd:31.2","n":1}
+{"id":"03-9d7d4a4da4bc","old":"再交一次建材","at":"scripts/settlement/LessonCases.gd:31.3","n":1}
+{"id":"03-9895aab818b8","old":"移动祭坛加速","at":"scripts/settlement/LessonCases.gd:31.4","n":1}
+{"id":"03-bcde910e281d","old":"立项时交付建材和点数。施工人班要另行安排。","at":"scripts/settlement/LessonCases.gd:31.5","n":1}
+{"id":"03-21a305002f2f","old":"新房占地绿了，门口却显示不通。应该怎样确认选址？","at":"scripts/settlement/LessonCases.gd:32.1","n":1}
+{"id":"03-1d6bea2f4909","old":"转动房子，留出通往门口的路","at":"scripts/settlement/LessonCases.gd:32.2","n":1}
+{"id":"03-5d95d8a1a46c","old":"用围栏把门堵住","at":"scripts/settlement/LessonCases.gd:32.3","n":1}
+{"id":"03-4963928c5f50","old":"只看地质是否合格","at":"scripts/settlement/LessonCases.gd:32.4","n":1}
+{"id":"03-33dc8c792330","old":"占地、地质、坡差和通行都需要通过检查。","at":"scripts/settlement/LessonCases.gd:32.5","n":1}
+{"id":"03-91768bcf465d","old":"想为广场腾出地方，哪项调整可以先做？","at":"scripts/settlement/LessonCases.gd:33.1","n":1}
+{"id":"03-a1dd035885ef","old":"先收成，再收起旁边的空田","at":"scripts/settlement/LessonCases.gd:33.2","n":1}
+{"id":"03-2ecb880f966b","old":"把祭坛移到河岸","at":"scripts/settlement/LessonCases.gd:33.3","n":1}
+{"id":"03-41ca4cc0dc78","old":"把施工中的房屋直接搬走","at":"scripts/settlement/LessonCases.gd:33.4","n":1}
+{"id":"03-f14fcf62a87c","old":"初始空田可以调整，祭坛保留在镇中心，在建工程先完成或取消。","at":"scripts/settlement/LessonCases.gd:33.5","n":1}
+{"id":"03-6f3ad66d4de2","old":"仓库有 6 份小麦，磨坊一次能接下两批。磨完得到几份面粉？","at":"scripts/settlement/LessonCases.gd:36.1","n":1}
+{"id":"03-5668da159921","old":"2 份","at":"scripts/settlement/LessonCases.gd:36.2","n":3}
+{"id":"03-13cf1d87001e","old":"3 份","at":"scripts/settlement/LessonCases.gd:36.3","n":1}
+{"id":"03-952642bc531a","old":"6 份","at":"scripts/settlement/LessonCases.gd:36.4","n":2}
+{"id":"03-ad97a24e6e22","old":"每批用 3 份小麦磨出 1 份面粉。六份小麦可以磨两批。","at":"scripts/settlement/LessonCases.gd:36.5","n":1}
+{"id":"03-3b775ddf1c3f","old":"要给下一趟船备 4 份面包，烤炉已建成。至少得准备几份面粉？","at":"scripts/settlement/LessonCases.gd:37.1","n":1}
+{"id":"03-f847f5e7f6f7","old":"1 份","at":"scripts/settlement/LessonCases.gd:37.3","n":1}
+{"id":"03-dc65d1c79dee","old":"4 份","at":"scripts/settlement/LessonCases.gd:37.4","n":1}
+{"id":"03-2df9556260e4","old":"每份面粉可以烤两份面包。","at":"scripts/settlement/LessonCases.gd:37.5","n":1}
+{"id":"03-90a0dd38d0a3","old":"同学们约好晚上玩半小时，晚饭还没备齐。怎么办？","at":"scripts/settlement/LessonCases.gd:38.1","n":1}
+{"id":"03-a5924b85b610","old":"在 22 时开饭前把饭备好","at":"scripts/settlement/LessonCases.gd:38.2","n":1}
+{"id":"03-165b12617056","old":"用活动奖励代替晚饭","at":"scripts/settlement/LessonCases.gd:38.3","n":1}
+{"id":"03-d0bc27582eb8","old":"等大家吃完了再做","at":"scripts/settlement/LessonCases.gd:38.4","n":1}
+{"id":"03-4067c4ea713e","old":"聚会改善心情，餐食仍需单独准备。","at":"scripts/settlement/LessonCases.gd:38.5","n":1}
+{"id":"03-2e864b1f9471","old":"去中海选了两名同学，一位有领航证。让谁排在同行名单第一位？","at":"scripts/settlement/LessonCases.gd:41.1","n":1}
+{"id":"03-0a062c895d69","old":"持领航证的同学","at":"scripts/settlement/LessonCases.gd:41.2","n":1}
+{"id":"03-a4fbbe9a1c8b","old":"持拖拉机驾驶证的同学","at":"scripts/settlement/LessonCases.gd:41.3","n":1}
+{"id":"03-1a04603fc11b","old":"体力最高的同学","at":"scripts/settlement/LessonCases.gd:41.4","n":1}
+{"id":"03-4d87b178e186","old":"中海与远海都要求第一位同行人持领航证。","at":"scripts/settlement/LessonCases.gd:41.5","n":1}
+{"id":"03-bf640cad9c95","old":"原本答应一位同学明早休息，临时要去近海。应当怎样做？","at":"scripts/settlement/LessonCases.gd:42.1","n":1}
+{"id":"03-fba56d982081","old":"另找有空的同学","at":"scripts/settlement/LessonCases.gd:42.2","n":1}
+{"id":"03-15893b609ea9","old":"用航次覆盖休班","at":"scripts/settlement/LessonCases.gd:42.3","n":1}
+{"id":"03-ca1bbd9e9b13","old":"把她的休班留在船上","at":"scripts/settlement/LessonCases.gd:42.4","n":1}
+{"id":"03-7ac6af76ff22","old":"出航会占用同行人的班次，已答应的休息必须保留。","at":"scripts/settlement/LessonCases.gd:42.5","n":1}
+{"id":"03-e423b5271e77","old":"第一次去近海，不带额外便当。要为基本航程留几份原粮？","at":"scripts/settlement/LessonCases.gd:43.1","n":1}
+{"id":"03-e45188fdc8a1","old":"0 份","at":"scripts/settlement/LessonCases.gd:43.3","n":1}
+{"id":"03-03d437008418","old":"近海只需一位同行人，基础口粮为 2 份原粮。","at":"scripts/settlement/LessonCases.gd:43.5","n":1}
+{"id":"03-312ce6de069f","old":"春 5 日准备出摊，下一次河湾集市在哪一天？","at":"scripts/settlement/LessonCases.gd:46.1","n":1}
+{"id":"03-40a4f3b4025d","old":"春 6 日","at":"scripts/settlement/LessonCases.gd:46.2","n":1}
+{"id":"03-e11e9bbfecfe","old":"春 7 日","at":"scripts/settlement/LessonCases.gd:46.3","n":1}
+{"id":"03-cf8e411422b6","old":"春 14 日","at":"scripts/settlement/LessonCases.gd:46.4","n":1}
+{"id":"03-2f3af93ec08a","old":"集市每七天一场，每季第 6 日和第 13 日开市。","at":"scripts/settlement/LessonCases.gd:46.5","n":1}
+{"id":"03-61ac64f3aa92","old":"今天轮到河湾集市。想请同学帮忙接待，需要留哪个班次？","at":"scripts/settlement/LessonCases.gd:47.1","n":1}
+{"id":"03-b834315af463","old":"今天下午","at":"scripts/settlement/LessonCases.gd:47.2","n":1}
+{"id":"03-d8f289ff4d44","old":"今天上午","at":"scripts/settlement/LessonCases.gd:47.3","n":1}
+{"id":"03-88a22e6a11c8","old":"明天上午","at":"scripts/settlement/LessonCases.gd:47.4","n":1}
+{"id":"03-91808ef4934a","old":"值摊占用集市日的下午班。","at":"scripts/settlement/LessonCases.gd:47.5","n":1}
+{"id":"03-9d7abaa97c10","old":"给晚饭预留了一批粮，想把余下的同类作物拿去集市。应该按什么数量上架？","at":"scripts/settlement/LessonCases.gd:48.1","n":1}
+{"id":"03-78933ea424ce","old":"扣除预留后的可用量","at":"scripts/settlement/LessonCases.gd:48.2","n":1}
+{"id":"03-ef42a5a44310","old":"仓库总量","at":"scripts/settlement/LessonCases.gd:48.3","n":1}
+{"id":"03-7628edcf793c","old":"明早预计的收成","at":"scripts/settlement/LessonCases.gd:48.4","n":1}
+{"id":"03-bf60c8bcd215","old":"摊位只能摆实际可用的库存。预留、品级和已上架的数量都会影响可用量。","at":"scripts/settlement/LessonCases.gd:48.5","n":1}
+{"id":"03-92bd26755871","old":"平价","at":"scripts/settlement/Market.gd:6.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-dab5fde26666","old":"精选","at":"scripts/settlement/Market.gd:6.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-50b5183de368","old":"珍藏","at":"scripts/settlement/Market.gd:6.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-c00da0960b10","old":"食堂采购","at":"scripts/settlement/Market.gd:10.1","n":1}

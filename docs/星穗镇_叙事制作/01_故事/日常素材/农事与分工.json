@@ -1,0 +1,2191 @@
+{
+  "status": "仅供选段，尚未接入。原触发条件已移除，复用前按新总纲重新审核。",
+  "excerpts": [
+    {
+      "source_id": "CH01_EV02B",
+      "title": "第一把斧头与留给灶台的菜",
+      "variants": [
+        {
+          "source_branch": "midday_heavy_labor_and_carrot_choice",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "正午的日头晒热了河坡。第一批砍下的松木码在营地东侧，亚子额角全是细汗，却弯腰又去捆第二捆最沉的圆木，手腕明显抖了一下。",
+              "sound": "carpentry"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "亚子，松手。这一捆我来扛。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "委员长别抢啊！早点凑齐四份木料，明天水井就能早半天动工——我手臂还撑得住，真的只是绳子滑了……",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……你指节都泛白了。如果第一天就把管班表的人累伤，后面谁来帮我们算账。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "报告！爱丽丝在河边顺手拔了嫩野芹，顺便看了一眼那畦胡萝卜——叶子已经长得很精神了！不过下午熟了以后，咱们是直接留给今晚热锅，还是留两根去交公告栏里的配菜心愿呀？",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "两头都动心对吧？扛木头是实打实的重活，下午还连着干铁定掉劲儿；胡萝卜交心愿能换份顺手的好礼，留锅里就能让今夜这顿汤更浓。老师，这下午怎么搭班最划算？",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着亚子发红的掌心、日奈半弯的肩，和菜畦边晃动的萝卜樱子。",
+              "choices": [
+                {
+                  "label": "重活轻活拆开配：亚子下午转去整理灶台和浇水，木料留给明天早班精力满的时候再扛。"
+                },
+                {
+                  "label": "绳子给我，这捆木料我来扛回营地；你们四个先把食堂灶台和萝卜菜畦照看好。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "木柴整齐码进空地，胡萝卜缨在午后的风里轻轻摇晃。第一天最难的从来不是干活本身，而是摸清彼此能扛多少分量。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH01_ST03_EMPTY",
+      "title": "锅热了，仓还空着",
+      "variants": [
+        {
+          "source_branch": "empty_pantry_rescue",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "露天食堂的灶台支好了，清水已经烧开，可掀开旁边木箱的盖子，里面连两份能下锅的收成都凑不齐。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "刚才把收成全交上祭坛了啊……没关系，第一天谁都容易手快。别慌，我刚查过库存和地里的进度。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "锅先温着水，不浪费柴火。西边那两畦试种田要是还没收，浇透水等上一小会儿就能摘；要是空畦，小麦种子不要点数，现在播下去浇水，明天也能接上。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "而且公告栏里要是有谁实在揭不开锅，邻里之间也会互相送汤过渡！所以不算卡关哦，老师！",
+              "action": "greet"
+            },
+            {
+              "speaker": "teacher",
+              "text": "锅已经热着，先把食材补回来。",
+              "choices": [
+                {
+                  "label": "马上把西边试种田浇透，收下来先紧着今晚这口锅。"
+                },
+                {
+                  "label": "空畦先播免费小麦，手里每一粒收成都先保晚饭。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "没有人抱怨。沸水在锅盖下轻扑了一声，灶火安静地等着新摘下来的第一把鲜货。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH01_ST03",
+      "title": "再添一双筷子",
+      "variants": [
+        {
+          "source_branch": "first_meal_after_empty_rescue",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "刚才还只烧着清水的锅里终于翻起金黄麦香，五只碗整整齐齐码在木桌上。",
+              "sound": "supper"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "这不就接上啦？刚才还以为今晚得喝白开水凑合呢，结果新摘下来的这茬反而更甜。大叔再往旁边多放一副筷子，留给将来新来的人。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "虚惊一场……不过吃一堑长一智，以后谁再敢不先锁两份预留粮就跑去祭坛，我的红笔可不答应。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……亚子，先坐下吃吧。刚才抢水赶收成，你跑得比谁都快，手都凉了。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "绝境翻盘的第一锅晚饭，恢复值感觉比平时高一倍！原来把粮食留下来分给大家，比攒一堆点数更有实感呢。",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "端起这碗差点错过的热汤。",
+              "choices": [
+                {
+                  "label": "以后先留粮、再献祭，就当今天上了第一堂经营课。"
+                },
+                {
+                  "label": "多亏大家没慌，一起把今晚的饭稳住了。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "汤锅见底时，夜色已经爬上河岸。食堂落成带来了第一批新入镇名额，也把“活下去”改写成了“好好吃饭”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH01_EV04",
+      "title": "屋檐与帐篷之间",
+      "variants": [
+        {
+          "source_branch": "early_cottage_built",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "天色沉进暮蓝，营地还没撑过头两天，河湾边已经先立起了一栋真正带木门和窗框的花庭小屋。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "等等……我原本把正式住房排在修完水井之后，老师竟然先挤出预算把小屋立起来了。……咳，床位一落定，夜里不用再听篷布被风拍响，确实比我的保守表周到。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……木头门框很结实。刚才我试着推了一下，风一下子就被挡在外面了。有扇能关上的门，心里会安静很多。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "哦呀，第一天就给孩子们盖正经屋檐的老师，可真大方呀。那剩下还在帐篷里凑合的位子，大叔先替大家守着，谁最怕吵谁先搬进去。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "河湾第一座我们亲手盖起来的小木屋落成啦！爱丽丝在河滩捡到一颗带浅绿花纹的小石子，能不能放在窗台上当镇宅宝石？",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "（翻过手账最后一页，极快地写下一行极小的字，又立刻合上）……不管住哪儿，明天起我们还得攒九十点和四份木料修引水井，否则北面的路一直打不开。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看见亚子飞快合上手账，也看见窗框里透出第一点暖光。",
+              "choices": [
+                {
+                  "label": "先让大家睡安稳，再慢一点往北边拓荒也来得及。"
+                },
+                {
+                  "label": "亚子刚才在手账背面记了什么？要是有顾虑，随时可以摊开说。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "第一盏窗灯在河湾亮起。头顶的云依旧朝着陌生的方向慢慢滑过，河水却把灯影稳稳接住了。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH01_EV04B",
+      "title": "木框、薄毯与旧铁钉",
+      "variants": [
+        {
+          "source_branch": "one_cottage_bed_allocation",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "夜风起得比白天凉。河湾里刚立起第一栋花庭小屋，屋里两张实木床板还带着新刨花香，而大家一共有四位同学。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "这题好办呀——日奈和亚子耳朵尖，帐篷布一啪嗒响就睡不着，屋里那两张床归你们俩；大叔和爱丽丝睡惯了热热闹闹的大通铺，正好留外面听河水。",
+              "action": "greet"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "不行，怎么能按谁怕吵就一直占着好床位？委员长进屋我双手赞成，我留帐篷里守夜就行，或者把床位写进轮换表，每两天换一轮才公平！",
+              "action": "react"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……如果只有我一个人搬进去，亚子你明天肯定又得天没亮就跑门口敲门对表。而且屋里留个人跟爱丽丝轮流睡，夜里也能早点把石子摆在窗台上。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "爱丽丝觉得两套方案各有优点——要么每两天大家轮流睡木屋体验新屋顶，要么先让最累、最怕风声的两位睡稳，等咱们攒够点数盖出第二栋，就谁也不用让来让去啦！",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "油灯晃在门框上，四双眼睛都在等你替第一栋小屋的床位拍板。",
+              "choices": [
+                {
+                  "label": "按两天一轮写入床位轮换，谁白天下重活多优先睡屋里，早日攒点盖第二栋。"
+                },
+                {
+                  "label": "先让睡眠最浅的日奈和亚子搬进去稳住精神，我和星野、爱丽丝先紧着第二栋小屋的木料。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "门闩轻轻合拢，屋檐下与帐篷里各亮起一小团暖光。顺手扯紧营地绳索时，星野鞋尖在草根底下磕到了一枚生满暗红铁锈的旧帐篷地钉——钉得很深，显然比他们早来过很多年。"
+            }
+          ]
+        },
+        {
+          "source_branch": "camp_tent_stake_clue",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "临睡前绕着坡地查了一圈风绳。星野蹲下身按平翘起的草皮时，指节忽然敲在一块硬邦邦的铁疙瘩上。",
+              "sound": "soil_step"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "哎？老师你瞧这东西——不是咱们帐篷包里的新钢钉，是一截圆头弯钩、锈得发暗的老铁地钉，斜斜扎进这片背风草坡里，草根都把钉耳缠牢了。",
+              "action": "react",
+              "emote": "question"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……扎钉子的方向顺着北坡挡风。以前也有人在这同一块高地上搭过帐篷——而且选的地方，和我们一模一样。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "就像以前来过的旅人，先在这儿扎营、开出那三畦菜地，后来慢慢把帐篷换成木头屋子！拔出来看，钉身上还缠着半截发白的旧麻绳呢！",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "至少说明我们没踩进什么野兽窝——这片高地夜里不积水、也不迎头吃北风。老师，这截旧铁钉咱们收进营地铁盒里留着吧，说不定以后在别处还能找见配对的物件。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "把那枚沾着泥土的旧铁地钉托在掌心。",
+              "choices": [
+                {
+                  "label": "擦净收好，以后在河岸、矿口或北边再捡到老物件，全摆在一起对照。"
+                },
+                {
+                  "label": "量一下角度记进手账，再把地钉原样按回土里，算给以前借过这块地的人留个记号。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "草坡上的风渐渐平息。知道这片夜色下曾有旁人平安熬过第一个冬天，枕边的薄毯似乎也比刚才厚实了一分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH01_EV05B",
+      "title": "春三日：第一张收支页与河滩碎陶",
+      "variants": [
+        {
+          "source_branch": "day3_seed_vs_well_and_ceramic_shard",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "春三日，第一茬亲手补种的麦苗与萝卜已经排成了整齐的绿行。洗菜时，爱丽丝蹲在河湾青石阶最底下一格，从细沙里摸出一片巴掌大的蓝绿色碎陶沿。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师快看！釉色跟广场那块石头有点像，边缘已经被河水磨得圆滚滚的了——而且碗底内侧印着一大小两个套在一起的圆圈，里头还有一枝麦穗！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我查过我们带过来的餐具箱。格赫娜、千禧年、阿拜多斯，没有哪家食堂用这种青釉双圈碗。加上前天坡地里的老铁地钉，留在这片河谷里过日子的人，至少待了不止一季。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "碎陶片我先画个拓样放进木盒。不过老师，三天收支刚结完——眼下咱们手里攒下了一笔活钱，正好卡在岔路口：是把每一分点数全捂紧、一口气冲九十点修引水井，还是先拨一点买新种子把西边田块全铺满，让后面滚得更快？"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "早修井能早点去北边看大片地，省得提水跑断腿；先铺满种子呢，每天灶台和换点都更宽裕，不至于手头紧巴巴的。两种路子都走得通，就看老师想先开路还是先攒家底咯。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "指腹摩挲着那枚凉润的双圈青釉碎陶，手边摊着第三天的收支页。",
+              "choices": [
+                {
+                  "label": "勒紧一点先攒够九十点修引水井，早点把水提上坡、打开北边的新路。"
+                },
+                {
+                  "label": "先匀点预算买全西边几畦的种子，把餐桌和日产出养肥了再从容修井。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "青釉碎陶与旧铁地钉并排躺在木盒里。河湾的头三天圆满落幕——下一站，是山脚泛着铜光的浅矿与通往北原的那口井。",
+              "sound": "journal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH02_EV02",
+      "title": "井口见水，北路初开",
+      "variants": [
+        {
+          "source_branch": "well_finished",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "木桶轻撞井沿，一泓清亮的地下水晃着微光提了上来，水珠溅在刚砌好的石砖上。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……水很清，提起来也比去河边省力一半。不过水井本身不会自己往田里洒水，要想彻底解放早班，以后还是得靠装喷头。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "更要紧的是北面那条土坡已经清通了。顺着井边往北走，整片北原分成二十四块大田位——每块能铺十六畦，还连带着开放了樱桃、蜜桃果苗和暖光温室图纸。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "新大地图「北原」解锁啦！刚才爱丽丝在路口踮脚看了一眼，东边是一片白桦林，西边紧挨着弯弯的河道，地貌完全不一样呢！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "地大了，手里那点木料和点数就更得精打细算咯。老师，去北原图册里挨个比比看，第一锄头先落哪边合适？"
+            },
+            {
+              "speaker": "teacher",
+              "text": "北路已经打开，第一眼往哪儿看？",
+              "choices": [
+                {
+                  "label": "走，先去北原路口看看河湾和白桦林两边各有什么长处。"
+                },
+                {
+                  "label": "先不急着动土，把河湾现有的几畦和招募名额理顺了再北上。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "井台边摆上了一只新木勺。风从北原那片开阔的草坡吹下来，带着白桦叶和湿润河泥的味道。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH02_ST04",
+      "title": "两条北路",
+      "variants": [
+        {
+          "source_branch": "pre_reclaim_survey",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "站在北原南口，眼前分开两条路：左侧河湾贴着溪水，草色深湿；右侧白桦林木影齐整，地上堆着能直接起用的好原木。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我建议先开河湾 A1。溪流就在田埂边，将来修一条支渠就能把整片十六畦接上喷灌。要是先往远处的林缘开，光每天拎水壶来回走，大家手腕都会酸。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "委员长说得有道理，但我刚才算过另一笔账。白桦林一完工，直接返八份木料——等于省下整整两班重体力采木！后面盖农机棚、修旧码头、盖宿舍，哪一样不吞木头？",
+              "action": "react"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……嗯，确实。少排两班采木，大家就不会连着扛重活。"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "我也不是否定省水……只是两头都划算，按我的手账算不出谁绝对压过谁。老师，而且开垦的时候还能选「只整地」，先留出空地将来自己画田或种果树。您拿主意吧。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "省水、省木、还是先留空地——两种担心都在理。",
+              "choices": [
+                {
+                  "label": "先顾水路，头一块往河湾靠，将来接支渠省力。"
+                },
+                {
+                  "label": "先解建材燃眉之急，去白桦林拿那八份返木。"
+                },
+                {
+                  "label": "不管选哪边，我想先试试「只整地」，把地形留出来自己规划。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "没有谁被说服成“错了”。两位学生各自把对方的提醒补写进本子，等着老师在北原图册里签下第一份立项。"
+            }
+          ]
+        },
+        {
+          "source_branch": "first_lot_already_cleared_river",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "北原第一片开垦地落在了{first_lot_name}。站在新翻的泥土边往南望，刚好能一直看见来时的木桥与河湾。",
+              "sound": "soil_step"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……选在河湾，溪水走几步就到。以后支渠接进来，这里会是全镇最稳的一片粮仓。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "虽然我原本眼馋白桦林那八份木料……不过长远算下来，省出的浇水工时确实更划算。下回扩第二块地，咱们再把白桦林拿下来。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "筛出的六份泥土堆在田角，北原第一次有了我们的田埂。",
+              "choices": [
+                {
+                  "label": "这一片先稳住收成，农机棚和旧码头也可以提上日程了。"
+                },
+                {
+                  "label": "记着你的账呢，下一片就去看白桦林。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "风吹过崭新的北原边界，小镇的脚步终于跨出了最初那片小小的菜园。"
+            }
+          ]
+        },
+        {
+          "source_branch": "first_lot_already_cleared_birch_or_other",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "第一片北原落在了{first_lot_name}。新筛出的泥土和码整齐的木料堆在路口，一眼能望回河湾的屋顶。",
+              "sound": "carpentry"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "太漂亮了！返下来的建材一下子填平了半张预算表，后面不管是修农机棚还是旧码头，都不用把大家赶去连着扛重木了。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……这边离主溪稍远一点，但早晚浇水我多留意着，趁雨天和铜壶错开排班，一样能照顾周全。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "第一片北原已经落稳。",
+              "choices": [
+                {
+                  "label": "这批木料刚好给接下来修农机棚和码头打底。"
+                },
+                {
+                  "label": "辛苦日奈盯水路，等铜锭炼出来优先给你配喷头。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "北原的风卷起木屑与新土香。无论选了哪一条路，大家都在用自己的脚印把陌生坡地走熟。"
+            }
+          ]
+        },
+        {
+          "source_branch": "legacy_both_cleared",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "河湾与林缘两头的北原都已经翻开了新土，两条曾经让人纠结的路，如今都连成了小镇的日常。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "回看最初的记录真有意思——那时候我和委员长还在争先省水还是先省木，结果现在两片地全都稳稳立起来了。"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……因为两边的担忧都落进了班表里，哪一头都没落下。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "回望这两片已经连成片的北原。",
+              "choices": [
+                {
+                  "label": "两条路走通了，接下来要考虑怎么让十六畦不再全靠人扛。"
+                },
+                {
+                  "label": "偶尔站在这里往南看，已经很有小镇的样子了。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "北原的田埂笔直伸向远处，接下来的问题，已经从“能不能开出地”变成了“怎么一起种得长久”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_EV01B",
+      "title": "炉前第一块熟铜与磨利的镰",
+      "variants": [
+        {
+          "source_branch": "first_ingot_poured",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "炭火退成暗红，夹出沙模的第一块铜锭还在微微冒热气。直到今天冶炼炉真正点起火，河湾里才头一回有了能敲打成器的熟铜。",
+              "sound": "kiln"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "第一炉成了！趁铁砧还热着，眼下正好卡在头一道工艺选择上：立刻把这批熟铜敲成铜长嘴浇水壶，全员手工浇地马上就能省一半来回提水；或者攒着铜锭配喷头，一装到北原田头，清晨不用人跑就能自己润土。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……铜壶今天打好今天就能用，西岸和北原哪块干了拎过去就行；喷头要多等两炉料，但以后天亮前不用再派一个人专门早起浇水。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "如果是把铜管埋在田角自己转圈洒水——听起来就像清晨草地上开出的小喷泉呀！",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "铁砧上的第一块熟铜泛着暖红光泽。",
+              "choices": [
+                {
+                  "label": "先敲一把趁手的铜长嘴壶，眼下几天的田活立刻能轻松下来。"
+                },
+                {
+                  "label": "把熟铜攒进喷头料箱，早点把清晨浇水的固定人班彻底解放出来。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "炉火渐暗，工坊屋檐下留下一阵温热的金属气味。工具第一次开始替人分担重量。"
+            }
+          ]
+        },
+        {
+          "source_branch": "manual_tools_sharpened_no_smeltery",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "还没急着支起轰隆作响的冶炼炉，星野却搬出一块从河滩挑来的细砂磨石，坐在树荫下给全员的镰刀与木水桶挨个修整。",
+              "sound": "chisel"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "没铜炉也有没铜炉的过法嘛——镰刀刃磨顺了，割麦子不用使死劲；木桶提梁裹上两层旧布条，手心就不起茧子。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "我重新算过人力账：如果不走冶炼和拖拉机这条重投入线，省下的几百点正好能提前把小屋和休闲桌盖齐；前提是北原扩大以后，咱们的双人接力不能乱了步点。"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……只要把每一班的起止时间划清楚，两个人轮流收播、错开扛重活，不靠机器也能守住田埂。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "试了试缠好软布的木桶提梁与磨亮的镰刀。",
+              "choices": [
+                {
+                  "label": "就先把手工工具和双人步点练顺，省下的点数先改善大家的住处与饭桌。"
+                },
+                {
+                  "label": "先把工具磨好顶过这一周，等点数宽裕了还是把冶炼炉补起来。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "细砂石上浮起一层清水。无论走炉火还是走手工，下一课的题目都落在同一件事上：谁来接过下一班。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST05",
+      "title": "想学的那件事",
+      "variants": [
+        {
+          "source_branch": "machine_course_applicant",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "教室桌面上摊开着第一份报名表。窗外风吹动黑板边的纸角，{applicant.name}把写好名字的那一页推到了老师面前。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "slot:applicant",
+              "text": "我想报名学这门课。学会以后，就能替大家分担一部分北原的活了。",
+              "action": "react"
+            },
+            {
+              "speaker": "narrator",
+              "text": "这门课不靠口头答应就能过关：两班机械基础、一班模拟练习，还要独自坐下来做完三张实考排程表。证照只认本人，谁来学，以后就由谁接过方向盘。"
+            },
+            {
+              "speaker": "slot:applicant",
+              "text": "虽然从零开始有点紧张，但我想认真试一试。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着面前郑重签下的名字，你怎样支持她的起步？",
+              "choices": [
+                {
+                  "label": "课程算轻班，别和重活挤在同一天，按你的步子学就行。"
+                },
+                {
+                  "label": "遇到连作或时间窗绕不明白的地方，随时拿来我陪你画一遍。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "报名表夹进了班表首页。从这一刻起，小镇不再只靠老师一个人一畦一畦弯腰撑着。"
+            }
+          ]
+        },
+        {
+          "source_branch": "manual_team_practice",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "镇里暂时没急着立农机棚，田埂边却先凑出了一对商量好的搭档——{applicant.name}拿着镰刀，{partner_in_relay.name}拎着种子袋。",
+              "sound": "soil_step"
+            },
+            {
+              "speaker": "slot:applicant",
+              "text": "我们商量好了，试着两人接力把同一批四畦收完再播上。",
+              "action": "greet"
+            },
+            {
+              "speaker": "slot:partner_in_relay",
+              "text": "记住先收干净再撒种，别把顺序排反了。只要跑顺这一趟，以后班表就可以放心交给我们按天接力了。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着两人已经自己把工具分好了工。",
+              "choices": [
+                {
+                  "label": "手工慢一点也没关系，能稳稳接力就是最好的起步。"
+                },
+                {
+                  "label": "先练好手工配合，将来想学农机随时再报名。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "镰刀与布袋轻轻一碰。小镇学会分工的方式，从来不止机器这一条路。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST06",
+      "title": "三张排程表与第一枚印章",
+      "variants": [
+        {
+          "source_branch": "pass_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "{exam_summary_text}农机驾驶资格正式记入「{examinee.name}」名下。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "老师，我通过了！",
+              "action": "cheer",
+              "emote": "sparkle",
+              "sound": "stamp"
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "以后可以接机耕任务了。"
+            },
+            {
+              "speaker": "slot:companion_or_narrator_tea",
+              "text": "恭喜你，辛苦啦。",
+              "action": "greet"
+            },
+            {
+              "speaker": "teacher",
+              "text": "老师的回应",
+              "choices": [
+                {
+                  "label": "这两天上课辛苦了，下一班先留着缓缓气吧。"
+                },
+                {
+                  "label": "等你第一次下地作业时，我陪你在田埂边看头一趟。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "新落下的红印渐渐干透。这座小镇的第一张农机驾驶证，稳稳合进了册子里。"
+            }
+          ]
+        },
+        {
+          "source_branch": "fail_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "三张排程表摊在桌上。我用铅笔轻轻圈出了出错的地方。\n这次答对 {score} 题，还要再看看「{failed_topic_phrase}」。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "……原来是这里出了错。",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "老师的回应",
+              "choices": [
+                {
+                  "label": "基础课和判断思路你已经走通了，差这一步不算白费。"
+                },
+                {
+                  "label": "这张错题先留着，下次我们照着卡住的地方过一遍。"
+                }
+              ]
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "等我把这张表看懂，想再考一次。",
+              "action": "greet"
+            }
+          ]
+        },
+        {
+          "source_branch": "pass_retake",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "桌角还压着那张折了角的旧草稿。上次绊住脚步的那一格，这次干干净净地绕开了。\n印章落下，驾驶资格生效。",
+              "sound": "stamp"
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "这次终于通过了。",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "老师的回应",
+              "choices": [
+                {
+                  "label": "辛苦了，恭喜拿证。"
+                },
+                {
+                  "label": "那张旧草稿要留作纪念吗？"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "两张纸叠在一起。跌过一跤再站稳的脚印，比一路顺风更让人安心。"
+            }
+          ]
+        },
+        {
+          "source_branch": "pass_second_holder",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "印章落下。农机驾驶资格正式记入「{examinee.name}」名下——小镇终于有了第二位持证人。",
+              "sound": "stamp"
+            },
+            {
+              "speaker": "slot:examinee",
+              "text": "终于有两个人能轮流值班了。",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "slot:first_holder_or_letter",
+              "text": "现在可以换班了。",
+              "action": "greet"
+            },
+            {
+              "speaker": "teacher",
+              "text": "老师的回应",
+              "choices": [
+                {
+                  "label": "这下排班和出海都能轮换开了。"
+                },
+                {
+                  "label": "等两人都有空，一起核对一下转弯笔记吧。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "两张驾照并排记在名册上。第一次，守家的人也终于拥有了出海的自由。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_EV03B",
+      "title": "错题纸、木块排程与田埂演练",
+      "variants": [
+        {
+          "source_branch": "retake_prep_with_wood_blocks",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚的教室里，那张落榜的排程草稿摊在桌心。日奈没有再念条文，而是从木工边角料里切出六块方木片，分别写上“收割、补播、浇水、午饭、加油、歇脚”，排在了桌面。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……看纸上的表格容易看串行。把刚才答错的那道题用木块摆出来——如果把拖拉机排在还没浇完的泥垄上，后半班所有木块就全都挤死了。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "我以前老以为背熟公式就行，真拿木块推一遍才看清，原来错不是错在算数，是忘了把“人去吃饭歇脚”那块留出空档……",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "摆木块比做选择题直观一百倍！这样一眼就能看出哪一步会卡住车轮——补考肯定稳过！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "桌上的六块小木片排得整整齐齐。",
+              "choices": [
+                {
+                  "label": "光在桌上摆还不够，明早补考前我陪大家去北原田埂按这顺序实际走一圈。"
+                },
+                {
+                  "label": "这六块排程木片留给教室当教具，以后谁考证或学排班都能先推一遍。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "六块小木片收进铅笔盒。一次落榜没把人击垮，反倒替小镇磨出了一套谁都推得懂的排班教具。",
+              "sound": "journal"
+            }
+          ]
+        },
+        {
+          "source_branch": "manual_relay_field_drill",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "不靠农机证，北原的十六畦就全凭两条腿和两双手的默契。清早露水还没干透，大家拿白粉笔在四条田埂尽头各画了一道接力线。",
+              "sound": "soil_step"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "试跑第一趟发现个大漏洞！如果前班收完麦把镰刀直接带回棚子，后班来播种还得空手跑回营地取种子袋，白白浪费十分钟！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "那就在北原入口放一只防水木箱当“田头交接箱”——前班收完把种子袋和木牌留在箱盖上，翻面标明“已收待播”，后班走到地头直接接手！"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……这样也不用两个人卡着同一分钟在田边干等。我试走了一遍，脚程轻快很多。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着田埂边那只贴了双面木牌的防水交接箱。",
+              "choices": [
+                {
+                  "label": "箱子旁边再添一只遮阴凉茶壶，接班的人到了先喝一口水再下地。"
+                },
+                {
+                  "label": "箱盖内侧钉块小黑板，有哪畦缺水或长虫直接写一句，省得收工再满镇找人。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "木牌翻到“待播”那一面。没有引擎声，北原的接力赛依然跑出了清脆利落的节拍。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST12",
+      "title": "清晨的四畦",
+      "variants": [
+        {
+          "source_branch": "sprinkler_first_dawn",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "清晨六点，田角铜喷头转出一道细亮水弧，把{spray_count}畦泥土均匀润成深褐色。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "narrator",
+              "text": "今天没有下雨，也没人天不亮就去拎水壶。第一轮清晨喷灌稳稳浇透了 {spray_count} 畦，替今天早班省下了实打实的提水工夫。"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……真的自己出水了。{spray_count} 畦全湿透了，一滴没漏到田埂外面。从井口到铜锭再到这只喷头，绕了这么一大圈，总算值回来了。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "我刚刚对着早班表划掉了一行手浇——本来该由{former_waterer.name}跑这趟的。老师，你看那栏空出来的格子里，谁用铅笔悄悄添了两个小字？"
+            },
+            {
+              "speaker": "narrator",
+              "text": "早班排程表的边缘，用极轻的笔迹写着两个字：「休息」。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "机器省出来的时间，第一回摆在了大家眼前。",
+              "choices": [
+                {
+                  "label": "这两个字留着吧，省下来的早班就真正拿来歇口气。"
+                },
+                {
+                  "label": "早班松快了，以后就能把人手腾去学新本事或修外岛设施。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "水雾在朝阳里散成一道极淡的虹。井水顺着暗管流过田底，静静替大家扛起了清晨的第一步。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST13_SHIFT",
+      "title": "请让我换一班",
+      "variants": [
+        {
+          "source_branch": "real_warning_request",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "收工以后，{requester.name}没有立刻离开，而是把工作记录轻轻折了一个角放在桌边。负荷明细清清楚楚写着：{concern_reason}",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "slot:requester",
+              "text": "老师，最近确实有点吃紧——{concern_reason}。下一班能不能换一下，或者让我先歇一会儿？",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "narrator",
+              "text": "话里没有埋怨，只是把真实的累摊在了台面上。压力与心情不会因为一句安慰就凭空清零，只有班表真的留出空档或换上轻活，人才能缓过来。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "听完真实负荷记录，你的态度是？",
+              "choices": [
+                {
+                  "label": "谢谢你直接告诉我。下一班批你休息，工作我来另行重排。"
+                },
+                {
+                  "label": "重活先撤下来，我找有空的同伴接力，或改排一班轻松的课。"
+                },
+                {
+                  "label": "手头的进度先往后顺延一天，不急着赶，今晚早点吃饭歇着。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "本子上的折角轻轻压平。剧情不替你篡改班表，但真正落进班表里的那一格休息，会被她记很久。"
+            }
+          ]
+        },
+        {
+          "source_branch": "zero_warning_preventive",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "春末将近，亚子把近两周的全员工作记录摊开核对了一遍，拿着红笔悬在半空，半天没找到一处需要划警告线的名字。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "老师，我刚核对完这个月的负荷记录——竟然没有一个人被连排过两班重活，也没人因为缺饭累到提换班请求。……说实话，我原本都备好应急调班单了，一张也没用上。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……因为老师每次排班前都会看我们的脸色。能安心把活干完、晚上还有力气坐在一起说话，其实很难得。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "没有红线，反而是最值得记一笔的事。",
+              "choices": [
+                {
+                  "label": "以后就算工程多起来，谁觉得累了也随时可以直接说。"
+                },
+                {
+                  "label": "也多亏你每天盯着账本和重班提醒，我才没排乱。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "空白的应急调班单重新夹回册尾。不必等到有人累垮，才知道休息的分量。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST13_CLASS",
+      "title": "留一个下午",
+      "variants": [
+        {
+          "source_branch": "after_school_blank_afternoon",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "今天的下午班空着。我推开教室门，黑板槽里的粉笔只剩一小截，阳光把课桌拉出斜斜的长影。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "slot:pupil",
+              "text": "老师，今天可以先不看课表吗？",
+              "action": "react"
+            },
+            {
+              "speaker": "silence",
+              "stage_note": "窗帘轻轻鼓起又落回窗台，远处传来几声极轻的鸟鸣。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "teacher",
+              "text": "我们在最后一排坐下。",
+              "choices": [
+                {
+                  "label": "把课表合上。"
+                },
+                {
+                  "label": "把窗户打开一点。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "没有打卡，也没有结算数字。但走出教室门时，两个人的脚步都比进来时轻了半分。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_ST07",
+      "title": "田埂上的接力",
+      "variants": [
+        {
+          "source_branch": "machine_driver_handoff",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "拖拉机在田头稳稳停住，刚收割重播完的田垄笔直整齐，新入仓的麦袋立满谷场边。",
+              "sound": "reap"
+            },
+            {
+              "speaker": "narrator",
+              "text": "整片大田第一次在没有老师逐畦上手的情况下，由{lead_worker.name}独立跑完了整趟机耕。{watch_promise_note}"
+            },
+            {
+              "speaker": "slot:lead_worker",
+              "text": "这一班全数收工，一畦都没落下！",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "slot:freed_teammate",
+              "text": "多亏你接过这片田，今天空出来的半天，我总算把一直想做的小事完成了。",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "从今天起，班表可以按天重复，食堂也能照余粮自动备餐了。",
+              "choices": [
+                {
+                  "label": "有人把田守稳，才有人能真正去过自己的日子——这才是分工的意义。"
+                },
+                {
+                  "label": "你也具备当农机指导员的底子了，以后可以带第二位同学。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "引擎渐渐冷却，远处却飘来晚饭与轻音乐的声息。老师第一次觉得，就算自己暂时离开河谷一天，这座镇子也能自己呼吸。"
+            }
+          ]
+        },
+        {
+          "source_branch": "manual_pair_handoff",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "没有轰鸣的引擎，只有镰刀起落与种子入土的轻响。同一批四畦地在两个班次里，由同学们自己接力收完又播上了新种。",
+              "sound": "reap"
+            },
+            {
+              "speaker": "slot:lead_worker",
+              "text": "同一批四畦，我们靠接力自己收播完啦！",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "slot:freed_teammate",
+              "text": "因为你们把这四畦接过去了，今天空出来的功夫，我总算做成了自己的小事。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "手工分工同样打通了重复班表与自动留粮。",
+              "choices": [
+                {
+                  "label": "靠彼此默契接过田地，比机器更让人踏实。"
+                },
+                {
+                  "label": "从今天起，农务簿也能放心托付给你们共管了。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "泥土里埋下新一批麦粒。有人把工具挂回棚下，有人转身去翻自己的手账——小镇第一次靠自己的节奏转了起来。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_EV05B",
+      "title": "春末展台与空出的第四格",
+      "variants": [
+        {
+          "source_branch": "pick_exhibits_and_old_fourth_hook",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "离春十四日只剩两天，广场空地上支起了三格新木展架。搭花篱时，星野从广场角落的旧石柱背侧摸出了一排四个铁挂钩——前三个挂着季节牌，第四个钩子却空着，磨得锃亮。",
+              "sound": "carpentry"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "瞧这排旧挂钩，春夏秋三格下头刻着麦穗、小船和南瓜，第四个钩子底下却刻着一朵雪花加一只小小风灯。看来以前住在这里的人，真真切切把一整年四季都过齐过。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "那我们这次春耕展也要把最饱满的金穗麦、脆萝卜和青豆袋摆满三格！老师，爱丽丝挑出了全镇长得最齐整的三份样品！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "等一下——把头等品质的收成压在展台上撑场子是好看，可咱们夏初还要买新季种子、修通港便道和旧码头呢！要不全拿去布展，夏一日手头就得紧巴两天；要不省着点挑普通品上台，顺便把体力留给修路？",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……展品散场后并不是白丢掉，而且这是我们落脚山谷后头一回正经办春展。不过如果老师这几天确实更想先把港口路铺通，就算今年赶不上布展，存进去的展品也会原样退回仓里。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "面前是一排三格新展台，旁边摊着夏初修路与买种的预算单。",
+              "choices": [
+                {
+                  "label": "把咱们春天种得最好的三份拿出来摆满展台，让第一场春耕展漂漂亮亮开张。"
+                },
+                {
+                  "label": "展台选实在耐看的日常作物，把主力木石和活钱留稳给夏初港口路与夏种。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "木展架在春风里立得稳稳当当。石柱背后那只空着的冬季铁挂钩静静反着光，等着他们一路走到年底亲手挂上灯。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH03_EV06",
+      "title": "春末花篱与第一轮轮作",
+      "variants": [
+        {
+          "source_branch": "attended_spring_fair",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "春十四日傍晚，河湾摆起了春耕展的木架。不是盛大的会堂典礼，倒像一场把整季泥巴、豆种和麦穗摆在桌上的小聚。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "大家快看轮作展台！在同一块地上先种谷物再换青豆，泥土自己就能养回肥力——爱丽丝觉得这比游戏里的隐藏配方还神奇！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "第一个春天就这么平平安安过完咯。刚醒来那天，咱们连今晚有没有第二顿都发愁呢，现在都能摆出迎春花篱看展啦。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "不过明天就入夏了。夏天的番茄和玉米长得旺，雨也多——而且只要把东岸便道和旧码头修通，咱们就能真正出一次海，去看看河阶旧水线说的到底是什么。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "春风吹过展台，夏天的轮廓已经浮在海平线外。",
+              "choices": [
+                {
+                  "label": "春耕稳住了脚跟，夏天就准备修码头、去近海看看吧。"
+                },
+                {
+                  "label": "夏天的事明天再排，今晚先把第一季的展看完。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "春十四日的灯笼一盏盏映进河水。第一季收尾了，而海那头真正的回声，将在夏天第一次响起。"
+            }
+          ]
+        },
+        {
+          "source_branch": "missed_spring_fair_summer_dawn",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "一夜之间，河谷树冠转成浓绿。虽然错过了春十四日的春耕展布展，地里没收完的春作依然稳稳长着，筹备处也把寄放的展品原样送回了仓里。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "错过了春耕展也别放在心上嘛，图纸明年春天还能补回来。咱们安安稳稳走完第一个春天，本身就已经很了不起咯。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "进入夏季后，玉米、蓝莓和架黄瓜都开放了。接下来只要把东岸便道和旧码头修好，我们就能组织第一次近海出航。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "夏风第一次吹进河湾。",
+              "choices": [
+                {
+                  "label": "今年夏天把码头修通，去海对岸看看。"
+                },
+                {
+                  "label": "来年春天再一起补办一场漂亮的春耕展。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "盛夏阳光落满河面，星穗镇迎来了向外海迈步的季节。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH04_EV01",
+      "title": "木栈延伸向潮水",
+      "variants": [
+        {
+          "source_branch": "pier_ready_for_first_voyage",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "最后一块防滑木板钉牢在旧码头栈桥上，小船顺着轻潮轻轻叩击系缆桩。",
+              "sound": "homeward"
+            },
+            {
+              "speaker": "narrator",
+              "text": "修好的旧码头伸进咸湿的海风里。近海三处岛影隔着浅雾隐约可见，引航浮标一明一灭，不需要个人领航证也能试走第一趟。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "小船下水成功！河湾以外的“群岛海域”终于不再是灰色迷雾啦！老师，咱们带一位同伴上午八点开船，十点就能靠上第一座岛！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "先泼半瓢冷水——出航不是把家里扔下不管。老师和同行人离岸以后，整整一天不能隔海浇水，也不能隔海献祭。留守组的班表、两份往返口粮和家里的晚饭，必须开船前就落定。"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……不过正因为之前大家已经学会自己接力收播，现在才真的走得出这片河谷。{second_driver_note}谁去船上、谁守家里，都由老师定。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "而且呀，要是哪位同学实在想先留在家把花庭小屋和菜园弄踏实，晚几天再出海也没关系——海就在这儿，不会跑的。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着随潮晃动的船头，第一次要离开河湾一整天。",
+              "choices": [
+                {
+                  "label": "把留守班表和晚饭先排稳，明天一早我们就出海看看第一座岛。"
+                },
+                {
+                  "label": "先不急着立刻拔锚，把本岛的夏作、住处或便道顺手理妥再开船。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "潮水在木桩下轻拍了两下。河湾与大海之间，终于架起了第一段走得出去的木板。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH04_EV01B",
+      "title": "便当盒、缆绳结与留守托付",
+      "variants": [
+        {
+          "source_branch": "pre_voyage_handoff_friction",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "栈桥边整齐码着两份用油纸包紧的原粮口粮与一壶淡水。刚要解开缆绳，亚子却往留守同伴手里塞了厚厚三页《离岸应急细则》，密密麻麻列了十四条。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "老师和同行的人一整天不在本岛，万一下午突然变天、喷头堵了一格、或者粮仓差一捆麦怎么办？照这十四条逐行打勾，哪怕遇到突发状况也能零差错！",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "哎哟书记官，留守的人光读完这十四条都该吃午饭咯。在家守摊其实就三条：地别干着、晚饭按时熟、下雨或累了就停手别硬撑——剩下随机应变嘛，咱们又不是头一天过日子。",
+              "action": "greet",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……亚子是怕第一回离岸家里出岔子让老师担心。但星野说得也有道理：留守不是替人照搬纸条，是真的把家里交给我们自己拿主意。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "海风拍打着船帮，手里一边是亚子的十四条细则，一边是星野折成的三行纸条。",
+              "choices": [
+                {
+                  "label": "就按三条底线走——保水、保饭、不硬撑，其他事全权交给留守的人自己判断。"
+                },
+                {
+                  "label": "挑最关键的五条贴在食堂门口，既给留守托个底，也不把大家绑死在条文里。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "绳结收进船舱，两张字条各自归位。离开岸边以前，大家先学会了把彼此的信任系紧。",
+              "sound": "homeward"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH04_ST08",
+      "title": "潮声里的留守日报",
+      "variants": [
+        {
+          "source_branch": "normal_harvest",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚，树梢和屋顶重新从潮雾里露出来。风里有了河湾的味道。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "离家一天，惦记的还是那片田。",
+              "action": "react"
+            },
+            {
+              "speaker": "report",
+              "text": "{home_report_text}",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "letter",
+              "text": "明天的事等你们回来一起定。\n—— {keeper.name}"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "真好，家里自己也稳稳过完了一天。",
+              "action": "greet"
+            },
+            {
+              "speaker": "teacher",
+              "text": "船头轻轻擦过岸边浮木。",
+              "choices": [
+                {
+                  "label": "靠岸后，记得当面谢谢今天守家的人。"
+                },
+                {
+                  "label": "这也多亏今天有你在船上，我们才能放心走出来。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source_branch": "empty_cargo_first_voyage",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "暮色降下，小船轻飘飘地驶回主岛河口。这趟首航没有装满特产，舱板空阔，只押着一本画满岸线草图的航行簿。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "这趟虽然没带回特产，但总算把第一条海路走通了。",
+              "action": "react"
+            },
+            {
+              "speaker": "report",
+              "text": "{home_report_text}",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "teacher",
+              "text": "小船轻轻靠稳码头。",
+              "choices": [
+                {
+                  "label": "第一次出海本来就是探路，人平平安安回来、家里也没乱，就很好了。"
+                },
+                {
+                  "label": "认清路了，下一趟记得把采集和岸上修复一起安排上。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source_branch": "blocked",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚，河湾的灯影重新浮出海面。船刚靠近引航浮标，留守日报就送上了船头。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "report",
+              "text": "{home_report_text}",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "letter",
+              "text": "问题已经记在表上了，明天回来一起解开。\n—— {keeper.name}"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "能如实把卡住的地方写明白，没有硬撑，已经做得很好了。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "主岛的灯光在眼前越来越近。",
+              "choices": [
+                {
+                  "label": "回去先看一眼田况，明天再调班。"
+                },
+                {
+                  "label": "能把问题留住不硬撑，已经做得很好了。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source_branch": "no_shifts",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "傍晚归航，河湾亮着安稳的窗灯。翻开留守日报，上面只有简简单单两行字。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "report",
+              "text": "{home_report_text}",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "letter",
+              "text": "家里今天好好歇了一整天。\n—— {keeper.name}"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "听上去真让人安心呢。",
+              "action": "greet"
+            },
+            {
+              "speaker": "teacher",
+              "text": "暖灯映着河口，返航靠岸。",
+              "choices": [
+                {
+                  "label": "大家歇好了就行，明天一起开工。"
+                },
+                {
+                  "label": "以后每次大出航，都可以把家里排轻松一点。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH05_EV01B",
+      "title": "麦粉袋、晚班风轮与三晚试住",
+      "variants": [
+        {
+          "source_branch": "mill_curfew_vs_green_buffer",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "正式建镇前最后两晚，磨坊石磨还连轴转着赶一批做远航便当的面粉。天擦黑，风轮咯吱咯吱的声响顺着河风一路飘到了花庭小屋窗根下。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……刚在屋里把书翻开两页，窗框就在跟着磨盘微微发震。如果连着三晚都要把全员的晚间安歇稳住，晚上八点以后是不是该给石磨拉上闸？",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "可是白天大家都要下地和跑建筑，磨坊八点一停闸，明天餐会和航行便当的面粉就得少出两袋！要不然咱们多挪两排松树和花丛挡在工坊与小屋中间当隔音林带？",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "嘿，一个要安静睡稳，一个要面粉不断顿，两边都占理嘛。老师，你打算给磨坊定下傍晚停闸规矩、把磨面挪去早班，还是花点木石树苗在中间添一排厚实树篱？"
+            },
+            {
+              "speaker": "teacher",
+              "text": "听着风里隐约的木轮声与远处亮起的餐桌暖灯。",
+              "choices": [
+                {
+                  "label": "定下夜静规矩：傍晚七点半工坊一律落闸，磨面全放到上午，晚上还给大家清静。"
+                },
+                {
+                  "label": "明早就在磨坊和小屋之间补种一排高杉和花篱，既不耽误面粉，也把震动风声挡下来。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "面包袋系紧口，晚饭热气腾腾端上桌。三晚安居不只是账页上的勾选，而是让每个人夜里真正合得上眼。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH05_ST14",
+      "title": "长桌会议",
+      "variants": [
+        {
+          "source_branch": "strike_conflict_and_negotiate",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "【第一段·冲突】锄头、木斧与账本安安静静地排在长桌一侧。没人摔门，也没人闹脾气，但今天所有人都没有站到田埂上。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "narrator",
+              "text": "长桌前坐着提出停工的同学：{strike_people_names}。联名便笺上只列了最近三天实实在在发生过的事：{strike_concerns_text}"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "老师，先把话说清楚——我们不是故意和您作对，也没动地里一棵苗。只是这几天连着顶下来，{strike_concerns_text}，再勉强开工，迟早会把大家全拖垮。",
+              "stage_note": "第二段·倾听",
+              "action": "react"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我知道最近工程赶，大家都想早点把镇子修好。可如果靠透支同伴来换进度，就算会堂盖起来了，坐进去的人也笑不出来。"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "所以大伙凑在一起商量了最低底线：不用老师罚自己，也不用急着发什么额外奖励——只要给累过头的几个人留出整整两班真正的休息，保证恢复期间有饭吃，复工头两班别立刻再塞重活。受影响的几张委托单也都已经顺延了，自动喷头也还照常浇水呢。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "长桌对面，大家都安静地等着你的回应。",
+              "stage_note": "第三段·实际调整",
+              "choices": [
+                {
+                  "label": "是我排得太紧了。就按你们的底线办——留足两班休整、保住供餐，复工先接轻活。"
+                },
+                {
+                  "label": "把这几天的重活和缺餐根源一起查清。先落实两班休整，这期间地里和灶台我亲自照看。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "方案签在长桌那页纸上。压力不会因为说开就凭空消失——接下来两班，长桌旁留给热茶、热饭与真正的喘息。"
+            }
+          ]
+        },
+        {
+          "source_branch": "strike_recovered_revisit",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "整整两班休整加上热饭夜休过后，清晨的恢复检查全部亮起绿灯。长桌上的工具重新被人一件件拿回手里。",
+              "stage_note": "第四段·复工回访",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "早安老师！这两班睡透了，骨头也不僵咯。头两班复工观察咱们只接轻活和普通班，先把步子找回来。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "那次停工记录我没撕掉，就夹在班表夹层里——不是为了翻旧账，是提醒我们每个人，以后看见黄灯就早点开口，别再憋到全员放下工具。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "全员恢复正常状态！而且经历了长桌会议之后，感觉大家说话反而比以前更敢讲真话了呢！",
+              "action": "cheer"
+            },
+            {
+              "speaker": "teacher",
+              "text": "欢迎回来。",
+              "choices": [
+                {
+                  "label": "辛苦了，以后发现排得紧，不用等长桌，随时叫停我。"
+                },
+                {
+                  "label": "那张记录留得好，咱们一起照着它把后面的工程排得更从容。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "清晨的河湾重新热闹起来。经历过一次真诚的停步之后，这群人走得比以前更齐了。"
+            }
+          ]
+        },
+        {
+          "source_branch": "preventive_long_table_no_strike",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "建设值过半，镇里的摊子越铺越大，却至今没发生过一次集体停工。傍晚收工后，亚子照例拉着大家在长桌边坐成一圈，泡了一壶不过浓的红茶。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "在后面给星穗会堂攒四班施工之前，我想先开一次「预防性长桌会」。到今天为止大家没谁被累垮过，可人手和工程一多，光靠老师一个人凭直觉盯脸色是不够的。"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "大叔举双手赞成！趁着大伙现在精神都好、谁也没委屈的时候，先把规矩定下来——重活绝不连排、谁累了直接举手换班、晚饭永远排在工程前面，这比等累倒了再补救舒服多了嘛。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我也有一条想添进去。别只盯着别人累不累——如果有一天老师自己忙过头了，我们也要有资格把老师的账本收起来。",
+              "action": "react"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "全票通过！这就是星穗镇的《零过劳协定》——不用谁先掉血，就能解锁的隐藏好结局前置！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "红茶冒着暖气，桌上摊着四个人刚拟好的三条底线。",
+              "choices": [
+                {
+                  "label": "我签字。包括日奈添的那条——我要是忙昏了头，你们尽管拦我。"
+                },
+                {
+                  "label": "能想到在出事之前先坐下来定规矩，你们真的长大了很多。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "没有冲突，也没有眼泪。四杯温茶轻轻碰在一起，把体谅写成了这座小镇的常年习惯。"
+            }
+          ]
+        },
+        {
+          "source_branch": "v022_sick_leave_conditional",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "清晨醒来，{sick_student.name}因为连续几晚没睡安稳（{sleep_cause_text}），终于低烧躺在了屋里。她今天的重活与外勤已自动撤下。",
+              "stage_note": "v0.22 条件稿（尚未实装于 v0.21，需接入睡眠与病休系统后启用）",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "slot:sick_student",
+              "text": "……抱歉老师，本来今天排好了班，偏偏昨晚翻来覆去没合眼，早上起来头沉得厉害……",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "道什么歉呀，连着睡不好谁的身子都扛不住。先喝口温水躺着——老师，回头咱们看看是不是该把吵的工坊挪远点，或者添一座保健室、星穗汤屋，冬天也记得把暖灯点齐。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "把温水放到床边。",
+              "stage_note": "生病绝不作为通关门槛，静养即可自然康复。",
+              "choices": [
+                {
+                  "label": "班次不用你操心，安心静养到退烧，这几天我来调整周边噪音和暖灯。"
+                },
+                {
+                  "label": "镇子大了，确实该把保健室和星穗汤屋排进建设计划了。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "窗帘拉合了一半。让人少生病、生了病也能安心躺下，才是把营地真正建成家园的标志。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH05_EV02B",
+      "title": "空出来的两班田埂",
+      "variants": [
+        {
+          "source_branch": "hands_on_cover_after_strike",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "按照长桌签字的休整办法，原本排满人的两班空了出来。这回你没急着拉谁去补窟窿，自己拎着水桶顺着北原走了一趟，回来又帮着生火把晚饭锅架稳。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "呀，老师袖口都溅湿啦？……其实那两班歇透以后，大伙儿复工干的活反倒比硬扛那三天还利索。您亲自走这一趟田埂，是不是也摸出哪几畦最费腿脚了？",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "我把这两天您自己顶班时划掉的几处冗长搬运都重新画了路线。以前总怕少干一班进度会塌，真停下来歇两天一看——麦子没死，镇子也没散。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "放下水桶，掌心还沾着泥土与灶灰。",
+              "choices": [
+                {
+                  "label": "以后每遇大工程，先在班表里硬留出一班弹性空档，再排重活。"
+                },
+                {
+                  "label": "日常提水添柴这些零活，往后我也固定分担一份，别全压在你们四个肩上。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "夕阳斜照在湿润的新垄上。亲手走过这两班空档后，长桌那页字才真正从纸面落进了泥土里。"
+            }
+          ]
+        },
+        {
+          "source_branch": "first_on_time_clock_out_no_strike",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "签完预防协定的头一个傍晚，刚到六点，亚子便按新规敲了敲田头铜铃。大家第一次齐刷刷在天黑前放下工具，谁也没留下来“顺手再多干半小时”。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……六点整就收工，连水渠阀门都提前查完了。突然多出来整整两个钟头，手空着反倒有点不习惯。",
+              "action": "react",
+              "emote": "question"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "这不正是练习怎么享受空闲时间的好机会嘛！日奈前辈去听歌，星野前辈去桥头看鱼，亚子前辈泡那壶十分钟红茶——谁都不许偷偷加班！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "teacher",
+              "text": "黄昏还亮得很，四个人头一次一起站在田埂边无事可忙。",
+              "choices": [
+                {
+                  "label": "走，趁天还亮，咱们沿着河堤慢悠悠晃一圈再回去吃晚饭。"
+                },
+                {
+                  "label": "这两小时归你们各自支配，晚饭铃响之前，我绝不拿班表来找任何人。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "晚霞铺满河湾。把喘息当成正经日程的小镇，离正式建镇只差最后一步。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH06_EV01",
+      "title": "梁木上的名字",
+      "variants": [
+        {
+          "source_branch": "hall_preparation",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "河谷树冠转成暖金色。食堂、引水井、温室、磨坊与红瓦谷仓相继落稳，建设值站上了七十二——原本只搭着两顶帆布帐篷的营地，终于能立起一座真正的星穗会堂。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "两千四百点、十六份木料、十二份石料、四个施工人班，再加全镇幸福度达到七十五与一项公共委托。……说实话，第一天连凑三十点都捏把汗，现在竟然真敢看这张图纸了。"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "等会堂落成，屋顶下就能摆开一张大大的立体海图桌，还能腾出真正的教室开八门公开课！咱们把所有零碎的拓片和矿洞记录铺到一张大桌上，一定能看出全貌！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我想在靠窗那面墙边留一块安静的角落。不用很大，只要能放下一张琴凳、几把椅子，让忙完一天的人坐下来缓一缓就好。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "那大叔预定最靠近壁炉的一截长凳咯。……不过四班施工可不轻，咱们按长桌定好的规矩，分几天慢慢搭，别把谁累着。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "星穗会堂的图纸摊在眼前。",
+              "choices": [
+                {
+                  "label": "落成那天，咱们就在大家自己铺的广场上敲响第一声会堂钟。"
+                },
+                {
+                  "label": "点满幸福、备齐木石，四个施工班错开排，稳稳当当盖起来。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "秋风掠过最初那两顶已经晒褪了色的帐篷。从临时落脚到建起会堂，这一步足足走了三个季节。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH06_EV01B",
+      "title": "四班合木与一道微弯的梁",
+      "variants": [
+        {
+          "source_branch": "warped_beam_decision",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "星穗会堂起架刚过半，四根挑檐长木里头最粗的一根，因为受了夏末几天回潮，平放在地上一量竟微微翘了半指弯。",
+              "sound": "carpentry"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "不行！承重主梁差半指都不安全，我建议立刻撤下来重伐一根新木——哪怕会堂工期顺延一整班，也绝不能凑合上梁！",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "稳住稳住，书记官别急着再派人扛重斧进林子嘛。你看这根木头其实木心结实得很——咱们把直的那根调去做承重主梁，这根带一点天然弧度的刨平了改做大门廊檐拱梁，刚好挡雨又不用多加一班重活，岂不是两全其美？",
+              "action": "greet"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……我量过承重受力。调去门廊檐口完全安全，而且确实能省下一次重体力伐木。但如果要按最严的标准换新梁、延后半天完工，大家这会儿精力也撑得住。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "手掌顺着松木细腻温热的木纹滑过那道浅弯。",
+              "choices": [
+                {
+                  "label": "按星野的巧法子：直木上正梁，这根带弧度的刨成门廊拱檐，绝不让大家白白加扛一趟重木。"
+                },
+                {
+                  "label": "按亚子的严标准：工期放宽半天换一根笔直新梁，旧木锯成会堂里的长椅和书架。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "木刨沙沙滑过梁面，淡黄木花落了一地。没有争吵出输赢，却把每个人的较真与体谅都卯进了会堂的骨架里。",
+              "sound": "carpentry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CH06_ST10",
+      "title": "星穗丰收祭",
+      "variants": [
+        {
+          "source_branch": "festival_full_voyage_and_driver",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "最后一面彩旗挂上星穗会堂屋檐，清亮的钟声回荡过整片河谷；河面把玩家亲手铺设的广场灯色一直带往下游。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "narrator",
+              "text": "这不同于四季例行的河湾小展，而是星穗镇只属于自己的第一届建镇丰收祭。廊下木框里并排挂着三样纪念：最初在{first_lot_name}翻出的第一锹土记录、签着{first_driver_name}名字的首张农机驾照复印件，还有从{first_island_name}带回来的第一张海图。"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "第一天的空格，我总算知道要填什么了。从当年连两顿口粮都发愁的冷锅，到今天整整一百点建设值、每个人都有饭吃有处歇——这笔账，我一辈子都不会弄丢。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师，这是大家一起存下来的进度！刚才数了一下，长桌上摆的菜全都是咱们在河湾、北原、还有温室里一茬茬轮作种出来的！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……刚来那天，我一直以为这里只是暂避风雨的一站。{st01_choice_echo}现在听见会堂的钟声，才真切觉得——我们已经在陌生世界里，立起了自己的门牌。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "嗯……那就慢慢吃吧。钟已经敲响，海图室和公开课教室的灯也都点起来咯。等这顿庆功饭吃舒坦了，咱们再决定下一季要往哪片海、哪块地继续走。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "钟声余音渐落，长桌旁的每个人都望向你，等一句给下一季的目标。",
+              "choices": [
+                {
+                  "label": "下一季，把地契送到外岛，在海对岸也立起我们的「第二个家」。"
+                },
+                {
+                  "label": "下一季，把公开课和北原六站办起来，让这个冬天谁也不受冷。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "笑声在会堂前散开。就在钟声余波触及镇心祭坛的那一瞬，远方的蓝绿晶体极轻地亮了一拍——像是对这座新落成会堂的正式应答。"
+            }
+          ]
+        },
+        {
+          "source_branch": "festival_no_voyage_home_island",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "彩旗升起在星穗会堂屋顶。广场上灯火明亮，廊下挂着河湾与北原各季轮作的麦穗标本。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "narrator",
+              "text": "还没急着扬帆远行，但靠着一畦一畦亲手经营出来的河湾与{first_lot_name}，这座星穗会堂同样稳稳落成。墙上的海图框暂时留着一格空白，安静等着未来的某一天。"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "第一天的空格，我总算知道要填什么了。哪怕一条船都还没开出去，光靠我们把本岛的田、水、屋子和饭桌守圆，星穗镇就已经立起来了。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师，这是大家在本岛一步一个脚印存下来的进度！墙上空着的那格海图相框也没关系——等哪天咱们想看海了，随时再补上去！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "大叔最喜欢这种不赶着折腾的节奏咯。来，先慢慢吃，热汤和刚出炉的面包管够。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "会堂的第一声钟敲响在自己亲手修出的河湾上。",
+              "choices": [
+                {
+                  "label": "接下来把冬天和公开课安排稳，再顺着矿道与北原六站慢慢查清来路。"
+                },
+                {
+                  "label": "家里稳住了，下一季倒真可以修好码头，把那格空白海图框填上。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "钟声漫过金秋河面，镇心祭坛随之发出一声悠长共鸣，回应着这片土地上实实在在的烟火气。"
+            }
+          ]
+        },
+        {
+          "source_branch": "festival_manual_no_license",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "彩旗在秋风中轻晃，会堂廊下挂着海图，以及两把绑着红绳的手工旧镰刀与种子袋。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "narrator",
+              "text": "这里没有农机驾驶证的复印件，廊下挂着的，是大家一路接力走过{first_lot_name}的手工记工簿，和从{first_island_name}带回来的第一张海图。"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "真让人服气——连一台拖拉机都没买，全靠大家互相接力、错峰排班，硬是把整座星穗会堂一砖一瓦盖起来了。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "没靠一台铁家伙、全靠双手种出来的丰收祭！老师，这一页记进镇志里，简直闪闪发光！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "慢慢种出来的麦子，熬起汤来也格外香嘛。来，举杯，敬咱们这双跑遍河湾和海边的手。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "手掌上磨出的薄茧，换来了今晚整座会堂的暖灯。",
+              "choices": [
+                {
+                  "label": "按我们最舒服的节奏继续过下去，慢一点也走得远。"
+                },
+                {
+                  "label": "下一季去海图室把外岛连起来，看看海对岸还有什么秘密。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "会堂的钟声悠悠远去。星穗镇用自己的步调，完成了第一场真正属于大家的庆典。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

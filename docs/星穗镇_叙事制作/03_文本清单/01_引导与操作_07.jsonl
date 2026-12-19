@@ -1,0 +1,110 @@
+{"id":"01-774963e578d5","old":"清空预留后，所有库存都可自由使用。","at":"scripts/settlement/ui/OfferingSheet.gd:114.1","n":1}
+{"id":"01-a53247b29443","old":"不再预留，现有收成可以用于献祭或加工。","at":"scripts/settlement/ui/OfferingSheet.gd:114.2","n":1}
+{"id":"01-4de7697e4504","old":"预留不会额外占用仓容。可以随时回来调整数量。","at":"scripts/settlement/ui/OfferingSheet.gd:115.1","n":1}
+{"id":"01-2a5949ea8f71","old":"确认预留　%d 份","at":"scripts/settlement/ui/OfferingSheet.gd:116.1","n":1,"params":["%d"]}
+{"id":"01-65e2f521cbfe","old":"先献特优","at":"scripts/settlement/ui/OfferingSheet.gd:118.1","n":1}
+{"id":"01-42be802efaf5","old":"先献普通","at":"scripts/settlement/ui/OfferingSheet.gd:118.2","n":1}
+{"id":"01-26d19fdc4461","old":"小镇点数　+%d","at":"scripts/settlement/ui/OfferingSheet.gd:122.1","n":1,"params":["%d"]}
+{"id":"01-67c3c7ec0f07","old":"仓内还剩 %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:123.1","n":1,"params":["%d"]}
+{"id":"01-b9575b689d71","old":"今晚的普通餐还缺 %d 份同种粮食。请在 22 点前补齐。","at":"scripts/settlement/ui/OfferingSheet.gd:125.1","n":1,"params":["%d"]}
+{"id":"01-3f54377a5d40","old":"晚饭有着落。还可以用 %d 份%s备好普通餐。","at":"scripts/settlement/ui/OfferingSheet.gd:126.1","n":1,"params":["%d","%s"]}
+{"id":"01-77e53b73cc28","old":"献祭后将有 %d 点。","at":"scripts/settlement/ui/OfferingSheet.gd:127.1","n":1,"params":["%d"]}
+{"id":"01-0c9bad658f72","old":"确认献祭　+%d 点","at":"scripts/settlement/ui/OfferingSheet.gd:133.1","n":1,"params":["%d"]}
+{"id":"01-3e19ea8dad67","old":"营造选址","at":"scripts/settlement/ui/Planning.gd:123.1","n":1}
+{"id":"01-401f49ea0903","old":"搬迁设施","at":"scripts/settlement/ui/Planning.gd:123.3","n":1}
+{"id":"01-277abd46d007","old":"规划地块","at":"scripts/settlement/ui/Planning.gd:123.5","n":1}
+{"id":"01-c7b89368acd6","old":"地质   G","at":"scripts/settlement/ui/Planning.gd:127.1","n":1}
+{"id":"01-85d812143465","old":"夜景   N","at":"scripts/settlement/ui/Planning.gd:128.1","n":2}
+{"id":"01-2723dffc7329","old":"还原","at":"scripts/settlement/ui/Planning.gd:129.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-48635e8faad0","old":"取消","at":"scripts/settlement/ui/Planning.gd:130.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-b6d7a3810231","old":"现场勘测","at":"scripts/settlement/ui/Planning.gd:148.1","n":1}
+{"id":"01-07f881ee2d7f","old":"换区","at":"scripts/settlement/ui/Planning.gd:149.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-f810a7e3aed2","old":"取用旧框","at":"scripts/settlement/ui/Planning.gd:156.1","n":1}
+{"id":"01-fc08dbc4d729","old":"随建订土","at":"scripts/settlement/ui/Planning.gd:157.1","n":1}
+{"id":"01-0c09572fe74c","old":"安排地基加固","at":"scripts/settlement/ui/Planning.gd:161.1","n":1}
+{"id":"01-06ec05993e0e","old":"预览互换","at":"scripts/settlement/ui/Planning.gd:168.1","n":1}
+{"id":"01-772066d6f4c7","old":"浅绿可用，金色留给入口。\n红色禁建，条纹地格可加固。","at":"scripts/settlement/ui/Planning.gd:170.1","n":1}
+{"id":"01-e4077119824c","old":"跟随鼠标","at":"scripts/settlement/ui/Planning.gd:180.1","n":2}
+{"id":"01-9301c02c6ce9","old":"旋转   R","at":"scripts/settlement/ui/Planning.gd:181.1","n":1}
+{"id":"01-a9fd0136e7b7","old":"切换为预制田框","at":"scripts/settlement/ui/Planning.gd:201.1","n":2}
+{"id":"01-96ed6b22e6c2","old":"成排铺田框","at":"scripts/settlement/ui/Planning.gd:202.1","n":2}
+{"id":"01-88d166a00d88","old":"保留预制田框外观，逐畦填土。可以拖出多行多列。","at":"scripts/settlement/ui/Planning.gd:203.1","n":1}
+{"id":"01-89d997c92262","old":"按地面配框 M","at":"scripts/settlement/ui/Planning.gd:205.1","n":2}
+{"id":"01-308a3ce4ebc6","old":"全田框","at":"scripts/settlement/ui/Planning.gd:206.1","n":2}
+{"id":"01-29af8fe6f6f3","old":"每畦单独勘测。整畦为天然土时免填土，其他合格地面用预制田框。","at":"scripts/settlement/ui/Planning.gd:207.1","n":1}
+{"id":"01-46accf853d62","old":"即使是天然土也放置预制田框，每畦单独计费。","at":"scripts/settlement/ui/Planning.gd:208.1","n":1}
+{"id":"01-6f1171006fa3","old":"拖拽圈地　V","at":"scripts/settlement/ui/Planning.gd:212.1","n":2}
+{"id":"01-a5e2ffa246b3","old":"从一个角拖到另一个角。也可按住 Shift 直接拉框。松开只预览。","at":"scripts/settlement/ui/Planning.gd:213.1","n":1}
+{"id":"01-0e3f17b1bbd7","old":"喷头范围　H","at":"scripts/settlement/ui/Planning.gd:221.1","n":2}
+{"id":"01-2d3dd6fdffdc","old":"假定可以在田角装好基础喷头，查看能完整覆盖哪些新田畦","at":"scripts/settlement/ui/Planning.gd:222.1","n":1}
+{"id":"01-2fc109eafb0a","old":"找另一处空地","at":"scripts/settlement/ui/Planning.gd:225.1","n":1}
+{"id":"01-d870a5f4ab31","old":"收起喷头范围　H","at":"scripts/settlement/ui/Planning.gd:235.1","n":1}
+{"id":"01-8268c87931d7","old":"先找一块地基合格、通行无碍的空地。","at":"scripts/settlement/ui/Planning.gd:243.1","n":1}
+{"id":"01-a9134ae32a74","old":"可达 %d / %d 畦","at":"scripts/settlement/ui/Planning.gd:245.1","n":1,"params":["%d","%d"]}
+{"id":"01-be52c7c93913","old":"，%d 处接口受阻。","at":"scripts/settlement/ui/Planning.gd:246.1","n":1,"params":["%d"]}
+{"id":"01-8e726567ac1f","old":"，整片可浇。","at":"scripts/settlement/ui/Planning.gd:247.1","n":1}
+{"id":"01-5042fefbd93a","old":"，橙色在范围外。","at":"scripts/settlement/ui/Planning.gd:248.1","n":1}
+{"id":"01-4736d3977418","old":"需接水和装喷头，实际出水受配额限制。","at":"scripts/settlement/ui/Planning.gd:249.1","n":1}
+{"id":"01-cc52f5bfb60f","old":"这片区域没有其他合适的空地。试试旋转、缩小大田或换区。","at":"scripts/settlement/ui/Planning.gd:318.1","n":1}
+{"id":"01-65f553df7a43","old":"已选旧框 %d 个　·　取消","at":"scripts/settlement/ui/Planning.gd:354.1","n":1,"params":["%d"]}
+{"id":"01-dbda16eddba9","old":"取用旧框　·　收纳中 %d 个","at":"scripts/settlement/ui/Planning.gd:354.2","n":1,"params":["%d"]}
+{"id":"01-6a070c8a7c54","old":"每个收纳的预制田框可少用 %d 份泥土，放回时只保留同田区的种植步骤。","at":"scripts/settlement/ui/Planning.gd:355.1","n":1,"params":["%d"]}
+{"id":"01-e994d93c1a2e","old":"补购 %d 袋　·　%d 点　取消","at":"scripts/settlement/ui/Planning.gd:359.1","n":1,"params":["%d","%d"]}
+{"id":"01-55ba9a192d0a","old":"补购泥土 %d 袋　·　%d 点","at":"scripts/settlement/ui/Planning.gd:360.1","n":1,"params":["%d","%d"]}
+{"id":"01-5537e0874823","old":"按 %d 点一袋补齐，每袋 %d 份。确认建造时才支付，撤销预览不扣点数。","at":"scripts/settlement/ui/Planning.gd:361.1","n":1,"params":["%d","%d"]}
+{"id":"01-44d943d50b6b","old":"泥地大田","at":"scripts/settlement/ui/Planning.gd:402.1","n":1}
+{"id":"01-842840748c15","old":"预制田框","at":"scripts/settlement/ui/Planning.gd:402.2","n":1}
+{"id":"01-e8f8682742a2","old":"按地面配框","at":"scripts/settlement/ui/Planning.gd:403.1","n":1}
+{"id":"01-054862bc431d","old":"切换为泥地大田","at":"scripts/settlement/ui/Planning.gd:407.2","n":1}
+{"id":"01-4b6418cceada","old":"只铺单畦田框","at":"scripts/settlement/ui/Planning.gd:408.1","n":1}
+{"id":"01-6e1dc83f7ebe","old":"保留当前选址的中心和朝向","at":"scripts/settlement/ui/Planning.gd:409.1","n":1}
+{"id":"01-8cc5644d43d3","old":"恢复泥地 M","at":"scripts/settlement/ui/Planning.gd:413.1","n":1}
+{"id":"01-b606d043e612","old":"改泥地","at":"scripts/settlement/ui/Planning.gd:414.1","n":1}
+{"id":"01-f29179e5652d","old":"取消拉框　V","at":"scripts/settlement/ui/Planning.gd:422.1","n":2}
+{"id":"01-21b3e540e097","old":"正在圈地","at":"scripts/settlement/ui/Planning.gd:424.1","n":1}
+{"id":"01-22927696ec7d","old":"列","at":"scripts/settlement/ui/Planning.gd:427.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-83d530574382","old":"行","at":"scripts/settlement/ui/Planning.gd:427.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-ee154b1d4078","old":"木料 ×%d　·　现有 %d","at":"scripts/settlement/ui/Planning.gd:432.2","n":1,"params":["%d","%d"]}
+{"id":"01-fd01b7157ed6","old":"泥土 ×%d　·　现有 %d","at":"scripts/settlement/ui/Planning.gd:433.2","n":2,"params":["%d","%d"]}
+{"id":"01-91807fd64254","old":"补土 %d 点　·　现有 %d 点","at":"scripts/settlement/ui/Planning.gd:434.2","n":1,"params":["%d","%d"]}
+{"id":"01-7aadf77d4e2c","old":"旧框放回　·　免填土","at":"scripts/settlement/ui/Planning.gd:435.1","n":1}
+{"id":"01-8062aee93d7f","old":"%d 畦　·　%d × %d 格　·　%.1f ㎡","at":"scripts/settlement/ui/Planning.gd:437.1","n":1,"params":["%d","%d","%d","%.1f"]}
+{"id":"01-9ba5ef16a934","old":"\n%s　·　合格 %d / %d 格","at":"scripts/settlement/ui/Planning.gd:440.1","n":1,"params":["%s","%d","%d"]}
+{"id":"01-fab3bf8df071","old":"天然泥地免填土。自动沿外缘布置木栅栏和可开合的田门。","at":"scripts/settlement/ui/Planning.gd:441.1","n":1}
+{"id":"01-386d1a951662","old":"泥地 %d 畦　·　预制 %d 畦\n每畦单独检查，碰到铺装就配框。","at":"scripts/settlement/ui/Planning.gd:443.1","n":1,"params":["%d","%d"]}
+{"id":"01-5b835be7be00","old":"整片铺预制田框。每畦填 %d 份泥土，原有铺装保留。","at":"scripts/settlement/ui/Planning.gd:445.1","n":1,"params":["%d"]}
+{"id":"01-9b603fafb52d","old":"有 %d 畦需填土。按 M 只给这些畦配框，其他畦保持泥地。","at":"scripts/settlement/ui/Planning.gd:447.1","n":1,"params":["%d"]}
+{"id":"01-3cf3d14e13f5","old":"石板、岩基和加固地面都可填土。保留原来的铺装。","at":"scripts/settlement/ui/Planning.gd:450.1","n":1}
+{"id":"01-32c24cf68515","old":"露地搬迁　·　免填土","at":"scripts/settlement/ui/Planning.gd:452.1","n":1}
+{"id":"01-3fe65ac9ceee","old":"移到铺装上需要额外填 %d 份泥土。","at":"scripts/settlement/ui/Planning.gd:453.1","n":1,"params":["%d"]}
+{"id":"01-dcc2abe06e10","old":"原框搬迁　·　不用重复填土","at":"scripts/settlement/ui/Planning.gd:455.1","n":1}
+{"id":"01-765ce0a802bf","old":"G 查看地质　·　绿地可圈田，橙色需田框，红色禁建。","at":"scripts/settlement/ui/Planning.gd:456.1","n":1}
+{"id":"01-5dc1ec0745d0","old":"会占用","at":"scripts/settlement/ui/Planning.gd:459.2","n":1}
+{"id":"01-d8f439529236","old":"的推荐位置。将来可另选址或先移开田畦。","at":"scripts/settlement/ui/Planning.gd:459.3","n":1}
+{"id":"01-4aff71c1b310","old":"现在   N","at":"scripts/settlement/ui/Planning.gd:501.1","n":1}
+{"id":"01-88961697d668","old":"免费调整","at":"scripts/settlement/ui/Planning.gd:560.2","n":1}
+{"id":"01-f808fcb6bc57","old":"\n施工 %d 人班","at":"scripts/settlement/ui/Planning.gd:561.1","n":1,"params":["%d"]}
+{"id":"01-7b63d8c64453","old":"占地 %d × %d 格　共 %.2f ㎡\n高差 %d cm　·　邻差 %d cm","at":"scripts/settlement/ui/Planning.gd:562.1","n":1,"params":["%d","%d","%.2f","%d","%d"]}
+{"id":"01-548fdc679027","old":"%s　·　承载 %d 级　要求 %d 级","at":"scripts/settlement/ui/Planning.gd:564.1","n":1,"params":["%s","%d","%d"]}
+{"id":"01-66389949f099","old":"\n门前留空 %d 格　·　%s","at":"scripts/settlement/ui/Planning.gd:566.1","n":1,"params":["%d","%s"]}
+{"id":"01-4c337e7af3e2","old":"朝南","at":"scripts/settlement/ui/Planning.gd:566.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-8ff1fe6d35bb","old":"朝西","at":"scripts/settlement/ui/Planning.gd:566.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-f89a28f63b51","old":"朝北","at":"scripts/settlement/ui/Planning.gd:566.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-887dfd2984fa","old":"朝东","at":"scripts/settlement/ui/Planning.gd:566.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-6f810a043581","old":"　·　已有 %d 畦","at":"scripts/settlement/ui/Planning.gd:569.2","n":1,"params":["%d"]}
+{"id":"01-75356c2e204f","old":"\n%s · %d / %d 畦","at":"scripts/settlement/ui/Planning.gd:570.1","n":1,"params":["%s","%d","%d"]}
+{"id":"01-55d00a1e6a39","old":"\n树冠全景　·　6 米内同种 %d 株","at":"scripts/settlement/ui/Planning.gd:577.1","n":1,"params":["%d"]}
+{"id":"01-7bd6910ab0f0","old":"\n仅可栽在未铺装的天然土层。","at":"scripts/settlement/ui/Planning.gd:578.1","n":1}
+{"id":"01-559c4e55f966","old":"\n整座须位于同一片","at":"scripts/settlement/ui/Planning.gd:580.1","n":1}
+{"id":"01-b4c7f0e8b24a","old":"\n井心须覆盖 2 × 2 格淡水含水层","at":"scripts/settlement/ui/Planning.gd:581.3","n":1}
+{"id":"01-bbce2202f19d","old":"互换共 %d 点","at":"scripts/settlement/ui/Planning.gd:598.1","n":1,"params":["%d"]}
+{"id":"01-32e49eda47fc","old":"　·　泥土 ×%d","at":"scripts/settlement/ui/Planning.gd:599.2","n":1,"params":["%d"]}
+{"id":"01-35b9fe02bfd0","old":"取消互换","at":"scripts/settlement/ui/Planning.gd:600.1","n":1}
+{"id":"01-d8c3c9f5b035","old":"互换位置","at":"scripts/settlement/ui/Planning.gd:606.2","n":1}
+{"id":"01-89080ff35cdb","old":"位置合格，可以确认。","at":"scripts/settlement/ui/Planning.gd:616.1","n":1}
+{"id":"01-8adcd81665ce","old":"\n预计安居 %d/%d　·　娱乐 %d/%d","at":"scripts/settlement/ui/Planning.gd:619.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"01-5dc014cf8c10","old":"位置合格，松开预览。","at":"scripts/settlement/ui/Planning.gd:621.2","n":1}
+{"id":"01-6bf1a2c478f8","old":"两处均可安放，费用合并结算。","at":"scripts/settlement/ui/Planning.gd:622.3","n":1}
+{"id":"01-69e7392067c2","old":"确认立项","at":"scripts/settlement/ui/Planning.gd:628.1","n":1}
+{"id":"01-756c80586abc","old":"确认建造","at":"scripts/settlement/ui/Planning.gd:628.2","n":1}
+{"id":"01-bd58ffe459ad","old":"确认搬迁","at":"scripts/settlement/ui/Planning.gd:628.4","n":1}

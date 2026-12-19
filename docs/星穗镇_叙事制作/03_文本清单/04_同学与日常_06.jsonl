@@ -1,0 +1,110 @@
+{"id":"04-d35c1ea70c45","old":"和老师谈心","at":"scripts/settlement/Fellowship.gd:50.2","n":1}
+{"id":"04-2db7b8e36b52","old":"　心情 +%d　信任 +%d","at":"scripts/settlement/Fellowship.gd:56.2","n":1,"params":["%d","%d"]}
+{"id":"04-6ecda3c893cd","old":"请先邀请她","at":"scripts/settlement/Fellowship.gd:59.1","n":1}
+{"id":"04-1e6ae9a9ee5c","old":"已经留在镇志里，可以回放","at":"scripts/settlement/Fellowship.gd:61.1","n":1}
+{"id":"04-d1e29a486adb","old":"信任达到 5 后可以邀约","at":"scripts/settlement/Fellowship.gd:62.1","n":1}
+{"id":"04-ea387a5faf8e","old":"先收获一畦作物","at":"scripts/settlement/Fellowship.gd:64.2","n":1}
+{"id":"04-ed6cb0022462","old":"准备好晚餐后，再一起坐坐","at":"scripts/settlement/Fellowship.gd:65.2","n":1}
+{"id":"04-5ae76f9fdcfc","old":"今天有雨，等晴一点再去户外","at":"scripts/settlement/Fellowship.gd:66.4","n":1}
+{"id":"04-6a52dc70d826","old":"先听听她的休整请求","at":"scripts/settlement/Fellowship.gd:67.1","n":1}
+{"id":"04-e98233439e47","old":"%s 到 %s 之间比较合适","at":"scripts/settlement/Fellowship.gd:68.1","n":1,"params":["%s","%s"]}
+{"id":"04-edb1442098e8","old":"　信任 +%d","at":"scripts/settlement/Fellowship.gd:87.2","n":1,"params":["%d"]}
+{"id":"04-ee744189cf12","old":"14:00 至 17:30 可以一起去教室","at":"scripts/settlement/Fellowship.gd:90.1","n":1}
+{"id":"04-8d364d7c5b2c","old":"请给她留出一个空闲的下午","at":"scripts/settlement/Fellowship.gd:91.4","n":1}
+{"id":"04-6a1bca7404e9","old":"今天下午已经上过班了","at":"scripts/settlement/Fellowship.gd:93.2","n":1}
+{"id":"04-a11c186a5cf1","old":"还没有接到这份心愿","at":"scripts/settlement/Fellowship.gd:97.2","n":1}
+{"id":"04-84da66665a66","old":"请先选一门课程","at":"scripts/settlement/Fellowship.gd:107.1","n":1}
+{"id":"04-554e354d3551","old":"信任达到 20 后可以一起定计划","at":"scripts/settlement/Fellowship.gd:108.1","n":1}
+{"id":"04-8d488966f86f","old":"等她休息好再商量","at":"scripts/settlement/Fellowship.gd:110.1","n":1}
+{"id":"04-06cda5cc02ba","old":"先完成当前计划","at":"scripts/settlement/Fellowship.gd:111.1","n":1}
+{"id":"04-60670c583310","old":"这一科已经结业","at":"scripts/settlement/Fellowship.gd:112.1","n":1}
+{"id":"04-94978b467704","old":"约好用三个不同的工作日完成","at":"scripts/settlement/Fellowship.gd:120.1","n":1}
+{"id":"04-a8eae0851918","old":"研修。","at":"scripts/settlement/Fellowship.gd:120.2","n":1}
+{"id":"04-ba4c0820ac2f","old":"开始了","at":"scripts/settlement/Fellowship.gd:121.2","n":1}
+{"id":"04-f79ba1ceb5a9","old":"研修，完成 3 天实作可以结业。","at":"scripts/settlement/Fellowship.gd:121.3","n":1}
+{"id":"04-c031503c9312","old":"没有进行中的研修","at":"scripts/settlement/Fellowship.gd:124.1","n":1}
+{"id":"04-365ff0e664c4","old":"已结束研修。已经学到的经验会保留。","at":"scripts/settlement/Fellowship.gd:127.2","n":1}
+{"id":"04-3f2b20912633","old":"%s · %s研修 %d / 3 天","at":"scripts/settlement/Fellowship.gd:138.1","n":1,"params":["%s","%s","%d"]}
+{"id":"04-08687ccd9d0a","old":"研修结业","at":"scripts/settlement/Fellowship.gd:145.1","n":2}
+{"id":"04-27f61900fcaa","old":"我们在三天的空格里各盖了一枚小章。","at":"scripts/settlement/Fellowship.gd:148.3","n":1}
+{"id":"04-aa3181ad0f4b","old":"经验额外增加了 %d 点，证照仍须参加本人的实考。","at":"scripts/settlement/Fellowship.gd:148.4","n":1,"params":["%d"]}
+{"id":"04-46f75cd0e9f1","old":"　经验 +%d","at":"scripts/settlement/Fellowship.gd:149.1","n":1,"params":["%d"]}
+{"id":"04-e8a0aececc6c","old":"不在同学录里","at":"scripts/settlement/Fellowship.gd:158.1","n":1}
+{"id":"04-5264e304116e","old":"已卸下负责的田区","at":"scripts/settlement/Fellowship.gd:163.2","n":1}
+{"id":"04-feaf34b58722","old":"请指定一处正式田区","at":"scripts/settlement/Fellowship.gd:164.2","n":1}
+{"id":"04-c047cb93789c","old":"信任达到 60 才能担任负责人","at":"scripts/settlement/Fellowship.gd:165.1","n":1}
+{"id":"04-12d65024866d","old":"还在休养中","at":"scripts/settlement/Fellowship.gd:166.1","n":1}
+{"id":"04-ca709b3c2d3e","old":"正在负责这里，请先解除原委任","at":"scripts/settlement/Fellowship.gd:168.1","n":1}
+{"id":"04-a0876b96e9dc","old":"负责","at":"scripts/settlement/Fellowship.gd:171.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-f55f0bfd91e3","old":"，本人手工作业上限增加两畦。","at":"scripts/settlement/Fellowship.gd:171.3","n":1}
+{"id":"04-bba8ba06fcaf","old":"每日签到","at":"scripts/settlement/Gacha.gd:87.1","n":1}
+{"id":"04-a9a52875ff8b","old":"小镇点数不足（需要 %d 点，当前 %d 点）","at":"scripts/settlement/Gacha.gd:94.1","n":1,"params":["%d","%d"]}
+{"id":"04-54f0845006ed","old":"兑换成功 · 获得 %d 青辉石","at":"scripts/settlement/Gacha.gd:99.1","n":1,"params":["%d"]}
+{"id":"04-44bf31ac8abf","old":"消耗 %d 点，获得 %d 青辉石","at":"scripts/settlement/Gacha.gd:102.2","n":1,"params":["%d","%d"]}
+{"id":"04-f8201d185f36","old":"仅支持单抽或十连招募","at":"scripts/settlement/Gacha.gd:152.1","n":1}
+{"id":"04-444d58d5e103","old":"青辉石不足（需要 %d，当前 %d），可用小镇点数兑换","at":"scripts/settlement/Gacha.gd:155.1","n":1,"params":["%d","%d"]}
+{"id":"04-db64f3bc272a","old":"当前卡池为空","at":"scripts/settlement/Gacha.gd:164.1","n":1}
+{"id":"04-c3dfc53738e7","old":"招募点数不足（需要 %d，当前 %d）","at":"scripts/settlement/Gacha.gd:257.1","n":1,"params":["%d","%d"]}
+{"id":"04-e0fd0c6edcfd","old":"无效的学生编号","at":"scripts/settlement/Gacha.gd:262.1","n":1}
+{"id":"04-9503127c2364","old":"请选择当期 UP 角色进行井兑换","at":"scripts/settlement/Gacha.gd:264.1","n":1}
+{"id":"04-4977b6d76ad6","old":"200 井指名招募","at":"scripts/settlement/Gacha.gd:267.2","n":1}
+{"id":"04-1070741482c8","old":"招募点数兑换成功 · 收到 %s 的回信","at":"scripts/settlement/Gacha.gd:269.1","n":1,"params":["%s"]}
+{"id":"04-c94cdef2cb30","old":"已用 200 招募点数兑换 %s","at":"scripts/settlement/Gacha.gd:274.2","n":1,"params":["%s"]}
+{"id":"04-7b28e612ea21","old":"找不到该学生档案","at":"scripts/settlement/Gacha.gd:280.1","n":1}
+{"id":"04-c6d4829a7cc2","old":"已经拥有这位同学啦","at":"scripts/settlement/Gacha.gd:282.1","n":1}
+{"id":"04-51f2ee64e0d6","old":"神名文字不足（需要 %d，当前 %d）","at":"scripts/settlement/Gacha.gd:287.1","n":1,"params":["%d","%d"]}
+{"id":"04-7f5ac810d838","old":"神名文字兑换","at":"scripts/settlement/Gacha.gd:289.1","n":1}
+{"id":"04-c9e50a7ec9c7","old":"神名兑换成功 · 收到 %s 的回信","at":"scripts/settlement/Gacha.gd:291.1","n":1,"params":["%s"]}
+{"id":"04-fb478835dd90","old":"消耗 %d 神名文字，已收录 %s","at":"scripts/settlement/Gacha.gd:296.2","n":1,"params":["%d","%s"]}
+{"id":"04-651001840de9","old":"还没有收到这位同学的回信","at":"scripts/settlement/Gacha.gd:302.1","n":1}
+{"id":"04-b37faad4acca","old":"老师，请多指教！","at":"scripts/settlement/Gacha.gd:330.3","n":5}
+{"id":"04-f9f208c3a7fb","old":"Student preview","at":"scripts/settlement/ResidentShelf.gd:39.1","n":1,"flags":["外文复核"]}
+{"id":"04-22144a4dd4f7","old":"未知学生 ID，离线回退中性默认","at":"scripts/settlement/StudentPersona.gd:170.2","n":1}
+{"id":"04-8c9b41556d15","old":"无","at":"scripts/settlement/StudentPersona.gd:183.3","n":7,"flags":["人物资料，核事实及来源","短词或逻辑值"]}
+{"id":"04-4804d33b7c5a","old":"无社团默认且无明确爱好关键词命中，保守回退中性","at":"scripts/settlement/StudentPersona.gd:381.2","n":1}
+{"id":"04-c773de247e9f","old":"重","at":"scripts/settlement/StudentPersona.gd:518.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-4c27fb281d10","old":"设施","at":"scripts/settlement/StudentPersona.gd:756.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-2ed8b0c094b2","old":"农艺","at":"scripts/settlement/StudentRegistry.gd:101.2","n":5,"flags":["短词或逻辑值"]}
+{"id":"04-43309a19d7dd","old":"在星穗镇度过充实的每一天","at":"scripts/settlement/StudentRegistry.gd:102.2","n":2}
+{"id":"04-2c2ddf0815bf","old":"基沃托斯","at":"scripts/settlement/StudentRegistry.gd:116.2","n":1}
+{"id":"04-9429cebbd4ae","old":"在星穗镇帮忙","at":"scripts/settlement/StudentRegistry.gd:134.2","n":1}
+{"id":"04-47f8820d8cb3","old":"去河湾田边看看作物长势","at":"scripts/settlement/StudentRegistry.gd:135.1","n":1}
+{"id":"04-12ff63b58699","old":"沿河溜达认识新伙伴","at":"scripts/settlement/StudentRegistry.gd:136.1","n":1}
+{"id":"04-6f436842daab","old":"双帐营地","at":"scripts/settlement/ui/AfterPages.gd:24.2","n":1}
+{"id":"04-0968f2fceab0","old":"合住宿舍","at":"scripts/settlement/ui/AfterPages.gd:24.4","n":1}
+{"id":"04-07c14c20d296","old":"星穗会堂","at":"scripts/settlement/ui/AfterPages.gd:24.6","n":1}
+{"id":"04-318ff6234c54","old":"暂未开放","at":"scripts/settlement/ui/AfterPages.gd:24.7","n":1}
+{"id":"04-f4f690daec06","old":"放学后的活动室","at":"scripts/settlement/ui/AfterPages.gd:25.1","n":1}
+{"id":"04-6aa205378715","old":"今晚围桌","at":"scripts/settlement/ui/AfterPages.gd:27.1","n":2}
+{"id":"04-f944758434ff","old":"四个角落   %d / 14","at":"scripts/settlement/ui/AfterPages.gd:27.2","n":1,"params":["%d"]}
+{"id":"04-c7d0f870799d","old":"活动簿   %d","at":"scripts/settlement/ui/AfterPages.gd:27.3","n":1,"params":["%d"]}
+{"id":"04-d7eb5731d12b","old":"座位已满，先空出一个位置。","at":"scripts/settlement/ui/AfterPages.gd:43.1","n":1}
+{"id":"04-4ec96b2b5e56","old":"　/　35 分钟","at":"scripts/settlement/ui/AfterPages.gd:63.1","n":1}
+{"id":"04-f44bddc480eb","old":"今晚还没聚过。每天可开一桌。","at":"scripts/settlement/ui/AfterPages.gd:63.3","n":1}
+{"id":"04-0b4c81f73f5c","old":"自己试试","at":"scripts/settlement/ui/AfterPages.gd:64.1","n":1}
+{"id":"04-b1d3df6360ce","old":"邀请同学　%d / 4","at":"scripts/settlement/ui/AfterPages.gd:66.1","n":1,"params":["%d"]}
+{"id":"04-284a95d2a598","old":"每次 2 至 4 人","at":"scripts/settlement/ui/AfterPages.gd:67.1","n":1}
+{"id":"04-200c497ddbaa","old":"换成推荐名单","at":"scripts/settlement/ui/AfterPages.gd:68.1","n":1}
+{"id":"04-4f38f74f855a","old":"喜欢这项","at":"scripts/settlement/ui/AfterPages.gd:87.1","n":1}
+{"id":"04-a4389426a0eb","old":"喜欢","at":"scripts/settlement/ui/AfterPages.gd:89.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-e51d112c0e41","old":"  ·  来过 %d 次","at":"scripts/settlement/ui/AfterPages.gd:89.2","n":1,"params":["%d"]}
+{"id":"04-e5f699339c54","old":"已选","at":"scripts/settlement/ui/AfterPages.gd:91.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-430319a251b3","old":"邀请","at":"scripts/settlement/ui/AfterPages.gd:91.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"04-b39972dd8aef","old":"到场心情 +3、压力 −3、信任 +1。喜欢这项活动再加 1 心情。三星再加 1 信任。搭档关系每天至多加一次。","at":"scripts/settlement/ui/AfterPages.gd:94.1","n":1}
+{"id":"04-829910b59d49","old":"自己试试不计时间和奖励。正式聚会完成后结算，晚饭仍需另外准备。","at":"scripts/settlement/ui/AfterPages.gd:95.1","n":1}
+{"id":"04-12b0935a9a03","old":"参观布置","at":"scripts/settlement/ui/AfterPages.gd:96.1","n":1}
+{"id":"04-66677172611a","old":"晚餐 %d / %d 锅","at":"scripts/settlement/ui/AfterPages.gd:97.2","n":1,"params":["%d","%d"]}
+{"id":"04-4935a38c96f7","old":"开始聚会   ·   35 分钟","at":"scripts/settlement/ui/AfterPages.gd:98.1","n":1}
+{"id":"04-0acd78be521e","old":"同学参加过两次聚会，或完成她的个人邀约，就可以添置一件她喜欢的家具。每个角落可摆一件。换下来的会妥善保管，再摆回不收费。","at":"scripts/settlement/ui/AfterPages.gd:107.1","n":1}
+{"id":"04-8e355e0394c2","old":"的","at":"scripts/settlement/ui/AfterPages.gd:117.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"04-39a6fc492f4c","old":"正在使用","at":"scripts/settlement/ui/AfterPages.gd:119.1","n":1}
+{"id":"04-3bd72f6c2719","old":"已收好","at":"scripts/settlement/ui/AfterPages.gd:119.2","n":1}
+{"id":"04-30df00fc0406","old":"　·　先邀请她来镇上","at":"scripts/settlement/ui/AfterPages.gd:120.1","n":1}
+{"id":"04-727bc5fdb23a","old":"　·　已参加 %d / 2 次","at":"scripts/settlement/ui/AfterPages.gd:120.2","n":1,"params":["%d"]}
+{"id":"04-602867f446c9","old":"看实景","at":"scripts/settlement/ui/AfterPages.gd:122.1","n":1}
+{"id":"04-94e01c0f82cd","old":"参观时可以预览。摆放后，这件家具的主人每次到场都额外恢复 1 心情、降低 1 压力。","at":"scripts/settlement/ui/AfterPages.gd:123.1","n":1}
+{"id":"04-eaab4268a453","old":"看看全景","at":"scripts/settlement/ui/AfterPages.gd:124.1","n":1}
+{"id":"04-39fd3171677d","old":"选今晚的活动","at":"scripts/settlement/ui/AfterPages.gd:125.1","n":2}
+{"id":"04-240e9cc13cd5","old":"活动簿保留最近 28 次围桌。最高星、个人到场次数和已添置的家具会一直保留。","at":"scripts/settlement/ui/AfterPages.gd:128.1","n":1}
+{"id":"04-03d0b7f262d8","old":"窗台上的四季星徽","at":"scripts/settlement/ui/AfterPages.gd:130.1","n":1}
+{"id":"04-ace08a27cac1","old":"四项活动都聚过了。大家把纪念摆件留在窗前，镇上幸福因此增加了 2。","at":"scripts/settlement/ui/AfterPages.gd:130.2","n":1}

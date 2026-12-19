@@ -125,6 +125,10 @@ func _adjust(value:int) -> void:
 	if after.risk:warning.text="今晚的普通餐还缺 %d 份同种粮食。请在 22 点前补齐。"%after.missing
 	elif after.needed>0:warning.text="晚饭有着落。还可以用 %d 份%s备好普通餐。"%[after.needed,C.name_of(after.crop)]
 	else:warning.text="献祭后将有 %d 点。"%(t.points+payment)
+	if t.guided and t.book.Week.during_week(t) and not t.flags.has("offered"):
+		if t.points+payment<30 and stock==amount:
+			warning.text+="  "+t.book.Week.UI.low_offer
+		elif after.risk:warning.text+="  "+t.book.Week.UI.save_meal
 	warning.add_theme_color_override("font_color",U.DANGER if after.risk else U.TIDE)
 	var color:=U.SUN if after.risk else U.TIDE
 	if accept.get_meta("offer_color",U.VOID)!=color:

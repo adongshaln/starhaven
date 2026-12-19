@@ -1,0 +1,65 @@
+{"id":"03-5ff020670b2b","old":"月牙内湾","at":"scripts/settlement/TrailMap.gd:9.1","n":1}
+{"id":"03-c597928267a4","old":"西台阶地","at":"scripts/settlement/TrailMap.gd:9.2","n":1}
+{"id":"03-5039d0b9110c","old":"泉水分界","at":"scripts/settlement/TrailMap.gd:9.3","n":1}
+{"id":"03-68c6e7d4adcd","old":"风旗下方","at":"scripts/settlement/TrailMap.gd:9.4","n":1}
+{"id":"03-0d6b16dae1af","old":"雾松林缘","at":"scripts/settlement/TrailMap.gd:9.5","n":1}
+{"id":"03-8d7fa6a5042d","old":"黑石暖坡","at":"scripts/settlement/TrailMap.gd:9.6","n":1}
+{"id":"03-12b048bd04b5","old":"石阶的尽头还有半枚磨圆的系船环。背风的一面留着干燥的细沙。","at":"scripts/settlement/TrailMap.gd:11.1","n":1}
+{"id":"03-cb155e54f079","old":"远处的平台和脚下的石层严丝合缝，中间只隔着一段浅水。","at":"scripts/settlement/TrailMap.gd:12.1","n":1}
+{"id":"03-523a0f709e5f","old":"这里有两条水线。上面那条是白色的，下面那条藏在苔藓底下。","at":"scripts/settlement/TrailMap.gd:13.1","n":1}
+{"id":"03-fb2def2ca5a4","old":"风旗已经褪色。顺着旧绳的方向走，能找到风轮用过的木销。","at":"scripts/settlement/TrailMap.gd:14.1","n":1}
+{"id":"03-d1f3d03fdbdf","old":"树皮上有规律地刻着三道短线，沿林子一路指向海边。","at":"scripts/settlement/TrailMap.gd:15.1","n":1}
+{"id":"03-1141d694f8d6","old":"石壁上的水汽凝成小珠。向阳的一面已经有新芽了。","at":"scripts/settlement/TrailMap.gd:16.1","n":1}
+{"id":"03-ffa601017167","old":"潮线上的木箱","at":"scripts/settlement/TrailMap.gd:120.1","n":1}
+{"id":"03-f914b9ea1bfc","old":"向阳石径","at":"scripts/settlement/TrailMap.gd:120.2","n":1}
+{"id":"03-790568085fcd","old":"箱盖内侧留着一道干燥的线。上一次涨潮，水只到这里。","at":"scripts/settlement/TrailMap.gd:129.1","n":1}
+{"id":"03-664a601662fa","old":"石头背后有一条能避风的小路。已经把路线添上海图。","at":"scripts/settlement/TrailMap.gd:129.2","n":1}
+{"id":"03-f44f0d15706e","old":"海玻璃滩","at":"scripts/settlement/TrailMap.gd:131.1","n":1}
+{"id":"03-74da2b0596fe","old":"带回去的玻璃迎着光才看得见颜色。下一季这片浅滩会沉到水下。","at":"scripts/settlement/TrailMap.gd:132.1","n":1}
+{"id":"03-a4621c8ffbf5","old":"温室已收纳","at":"scripts/settlement/WaterGrid.gd:65.4","n":1}
+{"id":"03-8386230966f9","old":"接口还没有开垦","at":"scripts/settlement/WaterGrid.gd:68.1","n":1}
+{"id":"03-efc4fa3cff11","old":"接口已被","at":"scripts/settlement/WaterGrid.gd:73.1","n":1}
+{"id":"03-9fa50c0c1b0a","old":"占用","at":"scripts/settlement/WaterGrid.gd:73.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-76c18e16fb3a","old":"接口挡住门前空地","at":"scripts/settlement/WaterGrid.gd:75.1","n":1}
+{"id":"03-c1e5eb403647","old":"设备已收纳","at":"scripts/settlement/WaterGrid.gd:109.2","n":1}
+{"id":"03-223d774ea420","old":"阀门已关闭","at":"scripts/settlement/WaterGrid.gd:110.2","n":1}
+{"id":"03-2d1c7c8c1ad0","old":"引水井未运行","at":"scripts/settlement/WaterGrid.gd:111.2","n":1}
+{"id":"03-2a486f17740f","old":"温室未运行","at":"scripts/settlement/WaterGrid.gd:112.2","n":1}
+{"id":"03-0e6d3ae909da","old":"支渠未通水","at":"scripts/settlement/WaterGrid.gd:113.1","n":1}
+{"id":"03-246ed68caebc","old":"这里有","at":"scripts/settlement/WaterGrid.gd:129.1","n":1}
+{"id":"03-20c50f3c9849","old":"接口，请先移装或收纳。","at":"scripts/settlement/WaterGrid.gd:129.2","n":1}
+{"id":"03-46407ba005fa","old":"已浇","at":"scripts/settlement/WaterGrid.gd:143.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-21894adc323e","old":"预浇","at":"scripts/settlement/WaterGrid.gd:144.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-dfd6c351e49a","old":"留水","at":"scripts/settlement/WaterGrid.gd:145.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a58959b61258","old":"晨雨","at":"scripts/settlement/WaterGrid.gd:146.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f62b16726fc2","old":"尚未到启用日","at":"scripts/settlement/WaterGrid.gd:192.2","n":1}
+{"id":"03-7c593b1285b8","old":"重体力","at":"scripts/settlement/Welfare.gd:6.2","n":1}
+{"id":"03-baed08177d75","old":"普通班","at":"scripts/settlement/Welfare.gd:6.4","n":1}
+{"id":"03-be71e088f051","old":"轻负荷","at":"scripts/settlement/Welfare.gd:6.6","n":1}
+{"id":"03-c6cb1cd1c927","old":"休息","at":"scripts/settlement/Welfare.gd:6.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ad7aadff5d38","old":"应急","at":"scripts/settlement/Welfare.gd:6.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-e792d1ecc602","old":"收工后没领到晚餐。","at":"scripts/settlement/Welfare.gd:64.2","n":1}
+{"id":"03-c9376c0528a1","old":"在食堂留下餐份，恢复期间由营地供餐。","at":"scripts/settlement/Welfare.gd:64.4","n":1}
+{"id":"03-8ffe9584f3e2","old":"上下午都是重活，下午还要","at":"scripts/settlement/Welfare.gd:67.2","n":1}
+{"id":"03-1b42adb74dc0","old":"重活拆开排，给午后留一个空班。","at":"scripts/settlement/Welfare.gd:67.5","n":1}
+{"id":"03-08464025b8ae","old":"最近两天有 %d 班重活，刚做过%s。","at":"scripts/settlement/Welfare.gd:71.1","n":1,"params":["%d","%s"]}
+{"id":"03-849832d0c3c0","old":"两天里有 %d 班都在%s。","at":"scripts/settlement/Welfare.gd:72.1","n":1,"params":["%d","%s"]}
+{"id":"03-00d0db9c6675","old":"换一位有空的同学接力，暂时不排重活。","at":"scripts/settlement/Welfare.gd:73.3","n":1}
+{"id":"03-e65d64455f17","old":"晚饭前又留下帮了一班。","at":"scripts/settlement/Welfare.gd:74.2","n":1}
+{"id":"03-a1db2ccf1af7","old":"这周留下傍晚的空闲，不再安排轮值。","at":"scripts/settlement/Welfare.gd:74.4","n":1}
+{"id":"03-7ab85ed190c4","old":"两班都到岗，没有休息的空档。","at":"scripts/settlement/Welfare.gd:77.2","n":1}
+{"id":"03-cd11e1ec13c9","old":"先空出一班，等休息后再看状态。","at":"scripts/settlement/Welfare.gd:77.4","n":1}
+{"id":"03-571a14ff5fe8","old":"心情低到 %d，想安静休息一会儿。","at":"scripts/settlement/Welfare.gd:81.1","n":1,"params":["%d"]}
+{"id":"03-6eb47a1e9581","old":"压力到了 %d，想换一项轻松的工作。","at":"scripts/settlement/Welfare.gd:81.2","n":1,"params":["%d"]}
+{"id":"03-87adfcab6ece","old":"安排真正的休息，或问问她今天的打算。","at":"scripts/settlement/Welfare.gd:82.3","n":1}
+{"id":"03-0d84a41a8555","old":"再休 %d 班","at":"scripts/settlement/Welfare.gd:103.1","n":1,"params":["%d"]}
+{"id":"03-46cd36dcc93f","old":"精力还差 %d","at":"scripts/settlement/Welfare.gd:104.1","n":1,"params":["%d"]}
+{"id":"03-7c771928b53a","old":"心情还差 %d","at":"scripts/settlement/Welfare.gd:105.1","n":1,"params":["%d"]}
+{"id":"03-362a0f1e4299","old":"压力需降 %d","at":"scripts/settlement/Welfare.gd:106.1","n":1,"params":["%d"]}
+{"id":"03-6a3643e707ea","old":"等待到港","at":"scripts/settlement/Welfare.gd:107.1","n":1}
+{"id":"03-75816bfd2f8c","old":"信赖挚友","at":"scripts/sim/RelationshipGraph.gd:25.2","n":1}
+{"id":"03-2ca34ae23e8e","old":"友好伙伴","at":"scripts/sim/RelationshipGraph.gd:26.2","n":1}
+{"id":"03-d69d5e0e294c","old":"疏离平淡","at":"scripts/sim/RelationshipGraph.gd:27.2","n":1}
+{"id":"03-8343e6b876fd","old":"戒备反感","at":"scripts/sim/RelationshipGraph.gd:28.2","n":1}
+{"id":"03-6a791226e5f2","old":"极度抵触","at":"scripts/sim/RelationshipGraph.gd:29.1","n":1}
+{"id":"03-cf146f887b42","old":"隔夜回暖","at":"scripts/sim/RelationshipGraph.gd:85.1","n":1}

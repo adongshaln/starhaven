@@ -1,0 +1,140 @@
+{
+  "events": 1,
+  "event_ids": 1,
+  "beats": 9,
+  "choices": 1,
+  "original_ids": {
+    "ST01": "风停在麦穗上",
+    "ST02": "第一束麦穗",
+    "ST03": "再添一双筷子",
+    "ST04": "两条北路",
+    "ST05": "想学的那件事",
+    "ST06": "三张排程表与第一枚印章",
+    "ST07": "田埂上的接力",
+    "ST08": "潮声里的留守日报",
+    "ST09": "海图小记",
+    "ST10": "星穗丰收祭",
+    "ST11": "第一车矿",
+    "ST12": "清晨的四畦",
+    "ST13": "留一个下午",
+    "ST14": "长桌会议"
+  },
+  "original_choices": [
+    [
+      "ST01",
+      "choice_meal_first",
+      "st01_focus_livelihood",
+      "直接对应"
+    ],
+    [
+      "ST01",
+      "choice_both_tracks",
+      "st01_focus_mystery_and_food",
+      "直接对应"
+    ],
+    [
+      "ST06",
+      "rest_next_shift",
+      "st06_encouraged_rest",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "watch_first_run",
+      "st06_promised_watch",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "affirm_process",
+      "st06_affirmed_effort",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "review_together",
+      "st06_offered_review",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "congrats_retake",
+      "st06_retake_praise",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "keep_draft",
+      "st06_kept_draft",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "rotation_ready",
+      "st06_dual_rotation",
+      "未收录或另表映射"
+    ],
+    [
+      "ST06",
+      "share_notes",
+      "st06_shared_notes",
+      "未收录或另表映射"
+    ],
+    [
+      "ST08",
+      "thank_keepers",
+      "st08_thanked_home",
+      "未收录或另表映射"
+    ],
+    [
+      "ST08",
+      "thank_voyager",
+      "st08_thanked_voyager",
+      "未收录或另表映射"
+    ],
+    [
+      "ST08",
+      "check_and_adjust",
+      "st08_pragmatic_fix",
+      "未收录或另表映射"
+    ],
+    [
+      "ST08",
+      "praise_honesty",
+      "st08_praised_pacing",
+      "未收录或另表映射"
+    ],
+    [
+      "ST08",
+      "start_fresh_tomorrow",
+      "st08_accepted_rest",
+      "未收录或另表映射"
+    ],
+    [
+      "ST09",
+      "mark_chart",
+      "st09_focus_revisit_clue",
+      "未收录或另表映射"
+    ],
+    [
+      "ST09",
+      "pack_results",
+      "st09_focus_bring_home",
+      "未收录或另表映射"
+    ],
+    [
+      "ST13",
+      "close",
+      "ST13/close",
+      "未收录或另表映射"
+    ],
+    [
+      "ST13",
+      "air",
+      "ST13/air",
+      "未收录或另表映射"
+    ]
+  ],
+  "issues": [],
+  "repeated": []
+}

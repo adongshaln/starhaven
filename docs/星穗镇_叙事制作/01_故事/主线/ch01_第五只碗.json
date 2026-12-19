@@ -1,0 +1,94 @@
+{
+  "event_id": "ST01",
+  "title": "第五只碗",
+  "once_key": "ST01",
+  "revision": 3,
+  "trigger": "opening",
+  "recap": "陌生的河湾清晨，帐篷外生着火，摆碗时闹了点小乌龙，田头已有一畦熟麦。",
+  "missing_context": {
+    "delivery": "mailbox",
+    "title": "第一天的备忘",
+    "senders": [
+      "hina",
+      "ako"
+    ],
+    "text": "便条：河湾早晚风硬，帐篷角给你压了石头。壶里温水别放凉，你的碗扣在最左边。"
+  },
+  "beats": [
+    {
+      "id": "st01_b01",
+      "speaker": "narrator",
+      "camera": "bridge_to_camp",
+      "sfx": "breeze",
+      "text": "早晨八点，我在陌生的河湾醒来。帐篷外火堆还暖着，水雾散开后能看见近处的田埂。"
+    },
+    {
+      "id": "st01_b02",
+      "speaker": "slot:scout_headcount",
+      "action": "greet",
+      "text": "醒了？水刚烧热，等会儿就能喝。周围我都转过一圈，眼下还算安稳。"
+    },
+    {
+      "id": "st01_b03",
+      "speaker": "slot:quartermaster",
+      "prop": "open_book",
+      "emote": "sweat",
+      "text": "碗我洗净摆好啦！老师、日奈、星野、爱丽丝……四只正好，趁热倒水吧。"
+    },
+    {
+      "id": "st01_b04",
+      "speaker": "slot:camp_caretaker",
+      "action": "react",
+      "text": "亚子，你又把自己数漏啦。手边不还扣着第五只碗吗，大叔替你翻过来？"
+    },
+    {
+      "id": "st01_b05",
+      "speaker": "silence",
+      "camera": "altar_to_plot0",
+      "sfx": "event_chime",
+      "stage_note": "晶体轻微脉动一次，镜头平稳滑向第 0 畦成熟小麦。"
+    },
+    {
+      "id": "st01_b06",
+      "speaker": "slot:field_spotter",
+      "action": "greet",
+      "emote": "sparkle",
+      "text": "快看田头！有一畦麦子全熟透了，金灿灿的，风一吹哗啦哗啦直晃！"
+    },
+    {
+      "id": "st01_b07",
+      "speaker": "slot:quartermaster",
+      "text": "咳、那只碗我自己摆就行！既然田头有熟麦，咱们赶紧过去瞧瞧情况。"
+    },
+    {
+      "id": "st01_b08",
+      "type": "choice",
+      "prompt": "眼下先顾哪一头？",
+      "choices": [
+        {
+          "id": "choice_meal_first",
+          "label": "先把熟麦收了吧",
+          "reply_speaker": "slot:camp_caretaker",
+          "reply_emote": "happy",
+          "reply_text": "正合我意，大叔先去提筐。趁露水刚散把麦收了，省得起风掉粒。",
+          "memory_tag": "st01_focus_livelihood"
+        },
+        {
+          "id": "choice_both_tracks",
+          "label": "提醒亚子给自己留一份",
+          "reply_speaker": "slot:scout_headcount",
+          "reply_action": "react",
+          "reply_text": "放心，我刚替她把那只碗摆正了。你一开口，她倒是乖乖倒上热水了。",
+          "memory_tag": "st01_focus_mystery_and_food"
+        }
+      ]
+    },
+    {
+      "id": "st01_b09",
+      "speaker": "slot:field_spotter",
+      "camera": "plot0_focus",
+      "action": "cheer",
+      "text": "镰刀我拿过来啦！田头那畦麦子，第一把就交给老师亲手割吧！"
+    }
+  ]
+}

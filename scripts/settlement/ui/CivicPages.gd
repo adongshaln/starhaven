@@ -1,5 +1,6 @@
 extends RefCounted
 
+const HealthPanel=preload("res://scripts/settlement/ui/HealthPanel.gd")
 const U=preload("res://scripts/settlement/ui/Breeze.gd")
 const C=preload("res://scripts/settlement/Charter.gd")
 const B=preload("res://scripts/settlement/SiteBoard.gd")
@@ -26,6 +27,11 @@ func render(desk,args:Dictionary,place:Callable) -> void:
 	var tab:=int(args.get("tab",0))
 	zones.h=h
 	zones.t=t
+	if tab==5:
+		if args.get("who","") in t.staff.roster:
+			HealthPanel.detail(h,args.who)
+			return
+		tab=2
 	if tab==4:
 		if t.city.founded_day>0:
 			var zone:String=args.get("zone",h.land.zone)
@@ -191,7 +197,7 @@ func _outing(who:String) -> String:
 	return C.name_of(p.venues[p.destinations[who]].kind)+"　步行 %d 分钟"%p.minutes[who]
 
 func _residents() -> void:
-	h.paragraph("正式床位 %d　·　通铺 %d 人　·　借宿 %d 人。借宿时晨间体力恢复 −10，心情 −3，压力 +4。"%[p.beds,p.camp,p.overflow.size()])
+	h.paragraph("正式床位 %d　·　通铺 %d 人　·　借宿 %d 人。"%[p.beds,p.camp,p.overflow.size()])
 	for who:String in t.staff.roster:
 		var id:String=p.address.get(who,"")
 		var row:=U.row(U.box(h.body,U.BLUSH if id=="" else U.SOFT,12,6,18),12)
@@ -199,6 +205,10 @@ func _residents() -> void:
 		var details:=U.col(row,3,true)
 		var title:=U.row(details)
 		U.label(title,C.name_of(who),17,U.INK,true)
+		var status:=HealthPanel.status(t,who)
+		if status!="":
+			var health:=U.button(title,status,h.visit_ui.bind("city",{"tab":5,"who":who}),U.BLUSH if t.city.health.is_sick(who) else U.PAPER,92,32,14)
+			health.tooltip_text=HealthPanel.Text.get_text("health.btn_detail")
 		if who in t.city.preferred:U.tag(title,"指定" if id==t.city.preferred[who] else "等待放回",U.PAPER,U.TIDE)
 		U.wrap(details,t.city.label(t,id)+"　｜　"+_outing(who),14)
 		if t.city.nearby(t,who):U.button(row,"看路线",_walk.bind(who),U.PAPER,82)

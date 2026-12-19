@@ -1,0 +1,23 @@
+{
+  "runner": "DeepSeek Harness",
+  "branch": "codex/city-J",
+  "base": "41044df",
+  "status": "SUCCESS",
+  "standalone": {
+    "passed": 57,
+    "total": 58,
+    "failed": [
+      "test_city_release"
+    ]
+  },
+  "verified_in_main": [
+    "test_real_opening",
+    "test_sick_roster",
+    "test_first_year",
+    "test_cohort",
+    "test_enterprise",
+    "test_faculty",
+    "test_welfare",
+    "test_city_release"
+  ]
+}

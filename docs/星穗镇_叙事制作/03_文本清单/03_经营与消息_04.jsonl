@@ -1,0 +1,110 @@
+{"id":"03-9c0264357ba0","old":"出勤名额增加 2 人。","at":"scripts/settlement/Charter.gd:119.9","n":1}
+{"id":"03-919c5c0587f4","old":"谷仓扩容","at":"scripts/settlement/Charter.gd:120.3","n":1}
+{"id":"03-f2e9031cfd3a","old":"扩展 360 格，不重复获得建设值。","at":"scripts/settlement/Charter.gd:120.9","n":1}
+{"id":"03-19ba433e81f4","old":"中海改装","at":"scripts/settlement/Charter.gd:121.3","n":1}
+{"id":"03-6470cfef1605","old":"载货量扩大到 36，能够航向中海。","at":"scripts/settlement/Charter.gd:121.9","n":1}
+{"id":"03-6e49abd39af4","old":"远航改装","at":"scripts/settlement/Charter.gd:122.3","n":1}
+{"id":"03-fce4233e44b2","old":"载货量扩大到 48，打开远海航道。","at":"scripts/settlement/Charter.gd:122.9","n":1}
+{"id":"03-daddf670290b","old":"分岛仓与栈桥","at":"scripts/settlement/Charter.gd:123.3","n":1}
+{"id":"03-57cbdca9ede4","old":"解锁岛屿仓库和定期补给。","at":"scripts/settlement/Charter.gd:123.9","n":1}
+{"id":"03-d2fad2f6fcc3","old":"铜长嘴壶","at":"scripts/settlement/Charter.gd:126.3","n":3}
+{"id":"03-a780d5af5065","old":"拖拉机","at":"scripts/settlement/Charter.gd:127.3","n":1}
+{"id":"03-70f12a62eec9","old":"田角喷头","at":"scripts/settlement/Charter.gd:128.3","n":1}
+{"id":"03-165051c21a85","old":"带状喷灌","at":"scripts/settlement/Charter.gd:129.3","n":2}
+{"id":"03-d063210850b0","old":"分区阀组","at":"scripts/settlement/Charter.gd:130.3","n":2}
+{"id":"03-b6df23c889a0","old":"篝火","at":"scripts/settlement/Charter.gd:132.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-29a6c50d1266","old":"草料棚","at":"scripts/settlement/Charter.gd:132.4","n":1}
+{"id":"03-076f5f8fd9e4","old":"育苗架","at":"scripts/settlement/Charter.gd:132.6","n":1}
+{"id":"03-c1c2fa730ed7","old":"泉池","at":"scripts/settlement/Charter.gd:132.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3d29d0cc01b1","old":"储木棚","at":"scripts/settlement/Charter.gd:132.10","n":1}
+{"id":"03-a4aaf868352c","old":"双帐营地","at":"scripts/settlement/Charter.gd:132.12","n":1}
+{"id":"03-cf7c9181be26","old":"路灯","at":"scripts/settlement/Charter.gd:133.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-9ece0ecccff5","old":"路牌","at":"scripts/settlement/Charter.gd:133.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-faaa1806eb2c","old":"花圃","at":"scripts/settlement/Charter.gd:133.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b0c7c7458ac6","old":"石板路","at":"scripts/settlement/Charter.gd:133.8","n":1}
+{"id":"03-bc0099285350","old":"木栅栏","at":"scripts/settlement/Charter.gd:133.10","n":1}
+{"id":"03-628c09cc624a","old":"河桥","at":"scripts/settlement/Charter.gd:133.12","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-99428bc1f695","old":"星穗祭坛","at":"scripts/settlement/Charter.gd:133.14","n":1}
+{"id":"03-458645a7d204","old":"预制田框","at":"scripts/settlement/Charter.gd:133.16","n":1}
+{"id":"03-69aca2c4b498","old":"泥地大田","at":"scripts/settlement/Charter.gd:133.18","n":1}
+{"id":"03-042d3b37f82d","old":"待垦草地","at":"scripts/settlement/Charter.gd:133.20","n":1}
+{"id":"03-c22a1057d00c","old":"樱树","at":"scripts/settlement/Charter.gd:133.22","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-24bac6b8daf1","old":"长椅","at":"scripts/settlement/Charter.gd:133.24","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-cc4f8c981db3","old":"花门","at":"scripts/settlement/Charter.gd:133.26","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5ac6d0f1e0d5","old":"木檐留言板","at":"scripts/settlement/Charter.gd:134.2","n":1}
+{"id":"03-ec9290458637","old":"藤荫茶桌","at":"scripts/settlement/Charter.gd:134.4","n":1}
+{"id":"03-648a92ce9bc7","old":"檐下雨桶","at":"scripts/settlement/Charter.gd:134.6","n":1}
+{"id":"03-880f80db4428","old":"起货吊架","at":"scripts/settlement/Charter.gd:134.8","n":1}
+{"id":"03-924f445364c9","old":"谷物秤台","at":"scripts/settlement/Charter.gd:135.2","n":1}
+{"id":"03-1cd8e83c0a93","old":"百叶餐柜","at":"scripts/settlement/Charter.gd:135.4","n":1}
+{"id":"03-25f9f8133fb4","old":"萤火街灯","at":"scripts/settlement/Charter.gd:135.6","n":1}
+{"id":"03-76946f3c4f43","old":"林间书桌","at":"scripts/settlement/Charter.gd:135.8","n":1}
+{"id":"03-cf0a9cf23dd9","old":"迎春花篱","at":"scripts/settlement/Charter.gd:136.2","n":1}
+{"id":"03-13be2eac727c","old":"河畔灯船","at":"scripts/settlement/Charter.gd:136.4","n":1}
+{"id":"03-507272329283","old":"金穗手推车","at":"scripts/settlement/Charter.gd:136.6","n":1}
+{"id":"03-0b08f8d62643","old":"雪夜水晶球","at":"scripts/settlement/Charter.gd:136.8","n":1}
+{"id":"03-17593e05c773","old":"四时花钟","at":"scripts/settlement/Charter.gd:136.10","n":1}
+{"id":"03-ac1e52a96dac","old":"群岛灯塔","at":"scripts/settlement/Charter.gd:136.12","n":1}
+{"id":"03-599996e568f0","old":"六站纪念路标","at":"scripts/settlement/Charter.gd:136.14","n":1}
+{"id":"03-704194f61b7b","old":"樱桃树","at":"scripts/settlement/Charter.gd:137.2","n":1}
+{"id":"03-a43048fe37c1","old":"蜜桃树","at":"scripts/settlement/Charter.gd:137.4","n":1}
+{"id":"03-c4857470b149","old":"苹果树","at":"scripts/settlement/Charter.gd:137.6","n":1}
+{"id":"03-7195716cb30e","old":"蜜橘树","at":"scripts/settlement/Charter.gd:137.8","n":1}
+{"id":"03-8b6a5248916e","old":"浅层铜脉","at":"scripts/settlement/Charter.gd:142.3","n":1}
+{"id":"03-7f0e94586748","old":"红岩矿廊","at":"scripts/settlement/Charter.gd:143.3","n":1}
+{"id":"03-bb6dd617cd9f","old":"石英晶洞","at":"scripts/settlement/Charter.gd:144.3","n":1}
+{"id":"03-6206d9be4b10","old":"河湾","at":"scripts/settlement/Charter.gd:147.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"03-b017d95410f9","old":"溪流直达田边，可修支渠接入喷灌","at":"scripts/settlement/Charter.gd:147.2","n":1}
+{"id":"03-fc6c0a43a52a","old":"湾","at":"scripts/settlement/Charter.gd:147.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-890703b0ca95","old":"白桦林","at":"scripts/settlement/Charter.gd:148.1","n":1}
+{"id":"03-55dc797e3100","old":"开垦完成后返 8 木","at":"scripts/settlement/Charter.gd:148.2","n":1}
+{"id":"03-634ffb5b7d8e","old":"林","at":"scripts/settlement/Charter.gd:148.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3c7a05353492","old":"向阳台地","at":"scripts/settlement/Charter.gd:149.1","n":1}
+{"id":"03-83c08136102b","old":"根菜和南瓜品质 +1，机耕上限 8 畦","at":"scripts/settlement/Charter.gd:149.2","n":1}
+{"id":"03-2e089a3a85a9","old":"岭","at":"scripts/settlement/Charter.gd:149.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-0269fe3211b5","old":"中央平原","at":"scripts/settlement/Charter.gd:150.1","n":1}
+{"id":"03-6b588d1fbbf5","old":"长直田埂，适合连片机耕","at":"scripts/settlement/Charter.gd:150.2","n":1}
+{"id":"03-89a3972b7dff","old":"原","at":"scripts/settlement/Charter.gd:150.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b4a8b093e99f","old":"芦苇湾","at":"scripts/settlement/Charter.gd:151.1","n":1}
+{"id":"03-044dda5f8e01","old":"可蓄雨水，补足次日供水","at":"scripts/settlement/Charter.gd:151.2","n":1}
+{"id":"03-d06f499ead01","old":"泽","at":"scripts/settlement/Charter.gd:151.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ca9644e3ab4d","old":"北风口","at":"scripts/settlement/Charter.gd:152.1","n":1}
+{"id":"03-30650e7421aa","old":"长风天气磨坊再多加工一批","at":"scripts/settlement/Charter.gd:152.2","n":1}
+{"id":"03-ba37f3591581","old":"岬","at":"scripts/settlement/Charter.gd:152.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-a964742b3741","old":"在星穗镇度过充实的每一天","at":"scripts/settlement/Charter.gd:163.2","n":1}
+{"id":"03-9b72dbe52566","old":"老师","at":"scripts/settlement/Charter.gd:172.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5d02738db50e","old":"开垦","at":"scripts/settlement/Charter.gd:178.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ac5f7455b28c","old":"第%d年 · %s%d日","at":"scripts/settlement/Charter.gd:195.1","n":1,"params":["%d","%s","%d"]}
+{"id":"03-f9b6b0ced1ba","old":"%d 点","at":"scripts/settlement/Charter.gd:204.1","n":2,"params":["%d"]}
+{"id":"03-2878bf6162a7","old":"临时借宿","at":"scripts/settlement/CityLife.gd:48.2","n":2}
+{"id":"03-aa42df16dcd5","old":"营地通铺","at":"scripts/settlement/CityLife.gd:49.2","n":1}
+{"id":"03-ddd864f07963","old":"原址已移除","at":"scripts/settlement/CityLife.gd:51.1","n":1}
+{"id":"03-5f536706f04f","old":"北原","at":"scripts/settlement/CityLife.gd:54.3","n":2,"flags":["短词或逻辑值"]}
+{"id":"03-ad44ac4892f6","old":"找不到这位学生","at":"scripts/settlement/CityLife.gd:188.1","n":1}
+{"id":"03-40f333af51f5","old":"恢复自动分配","at":"scripts/settlement/CityLife.gd:191.2","n":1}
+{"id":"03-f6e873003842","old":"这栋住宅还不能入住","at":"scripts/settlement/CityLife.gd:193.2","n":1}
+{"id":"03-db39fd4b1b45","old":"入住情况已变化","at":"scripts/settlement/CityLife.gd:197.1","n":1}
+{"id":"03-3c3b0d390da8","old":"已满员，请选一位同学换房","at":"scripts/settlement/CityLife.gd:210.1","n":1}
+{"id":"03-cdf2bff5323d","old":"入住","at":"scripts/settlement/CityLife.gd:212.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b6b8722908ce","old":"先解决停工问题","at":"scripts/settlement/CityLife.gd:405.1","n":1}
+{"id":"03-f7b1fbfcce42","old":"先启用露天食堂","at":"scripts/settlement/CityLife.gd:406.2","n":1}
+{"id":"03-cd6d43d502c7","old":"先启用引水井","at":"scripts/settlement/CityLife.gd:407.2","n":1}
+{"id":"03-dc8072818120","old":"还缺 %d 个正式床位","at":"scripts/settlement/CityLife.gd:408.1","n":1,"params":["%d"]}
+{"id":"03-a6dcb9f734de","old":"还缺 %d 个娱乐座位","at":"scripts/settlement/CityLife.gd:410.1","n":1,"params":["%d"]}
+{"id":"03-0867328cd550","old":"有 %d 人步行范围内没有空位","at":"scripts/settlement/CityLife.gd:411.1","n":1,"params":["%d"]}
+{"id":"03-96766214dc0a","old":"等待 20:00 开放娱乐设施","at":"scripts/settlement/CityLife.gd:412.1","n":1}
+{"id":"03-471a06ca31d4","old":"今天 20:00 未覆盖全员","at":"scripts/settlement/CityLife.gd:414.1","n":1}
+{"id":"03-257a3ff9444d","old":"今晚有人缺餐","at":"scripts/settlement/CityLife.gd:415.2","n":1}
+{"id":"03-259df25025ea","old":"借宿 %d 人 · 在镇务中补充床位","at":"scripts/settlement/CityLife.gd:432.1","n":1,"params":["%d"]}
+{"id":"03-4aa8bc4ee2d4","old":"正式建镇 · 建设 +8　每日出勤名额 +2","at":"scripts/settlement/CityLife.gd:438.1","n":1}
+{"id":"03-e1057c7328c0","old":"镇务 · 安居 %d/%d　休闲 %d 人　%s","at":"scripts/settlement/CityLife.gd:441.1","n":1,"params":["%d","%d","%d","%s"]}
+{"id":"03-fa80c9f2332a","old":"全员保障","at":"scripts/settlement/CityLife.gd:441.3","n":1}
+{"id":"03-ce0fedc57f94","old":"路线有变化，请重新查看","at":"scripts/settlement/CityLife.gd:507.1","n":1}
+{"id":"03-679bf1f6e949","old":"沿途没有需要铺设的地块","at":"scripts/settlement/CityLife.gd:508.1","n":1}
+{"id":"03-99124fa5235f","old":"铺设需要 %d 点","at":"scripts/settlement/CityLife.gd:509.1","n":1,"params":["%d"]}
+{"id":"03-6a97908e005f","old":"铺好 %d 格石板路　·　步行节省 %d 分钟","at":"scripts/settlement/CityLife.gd:514.2","n":1,"params":["%d","%d"]}
+{"id":"03-c5441d531979","old":"月牙港沿着海湾装卸。本地出发的船，回程另有 4 个货位。","at":"scripts/settlement/Colony.gd:10.1","n":1}
+{"id":"03-de2f7d7433c6","old":"台地土层深。胡萝卜、白萝卜和南瓜的品质提升一级。","at":"scripts/settlement/Colony.gd:11.1","n":1}
+{"id":"03-0aa59cce542c","old":"泉眼丰沛。建好引水井，每天清晨就能自流灌溉四畦。","at":"scripts/settlement/Colony.gd:12.1","n":1}
+{"id":"03-29155df546b5","old":"风车借长风抽水。风日有井便能灌溉十六畦。","at":"scripts/settlement/Colony.gd:13.1","n":1}
+{"id":"03-d649657a0c95","old":"松林靠近仓库。驻点每天能多收两捆木料。","at":"scripts/settlement/Colony.gd:14.1","n":1}

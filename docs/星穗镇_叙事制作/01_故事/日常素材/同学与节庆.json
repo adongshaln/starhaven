@@ -1,0 +1,1143 @@
+{
+  "status": "仅供选段，尚未接入。原触发条件已移除，复用前按新总纲重新审核。",
+  "excerpts": [
+    {
+      "source_id": "CORE_YUUKA_01",
+      "title": "优香 · 一本谁都看得懂的账",
+      "variants": [
+        {
+          "source_branch": "yuuka_clear_ledger",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "工作台灯下，优香把小镇七日流水账拆成了三列清清楚楚的格子：种子周转、晚餐底数、建设盈余，连零头都对得严丝合缝。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "yuuka_pajama",
+              "text": "老师！只记一个总点数太容易在买种子或者扩建时花超了！你看——祭坛每种作物每天前十二份有偏好加价，超过就掉回七成，把余货留给集市日或者平日装箱订单，一季下来能多出整整一座花庭小屋的预算呢！",
+              "action": "react"
+            },
+            {
+              "speaker": "yuuka_pajama",
+              "text": "……另外，我平时夜里本来就有点容易失眠。要是镇里以后盖冶炼房或者农机棚，能离住处稍远一点的话，我白天算账和学机械的准确率都能再高两成！",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "优香把红笔递给你，等着给新账本添第一行标题。",
+              "choices": [
+                {
+                  "label": "很清楚。再把“每天留给晚饭和休整的余量”标在最前面一列吧。"
+                },
+                {
+                  "label": "放心，安静的住处我会留意给你留着，工坊也会尽量错开排。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CORE_MIDORI_01",
+      "title": "绿 · 四季叶脉的拓印",
+      "variants": [
+        {
+          "source_branch": "midori_leaf_rubbing",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "画架支在离工坊最远的树荫下，绿屏住呼吸，拿彩铅在纸面轻轻一擦，一片胡萝卜嫩叶与一片樱树叶的细脉同时显了出来。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "midori_maid",
+              "text": "老师，嘘——风刚停，这一笔最不容易歪。……我很喜欢这里四季颜色慢慢变化的样子。春天是浅嫩绿，夏天番茄红得亮，秋天南瓜暖暖的，冬天雪光落在菠菜叶上又像涂了一层银边。",
+              "action": "greet"
+            },
+            {
+              "speaker": "midori_maid",
+              "text": "姐姐老说要画最酷的大冒险背景，我想先把星穗镇这四个季节真实的叶子都拓满一整本。等以后画成美术集，翻开哪一页都能闻见田边的风呢。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "两片并排的叶脉像两棵紧挨着的小树。",
+              "choices": [
+                {
+                  "label": "等果园四种果树都长成，每季我都给你留一片最完整的叶子。"
+                },
+                {
+                  "label": "这片树荫很清静，以后画架就常摆在这里，没人会吵到你构思。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CORE_MIKA_01",
+      "title": "未花 · 每一块都有果子的蛋糕",
+      "variants": [
+        {
+          "source_branch": "mika_first_cake",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "下午茶桌摆着一只刚脱模的小蛋糕，未花握着餐刀比划了三次，生怕切歪了让哪一块少沾到一颗樱桃或果酱。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "mika",
+              "text": "老师快帮我瞄一眼☆ 如果顺着这条对角线切下去，是不是每一块都能分到果子呀？……其实我一直很想试着自己烤一份能分给同桌吃的蛋糕，以前总怕笨手笨脚把糖放多呢。",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "mika",
+              "text": "星穗镇的傍晚真好呀，没有那么多人盯着看，只要把面粉磨细、把水果熬香，大家坐在一张桌子上就会笑起来。对了老师，等以后镇上盖了奶油蛋糕店或者甜点咖啡馆，我一定要第一个去报到哦！",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "小碟子整整齐齐码了一排，还多留了一只。",
+              "choices": [
+                {
+                  "label": "切得很匀。多拿两只小碟子，分给刚收工路过的同伴吧。"
+                },
+                {
+                  "label": "等正式建镇开了奶油蛋糕店，留个靠窗位置专门给你开下午茶。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "CORE_MARI_01",
+      "title": "玛丽 · 花架下的雨声与铃声",
+      "variants": [
+        {
+          "source_branch": "mari_wind_and_water",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "花架底下凉爽安静，微风吹过刚浇过水的叶面，发出细碎沙沙的轻响。玛丽合掌闭眼听了一会儿，转过头温柔地朝老师微笑。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "mari_idol",
+              "text": "老师，坐这边歇一会儿吧。我刚替北边几畦新芽浇过水，顺路把檐下雨桶的滤网清干净了。风穿进花架时，叶子和远处风铃碰在一起的声音特别清澈，连紧绷的呼吸都会跟着慢下来。",
+              "action": "greet"
+            },
+            {
+              "speaker": "mari_idol",
+              "text": "如果镇上哪位同学忙累了、或是夜里心里烦闷，希望这里总有一处花荫和一杯清水，能让大家安安静静坐十分钟。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "远处传来一声清浅的风铃轻响。",
+              "choices": [
+                {
+                  "label": "那我现在就先借这十分钟，和你一起安静听听风吧。"
+                },
+                {
+                  "label": "水利和花房的事有你照看，整个河湾的气氛都柔和下来了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HINA_01",
+      "title": "日奈 · 渠口的步数（想学）",
+      "variants": [
+        {
+          "source_branch": "hina_learns_hydro",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "午休的河岸很静，日奈蹲在浅水边，正用一根细竹枝量着水渠口的落差，袖口挽到小臂。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……老师？吓了我一跳。我不是在偷偷加班——只是前两天浇水的时候发现，从井口走到北边最远那畦，单程要走四十二步。要是多修一截小土沟，水流就能自己替大家省下二十步。",
+              "action": "react"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "以前在委员会，我只习惯盯着“谁没把事办妥”。在这里待久了，反倒更想学怎么把水路理顺，让每个人干活时肩膀都能少沉一点。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "竹枝在水面上点出细小的涟漪。",
+              "choices": [
+                {
+                  "label": "这比盯着谁出错更有意思。以后水利研习和喷灌布线，我想听你的方案。"
+                },
+                {
+                  "label": "水有点凉，量完这一段就先把袖子放下来吧。"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "日奈把竹枝插在岸边石缝里作记号，回头看了一眼缓缓流过脚边的清溪。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HINA_02",
+      "title": "日奈 · 听不到尾声的歌（遇阻）",
+      "variants": [
+        {
+          "source_branch": "hina_unfinished_song",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "暮色客厅里，手机本地播放着一首很轻的钢琴曲。茶杯旁摆着一张写了一半的支渠水压草图。",
+              "sound": "echo_do"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……又在最后三十秒按了暂停。连今天明明排了空班、喷头也已经自己浇完地，我听着听着，脑子里还是突然冒出“万一明天早班少个接口怎么办”，手就自己伸过去拿笔了。",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "老师，是不是我这个人，就算被放进没有风纪事故的安静山谷里，也还是学不会真正松开手？……甚至刚才我在想，如果连这里我都放不下心，是不是反倒给亚子和大家添压力了。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "曲子停在最后四分之一处，茶还冒着一点微热。",
+              "choices": [
+                {
+                  "label": "草图先压在茶杯底下吧。这最后三十秒，我陪你什么也不想地听完。"
+                },
+                {
+                  "label": "不用逼自己立刻学会发呆。手闲不住的话，不如去按两下旁边的琴键？"
+                }
+              ]
+            },
+            {
+              "speaker": "narrator",
+              "text": "最后一个单音在暖黄灯光里慢慢散开。这一次，草图直到曲终都没有被掀起来。",
+              "sound": "echo_la"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HINA_03",
+      "title": "日奈 · 把标尺交给下一个人（带新人）",
+      "variants": [
+        {
+          "source_branch": "hina_mentors_water",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "支渠闸板半开，清流稳稳漫过水准木标。日奈手里拿着自己第一季画的那张渠口小图，却没有自己动手拧阀门，而是安静站在{water_pupil.name}身侧半步外。",
+              "sound": "watering"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……看第三道刻线。水漫过那里时，远端那四畦就已经够湿了，不用急着全开。试着自己关半格看看。",
+              "action": "react"
+            },
+            {
+              "speaker": "slot:water_pupil",
+              "text": "真的刚好停在刻线上了！日奈前辈的图画得好细，连哪段泥土吸水慢都标出来了！",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……很好。这张图留给你吧。以前我总觉得，自己上手拧比教别人快得多；刚才站在旁边看你一次调准，忽然觉得，把水阀交给靠得住的人，比我一个人守着整条河更让人放心。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "水声平稳，日奈把那张磨软了边角的小图折好递给了后辈。",
+              "choices": [
+                {
+                  "label": "学会放手让同伴接过阀门，比学会修十条支渠都难得。"
+                },
+                {
+                  "label": "这张水准图整理一下，以后完全可以放到星穗会堂当水利公开课教案。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HINA_04",
+      "title": "日奈 · 热茶没有凉（独立爱好回响）",
+      "variants": [
+        {
+          "source_branch": "hina_warm_tea_piano",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "晚饭后，立式钢琴前传来几小节略生疏却极温柔的旋律。窗外河湾灯火一片安静。",
+              "sound": "echo_mi"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……老师听见了？那不是手机里存着的曲子，是我听着晚上水车转动的拍子，自己乱按出来的几句。……很难得吧，这杯红茶倒出来十分钟了，我一口也没忘喝，现在还是温的。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "以前我一直以为，只有把所有人都护到没有一点麻烦，我才有资格坐下来。现在才知道，原来就算明天还有地要种、有海要走，今天的傍晚也本来就属于我。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "琴凳旁边刚好空着半截位置。",
+              "choices": [
+                {
+                  "label": "很好听。方便再弹一遍吗？我这次什么工作都不提。"
+                },
+                {
+                  "label": "给这几句旋律起个名字吧，记在镇志最安静的那一页。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_AKO_01",
+      "title": "亚子 · 分色便签的第十一格（想学）",
+      "variants": [
+        {
+          "source_branch": "ako_color_tabs",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "桌面上按蓝、黄、绿、白排开了四叠方正的纸签，亚子正拿着直尺把建筑木石清单一条条压平。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "蓝色记木石建材，黄色记施工人班，绿色记替班道谢——我在学着把整座镇子的营造工期拆成谁都一眼能看懂的色块，这样以后哪怕我不在场，大家翻开本子也不会拿错料。",
+              "action": "react"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "……至于最边上那一张白色的……不准笑！那是「傍晚窗边喝不过浓的红茶发呆十分钟」。不写进正式日程表里的话，我一忙起来就会顺手把它划掉。",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "四叠颜色里，唯独那张白色的字迹写得格外端正。",
+              "choices": [
+                {
+                  "label": "这张白便签我替你盯着，到点谁来敲门都不许打断你这十分钟。"
+                },
+                {
+                  "label": "分色方法很清楚，以后新同学来学营造，照着这套色卡很快就能上手。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_AKO_02",
+      "title": "亚子 · 算漏的一根斜撑（遇阻）",
+      "variants": [
+        {
+          "source_branch": "ako_self_blame_blueprint",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "书桌上揉着两团草稿纸。亚子手里捏着橡皮，把那行木料损耗栏反复擦得几乎起毛。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "……我算错了。修屋檐拐角时少算了两根斜撑的余量，害得上午班多跑了一趟储木棚。……明明一直吹嘘自己的账一粒不差，结果真到自己手里却漏了最基础的一步。",
+              "emote": "drop"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "您直接扣掉我这周的营造统筹资格吧，是我不够格——连这种小事都能漏，以后会堂和海岛的大工期怎么敢交给我……",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "teacher",
+              "text": "看着快被擦破的草稿纸，伸手把橡皮轻轻从她指间拿了下来。",
+              "choices": [
+                {
+                  "label": "两根木料明天补上就行，没人怪你。慢一步没关系，别拿放大镜审自己。"
+                },
+                {
+                  "label": "整张图纸二十八处尺寸你对了二十七处。漏的一处我们一起补，剩下的还是你来统筹。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_AKO_03",
+      "title": "亚子 · 红圈样本与新色卡（带新人）",
+      "variants": [
+        {
+          "source_branch": "ako_mentors_craft",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "工作台前，亚子竟然把上次被橡皮擦得起毛、画着醒目红圈的那张斜撑草稿，大大方方摊在了{build_pupil.name}面前。",
+              "sound": "carpentry"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "看好了，这里是我自己漏算过的拐角。盖房子最容易栽在“以为眼睛量准了”——你先自己拿蓝签把木石数理一遍，理完我再替你复核。……放心，算错了我也不会骂你。",
+              "action": "greet"
+            },
+            {
+              "speaker": "slot:build_pupil",
+              "text": "连亚子前辈也留着错题本呀……看见这个红圈，我反倒没那么怕把门朝向画歪了！",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "咳，能帮后来人少走一次弯路，这张丑草稿也算立了大功。……老师，原来把自己的失误拿出来教别人，一点也不丢人呢。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "亚子把崭新的一叠空白四色便签递给了学徒。",
+              "choices": [
+                {
+                  "label": "现在的你，比以前那个紧绷着不准犯错的统筹官可靠多了。"
+                },
+                {
+                  "label": "记得把代表休息的那张白色便签，也一起教给新人。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HOSHINO_01",
+      "title": "星野 · 焦糖香与灶边火候（想学）",
+      "variants": [
+        {
+          "source_branch": "hoshino_learns_hearth",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "灶火压得很小，星野正守着一只小铜锅慢慢搅动——里面不是普通麦粥，而是她试着把麦芽和果干熬出的淡淡焦糖甜香。",
+              "sound": "supper"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "呜嘿~ 老师鼻子真灵，刚试火候就被闻见啦？虽然眼下还没找齐做焦糖布丁的全套料，不过我琢磨着，要是光吃白粥，大家干完重活嘴里发苦嘛。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "我想把小灶上的菜谱一样样都试熟——青豆烙饼给扛木头的人垫肚子，胡萝卜浓汤给熬夜算账的暖胃。……大叔别的本事不敢吹，让一桌子人吃得眉眼舒展，我还是挺想练成拿手绝活的。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "锅里泛起细密甜泡，星野用木勺盛了一丁点吹凉递过来。",
+              "choices": [
+                {
+                  "label": "甜度刚好不腻。等果园和烘焙炉坊开起来，布丁和小灶全交给你发挥。"
+                },
+                {
+                  "label": "光顾着照看大家胃口，第一小碗甜汤得先留给你自己。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HOSHINO_02",
+      "title": "星野 · 凉掉的半块旧船板（遇阻）",
+      "variants": [
+        {
+          "source_branch": "hoshino_quiet_stone",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "夕阳斜落河面，星野坐在常晒太阳的那块石头上，却没闭眼打盹，只一直盯着岸边冲上来的半块褪色旧船板。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "……啊，老师。今天难得没睡着。刚才看见水里冲下来这么一块老漆木，上面连原本的船号都磨没了，忽然走神了。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "其实大叔有时候挺矛盾的。看大家一天天把田种满、把屋檐修漂亮，我心里高兴；可一想到这儿说到底是个漂在雾里的地方，哪天一阵风吹过又散了，我就忍不住先替大伙把退路和干粮多攒一点……是不是有点太扫兴啦？",
+              "emote": "drop"
+            },
+            {
+              "speaker": "teacher",
+              "text": "一条银色小鱼从石影底下摆尾游了过去。",
+              "choices": [
+                {
+                  "label": "不扫兴。愿意替大家留退路，是因为你真的在乎这口灶和这群人。"
+                },
+                {
+                  "label": "把这块旧船板捞起来晾干吧，修修补补，说不定还能做块好门牌。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HOSHINO_03",
+      "title": "星野 · 把汤勺递给下一手（带新人）",
+      "variants": [
+        {
+          "source_branch": "hoshino_mentors_kitchen",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "灶台边，星野把手里的长木勺稳稳递给了{kitchen_pupil.name}，自己退到一边靠着木柱，笑眯眯闻着锅里的面香与菜香。",
+              "sound": "supper"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "对对，火压到锅沿刚冒小泡就行，千万别急着盖死。……听见没，香味一下就出来咯。",
+              "action": "greet"
+            },
+            {
+              "speaker": "slot:kitchen_pupil",
+              "text": "真的不糊底了！星野前辈，以后你想午睡或者出海的时候，晚饭这班就放心交给我吧！",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "呜嘿~ 听见这句话，大叔可就真敢把灶门交出去咯。老师你看，以前总觉得灶火要我盯着才不灭，现在屋里会生火的人越来越多啦。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "锅里翻涌着今晚大家的热汤。",
+              "choices": [
+                {
+                  "label": "有越多人会生火，这口灶就越不会凉。"
+                },
+                {
+                  "label": "既然有接班大厨了，趁离十点开饭还早，先去晒会儿太阳吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_HOSHINO_04",
+      "title": "星野 · 云在水里翻身（独立爱好回响）",
+      "variants": [
+        {
+          "source_branch": "hoshino_true_nap",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "午后的日头把河边那块大平石晒得温热。星野歪着头靠在石头边，呼吸匀长，身旁小碟里放着两块分好的焦糖果酱面包。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "……嗯？老师来多久啦？真难得，大叔刚才这一觉连个梦都没做，一睁眼就看见云在水里翻了个身，灶房那边也还冒着白烟。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "以前老说自己是爱偷懒的大叔，其实心里一直绷着半根弦。现在啊，这根弦终于能放心松下来咯。来，这块抹了双倍果酱的面包，分老师一半。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "接过晒得微温的面包，河水轻轻拍打着脚边的石阶。",
+              "choices": [
+                {
+                  "label": "这块石头以后正式挂牌成你的专属午睡席吧。"
+                },
+                {
+                  "label": "今天风正好，吃完再多看十分钟水里的小鱼也不迟。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_ARISU_01",
+      "title": "爱丽丝 · 第一粒留种的麦（想学）",
+      "variants": [
+        {
+          "source_branch": "arisu_seed_diary",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "爱丽丝跪在田埂边，把十来粒挑得最饱满的麦粒一字排开在纸巾上，鼻尖还蹭了一点干泥土。",
+              "sound": "handful"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师快看！这是爱丽丝从最长那一穗里选出来的「特优级种子候补」！我记过日子了，同一块土连着种两次小麦会长得慢一点，但要是换一茬青豆或胡萝卜，泥巴就会像回蓝一样变肥！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "我想把二十种作物和四棵果树的脾气全都写进《冒险日志》——这样不管换到哪个季节，大家打开本子就能知道下一畦该播什么！"
+            },
+            {
+              "speaker": "teacher",
+              "text": "小纸巾上密密麻麻写着发芽天数和土壤颜色。",
+              "choices": [
+                {
+                  "label": "这本日志以后当全镇的《种植手册》吧，每收一种新作物我都陪你添一页。"
+                },
+                {
+                  "label": "观察得很仔细，不过先擦擦鼻尖上的泥巴再写字吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_ARISU_02",
+      "title": "爱丽丝 · 不能读档的一天（遇阻）",
+      "variants": [
+        {
+          "source_branch": "arisu_no_reload_sprout",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "爱丽丝蹲在一畦实验幼苗前，久久没翻动膝上的本子。昨天傍晚她顾着画风向草图，偏偏漏了最角上这一畦的水，今早它的叶片比旁边矮了整整一截。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师……这畦苗没枯掉，可它因为昨天漏水，今天晚长了一整天。如果是以前在游戏开发部试玩游戏，按一下重新读档，就能回到昨天六点前把水浇上……",
+              "emote": "drop"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "可现实里的土不能读档。少等的一天就是少了一天，爱丽丝明明说要当大家的育苗小帮手，却连自己盯着的实验田都忘浇了……"
+            },
+            {
+              "speaker": "teacher",
+              "text": "蹲到她身旁，指指叶片边缘刚凝住的晨露。",
+              "choices": [
+                {
+                  "label": "它没放弃生长，只是在等你今天把水补上。多等一天，长出来的菜一样甜。"
+                },
+                {
+                  "label": "把“漏浇一天会暂停但不会枯死”也写进日志里吧，这就是最珍贵的一手记录。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_ARISU_03",
+      "title": "爱丽丝 · 画满小太阳的农艺指南（带新人）",
+      "variants": [
+        {
+          "source_branch": "arisu_mentors_farming",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "苗床边，爱丽丝翻开她那本贴满干叶和小太阳贴纸的厚笔记，正指着一幅手绘插图讲给{farm_pupil.name}听。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "你看，架豌豆和架葡萄旁边一定要留出三格棚架和一条走道，不然人进不去哦；还有如果哪天不小心漏浇了水也别哭，第二天补浇就能接上，爱丽丝亲身试过的！",
+              "action": "greet",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "slot:farm_pupil",
+              "text": "画得比说明书还容易懂！连什么时候该给草莓留株二采都画了小星星，我一下就记住啦！",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "耶！爱丽丝从“刚进新手村的新人”，升级成“给同伴写攻略书的前辈”啦！老师，看到别人照着我的本子把苗养活，比自己打出最高分还开心呢！",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "阳光洒在画满小星星的纸页上。",
+              "choices": [
+                {
+                  "label": "这本图文农艺笔记，值得抄一份留在会堂公用书桌上给所有人翻。"
+                },
+                {
+                  "label": "连自己栽过的跟头都愿意笑着写出来帮人，爱丽丝已经很靠得住了。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "PER_ARISU_04",
+      "title": "爱丽丝 · 木盒里的二十三颗石子（独立爱好回响）",
+      "variants": [
+        {
+          "source_branch": "arisu_pebble_treasure",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "活动室一角的复古游戏机屏幕亮着柔光，旁边摆着一只小木盒，里面按颜色和纹路排满二十三颗河滩与海岛捡来的小石子。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "老师，你看这二十三颗——每颗底下都写了日期和名字。这颗白的，是第一天晚上捡的；那颗带绿纹的，有一颗送给星野前辈暖手了，剩下这颗留在盒子里当配对。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "以前我觉得，只有打赢大魔王才算精彩冒险。来到星穗镇以后我才发现，原来和大家一起种麦子、等雨停、晚上围着游戏机笑半小时，攒出来的这些普通小石子，才是爱丽丝最舍不得丢的宝物。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "游戏机的待机画面闪着复古像素星光。",
+              "choices": [
+                {
+                  "label": "今天先不写农务日志了，陪你在这台机子上打一局双人合作模式吧。"
+                },
+                {
+                  "label": "这盒子里还有空位，明年的春夏秋冬，我们一起把它攒满。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ENS_PAIR_AKO_ARISU",
+      "title": "一张不按格子的地图（亚子与爱丽丝）",
+      "variants": [
+        {
+          "source_branch": "ako_arisu_solve_route",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "北原田埂边，亚子正对着图纸皱眉——她按直线画的送水推车路，偏偏撞上了一截雨后发软的泥坡。一旁的爱丽丝却捧着画满小箭头和宝箱记号的《冒险日志》凑了过来。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "爱丽丝，别拿涂鸦本挡着我的比例尺……你这里画的“史莱姆沼泽警告”是什么啊，那是含水软泥带！",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "可是亚子前辈，你看我用红线画的这条绕树根的小弯路！前天爱丽丝推空车试跑过三遍，虽然看着多拐了一个弯，但脚下全是硬土，轮子一次都没陷进去，反而比直线快了半分钟！",
+              "action": "greet"
+            },
+            {
+              "speaker": "silence",
+              "stage_note": "亚子半信半疑地顺着爱丽丝指的树根边踩了五步，鞋底果然干爽结实，一点也没打滑。",
+              "sound": "soil_step"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "……居然真的省力，还不用多花石头去加固那片软泥。……咳，是我小看你的“迷宫绕路图”了。下次修路前，我先拿图给你试走一圈行不行？",
+              "action": "react",
+              "emote": "sweat"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "乐意效劳！而且亚子前辈刚刚是不是夸我的地图了？",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "少得意……喏，这叠绿色便签分你一半。以后发现哪条近道好走，直接贴在我总表背面，别只画在自己本子上藏着。",
+              "emote": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "ENS_PAIR_HINA_HOSHINO",
+      "title": "熄灯前的两只杯子（日奈与星野）",
+      "variants": [
+        {
+          "source_branch": "two_caretakers_midnight",
+          "excerpt": [
+            {
+              "speaker": "silence",
+              "stage_note": "晚上十点半，河湾已经安静。日奈刚巡完最后一道水门推门进屋，却看见壁灯下星野还趴在桌沿，守着一只盖着小碟的瓷碗打盹。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……星野？怎么还没回屋睡，夜风吹进来会着凉的。",
+              "action": "react"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "唔……日奈回来啦？听见桥头有脚步声，大叔猜你又绕去查水闸咯。碗里温着半勺甜麦粥，趁还没彻底凉透，喝完再睡。",
+              "action": "react"
+            },
+            {
+              "speaker": "silence",
+              "stage_note": "日奈把椅背上的薄针织毯轻轻搭在星野肩头，坐到对面端起瓷碗，慢慢喝了三口。",
+              "sound": "soft_click"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……很暖和。谢谢。不过下回别干坐在这里等我了，直接放食物柜里，我自己会拿。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "那下回你也别一个人十点多还绕河堤嘛。……好啦，今晚咱们俩扯平，一起关灯回屋睡吧，委员长。",
+              "emote": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_WISH_W01",
+      "title": "心愿 · 第一份配菜（爱丽丝）",
+      "variants": [
+        {
+          "source_branch": "w01_carrot_delivered",
+          "excerpt": [
+            {
+              "speaker": "arisu_maid",
+              "text": "两份刚洗干净的鲜胡萝卜！颜色亮得像橙色宝石一样！爱丽丝这就把它画进《冒险日志》第一页，旁边写上「星穗镇第一份正式配菜」！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "narrator",
+              "text": "爱丽丝把那张沾着一点土星的配菜单折好夹进日记，又抬头亮晶晶地看着你。"
+            },
+            {
+              "speaker": "teacher",
+              "text": "第一份个人心愿落了地。",
+              "choices": [
+                {
+                  "label": "拿去给星野切进今晚的汤里，肯定比清麦粥甜。"
+                },
+                {
+                  "label": "记完这页，明天也继续帮我盯着地里的新芽吧。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "source_branch": "w01_wheat_swapped",
+          "excerpt": [
+            {
+              "speaker": "arisu_maid",
+              "text": "咦，胡萝卜刚才已经先拿去做晚饭或者换点数啦？没关系没关系！这两份金灿灿的小麦一样算完美替代食材！爱丽丝写上「灵活变通版第一份配菜」！",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "teacher",
+              "text": "爱丽丝郑重地把两束麦穗夹进记事页。",
+              "choices": [
+                {
+                  "label": "下次收了新鲜胡萝卜，第一时间给你留两份最脆的。"
+                },
+                {
+                  "label": "麦子本来就是我们在这儿收下的第一种作物，记在第一页最合适。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_WISH_W02",
+      "title": "心愿 · 露水与水珠（日奈）",
+      "variants": [
+        {
+          "source_branch": "w02_dew_and_water",
+          "excerpt": [
+            {
+              "speaker": "hina_dress",
+              "text": "……四畦全照料完了。老师你看这片叶子——早上的露水是散在叶尖细细一层，刚浇透的水会顺着根部把土浸深。以前只觉得田里的苗全长一个样，亲手蹲下来看了四畦，才终于分清了。",
+              "action": "react"
+            },
+            {
+              "speaker": "teacher",
+              "text": "日奈指尖还沾着一滴冰凉的水珠。",
+              "choices": [
+                {
+                  "label": "看得这么细，以后这片地交给你我最放心。"
+                },
+                {
+                  "label": "蹲久了膝盖会酸，快起来活动一下吧。"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_PUBLIC_P01_P02",
+      "title": "公共工程 · 通港便道与校园餐会",
+      "variants": [
+        {
+          "source_branch": "p02_campus_meal",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "四个刚出炉的麦香面包配上当季鲜菜装进干净木盒，轮值刚下班的同学们围着长桌一人领了一盒，烤炉旁贴上了一张手绘《河湾便当》配方。",
+              "sound": "supper"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "尝尝看，放凉了也不硬吧？这就是咱们以后跑中海、远海的秘密武器「河湾便当」咯——提前包好带在船上，一天一盒就能顶全船口粮，省心多了。",
+              "action": "greet",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "既暖胃又耐放的远征口粮解锁啦！星野前辈，爱丽丝可以负责在便当盒角画小贴纸吗？",
+              "emote": "sparkle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_CLUB_FOUR_LIGHTS",
+      "title": "放学后 · 四个角落与四盏灯",
+      "variants": [
+        {
+          "source_branch": "club_pages_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "阅读角的台灯刚拧亮，四对收藏品小卡片在绒布桌面上依次翻开，连平时最严肃的记录页也夹进了大家的笑声。",
+              "sound": "journal"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "记住哪张压在左下角本来是整理档案的基本功——不过放学后拿来和大家玩配对，确实比核对库存轻松多了。",
+              "action": "greet",
+              "emote": "happy"
+            }
+          ]
+        },
+        {
+          "source_branch": "club_blooms_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "三色花盆沿着窗台叮当换位，最后一只陶盆稳稳对上花牌时，晚风正好送来一阵淡淡草木甜香。",
+              "sound": "handful"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "瞧这三排花整整齐齐的，明天晒太阳的时候顺便闻花香，午觉肯定更香甜咯。",
+              "emote": "happy"
+            }
+          ]
+        },
+        {
+          "source_branch": "club_signal_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "咔哒一声转好最后一格木制水渠板，九格微缩农田同时亮起蓝澄澄的水流光路。",
+              "sound": "tile_turn"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "九格全通！既练了脑子又像替明天的北原提前做沙盘推演一样，明天晚上还要再来一局！",
+              "action": "cheer",
+              "emote": "sparkle"
+            }
+          ]
+        },
+        {
+          "source_branch": "club_music_first",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "四盏节拍灯依次落暗，最后一声木鼓与轻铃刚好卡在同一个拍点上，屋里静了半秒才爆出轻笑。",
+              "sound": "encore"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……原本怕自己跟不上节拍。没想到大家看着同一盏灯敲下去，声音竟这么合拍。",
+              "emote": "happy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_FESTIVALS_FOUR_SEASONS",
+      "title": "四季节庆 · 春耕、河灯、百家长桌与冬夜校展",
+      "variants": [
+        {
+          "source_branch": "spring_planting_fair",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【春14日 · 春耕展｜主题：{theme_title}】田埂挂上浅绿与淡粉花篱，展台上放着轮作田的实录牌、青豆留种袋与春末菜篮。共 {guest_count} 位同学到场看展。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "{high_joy_theme_note}把这一季轮作过的好土和留种青豆摆出来，感觉整个河湾都记住了春天长出来的样子！迎春花篱的图纸也到手啦！",
+              "action": "cheer",
+              "emote": "sparkle"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "……辛苦大家忙了一整个春天。把这几袋青豆收好，夏天到了，地里的颜色又要换一茬了。",
+              "emote": "happy"
+            }
+          ]
+        },
+        {
+          "source_branch": "summer_lantern_fair",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【夏14日 · 河灯会｜主题：{theme_title}】夏夜风暖，码头与渡口顺着本季靠港的 {cargo_count} 件物资进度点亮了灯列；一只只河灯漂过河湾，把水面照得像一条落下来的银河。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "{high_joy_theme_note}顺着灯光看过去，连远处海面都好像没那么黑咯。把这盏河畔灯船留给明年出航的船吧，照着谁走远了都认得回家。",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "本季经停的航线和到港件数全记在展牌上了——趁夏末凉风，今晚可以什么单子都不算，只看灯。",
+              "action": "greet"
+            }
+          ]
+        },
+        {
+          "source_branch": "autumn_long_table_fair",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【秋14日 · 百家长桌｜主题：{theme_title}】与建镇那天的星穗会堂丰收祭不同，这是每年秋末只属于灶火与麦香的味觉长桌——南瓜面包盅、胡萝卜浓汤与玉米烤盘一路排开。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "hoshino",
+              "text": "{high_joy_theme_note}这一桌菜可全是咱们自己磨的面、烤的炉、种的瓜！谁都别客气，把秋天吃进肚子里，冬天才不怕冷嘛。",
+              "action": "cheer",
+              "emote": "happy"
+            },
+            {
+              "speaker": "ako_dress",
+              "text": "金穗手推车的图纸也拿到了！……难得连我今晚都决定多盛第二碗浓汤。",
+              "emote": "happy"
+            }
+          ]
+        },
+        {
+          "source_branch": "winter_exhibition_fair",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【冬14日 · 冬夜校展｜主题：{theme_title}】薄雪落在廊檐上，暖光展台摆出了大家的得意作、外岛航标纪念架，还有夹着一年回忆的相册与雪夜水晶球。",
+              "sound": "celebration_chime"
+            },
+            {
+              "speaker": "hina_dress",
+              "text": "{high_joy_theme_note}……站在展台前把这一年从头走一遍，才发现我们不知不觉学会了这么多事。要是四季三处展位都集齐了，连那座四时花钟也能亲手摆进镇里了。",
+              "action": "react",
+              "emote": "happy"
+            },
+            {
+              "speaker": "arisu_maid",
+              "text": "把今年的信、海图和奖章全都收进水晶球里——明年春天，我们再一起开启新一轮展台！",
+              "emote": "sparkle"
+            }
+          ]
+        },
+        {
+          "source_branch": "fair_missed_next_morning",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【{fair_title} · 次日手记】这一季忙着田事与远航，没赶上第十四日二十二点前布展。筹备处已经把寄存的 {returned_count} 份展品按原品质退回粮仓——落下的花篱或灯船图纸，来年同一季还有机会亲手赢回来。",
+              "sound": "soft_click"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "DAY_ISLAND_BIOMES_AND_SHOALS",
+      "title": "群岛风土与潮汐浅滩见闻集",
+      "variants": [
+        {
+          "source_branch": "biome_1_twin_terrace",
+          "excerpt": [
+            {
+              "speaker": "narrator",
+              "text": "【双子台地 · {island_name}】两片高低错落的崖台隔着一泓浅水相对，白鹭低掠而过。岩层纹理严丝合缝，像早年间被人修过栈桥连成一体。",
+              "sound": "breeze"
+            },
+            {
+              "speaker": "slot:voyager",
+              "text": "向阳台地上的轻土极适合根菜和南瓜——只要把中间这段浅水桥架牢，两头的高地就全活了。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

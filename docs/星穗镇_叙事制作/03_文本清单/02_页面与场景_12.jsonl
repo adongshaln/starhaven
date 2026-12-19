@@ -1,0 +1,110 @@
+{"id":"02-706061a6a7b0","old":"离开","at":"scripts/settlement/ui/FestivalPages.gd:206.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-848319404f1b","old":"下一处","at":"scripts/settlement/ui/FestivalPages.gd:215.1","n":1}
+{"id":"02-a67c9ed75678","old":"共 %d 份展品　·　点展台走近看看，或按 1 至 3","at":"scripts/settlement/ui/FestivalPages.gd:240.2","n":1,"params":["%d"]}
+{"id":"02-814b6ce0c091","old":"方向键切换展位　·　右键回到全景","at":"scripts/settlement/ui/FestivalPages.gd:244.1","n":1}
+{"id":"02-50ed70f1c039","old":"署名　","at":"scripts/settlement/ui/FestivalPages.gd:248.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6bdf754996ef","old":"这一处没有布展。","at":"scripts/settlement/ui/FestivalPages.gd:251.1","n":1}
+{"id":"02-962687389a7a","old":"按历播种","at":"scripts/settlement/ui/FieldBook.gd:10.10","n":1}
+{"id":"02-9a686aa3c1e6","old":"谷物","at":"scripts/settlement/ui/FieldBook.gd:11.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c6c4ca201433","old":"胡萝卜","at":"scripts/settlement/ui/FieldBook.gd:11.4","n":1}
+{"id":"02-27121004677b","old":"番茄","at":"scripts/settlement/ui/FieldBook.gd:11.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c7d2a20ef16f","old":"瓜类","at":"scripts/settlement/ui/FieldBook.gd:11.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-00ffc0fab845","old":"叶菜","at":"scripts/settlement/ui/FieldBook.gd:11.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b4382023862f","old":"豆类","at":"scripts/settlement/ui/FieldBook.gd:11.12","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f3bcc14dad87","old":"白萝卜","at":"scripts/settlement/ui/FieldBook.gd:11.14","n":1}
+{"id":"02-1444e07ccb09","old":"根茎","at":"scripts/settlement/ui/FieldBook.gd:11.16","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8b6f73352349","old":"浆果","at":"scripts/settlement/ui/FieldBook.gd:11.18","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c8272e8dc340","old":"油料","at":"scripts/settlement/ui/FieldBook.gd:11.20","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-068324c09915","old":"葱蒜","at":"scripts/settlement/ui/FieldBook.gd:11.22","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8078f9b86286","old":"待开垦","at":"scripts/settlement/ui/FieldBook.gd:30.1","n":2}
+{"id":"02-d08ba982cf24","old":"可收获","at":"scripts/settlement/ui/FieldBook.gd:31.1","n":1}
+{"id":"02-0c82e163924a","old":"已预浇","at":"scripts/settlement/ui/FieldBook.gd:32.1","n":3}
+{"id":"02-720cefca4c37","old":"已浇水","at":"scripts/settlement/ui/FieldBook.gd:34.1","n":4}
+{"id":"02-201e2be73e5b","old":"逐畦照料","at":"scripts/settlement/ui/FieldBook.gd:61.1","n":2}
+{"id":"02-bcd3be108c96","old":"18 点查水","at":"scripts/settlement/ui/FieldBook.gd:61.3","n":1}
+{"id":"02-d4ca8eb5ffdd","old":"现在浇水算明天","at":"scripts/settlement/ui/FieldBook.gd:61.4","n":1}
+{"id":"02-0a1ce85df320","old":"给菜苗留一块地","at":"scripts/settlement/ui/FieldBook.gd:68.1","n":1}
+{"id":"02-39ec94bf2a7d","old":"把收起的田框放回来，或向祭坛借一畦公田。","at":"scripts/settlement/ui/FieldBook.gd:68.2","n":1}
+{"id":"02-b3138f0ee276","old":"收纳箱","at":"scripts/settlement/ui/FieldBook.gd:69.1","n":1}
+{"id":"02-fcf02a817933","old":"去祭坛","at":"scripts/settlement/ui/FieldBook.gd:70.1","n":1}
+{"id":"02-979677b35d55","old":"进温室","at":"scripts/settlement/ui/FieldBook.gd:95.2","n":1}
+{"id":"02-9c088d36ee94","old":"看位置","at":"scripts/settlement/ui/FieldBook.gd:96.1","n":1}
+{"id":"02-6b97426d28eb","old":"选种 · ","at":"scripts/settlement/ui/FieldBook.gd:98.1","n":1}
+{"id":"02-8f770989f21d","old":"水利与喷头","at":"scripts/settlement/ui/FieldBook.gd:99.1","n":1}
+{"id":"02-452c008a3a82","old":"派同学照料","at":"scripts/settlement/ui/FieldBook.gd:100.1","n":1}
+{"id":"02-6f4589a0a764","old":"   ·   %02d 号畦","at":"scripts/settlement/ui/FieldBook.gd:115.1","n":1,"params":["%02d"]}
+{"id":"02-dc3ec0cecd2a","old":"   %d 点","at":"scripts/settlement/ui/FieldBook.gd:128.2","n":1,"params":["%d"]}
+{"id":"02-67d0efbbf8ee","old":"田况本","at":"scripts/settlement/ui/FieldBook.gd:129.1","n":2}
+{"id":"02-034ead648359","old":"照料这一畦 · ","at":"scripts/settlement/ui/FieldBook.gd:130.1","n":1}
+{"id":"02-28c7341b441a","old":"只选成熟","at":"scripts/settlement/ui/FieldBook.gd:157.2","n":2}
+{"id":"02-003e66b7e794","old":"只选缺水","at":"scripts/settlement/ui/FieldBook.gd:157.4","n":2}
+{"id":"02-948c08b05658","old":"的作物，跳到第一畦可由老师处理的田","at":"scripts/settlement/ui/FieldBook.gd:160.1","n":1}
+{"id":"02-58ac87ef89b1","old":"空畦 %d","at":"scripts/settlement/ui/FieldBook.gd:162.1","n":1,"params":["%d"]}
+{"id":"02-43ef9a6a88cf","old":"田区一览","at":"scripts/settlement/ui/FieldBook.gd:163.1","n":4}
+{"id":"02-44daf315918b","old":"%02d   空位","at":"scripts/settlement/ui/FieldBook.gd:167.1","n":1,"params":["%02d"]}
+{"id":"02-46940969b115","old":"树桩","at":"scripts/settlement/ui/FieldBook.gd:174.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-7b21da9fd1a3","old":"露地","at":"scripts/settlement/ui/FieldBook.gd:260.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ebe198f93aea","old":"预制框","at":"scripts/settlement/ui/FieldBook.gd:260.3","n":1}
+{"id":"02-82da759424a8","old":"温室","at":"scripts/settlement/ui/FieldBook.gd:261.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8ab4ee12c64f","old":"公田","at":"scripts/settlement/ui/FieldBook.gd:262.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5e25715bfc3c","old":"草地","at":"scripts/settlement/ui/FieldBook.gd:263.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4e1e72cc3866","old":"整理","at":"scripts/settlement/ui/FieldBook.gd:265.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f721e3913db4","old":"红瓦谷仓建成后，树桩旁就能开田。也可以通过「整理」在这里退耕。","at":"scripts/settlement/ui/FieldBook.gd:267.1","n":1}
+{"id":"02-45c908ff5d2d","old":"查看谷仓","at":"scripts/settlement/ui/FieldBook.gd:268.1","n":1}
+{"id":"02-e5ecefbf1787","old":"肥力  %d / 3","at":"scripts/settlement/ui/FieldBook.gd:271.1","n":1,"params":["%d"]}
+{"id":"02-b9cd3ec03c4e","old":"前作　","at":"scripts/settlement/ui/FieldBook.gd:274.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3d64fdc7e9e4","old":"无","at":"scripts/settlement/ui/FieldBook.gd:274.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-17f8359a21df","old":"这一畦可以收了，仓里还可放 %d 份。","at":"scripts/settlement/ui/FieldBook.gd:276.1","n":1,"params":["%d"]}
+{"id":"02-e1f21ee89a6e","old":"%s种子 %d 点　·　生长 %d 天　·　%s","at":"scripts/settlement/ui/FieldBook.gd:279.1","n":1,"params":["%s","%d","%d","%s"]}
+{"id":"02-c8ef1654dd97","old":"试种　·　","at":"scripts/settlement/ui/FieldBook.gd:281.1","n":1}
+{"id":"02-6600ef080e44","old":"再过 %d 分钟成熟","at":"scripts/settlement/ui/FieldBook.gd:281.2","n":1,"params":["%d"]}
+{"id":"02-57b603dd98e9","old":"明早开始生长","at":"scripts/settlement/ui/FieldBook.gd:281.3","n":1}
+{"id":"02-b5460b3e2c8b","old":"浇水后 %d 分钟成熟","at":"scripts/settlement/ui/FieldBook.gd:281.4","n":1,"params":["%d"]}
+{"id":"02-c4f446e0426e","old":"已长 %d / %d 天　·　每天浇水，预计%s收成","at":"scripts/settlement/ui/FieldBook.gd:285.1","n":1,"params":["%d","%d","%s"]}
+{"id":"02-0fd7843ef3b2","old":"种植历　","at":"scripts/settlement/ui/FieldBook.gd:288.1","n":1}
+{"id":"02-16a55fb1ddbc","old":"单畦作业　·　浇水 %d 分钟","at":"scripts/settlement/ui/FieldBook.gd:293.1","n":1,"params":["%d"]}
+{"id":"02-bc9df4e9cabf","old":"收获  5 分钟","at":"scripts/settlement/ui/FieldBook.gd:293.2","n":1}
+{"id":"02-a3106e3705bb","old":"同学正在照料，等收工后再来看看。","at":"scripts/settlement/ui/FieldBook.gd:294.1","n":1}
+{"id":"02-26bf6dc23d36","old":"现在可以预浇明天的水","at":"scripts/settlement/ui/FieldBook.gd:297.1","n":1}
+{"id":"02-a081727b0ad6","old":"完成时已到 18 点，水会留到明天。","at":"scripts/settlement/ui/FieldBook.gd:298.1","n":1}
+{"id":"02-5ca9e941ec33","old":"赶在 18 点前浇水","at":"scripts/settlement/ui/FieldBook.gd:299.1","n":1}
+{"id":"02-a50fe5023b92","old":"只对 %d 号畦作业","at":"scripts/settlement/ui/FieldBook.gd:323.2","n":1,"params":["%d"]}
+{"id":"02-8be8a9e65196","old":"点选田畦，回车查田况。也可直接右击田畦。拖动旋转，双击还原。","at":"scripts/settlement/ui/FieldDisplay.gd:106.1","n":1}
+{"id":"02-de7b7668d3f7","old":"　自由规划","at":"scripts/settlement/ui/FieldDisplay.gd:224.1","n":1}
+{"id":"02-9390b747d6eb","old":"全镇 %d 畦　·　缺水 %d 畦　·　可收 %d 畦","at":"scripts/settlement/ui/FieldIndex.gd:87.2","n":1,"params":["%d","%d","%d"]}
+{"id":"02-50bdfd1dce9c","old":" 处","at":"scripts/settlement/ui/FieldIndex.gd:89.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-aecae6314979","old":"只统计未播种、未锁定且无人作业的田畦","at":"scripts/settlement/ui/FieldIndex.gd:90.1","n":1}
+{"id":"02-8b419f156480","old":"明日 ","at":"scripts/settlement/ui/FieldIndex.gd:93.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-937f3e1bd2b4","old":"晨水含降雨、预浇、试种留水和预计喷灌。","at":"scripts/settlement/ui/FieldIndex.gd:94.1","n":1}
+{"id":"02-4994194be10e","old":"北原开垦","at":"scripts/settlement/ui/FieldIndex.gd:111.1","n":1}
+{"id":"02-603d504cc4fe","old":"农务共管","at":"scripts/settlement/ui/FieldIndex.gd:112.1","n":1}
+{"id":"02-8ffdc4aac7b7","old":"安排班表","at":"scripts/settlement/ui/FieldIndex.gd:113.1","n":4}
+{"id":"02-be2c1b23d14c","old":" · 作业 %d","at":"scripts/settlement/ui/FieldIndex.gd:143.1","n":1,"params":["%d"]}
+{"id":"02-02b56c55bf06","old":"待播","at":"scripts/settlement/ui/FieldIndex.gd:147.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5c9c178d9374","old":"晨水 %d / %d","at":"scripts/settlement/ui/FieldIndex.gd:152.1","n":1,"params":["%d","%d"]}
+{"id":"02-af0b029955a7","old":"预计明早已有水的畦数，未计入之后才安排的手浇工作","at":"scripts/settlement/ui/FieldIndex.gd:153.1","n":1}
+{"id":"02-fb9c0f383c7f","old":"定位","at":"scripts/settlement/ui/FieldIndex.gd:162.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-43de3e029371","old":"喷灌","at":"scripts/settlement/ui/FieldIndex.gd:163.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-b2d3a891ee86","old":"田况","at":"scripts/settlement/ui/FieldIndex.gd:164.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f08059fa1942","old":"这里还没有田畦。","at":"scripts/settlement/ui/FieldIndex.gd:177.1","n":1}
+{"id":"02-e8f78c76fc4d","old":"修好引水井，在北原图册选择一片荒地立项。","at":"scripts/settlement/ui/FieldIndex.gd:178.1","n":1}
+{"id":"02-bea03f139090","old":"没有正在等水的作物。","at":"scripts/settlement/ui/FieldIndex.gd:179.1","n":1}
+{"id":"02-0eb643e1e196","old":"还没有可收的作物，去看看今天的安排。","at":"scripts/settlement/ui/FieldIndex.gd:180.1","n":1}
+{"id":"02-ab70d677a9de","old":"没有可播种的空畦。收获后再来看看，或等同学结束作业。","at":"scripts/settlement/ui/FieldIndex.gd:181.1","n":1}
+{"id":"02-4ceb535ace16","old":"　·　0 处","at":"scripts/settlement/ui/FieldIndex.gd:182.1","n":1}
+{"id":"02-af98b1e58339","old":"巡田   6","at":"scripts/settlement/ui/FieldLens.gd:43.1","n":1}
+{"id":"02-96e9dd8ea6fd","old":"巡田","at":"scripts/settlement/ui/FieldLens.gd:43.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-91420eac541d","old":"查看缺水、成熟和空畦标记　·　6","at":"scripts/settlement/ui/FieldLens.gd:45.1","n":1}
+{"id":"02-09ea9054547b","old":"只标记","at":"scripts/settlement/ui/FieldLens.gd:57.1","n":1}
+{"id":"02-8cc05e6401f8","old":"的田畦，再点一次跳到下一畦","at":"scripts/settlement/ui/FieldLens.gd:57.2","n":1}
+{"id":"02-315f070466dc","old":"结束巡田   6","at":"scripts/settlement/ui/FieldLens.gd:62.1","n":1}
+{"id":"02-df37f5be6a34","old":"湿空畦","at":"scripts/settlement/ui/FieldLens.gd:134.1","n":1}
+{"id":"02-dd02d9801593","old":"试种","at":"scripts/settlement/ui/FieldLens.gd:136.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5f33498e609b","old":"%d/%d 天","at":"scripts/settlement/ui/FieldLens.gd:136.3","n":1,"params":["%d","%d"]}
+{"id":"02-7e9ce1ddc83c","old":"  可收 %d","at":"scripts/settlement/ui/FieldLens.gd:174.1","n":1,"params":["%d"]}
+{"id":"02-832dd4287946","old":"点标记查看详情，巡田时点地块不会作业","at":"scripts/settlement/ui/FieldLens.gd:270.1","n":1}
+{"id":"02-c54116fb8748","old":"点田区放大，或用下方按钮逐畦定位","at":"scripts/settlement/ui/FieldLens.gd:271.1","n":1}
+{"id":"02-d156464d5f12","old":"再点「","at":"scripts/settlement/ui/FieldLens.gd:272.1","n":1}
+{"id":"02-486a374867b8","old":"」定位下一畦","at":"scripts/settlement/ui/FieldLens.gd:272.2","n":1}
+{"id":"02-698a8df9ab46","old":"这里还没有田地，去田况本看看其他田区","at":"scripts/settlement/ui/FieldLens.gd:273.1","n":1}
+{"id":"02-b5be5c620070","old":"地块在画面外，点下方按钮定位","at":"scripts/settlement/ui/FieldLens.gd:274.1","n":1}

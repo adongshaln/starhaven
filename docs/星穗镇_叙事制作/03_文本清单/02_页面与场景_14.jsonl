@@ -1,0 +1,110 @@
+{"id":"02-9886387d5669","old":"　·　在库 %d 份","at":"scripts/settlement/ui/GrovePages.gd:159.1","n":1,"params":["%d"]}
+{"id":"02-8e54988f0bfb","old":"季的第一篮","at":"scripts/settlement/ui/GrovePages.gd:160.2","n":1}
+{"id":"02-aafd60419770","old":" 初收　·　累计 %d 份　·　优良以上 %d　·　特优 %d","at":"scripts/settlement/ui/GrovePages.gd:162.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-549d8468c904","old":"看报价","at":"scripts/settlement/ui/GrovePages.gd:164.1","n":1}
+{"id":"02-e0a13f94a413","old":"请先把温室放回地面","at":"scripts/settlement/ui/Hothouse.gd:31.1","n":1}
+{"id":"02-331f3c30933b","old":"暖光温室","at":"scripts/settlement/ui/Hothouse.gd:52.1","n":1}
+{"id":"02-70501526730c","old":"班表","at":"scripts/settlement/ui/Hothouse.gd:55.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-e60e6bce4290","old":"出门","at":"scripts/settlement/ui/Hothouse.gd:56.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-8e84b59c7c87","old":"　四季种子","at":"scripts/settlement/ui/Hothouse.gd:60.1","n":1}
+{"id":"02-367b19d64778","old":"老师每次只照料一畦。同学可从班表照料温室。","at":"scripts/settlement/ui/Hothouse.gd:84.1","n":1}
+{"id":"02-7866f73c4692","old":"　%s　%s　·　%d 点","at":"scripts/settlement/ui/Hothouse.gd:115.1","n":1,"params":["%s","%s","%d"]}
+{"id":"02-8b1cc0a73289","old":"种下%s，%d 天后收 %d 份。","at":"scripts/settlement/ui/Hothouse.gd:124.1","n":1,"params":["%s","%d","%d"]}
+{"id":"02-7e67ecce4618","old":"可二次采收。","at":"scripts/settlement/ui/Hothouse.gd:125.2","n":1}
+{"id":"02-41c882983c20","old":"肥力 %d / 3　·　%s","at":"scripts/settlement/ui/Hothouse.gd:128.1","n":1,"params":["%d","%s"]}
+{"id":"02-d6b94d0028aa","old":"土壤干燥","at":"scripts/settlement/ui/Hothouse.gd:128.4","n":1}
+{"id":"02-ab448d0bd2d0","old":"可以收获","at":"scripts/settlement/ui/Hothouse.gd:129.3","n":1}
+{"id":"02-b48b4d19bee9","old":"\n可以播种或堆肥","at":"scripts/settlement/ui/Hothouse.gd:130.1","n":1}
+{"id":"02-703d2a40af7e","old":"这一畦","at":"scripts/settlement/ui/Hothouse.gd:135.2","n":1}
+{"id":"02-af22cc256320","old":"按历播","at":"scripts/settlement/ui/Hothouse.gd:136.3","n":1}
+{"id":"02-5457491a1325","old":"棚内不接雨。明晨喷灌 %d 畦。","at":"scripts/settlement/ui/Hothouse.gd:138.1","n":1,"params":["%d"]}
+{"id":"02-abc70b69043e","old":"左键照料　·　右键查看田况　·　Q / E 转动视角","at":"scripts/settlement/ui/Hothouse.gd:139.1","n":2}
+{"id":"02-225926d6ae31","old":"第 %d 畦　·　%s　·　%s","at":"scripts/settlement/ui/Hothouse.gd:178.1","n":1,"params":["%d","%s","%s"]}
+{"id":"02-01d8297e6ba6","old":"种植历 · ","at":"scripts/settlement/ui/Hothouse.gd:180.2","n":1}
+{"id":"02-f073b0a04a22","old":"小镇公共工程","at":"scripts/settlement/ui/JournalPages.gd:72.2","n":2}
+{"id":"02-cfa0cce4c38e","old":"置顶到主画面","at":"scripts/settlement/ui/JournalPages.gd:74.2","n":2}
+{"id":"02-0a42bab30073","old":"在这次游玩中，主画面的目标栏会显示这份委托，直到交付、退回或过期。","at":"scripts/settlement/ui/JournalPages.gd:75.1","n":1}
+{"id":"02-88e9999bc2e3","old":"请从码头装船。","at":"scripts/settlement/ui/JournalPages.gd:78.1","n":1}
+{"id":"02-dda4f34d700a","old":"送往 ","at":"scripts/settlement/ui/JournalPages.gd:79.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7bc64447a7dc","old":"预约航次会同时锁定往返口粮和交付物资。","at":"scripts/settlement/ui/JournalPages.gd:80.1","n":1}
+{"id":"02-4461bd246b2e","old":"发布时　","at":"scripts/settlement/ui/JournalPages.gd:81.2","n":2}
+{"id":"02-ab1f0e11621e","old":"图纸 · ","at":"scripts/settlement/ui/JournalPages.gd:83.1","n":1}
+{"id":"02-e3d4656e26ed","old":"领取后在「建设 → 田园装饰」选择位置。安放后才生效，同类效果不叠加。","at":"scripts/settlement/ui/JournalPages.gd:84.1","n":1}
+{"id":"02-6ba187296207","old":"已照料 %d / 4 畦","at":"scripts/settlement/ui/JournalPages.gd:95.1","n":1,"params":["%d"]}
+{"id":"02-1138c94fbf7e","old":"再照料 %d 畦就能签收。","at":"scripts/settlement/ui/JournalPages.gd:99.1","n":1,"params":["%d"]}
+{"id":"02-5426414eda37","old":"到教室坐一会儿，需要 30 分钟。","at":"scripts/settlement/ui/JournalPages.gd:102.2","n":1}
+{"id":"02-574214c0370b","old":"给","at":"scripts/settlement/ui/JournalPages.gd:105.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1050727e8d82","old":"留一下午","at":"scripts/settlement/ui/JournalPages.gd:105.2","n":1}
+{"id":"02-7ff7603cb5ae","old":"退回委托","at":"scripts/settlement/ui/JournalPages.gd:107.1","n":1}
+{"id":"02-43e1d78aabdf","old":"物资已上船或已有同学在施工。","at":"scripts/settlement/ui/JournalPages.gd:109.1","n":1}
+{"id":"02-77bbd8076d4c","old":"查看退回后的物资和进度变化","at":"scripts/settlement/ui/JournalPages.gd:109.2","n":1}
+{"id":"02-361392e04acb","old":"查看库存","at":"scripts/settlement/ui/JournalPages.gd:110.1","n":2}
+{"id":"02-8c04f10c1a98","old":"装船与出航","at":"scripts/settlement/ui/JournalPages.gd:113.1","n":1}
+{"id":"02-98cd8d6227c1","old":"安排修路","at":"scripts/settlement/ui/JournalPages.gd:114.1","n":1}
+{"id":"02-9c581a0aa67b","old":"交付物资，准备施工","at":"scripts/settlement/ui/JournalPages.gd:116.1","n":1}
+{"id":"02-46b755319c0a","old":"去教室见面","at":"scripts/settlement/ui/JournalPages.gd:116.3","n":2}
+{"id":"02-44282d87968d","old":"完成心愿","at":"scripts/settlement/ui/JournalPages.gd:116.5","n":1}
+{"id":"02-6f3fafd17491","old":"确认交付","at":"scripts/settlement/ui/JournalPages.gd:116.6","n":1}
+{"id":"02-b319161411b3","old":"物资清单","at":"scripts/settlement/ui/JournalPages.gd:127.1","n":1}
+{"id":"02-079be2bee53a","old":"按可用库存交付","at":"scripts/settlement/ui/JournalPages.gd:128.1","n":1}
+{"id":"02-754db16d1c78","old":"可以动用预留","at":"scripts/settlement/ui/JournalPages.gd:128.2","n":1}
+{"id":"02-6467262f3555","old":"可用 %d　　已装箱 %d / %d","at":"scripts/settlement/ui/JournalPages.gd:141.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-ac29c310c5c9","old":"还缺 %d","at":"scripts/settlement/ui/JournalPages.gd:143.1","n":1,"params":["%d"]}
+{"id":"02-27828960b6e9","old":"已装齐","at":"scripts/settlement/ui/JournalPages.gd:143.2","n":1}
+{"id":"02-234b4f0baee7","old":"已备齐","at":"scripts/settlement/ui/JournalPages.gd:143.3","n":1}
+{"id":"02-b84e8050cd03","old":"现有物资先入箱","at":"scripts/settlement/ui/JournalPages.gd:154.1","n":1}
+{"id":"02-6150bfd9d168","old":"先装这一批。退回委托时，箱内物资会回到仓库。","at":"scripts/settlement/ui/JournalPages.gd:156.1","n":1}
+{"id":"02-9ced827a7947","old":"改用两份小麦交付","at":"scripts/settlement/ui/JournalPages.gd:159.1","n":1}
+{"id":"02-a527d430c2ee","old":"现有 %d 份小麦。交付两份即可完成。","at":"scripts/settlement/ui/JournalPages.gd:161.1","n":1,"params":["%d"]}
+{"id":"02-5c3459534115","old":"退回这份委托","at":"scripts/settlement/ui/JournalPages.gd:169.1","n":1}
+{"id":"02-ef38db193fda","old":"核对物资","at":"scripts/settlement/ui/JournalPages.gd:169.2","n":1}
+{"id":"02-7a536730a9cb","old":"还没有装箱的物资。","at":"scripts/settlement/ui/JournalPages.gd:170.1","n":1}
+{"id":"02-24fcb7b5a70c","old":"会退还 ","at":"scripts/settlement/ui/JournalPages.gd:171.1","n":1}
+{"id":"02-d872c76c0822","old":"今天已使用的接单次数不会恢复。","at":"scripts/settlement/ui/JournalPages.gd:172.1","n":1}
+{"id":"02-f659a8741891","old":"退回后，本次的进度会清除。以后能否重接取决于公告栏。","at":"scripts/settlement/ui/JournalPages.gd:174.1","n":1}
+{"id":"02-9679e8898a36","old":"继续保留","at":"scripts/settlement/ui/JournalPages.gd:175.1","n":1}
+{"id":"02-4bd0dcba1939","old":"确认退回","at":"scripts/settlement/ui/JournalPages.gd:176.1","n":1}
+{"id":"02-961215bb40f0","old":"镇志","at":"scripts/settlement/ui/JournalPages.gd:210.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0ec4f2d9633c","old":"镇","at":"scripts/settlement/ui/JournalPages.gd:210.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c55fa0901e6f","old":"志","at":"scripts/settlement/ui/JournalPages.gd:210.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-01423e8b443a","old":"收录 %d 篇","at":"scripts/settlement/ui/JournalPages.gd:210.4","n":1,"params":["%d"]}
+{"id":"02-3e4a6c54ba12","old":"回忆","at":"scripts/settlement/ui/JournalPages.gd:211.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-796af0a09b14","old":"海岛见闻","at":"scripts/settlement/ui/JournalPages.gd:211.3","n":1}
+{"id":"02-362cd42592f5","old":"工作提醒","at":"scripts/settlement/ui/JournalPages.gd:211.4","n":1}
+{"id":"02-2e4f17c446bc","old":"委托回信","at":"scripts/settlement/ui/JournalPages.gd:211.5","n":1}
+{"id":"02-55d1d2bde5de","old":"   ·   已略过","at":"scripts/settlement/ui/JournalPages.gd:219.1","n":1}
+{"id":"02-4250fdb17b74","old":"老师　","at":"scripts/settlement/ui/JournalPages.gd:221.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-3865124ad247","old":"回放","at":"scripts/settlement/ui/JournalPages.gd:222.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-129b08c6f6e6","old":"继续","at":"scripts/settlement/ui/JournalPages.gd:222.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-c1c3aa3dfc6e","old":"出海修好设施后，海图上的小见闻会记在这里。","at":"scripts/settlement/ui/JournalPages.gd:227.1","n":1}
+{"id":"02-58748503ce7a","old":"开工和一天的提醒会收在这里。","at":"scripts/settlement/ui/JournalPages.gd:233.1","n":1}
+{"id":"02-3291a3b96c2d","old":"把大家托付的东西送到手里，收件人会给老师留一封信。","at":"scripts/settlement/ui/JournalPages.gd:236.1","n":1}
+{"id":"02-98e18229a37a","old":"查看手册","at":"scripts/settlement/ui/JournalPages.gd:237.1","n":1}
+{"id":"02-862e3b47fba3","old":"留守明细","at":"scripts/settlement/ui/JournalPages.gd:259.1","n":2}
+{"id":"02-f9f45650207f","old":"今天  ","at":"scripts/settlement/ui/JournalPages.gd:263.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-80adf18eefc5","old":"明天  ","at":"scripts/settlement/ui/JournalPages.gd:263.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6a5556179fde","old":" %d 日","at":"scripts/settlement/ui/JournalPages.gd:263.4","n":2,"params":["%d"]}
+{"id":"02-4034028a6af2","old":"已排的工作照常进行，老师不再手动干预。","at":"scripts/settlement/ui/JournalPages.gd:272.1","n":1}
+{"id":"02-72e05b21b6f5","old":"假设按当前选择出航，扣除同行口粮和货物。未计沿途收获。","at":"scripts/settlement/ui/JournalPages.gd:273.1","n":1}
+{"id":"02-b6a79a0e3e3d","old":"天气只报到这天，测候台可延长预报。","at":"scripts/settlement/ui/JournalPages.gd:274.2","n":1}
+{"id":"02-c457f919aaf8","old":"预计一切顺利","at":"scripts/settlement/ui/JournalPages.gd:275.1","n":1}
+{"id":"02-af3a25fb371a","old":"船期可能取消。","at":"scripts/settlement/ui/JournalPages.gd:276.1","n":1}
+{"id":"02-86ef2e3c15ff","old":"日间收获","at":"scripts/settlement/ui/JournalPages.gd:278.1","n":1}
+{"id":"02-a0a2fbccca70","old":"18 点库存","at":"scripts/settlement/ui/JournalPages.gd:278.3","n":1}
+{"id":"02-a714e5312d7a","old":"留田成熟","at":"scripts/settlement/ui/JournalPages.gd:278.5","n":1}
+{"id":"02-fe4c6e5725e1","old":"晚间幸福","at":"scripts/settlement/ui/JournalPages.gd:278.7","n":1}
+{"id":"02-b98d361a3eae","old":"剩余点数","at":"scripts/settlement/ui/JournalPages.gd:278.9","n":1}
+{"id":"02-844adb04d371","old":"18:00   ·   田间和仓库","at":"scripts/settlement/ui/JournalPages.gd:284.1","n":1}
+{"id":"02-a4abdaa55121","old":"雨水 %d 畦　·　喷灌 %d 畦　·　学生手浇 %d 畦　·　%s","at":"scripts/settlement/ui/JournalPages.gd:285.1","n":1,"params":["%d","%d","%d","%s"]}
+{"id":"02-4afa2393abd9","old":"暂无收成入仓","at":"scripts/settlement/ui/JournalPages.gd:285.2","n":1}
+{"id":"02-c55f26fc0256","old":"河湾还有 %d 畦试种作物在等水。","at":"scripts/settlement/ui/JournalPages.gd:286.1","n":1,"params":["%d"]}
+{"id":"02-73db371793e1","old":"预计商廊订单入账 %d 点。","at":"scripts/settlement/ui/JournalPages.gd:287.2","n":1,"params":["%d"]}
+{"id":"02-45fcf2061312","old":"预计集市入账 %d 点。快进只会计算值摊同学接待的来客。","at":"scripts/settlement/ui/JournalPages.gd:289.1","n":1,"params":["%d"]}
+{"id":"02-fe6fb2fb5e88","old":"这天没有预计成交。可以调整货品与值摊班，或让老师亲自接待。","at":"scripts/settlement/ui/JournalPages.gd:291.1","n":1}
+{"id":"02-2c75afd1c119","old":"果园　摘果 %d 份　·　留树 %d 份　·　缺水 %d 株　·　滴灌 %d 株","at":"scripts/settlement/ui/JournalPages.gd:293.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-4ca0a64cd17d","old":"有 %d 畦缺水，会推迟生长。","at":"scripts/settlement/ui/JournalPages.gd:296.1","n":1,"params":["%d"]}
+{"id":"02-bf750c8f4600","old":"安排浇水","at":"scripts/settlement/ui/JournalPages.gd:300.1","n":1}
+{"id":"02-5e94879562ab","old":"　·　成熟 %d 畦　·　缺水 %d 畦　·　存粮 %d 份","at":"scripts/settlement/ui/JournalPages.gd:304.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-5658817013a6","old":"预计未能开工","at":"scripts/settlement/ui/JournalPages.gd:306.1","n":1}
+{"id":"02-82c858da29cb","old":"　上午　","at":"scripts/settlement/ui/JournalPages.gd:308.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-41e0b227e0e0","old":"　下午　","at":"scripts/settlement/ui/JournalPages.gd:308.2","n":1,"flags":["短词或逻辑值"]}

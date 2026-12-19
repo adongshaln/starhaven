@@ -58,6 +58,10 @@ static func file(d:Variant) -> bool:
 		for subject in courses.get("notes",{}).values():
 			for when in subject.values():
 				if when>d.current_day:return false
+		var health:Dictionary=d.seasons.get("city",{}).get("health",{})
+		if health.get("morning_day",0)>d.current_day or d.seasons.staff.get("wake_day",0)>d.current_day:return false
+		for night in health.get("captured",{}).values():
+			if night>d.current_day:return false
 		var party:Dictionary=d.seasons.get("club",{})
 		if party.get("day",0)>d.current_day or party.get("quiet",0)>d.current_day:return false
 		for value in party.get("furniture",{}).values():
@@ -66,7 +70,7 @@ static func file(d:Variant) -> bool:
 	return false
 
 static func town(d:Variant) -> bool:
-	if not d is Dictionary or not integer(d.get("version"),3,3):return false
+	if not d is Dictionary or not integer(d.get("version"),3,4):return false
 	for key in ["layout","farm","staff","sea","tasks","book","items","ledger"]:
 		if not d.get(key) is Dictionary:return false
 	for key in ["mine","fairs","dining","projects","investments","stored_fields","flags","built","modules","papers"]:
@@ -87,7 +91,9 @@ static func town(d:Variant) -> bool:
 		if not row is Dictionary or not C.is_student(str(row.get("who",""))) or not C.is_student(str(row.get("last",""))):return false
 		if not integer(row.get("count"),1) or not integer(row.get("day"),1) or not integer(row.get("latest"),int(row.day)):return false
 	if not gacha_ok(d.get("gacha",{})):return false
+	if not integer(d.staff.get("wake_day",0),0):return false
 	if not layout_ok(d.layout) or not field_ok(d.farm) or not school_ok(d.staff) or not sea_ok(d.sea):return false
+	if d.version>=4 and not d.has("city"):return false
 	if d.has("city") and not city_ok(d):return false
 	if not rotations_ok(d.get("rotation",{}),d.farm.plots,d.get("stored_fields",{})):return false
 	if not counter_ok(d.get("counter",{}),d.staff,int(d.sea.seed)):return false
@@ -124,9 +130,40 @@ static func town(d:Variant) -> bool:
 			if not rows(d.dining.get(group,[]),["id","chef","day","serial","until","crop"]):return false
 	return true
 
+## Outer saves stay at version 3. Inner town v4 adds the settled health
+## ledger. No rest, illness or lost work is inferred for a legacy night.
+static func _health_ok(value:Variant,roster:Array) -> bool:
+	const Care=preload("res://scripts/settlement/SleepCare.gd")
+	if not value is Dictionary or not integer(value.get("version"),Care.FORMAT,Care.FORMAT):return false
+	if not integer(value.get("morning_day"),0):return false
+	for key in ["latest","captured","states"]:
+		if not value.get(key) is Dictionary:return false
+		for who in value[key]:
+			if who not in roster:return false
+	for row in value.states.values():
+		if not row is Dictionary or not integer(row.get("debt"),0) or not integer(row.get("sick_days"),0,Care.SICK_DAYS_MAX):return false
+	for who in value.captured:
+		if not integer(value.captured[who],1) or not value.latest.has(who):return false
+	for who in value.latest:
+		var r:Variant=value.latest[who]
+		if not r is Dictionary or not integer(r.get("night"),1) or r.night!=value.captured.get(who):return false
+		if not r.get("quality") in Care.QUALITY_ORDER or not integer(r.get("score")) or not r.get("settled") is bool:return false
+		for key in Care.REPORT_BOOL_KEYS:
+			if key in r and not r[key] is bool:return false
+		for key in Care.REPORT_INT_KEYS:
+			if key in r and not integer(r[key]):return false
+		for key in Care.REPORT_STRING_KEYS:
+			if key in r and not r[key] is String:return false
+		if not number(r.get("sensitivity",1.0)):return false
+		if not rows(r.get("causes"),["key","amount","risk"]):return false
+		for cause in r.causes:
+			if not cause.key is String or not integer(cause.amount) or not cause.risk is bool:return false
+	return true
+
 static func city_ok(d:Dictionary) -> bool:
 	var data:Variant=d.city
 	if not data is Dictionary:return false
+	if (d.version>=4 or "health" in data) and not _health_ok(data.get("health"),d.staff.roster):return false
 	for key in ["preferred","visits","last"]:
 		if not data.get(key) is Dictionary:return false
 	if not integer(data.get("streak"),0,3) or not integer(data.get("founded"),0) or not integer(data.get("evening"),0):return false

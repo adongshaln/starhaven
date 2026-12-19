@@ -1,0 +1,110 @@
+{"id":"07-20fb8a38a211","old":"gacha_students(club=甜点部[别名放学后甜点部], hobby=“普通地”吃甜点); CharacterCatalog(snack_affinity=1.48, tea_coffee_affinity=1.42); ui_23(student.kazusa_band.*); 姓名口径 和纱/千纱 按 id 联接","at":"assets/data/city/persona.json#/student_overrides/kazusa_band/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b8f583b637ae","old":"gacha_students(club=姐妹会, hobby=祷告、思考, dream=在花架下听一会儿风); CharacterCatalog(tea_coffee_affinity=1.35, 温柔安宁); ui_23(student.mari_idol.*)","at":"assets/data/city/persona.json#/student_overrides/mari_idol/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-46718bced8a3","old":"gacha_students(club=茶话会, dream=烤一份可以分给同桌的蛋糕); CharacterCatalog(snack_affinity=1.40, tea_coffee_affinity=1.55); ui_23(student.mika.*)","at":"assets/data/city/persona.json#/student_overrides/mika/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-bafc73b7ccf8","old":"gacha_students(dream=把手账和屋里的便签重新分色); ChibiProfile(study_affinity=1.35, tea_coffee_affinity=1.25); 01_角色声音(红茶放空与日程条理); ui_23(student.ako_dress.*); 别名 ako_uniform 同源","at":"assets/data/city/persona.json#/student_overrides/ako_dress/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-877deac4a7ff","old":"gacha_students(club=便利屋68, hobby=学习经营) 无直接 6 标签命中；依据 CharacterCatalog(tea_coffee_affinity=1.28, snack_affinity=1.15, 咖啡与下午茶点心) 与 ui_23(student.aru_dress.like 茶点 / dislike 连着干粗活) 暂作核心单人覆写；姓名口径 阿露/爱露 按 id 联接，待策划复核。","at":"assets/data/city/persona.json#/student_overrides/aru_dress/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-92e9231c9f8d","old":"gacha_students(hobby=睡眠、休息, dream=晚饭后安静地听完一首曲子); ChibiProfile(nap_affinity=1.45, tea_coffee_affinity=1.30); 01_角色声音(喜静); ui_23(student.hina_dress.*); 别名 hina_uniform 同源","at":"assets/data/city/persona.json#/student_overrides/hina_dress/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4b9a3329d4df","old":"gacha_students(club=对策委员会, hobby=白天睡觉、偷懒, dream=在河边晒着太阳睡一个午觉); ChibiProfile(nap_affinity=1.50, snack_affinity=1.35); 01_角色声音(晒太阳午觉与布丁甜点); ui_23(student.hoshino.*); 显式覆写解决社团(对策委员会)与个人冲突","at":"assets/data/city/persona.json#/student_overrides/hoshino/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-72083ee51523","old":"gacha_students(club=对策委员会, hobby=慢跑、体能训练、骑自行车, dream=沿着新河道跑一趟); CharacterCatalog(骑行与体能拉练); ui_23(student.shiroko_riding.*)","at":"assets/data/city/persona.json#/student_overrides/shiroko_riding/evidence","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4572d7c4f63f","old":"命中喜好","at":"assets/data/city/persona.json#/fallback_labels/reactions/like","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-891b5d5a0efc","old":"常规匹配","at":"assets/data/city/persona.json#/fallback_labels/reactions/neutral","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-91525c83ee44","old":"偏好冲突","at":"assets/data/city/persona.json#/fallback_labels/reactions/dislike","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-3d004bfe24ce","old":"调整排班","at":"assets/data/city/persona.json#/fallback_labels/actions/persona.btn_staff","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6d35eaf7782f","old":"安排换房","at":"assets/data/city/persona.json#/fallback_labels/actions/persona.btn_housing","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-a572e9251428","old":"查看设施","at":"assets/data/city/persona.json#/fallback_labels/actions/persona.btn_venue","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-fd497aa53802","old":"晚间休闲","at":"assets/data/city/persona.json#/fallback_labels/scenes/leisure","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-05f5970880dc","old":"班次工作","at":"assets/data/city/persona.json#/fallback_labels/scenes/work","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-01274d4543b4","old":"放学同行","at":"assets/data/city/persona.json#/fallback_labels/scenes/outing","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-ba0c8db7cce3","old":"22:00 晚餐","at":"assets/data/city/persona.json#/fallback_labels/scenes/supper","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-42dccb466052","old":"偏好甜食设施","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.sweet_tooth","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-7034be27c530","old":"偏好清静环境","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.quiet_bookworm","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c7584f465fd6","old":"偏好户外活动","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.outdoor_active","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c4c2af41e08c","old":"偏好室内玩乐","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.gamer_indoor","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-fdf851234ecd","old":"偏好美食餐饮","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.gourmet","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-2d38f1e6bed1","old":"偏好工坊研究","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.craft_maker","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6681b0d8cbb7","old":"符合个人偏好","at":"assets/data/city/persona.json#/fallback_labels/reasons/like.override","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-989701095cdb","old":"连续多日缺少甜点放松","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.no_sweet_streak","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e945a93ca17f","old":"住处或片区噪音偏高","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.high_noise_home","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-3d08f0d04b94","old":"近期频繁承接重体力班次","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.frequent_heavy_work","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-d47f72dd0e58","old":"连续多日缺少户外绿意活动","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.indoor_streak","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b05371962aae","old":"连续承接重体力农活","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.heavy_farm_streak","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-1b050a4417f0","old":"早起或额外加班压力偏高","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.early_overtime","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-5a7fa5392983","old":"22:00 实际缺餐","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.missed_meal","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-59b86fe0b383","old":"连续多日未安排工坊或研究任务","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.idle_streak","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c743b154bcb4","old":"触碰个人偏好冲突","at":"assets/data/city/persona.json#/fallback_labels/reasons/dislike.override","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-92f85a3e866c","old":"未知档案回退中性","at":"assets/data/city/persona.json#/fallback_labels/reasons/neutral.unknown_student","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-00be71c73955","old":"未实际参与","at":"assets/data/city/persona.json#/fallback_labels/reasons/not_participated","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b4ec9bd83ff3","old":"胡桃","at":"assets/data/gacha_students.json#/students/0/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-743b70af9c9c","old":"高仓胡桃","at":"assets/data/gacha_students.json#/students/0/full_name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-112c3837c843","old":"FOX小队","at":"assets/data/gacha_students.json#/students/0/club","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-72d7738a84a0","old":"商贸","at":"assets/data/gacha_students.json#/students/0/skill","n":39,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-b9ce3b6abe35","old":"9月30日","at":"assets/data/gacha_students.json#/students/0/birthday","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-211ec79b3907","old":"宫子","at":"assets/data/gacha_students.json#/students/1/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-1503b03608e5","old":"月雪宫子","at":"assets/data/gacha_students.json#/students/1/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e80323712a19","old":"RABBIT小队","at":"assets/data/gacha_students.json#/students/1/club","n":8,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-396571a43d99","old":"1月7日","at":"assets/data/gacha_students.json#/students/1/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-4cc6f4c3030d","old":"宫子（泳装）","at":"assets/data/gacha_students.json#/students/2/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-5e50f92a9137","old":"美游","at":"assets/data/gacha_students.json#/students/3/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-59068b12d702","old":"霞泽美游","at":"assets/data/gacha_students.json#/students/3/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-5210bc99b27d","old":"营造","at":"assets/data/gacha_students.json#/students/3/skill","n":58,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-f44fe5880242","old":"7月12日","at":"assets/data/gacha_students.json#/students/3/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-dc23ae0fbc1c","old":"萌绘","at":"assets/data/gacha_students.json#/students/4/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-fdd99e65b2df","old":"风仓萌绘","at":"assets/data/gacha_students.json#/students/4/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-a2a3b984624e","old":"矿务","at":"assets/data/gacha_students.json#/students/4/skill","n":20,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-5d5930b583e7","old":"9月13日","at":"assets/data/gacha_students.json#/students/4/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-08ed9c07d4f4","old":"萌绘（泳装）","at":"assets/data/gacha_students.json#/students/5/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-d247b6bb2eae","old":"妮可","at":"assets/data/gacha_students.json#/students/6/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-ff930e6ee484","old":"吉野妮可","at":"assets/data/gacha_students.json#/students/6/full_name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-2454642610ef","old":"农艺","at":"assets/data/gacha_students.json#/students/6/skill","n":27,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-e3e3e57e4136","old":"2月11日","at":"assets/data/gacha_students.json#/students/6/birthday","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-02da3a9aaff5","old":"咲","at":"assets/data/gacha_students.json#/students/7/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-de1cc2c40821","old":"空井咲","at":"assets/data/gacha_students.json#/students/7/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-bcabc308dde0","old":"4月9日","at":"assets/data/gacha_students.json#/students/7/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c224b3cd946f","old":"咲（泳装）","at":"assets/data/gacha_students.json#/students/8/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-8701fdcd9b12","old":"初音未来","at":"assets/data/gacha_students.json#/students/9/name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-147348dc5348","old":"其他","at":"assets/data/gacha_students.json#/students/9/school","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-01ced83846df","old":"8月31日","at":"assets/data/gacha_students.json#/students/9/birthday","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-2ae489b27c5b","old":"茜（邦妮）","at":"assets/data/gacha_students.json#/students/10/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-b2145d7fe270","old":"室笠茜","at":"assets/data/gacha_students.json#/students/10/full_name","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-ffba6b999758","old":"千禧年","at":"assets/data/gacha_students.json#/students/10/school","n":56,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-337373fe95db","old":"4月1日","at":"assets/data/gacha_students.json#/students/10/birthday","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9e76795c739f","old":"茜（制服）","at":"assets/data/gacha_students.json#/students/11/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-318f07c5610f","old":"爱丽丝","at":"assets/data/gacha_students.json#/students/12/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-e707e1e9b1b7","old":"天童爱丽丝","at":"assets/data/gacha_students.json#/students/12/full_name","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-212c4b7ee0c2","old":"3月25日","at":"assets/data/gacha_students.json#/students/12/birthday","n":4,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-68b2e90b6e75","old":"爱丽丝（武装）","at":"assets/data/gacha_students.json#/students/13/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-40295eb94fc9","old":"爱丽丝（女仆）","at":"assets/data/gacha_students.json#/students/14/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-003af02ee202","old":"明日奈（邦妮）","at":"assets/data/gacha_students.json#/students/15/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-34bf7d6574fd","old":"一之濑明日奈","at":"assets/data/gacha_students.json#/students/15/full_name","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-f0c7718b3a7c","old":"3月24日","at":"assets/data/gacha_students.json#/students/15/birthday","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-57d4405104a5","old":"明日奈（制服）","at":"assets/data/gacha_students.json#/students/16/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-8753cbf5b9ca","old":"千寻","at":"assets/data/gacha_students.json#/students/17/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-f40cdbaf23a3","old":"各务千寻","at":"assets/data/gacha_students.json#/students/17/full_name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9848078d1ce5","old":"4月26日","at":"assets/data/gacha_students.json#/students/17/birthday","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-0842b1d79b00","old":"艾米","at":"assets/data/gacha_students.json#/students/18/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-637ae7c55788","old":"和泉元艾米","at":"assets/data/gacha_students.json#/students/18/full_name","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-df1ebce3940c","old":"超自然现象调查部","at":"assets/data/gacha_students.json#/students/18/club","n":6,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-3dcdb4a76aa4","old":"水利","at":"assets/data/gacha_students.json#/students/18/skill","n":22,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-546cdbe2b826","old":"5月1日","at":"assets/data/gacha_students.json#/students/18/birthday","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-cd5c42962106","old":"艾米（武装）","at":"assets/data/gacha_students.json#/students/19/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-082ca38886ac","old":"艾米（泳装）","at":"assets/data/gacha_students.json#/students/20/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-804ab52b9a67","old":"晴（露营）","at":"assets/data/gacha_students.json#/students/21/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-37c86c8c4396","old":"小钩晴","at":"assets/data/gacha_students.json#/students/21/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-828f97a0f0e7","old":"4月19日","at":"assets/data/gacha_students.json#/students/21/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-89f0be2f559b","old":"响","at":"assets/data/gacha_students.json#/students/22/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-5e2c6831703c","old":"猫冢响","at":"assets/data/gacha_students.json#/students/22/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-f1d0cd0974bd","old":"4月2日","at":"assets/data/gacha_students.json#/students/22/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-28578da4a0c3","old":"日鞠","at":"assets/data/gacha_students.json#/students/23/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-6dae70f8bd4b","old":"明星日鞠","at":"assets/data/gacha_students.json#/students/23/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-6a43e8a29c22","old":"12月10日","at":"assets/data/gacha_students.json#/students/23/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-989275973533","old":"日鞠（武装）","at":"assets/data/gacha_students.json#/students/24/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-57d58079d159","old":"花凛","at":"assets/data/gacha_students.json#/students/25/name","n":1,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-06a5da753150","old":"角楯花凛","at":"assets/data/gacha_students.json#/students/25/full_name","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-8005dba40ba9","old":"2月2日","at":"assets/data/gacha_students.json#/students/25/birthday","n":3,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-f5fe419effc6","old":"花凛（邦妮）","at":"assets/data/gacha_students.json#/students/26/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-c4e86c11e74e","old":"柯伊","at":"assets/data/gacha_students.json#/students/27/name","n":2,"flags":["专名、元数据或匹配词，保护","短词或逻辑值"]}
+{"id":"07-51b46fee1702","old":"小玉（露营）","at":"assets/data/gacha_students.json#/students/28/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-11d2e9119429","old":"音濑小玉","at":"assets/data/gacha_students.json#/students/28/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-9540b8591312","old":"1月5日","at":"assets/data/gacha_students.json#/students/28/birthday","n":2,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-ec93a1b6897b","old":"琴里（应援团）","at":"assets/data/gacha_students.json#/students/29/name","n":1,"flags":["专名、元数据或匹配词，保护"]}
+{"id":"07-2f99d4d5ad47","old":"丰见琴里","at":"assets/data/gacha_students.json#/students/29/full_name","n":2,"flags":["专名、元数据或匹配词，保护"]}

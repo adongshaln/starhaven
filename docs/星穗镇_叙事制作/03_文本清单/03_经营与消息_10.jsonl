@@ -1,0 +1,110 @@
+{"id":"03-b2e24fcaaf55","old":"这畦目前没有播种安排","at":"scripts/settlement/FieldWork.gd:21.2","n":1}
+{"id":"03-e8a3199f6e46","old":"请只选一畦田","at":"scripts/settlement/FieldWork.gd:28.1","n":1}
+{"id":"03-f219d75c3c72","old":"没有这种操作","at":"scripts/settlement/FieldWork.gd:29.6","n":1}
+{"id":"03-d8a82c439654","old":"正在作业","at":"scripts/settlement/FieldWork.gd:44.1","n":1}
+{"id":"03-9bd9546f88f8","old":"已经到了出航时间，请先登船","at":"scripts/settlement/FieldWork.gd:48.1","n":1}
+{"id":"03-d1a40653e32c","old":"轮作进度已经更新，这畦留到下次处理。","at":"scripts/settlement/FieldWork.gd:68.1","n":1}
+{"id":"03-41f3a16459fb","old":"农机只能进入北原的田区。","at":"scripts/settlement/FieldWork.gd:109.2","n":1}
+{"id":"03-4f484a6c67e5","old":"机耕只接北原的连片田","at":"scripts/settlement/FieldWork.gd:121.2","n":1}
+{"id":"03-628b78bbf508","old":"这种作物无法机播","at":"scripts/settlement/FieldWork.gd:122.2","n":1}
+{"id":"03-0a6e00de51b2","old":"没有合适的目标田","at":"scripts/settlement/FieldWork.gd:148.1","n":1}
+{"id":"03-b166fdc48ccc","old":"有不适合机收的作物","at":"scripts/settlement/FieldWork.gd:163.1","n":1}
+{"id":"03-cedce71a1dad","old":"仓库余量不足","at":"scripts/settlement/FieldWork.gd:167.1","n":1}
+{"id":"03-d8d950cb5866","old":"作业费或种子费不足","at":"scripts/settlement/FieldWork.gd:171.1","n":1}
+{"id":"03-56f57259dc25","old":"需要至少八畦连片的适用田。","at":"scripts/settlement/FieldWork.gd:176.1","n":1}
+{"id":"03-35a034135daf","old":"还差 %d 点作业费。","at":"scripts/settlement/FieldWork.gd:177.1","n":1,"params":["%d"]}
+{"id":"03-f8bd1235a4f4","old":"田况有变，已返还费用","at":"scripts/settlement/FieldWork.gd:214.1","n":1}
+{"id":"03-17cd004be63f","old":"第一班机耕","at":"scripts/settlement/FieldWork.gd:217.2","n":1}
+{"id":"03-8957a4413c40","old":"独立完成了 ","at":"scripts/settlement/FieldWork.gd:217.3","n":1}
+{"id":"03-2fecbcc0460d","old":" 畦作业。","at":"scripts/settlement/FieldWork.gd:217.4","n":1}
+{"id":"03-a28555d31442","old":"%s %d 畦","at":"scripts/settlement/FieldWork.gd:220.1","n":1,"params":["%s","%d"]}
+{"id":"03-5ecc8d101cff","old":"，入仓 ×%d","at":"scripts/settlement/FieldWork.gd:221.2","n":1,"params":["%d"]}
+{"id":"03-9f173ec60ee5","old":"河湾菜园","at":"scripts/settlement/Fields.gd:45.1","n":1}
+{"id":"03-8e5488083f28","old":"海边农场","at":"scripts/settlement/Fields.gd:48.2","n":1}
+{"id":"03-bcf2c976b0da","old":"借用公田","at":"scripts/settlement/Fields.gd:49.2","n":1}
+{"id":"03-cacf938eb37d","old":"已移除","at":"scripts/settlement/Fields.gd:53.1","n":1}
+{"id":"03-dbf164f23b9b","old":"%s · %d 号畦","at":"scripts/settlement/Fields.gd:54.1","n":1,"params":["%s","%d"]}
+{"id":"03-3a75dce61785","old":"库存不足或已有预留","at":"scripts/settlement/Fields.gd:132.1","n":1}
+{"id":"03-ae9c4900fbb4","old":"批量","at":"scripts/settlement/Fields.gd:148.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7cd871ca3c13","old":"没有这种种子","at":"scripts/settlement/Fields.gd:170.1","n":1}
+{"id":"03-d97e3240c125","old":"从首年%s开放","at":"scripts/settlement/Fields.gd:172.2","n":1,"params":["%s"]}
+{"id":"03-ccf930cd5d4f","old":"先建暖光温室","at":"scripts/settlement/Fields.gd:173.2","n":1}
+{"id":"03-253af2e79bec","old":"先建红瓦谷仓","at":"scripts/settlement/Fields.gd:173.4","n":2}
+{"id":"03-6abbc7b48095","old":"夏季获得","at":"scripts/settlement/Fields.gd:173.6","n":1}
+{"id":"03-0ee40094f2c6","old":"春 8 日获得","at":"scripts/settlement/Fields.gd:173.8","n":1}
+{"id":"03-76fec3dc7e1c","old":"冬季获得","at":"scripts/settlement/Fields.gd:173.10","n":1}
+{"id":"03-c08c253f8af5","old":"尚未解锁","at":"scripts/settlement/Fields.gd:173.11","n":1}
+{"id":"03-927612152e7c","old":"已恢复自有田，借田本茬后归还","at":"scripts/settlement/Fields.gd:174.2","n":1}
+{"id":"03-6fe21547b32f","old":"借田只种免费小麦","at":"scripts/settlement/Fields.gd:175.3","n":1}
+{"id":"03-bf3206a012a4","old":"架作物只在河湾与北原露地，便于给田埂留通道","at":"scripts/settlement/Fields.gd:177.1","n":1}
+{"id":"03-ce2b3fd126c0","old":"露天适种%s季，温室可以跨季播种","at":"scripts/settlement/Fields.gd:179.1","n":1,"params":["%s"]}
+{"id":"03-f37897581564","old":"这块田已退耕","at":"scripts/settlement/Fields.gd:234.1","n":1}
+{"id":"03-bf95d21108a4","old":"待开垦 · 谷仓建成后开放","at":"scripts/settlement/Fields.gd:236.1","n":1}
+{"id":"03-7ddf7c62d529","old":"温室已收纳，请先放回","at":"scripts/settlement/Fields.gd:237.2","n":1}
+{"id":"03-6c19b9341d09","old":"这块田已收起","at":"scripts/settlement/Fields.gd:238.1","n":1}
+{"id":"03-68f7d58d5777","old":"这块田已经种上了","at":"scripts/settlement/Fields.gd:241.2","n":1}
+{"id":"03-ed48cdb529cb","old":"搭架会堵住通路，请给田埂留出一侧","at":"scripts/settlement/Fields.gd:245.1","n":1}
+{"id":"03-d08bab143c10","old":"点数不足，小麦免费留种","at":"scripts/settlement/Fields.gd:246.1","n":1}
+{"id":"03-b20128d3259d","old":"这一畦已经浇过水了","at":"scripts/settlement/Fields.gd:248.1","n":1}
+{"id":"03-b45909cced7b","old":"还没有成熟","at":"scripts/settlement/Fields.gd:251.1","n":1}
+{"id":"03-387dfd8c0a58","old":"仓库已满，收成留田","at":"scripts/settlement/Fields.gd:252.4","n":1}
+{"id":"03-2c1d10082e78","old":"收完后再施肥","at":"scripts/settlement/Fields.gd:254.2","n":1}
+{"id":"03-e14038b45bd1","old":"肥力已满","at":"scripts/settlement/Fields.gd:255.1","n":1}
+{"id":"03-5e98e79f893c","old":"堆肥不足","at":"scripts/settlement/Fields.gd:256.1","n":1}
+{"id":"03-92bffeb26cd1","old":"当前不需要护理","at":"scripts/settlement/Fields.gd:258.3","n":1}
+{"id":"03-1cc244196fef","old":"没有这个田间操作","at":"scripts/settlement/Fields.gd:259.1","n":1}
+{"id":"03-1f45b9fb82c7","old":"播下%s　·　%s","at":"scripts/settlement/Fields.gd:306.1","n":1,"params":["%s","%s"]}
+{"id":"03-681405d9f705","old":"今日已浇","at":"scripts/settlement/Fields.gd:306.2","n":1}
+{"id":"03-a8afb94aa3cb","old":"点田浇水","at":"scripts/settlement/Fields.gd:306.3","n":1}
+{"id":"03-865841436ae6","old":"　·　壮苗提前一天","at":"scripts/settlement/Fields.gd:307.1","n":1}
+{"id":"03-ce6418d95bd8","old":"已为明天预浇","at":"scripts/settlement/Fields.gd:312.1","n":1}
+{"id":"03-ba99aca76e02","old":"泥土湿润了","at":"scripts/settlement/Fields.gd:312.2","n":1}
+{"id":"03-af81f32a5782","old":"已检查这畦幼苗","at":"scripts/settlement/Fields.gd:317.1","n":1}
+{"id":"03-17c5d92f25fd","old":"肥力 %d / 3","at":"scripts/settlement/Fields.gd:321.1","n":1,"params":["%d"]}
+{"id":"03-9119eb0458ce","old":"%s%s入仓 ×%d","at":"scripts/settlement/Fields.gd:334.1","n":1,"params":["%s","%s","%d"]}
+{"id":"03-3000c6705c75","old":"　·　超量暂存","at":"scripts/settlement/Fields.gd:335.1","n":1}
+{"id":"03-299bc1227693","old":"　·　再过两天可二采","at":"scripts/settlement/Fields.gd:343.1","n":1}
+{"id":"03-3c4733d89ec1","old":"　·　再过 %d 天可二采","at":"scripts/settlement/Fields.gd:343.2","n":1,"params":["%d"]}
+{"id":"03-6dacd53ee7c3","old":"请等船靠岸","at":"scripts/settlement/Freight.gd:128.3","n":1}
+{"id":"03-6f89ed8fbdc6","old":"分岛仓尚未启用。","at":"scripts/settlement/Freight.gd:130.1","n":1}
+{"id":"03-80277ab69448","old":"船舱已满","at":"scripts/settlement/Freight.gd:131.1","n":2}
+{"id":"03-9237fa8b1684","old":"本岛粮仓已满，收成先留在这里。","at":"scripts/settlement/Freight.gd:151.1","n":1}
+{"id":"03-8a561bc170a3","old":"没有可以装船的物资","at":"scripts/settlement/Freight.gd:152.1","n":1}
+{"id":"03-cea03fcf8c00","old":"已装船　","at":"scripts/settlement/Freight.gd:154.1","n":2}
+{"id":"03-fe4e345739b1","old":"小火收汁","at":"scripts/settlement/FruitHouse.gd:8.11","n":1}
+{"id":"03-1fd1f6d111e9","old":"热封入罐","at":"scripts/settlement/FruitHouse.gd:9.11","n":1}
+{"id":"03-1ca1a9ad024b","old":"慢烘果圈","at":"scripts/settlement/FruitHouse.gd:10.11","n":1}
+{"id":"03-6a4bd99110ba","old":"浸出橘香","at":"scripts/settlement/FruitHouse.gd:11.11","n":1}
+{"id":"03-5e88765ac2a5","old":"%d 分钟","at":"scripts/settlement/FruitHouse.gd:24.1","n":1,"params":["%d"]}
+{"id":"03-ce5dd8e46fd2","old":"%d 小时","at":"scripts/settlement/FruitHouse.gd:25.1","n":1,"params":["%d"]}
+{"id":"03-2122e2f6b7f3","old":" %d 分","at":"scripts/settlement/FruitHouse.gd:25.2","n":1,"params":["%d"]}
+{"id":"03-599b1c0abb7c","old":"没有这种果品。","at":"scripts/settlement/FruitHouse.gd:37.1","n":1}
+{"id":"03-17cd2fe2a001","old":"先建好林间果坊。","at":"scripts/settlement/FruitHouse.gd:38.2","n":1}
+{"id":"03-f5f0e44f231d","old":"三个位置已经排满。","at":"scripts/settlement/FruitHouse.gd:40.1","n":1}
+{"id":"03-dbfc0a918294","old":"高品质原料，多装一份。","at":"scripts/settlement/FruitHouse.gd:49.2","n":1}
+{"id":"03-b26b5cd23696","old":"常规装量。","at":"scripts/settlement/FruitHouse.gd:49.3","n":1}
+{"id":"03-d7a26ec0400c","old":"请重新检查原料。","at":"scripts/settlement/FruitHouse.gd:56.1","n":1}
+{"id":"03-2d9212cad421","old":" ×%d　·　预计 ","at":"scripts/settlement/FruitHouse.gd:62.1","n":1,"params":["%d"]}
+{"id":"03-afc6e142278e","old":" 出炉","at":"scripts/settlement/FruitHouse.gd:62.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3f2181435331","old":"本批已经投料，出炉后才能腾出位置。","at":"scripts/settlement/FruitHouse.gd:71.1","n":1}
+{"id":"03-eed72c877b4f","old":"退回 ","at":"scripts/settlement/FruitHouse.gd:75.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-901459630ed8","old":"，原有品质保留。","at":"scripts/settlement/FruitHouse.gd:75.3","n":1}
+{"id":"03-76bdc75e1062","old":"找不到这批订单。","at":"scripts/settlement/FruitHouse.gd:76.1","n":1}
+{"id":"03-6aad6753f05c","old":" 移到下一批。","at":"scripts/settlement/FruitHouse.gd:85.2","n":1}
+{"id":"03-d3b7151615d4","old":"不能打断正在加工的批次。","at":"scripts/settlement/FruitHouse.gd:86.1","n":1}
+{"id":"03-71085d6025e4","old":"果坊里的","at":"scripts/settlement/FruitHouse.gd:108.2","n":1}
+{"id":"03-ec8a6875cea2","old":"木架上摆好了第一批","at":"scripts/settlement/FruitHouse.gd:108.3","n":1}
+{"id":"03-0caeeea50d40","old":"。小灶上可以试做","at":"scripts/settlement/FruitHouse.gd:108.4","n":1}
+{"id":"03-03b281dcfeea","old":"果坊出炉　","at":"scripts/settlement/FruitHouse.gd:110.1","n":1}
+{"id":"03-078cd75eadad","old":" 已入库","at":"scripts/settlement/FruitHouse.gd:113.1","n":1}
+{"id":"03-eba17bd01c3f","old":"请放回林间果坊。","at":"scripts/settlement/FruitHouse.gd:118.2","n":1}
+{"id":"03-7751b5247af9","old":"完成三批加工后，可约定每日补做。","at":"scripts/settlement/FruitHouse.gd:119.1","n":1}
+{"id":"03-c87e69827712","old":"请核对品种和留果量。","at":"scripts/settlement/FruitHouse.gd:120.1","n":1}
+{"id":"03-7ab886053cbe","old":"每天 6 时检查一次，最多补做一批","at":"scripts/settlement/FruitHouse.gd:122.2","n":1}
+{"id":"03-97b211ef0ab4","old":"停止后续补做。已经投料的批次照常完工。","at":"scripts/settlement/FruitHouse.gd:126.2","n":1}
+{"id":"03-92a750763db2","old":"本次保留鲜果，未达到补做门槛。","at":"scripts/settlement/FruitHouse.gd:136.1","n":1}
+{"id":"03-7cc406d1e5f1","old":"晨间补做　","at":"scripts/settlement/FruitHouse.gd:141.1","n":1}
+{"id":"03-683efbc37e71","old":"幼苗","at":"scripts/settlement/Grove.gd:8.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ed062cd38349","old":"幼树","at":"scripts/settlement/Grove.gd:8.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-44b3c9366eb8","old":"休眠","at":"scripts/settlement/Grove.gd:8.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-3f455121693a","old":"养树","at":"scripts/settlement/Grove.gd:8.8","n":1,"flags":["短词或逻辑值"]}

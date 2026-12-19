@@ -1,0 +1,110 @@
+{"id":"03-8baad8922847","old":"集水器","at":"scripts/settlement/Isles.gd:17.2","n":1}
+{"id":"03-f98bcef60fd5","old":"补水","at":"scripts/settlement/Isles.gd:17.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a5b43816755d","old":"在本岛用一份储水浇一畦。","at":"scripts/settlement/Isles.gd:17.4","n":1}
+{"id":"03-3ed4b458a516","old":"引航灯","at":"scripts/settlement/Isles.gd:18.2","n":1}
+{"id":"03-98d687dacb97","old":"运输","at":"scripts/settlement/Isles.gd:18.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4b485a88f239","old":"缩短近海航程，船舱多装四件。","at":"scripts/settlement/Isles.gd:18.4","n":1}
+{"id":"03-e9f861920896","old":"旧滑轨","at":"scripts/settlement/Isles.gd:19.2","n":1}
+{"id":"03-dc3ecbf44438","old":"建材","at":"scripts/settlement/Isles.gd:19.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6773d673688c","old":"此后每班采木与采石多一件。","at":"scripts/settlement/Isles.gd:19.4","n":1}
+{"id":"03-7a0663fb53bb","old":"引种圃","at":"scripts/settlement/Isles.gd:20.2","n":1}
+{"id":"03-738c1b64fa3a","old":"留种","at":"scripts/settlement/Isles.gd:20.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-4470427e6985","old":"本岛每畦小麦多收一份。","at":"scripts/settlement/Isles.gd:20.4","n":1}
+{"id":"03-71c1987d694c","old":"风轮","at":"scripts/settlement/Isles.gd:21.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6625a8b6e93c","old":"磨坊","at":"scripts/settlement/Isles.gd:21.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b1d6b4c84af3","old":"多风时磨坊再多加工两批。","at":"scripts/settlement/Isles.gd:21.4","n":1}
+{"id":"03-1ee2081a39a0","old":"温水渠","at":"scripts/settlement/Isles.gd:22.2","n":1}
+{"id":"03-f860c86da2e8","old":"温泉","at":"scripts/settlement/Isles.gd:22.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b96da075a2d1","old":"每日温室额外获得四畦的供水量。","at":"scripts/settlement/Isles.gd:22.4","n":1}
+{"id":"03-64b21e051d31","old":"岸芷","at":"scripts/settlement/Isles.gd:24.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-17d0451d7947","old":"柚灯","at":"scripts/settlement/Isles.gd:24.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5f5b2e2743a9","old":"春尾","at":"scripts/settlement/Isles.gd:24.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a17fd8b972ca","old":"鹿沼","at":"scripts/settlement/Isles.gd:24.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-010a61988c5c","old":"砂音","at":"scripts/settlement/Isles.gd:24.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b502a68db791","old":"石榴","at":"scripts/settlement/Isles.gd:24.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-e0275eba8630","old":"琥珀","at":"scripts/settlement/Isles.gd:24.7","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b606a72ee568","old":"稻波","at":"scripts/settlement/Isles.gd:24.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5c7ab795da97","old":"蓝铃","at":"scripts/settlement/Isles.gd:24.9","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-e63e8d0ff4ff","old":"沉星","at":"scripts/settlement/Isles.gd:24.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-863d0a240f6d","old":"风见","at":"scripts/settlement/Isles.gd:24.11","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-5b702180b975","old":"蒹葭","at":"scripts/settlement/Isles.gd:24.12","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2f11587c0e32","old":"长梦","at":"scripts/settlement/Isles.gd:24.13","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-9f414291df99","old":"雨歇","at":"scripts/settlement/Isles.gd:24.14","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-0cfb60433e87","old":"潮音","at":"scripts/settlement/Isles.gd:24.15","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-c5f0858678f1","old":"初雪","at":"scripts/settlement/Isles.gd:24.16","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-44231af84c40","old":"浮光","at":"scripts/settlement/Isles.gd:24.17","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-6f45255e0979","old":"绵云","at":"scripts/settlement/Isles.gd:24.18","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2ed8ccdb6187","old":"拾贝","at":"scripts/settlement/Isles.gd:24.19","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-d3dc8e21b80c","old":"白夜","at":"scripts/settlement/Isles.gd:24.20","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-71bfcff0ec37","old":"小满","at":"scripts/settlement/Isles.gd:24.21","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-98df95489d99","old":"晚萤","at":"scripts/settlement/Isles.gd:24.22","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-95119dfed80a","old":"青箬","at":"scripts/settlement/Isles.gd:24.23","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-d110356c4ec9","old":"庭鹭","at":"scripts/settlement/Isles.gd:24.24","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-a8e0ffaa827f","old":"屿","at":"scripts/settlement/Isles.gd:25.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-cc3d3042d714","old":"泉","at":"scripts/settlement/Isles.gd:25.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-43f49ea257e8","old":"浦","at":"scripts/settlement/Isles.gd:25.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-9c45b413097e","old":"谷","at":"scripts/settlement/Isles.gd:25.6","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-8b0a8318a0c5","old":"尚未测绘这条海路","at":"scripts/settlement/Isles.gd:102.1","n":1}
+{"id":"03-ce8fa95c1bb9","old":"季末后潮滩会被海水淹没，请更换日期。","at":"scripts/settlement/Isles.gd:104.2","n":1}
+{"id":"03-6e2ab7c7348b","old":"旧码头还未修好","at":"scripts/settlement/Isles.gd:106.2","n":1}
+{"id":"03-413646972b24","old":"小船已有航次","at":"scripts/settlement/Isles.gd:107.1","n":1}
+{"id":"03-3fa82b131ede","old":"预约下一次 08:00 出航","at":"scripts/settlement/Isles.gd:108.1","n":1}
+{"id":"03-4326fab3b927","old":"请先和同学们谈一谈复工","at":"scripts/settlement/Isles.gd:109.1","n":1}
+{"id":"03-cae0ae7695f6","old":"需要分岛仓和本岛集货站","at":"scripts/settlement/Isles.gd:110.2","n":1}
+{"id":"03-6ae44c0becca","old":"航行需要 %d 名不同的学生","at":"scripts/settlement/Isles.gd:112.1","n":1,"params":["%d"]}
+{"id":"03-a26eddf1b059","old":"请先邀请同行学生","at":"scripts/settlement/Isles.gd:114.1","n":1}
+{"id":"03-d39576841809","old":"正在恢复","at":"scripts/settlement/Isles.gd:115.1","n":1}
+{"id":"03-750e4ba05bc8","old":"领航员需要航务证","at":"scripts/settlement/Isles.gd:116.1","n":1}
+{"id":"03-27edb9a36ebc","old":"已答应","at":"scripts/settlement/Isles.gd:123.2","n":1}
+{"id":"03-7ed53747681e","old":"休班，不能占用这个空档。","at":"scripts/settlement/Isles.gd:123.3","n":1}
+{"id":"03-36f389904f1f","old":"%s当天已有%s，先调整班表","at":"scripts/settlement/Isles.gd:124.2","n":1,"params":["%s","%s"]}
+{"id":"03-88179daf694b","old":"当天的出勤人数不足","at":"scripts/settlement/Isles.gd:126.1","n":1}
+{"id":"03-0ecf24e3a3ef","old":"公共委托请跟老师一同带过去。","at":"scripts/settlement/Isles.gd:142.1","n":1}
+{"id":"03-2bb7126e2e47","old":"潮滩不接受永久工程或定居委托","at":"scripts/settlement/Isles.gd:143.1","n":1}
+{"id":"03-b6e86409961f","old":"请先接受运输委托","at":"scripts/settlement/Isles.gd:144.1","n":1}
+{"id":"03-ee7632600858","old":"委托目的地不符","at":"scripts/settlement/Isles.gd:146.4","n":1}
+{"id":"03-08ab088318b8","old":"这座岛已有地契。","at":"scripts/settlement/Isles.gd:147.1","n":1}
+{"id":"03-36770717c440","old":"请选择恢复运转的岛屿","at":"scripts/settlement/Isles.gd:148.1","n":1}
+{"id":"03-9b29adfe405f","old":"只有进驻后的载人航次能运送建材。","at":"scripts/settlement/Isles.gd:152.1","n":1}
+{"id":"03-9404f87bf4d1","old":"舱位不足，还缺 %d 件空间。","at":"scripts/settlement/Isles.gd:155.1","n":1,"params":["%d"]}
+{"id":"03-a26635557c5e","old":"定期补给线只用普通原粮。","at":"scripts/settlement/Isles.gd:159.1","n":1}
+{"id":"03-413f39e0b361","old":"请留 %d 份同种原粮作往返口粮","at":"scripts/settlement/Isles.gd:164.2","n":1,"params":["%d"]}
+{"id":"03-adbc9f8cc3f0","old":"本岛粮仓已满，收成保留在驻点。","at":"scripts/settlement/Isles.gd:174.1","n":1}
+{"id":"03-a7b71141730c","old":"能发运 %d 件，未达到起运件数，保留物资和班次。","at":"scripts/settlement/Isles.gd:175.2","n":1,"params":["%d"]}
+{"id":"03-78b17363fd6a","old":" 08:00  出发前往 ","at":"scripts/settlement/Isles.gd:189.2","n":1}
+{"id":"03-dcae09d000ca","old":"没有可撤销的预约","at":"scripts/settlement/Isles.gd:192.1","n":1}
+{"id":"03-698fb79eb6ba","old":"预约已撤销，返还全部补给和货物","at":"scripts/settlement/Isles.gd:199.2","n":1}
+{"id":"03-5922056904b1","old":"码头暂停出航","at":"scripts/settlement/Isles.gd:204.2","n":1}
+{"id":"03-485f3d7a10d9","old":"集货设施暂停工作","at":"scripts/settlement/Isles.gd:205.2","n":1}
+{"id":"03-795be2f11372","old":"长风天暂不远航","at":"scripts/settlement/Isles.gd:206.2","n":1}
+{"id":"03-43b1d712be8d","old":"，全额退还补给","at":"scripts/settlement/Isles.gd:212.1","n":1}
+{"id":"03-e7aa0f8d903d","old":"已抵达 ","at":"scripts/settlement/Isles.gd:229.1","n":1}
+{"id":"03-b2f436789a71","old":"请等船靠岸后行动","at":"scripts/settlement/Isles.gd:237.1","n":1}
+{"id":"03-b48c86c7b065","old":"这次的采集已完成","at":"scripts/settlement/Isles.gd:241.1","n":1}
+{"id":"03-e37e3ace891b","old":"浅滩只开放本季采集和勘察。","at":"scripts/settlement/Isles.gd:247.2","n":1}
+{"id":"03-40297f2079b1","old":"同行的同学已经完成一处工程了","at":"scripts/settlement/Isles.gd:248.1","n":1}
+{"id":"03-cbd9c4dcf4d9","old":"出航前先在码头装载委托物资","at":"scripts/settlement/Isles.gd:250.2","n":1}
+{"id":"03-68608924d242","old":"岸上委托已撤回，货物会随船退回。","at":"scripts/settlement/Isles.gd:252.1","n":1}
+{"id":"03-e0045f479b01","old":"这座设施已经修好","at":"scripts/settlement/Isles.gd:262.2","n":1}
+{"id":"03-c563f8bce6a4","old":"修好了。","at":"scripts/settlement/Isles.gd:271.3","n":1}
+{"id":"03-30f2261e26f6","old":"家里这趟没有排生产班。田和仓库都在。","at":"scripts/settlement/Isles.gd:286.1","n":1}
+{"id":"03-3e2677136a79","old":"留在镇上值班。","at":"scripts/settlement/Isles.gd:288.2","n":1}
+{"id":"03-fd5954936d17","old":"收成入仓 %d 份。","at":"scripts/settlement/Isles.gd:289.1","n":1,"params":["%d"]}
+{"id":"03-238a01cd94ef","old":"  沿途　","at":"scripts/settlement/Isles.gd:294.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b4bd2c4df03d","old":" 归航　","at":"scripts/settlement/Isles.gd:300.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-07d9f0ddccb3","old":"把春天留在田里","at":"scripts/settlement/LessonCases.gd:7.2","n":1}
+{"id":"03-3a7a53ca6ebe","old":"最后一畦的水","at":"scripts/settlement/LessonCases.gd:7.4","n":1}
+{"id":"03-d2a4d40c8196","old":"钥匙交给谁","at":"scripts/settlement/LessonCases.gd:7.6","n":1}
+{"id":"03-ec4b5ffc6a32","old":"炉火的次序","at":"scripts/settlement/LessonCases.gd:7.8","n":1}
+{"id":"03-94f0023879d7","old":"给门口留条路","at":"scripts/settlement/LessonCases.gd:8.2","n":2}
+{"id":"03-c780b14ea7b1","old":"长桌旁再添一双筷子","at":"scripts/settlement/LessonCases.gd:8.4","n":1}
+{"id":"03-8ee562ecdbdc","old":"下一班归船","at":"scripts/settlement/LessonCases.gd:8.6","n":1}
+{"id":"03-09be53e6c0fb","old":"收摊前的算盘","at":"scripts/settlement/LessonCases.gd:8.8","n":1}
+{"id":"03-297ecf7bf4c7","old":"春 3 日要播一块露天田。手头有三袋种子，哪一种正合季节？","at":"scripts/settlement/LessonCases.gd:11.1","n":1}
+{"id":"03-a32474f50e5e","old":"胡萝卜适合春秋两季。番茄要等夏天，南瓜要等秋天。","at":"scripts/settlement/LessonCases.gd:11.5","n":1}
+{"id":"03-acd472651807","old":"只剩 12 点，想种满三畦并把钱留给建设。选什么？","at":"scripts/settlement/LessonCases.gd:12.1","n":1}
+{"id":"03-646151ccc1e1","old":"三畦小麦","at":"scripts/settlement/LessonCases.gd:12.2","n":1}
+{"id":"03-b14aefb23aba","old":"三畦青豆","at":"scripts/settlement/LessonCases.gd:12.3","n":1}
+{"id":"03-f2fbd3f03f95","old":"三畦胡萝卜","at":"scripts/settlement/LessonCases.gd:12.4","n":1}
+{"id":"03-9ac97c9d2d63","old":"小麦免费留种。青豆和胡萝卜一畦都要 6 点。","at":"scripts/settlement/LessonCases.gd:12.5","n":1}
+{"id":"03-b5d197e3d638","old":"今天 18 时检查时有一畦没浇。晚上再去补水，这一夜会怎样？","at":"scripts/settlement/LessonCases.gd:13.1","n":1}

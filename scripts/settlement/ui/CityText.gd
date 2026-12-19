@@ -8,8 +8,11 @@ static var _entries:Dictionary={}
 static func _load_catalog() -> void:
 	if _loaded:return
 	_loaded=true
-	if not FileAccess.file_exists(PATH):return
-	var catalog:Variant=JSON.parse_string(FileAccess.get_file_as_string(PATH))
+	for path in [PATH,"res://assets/data/city/ui_22.json"]:_merge(path)
+
+static func _merge(path:String) -> void:
+	if not FileAccess.file_exists(path):return
+	var catalog:Variant=JSON.parse_string(FileAccess.get_file_as_string(path))
 	if not catalog is Dictionary:return
 	for key in catalog:
 		var row:Variant=catalog[key]

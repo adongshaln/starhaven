@@ -1,0 +1,110 @@
+{"id":"01-1d43c02ee9f7","old":"材料齐备，确认选址后安排施工。","at":"scripts/settlement/ui/CivicPages.gd:137.3","n":1}
+{"id":"01-7cd3c8159ad7","old":"选址建造","at":"scripts/settlement/ui/CivicPages.gd:142.1","n":1}
+{"id":"01-e7c858d11102","old":"已到访","at":"scripts/settlement/ui/CivicPages.gd:151.1","n":1}
+{"id":"01-5eb1929f7786","old":"今晚休息","at":"scripts/settlement/ui/CivicPages.gd:151.2","n":1}
+{"id":"01-9770fd903b91","old":"今晚未分到座位","at":"scripts/settlement/ui/CivicPages.gd:152.1","n":1}
+{"id":"01-efc3129a5921","old":"暂不参加活动","at":"scripts/settlement/ui/CivicPages.gd:153.1","n":1}
+{"id":"01-8603f51eebfa","old":"需要先安置","at":"scripts/settlement/ui/CivicPages.gd:155.1","n":1}
+{"id":"01-d87754d140fd","old":"附近没有开放的设施","at":"scripts/settlement/ui/CivicPages.gd:156.1","n":1}
+{"id":"01-c5d45fa8caf6","old":"　步行 %d 分钟","at":"scripts/settlement/ui/CivicPages.gd:158.1","n":1,"params":["%d"]}
+{"id":"01-3c82109e7d6a","old":"正式床位 %d　·　通铺 %d 人　·　借宿 %d 人。借宿时晨间体力恢复 −10，心情 −3，压力 +4。","at":"scripts/settlement/ui/CivicPages.gd:161.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-30fb4f7240aa","old":"指定","at":"scripts/settlement/ui/CivicPages.gd:169.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-2545a1194f13","old":"等待放回","at":"scripts/settlement/ui/CivicPages.gd:169.2","n":1}
+{"id":"01-5ad791ccf43b","old":"看路线","at":"scripts/settlement/ui/CivicPages.gd:171.1","n":1}
+{"id":"01-bf53697aeb7a","old":"定位","at":"scripts/settlement/ui/CivicPages.gd:172.2","n":3,"flags":["短词或逻辑值"]}
+{"id":"01-ce1c221b74d7","old":"分房","at":"scripts/settlement/ui/CivicPages.gd:173.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-3946a4476570","old":"可指定空床，或与另一位同学交换住处。收纳住宅后暂时自动安置，放回后恢复指定。","at":"scripts/settlement/ui/CivicPages.gd:188.1","n":1}
+{"id":"01-9278df47f086","old":"已住 %d / %d","at":"scripts/settlement/ui/CivicPages.gd:192.1","n":1,"params":["%d","%d"]}
+{"id":"01-4dfd59cfcb32","old":"固定床位","at":"scripts/settlement/ui/CivicPages.gd:193.1","n":1}
+{"id":"01-383a37d18d80","old":"搬入","at":"scripts/settlement/ui/CivicPages.gd:194.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-e540a4316a17","old":"与","at":"scripts/settlement/ui/CivicPages.gd:199.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-184eab7ca328","old":"换房","at":"scripts/settlement/ui/CivicPages.gd:199.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-7c91a8c4b837","old":"暂无正式住房","at":"scripts/settlement/ui/CivicPages.gd:200.1","n":1}
+{"id":"01-b43a07ab50d6","old":"建成住宅或学生宿舍后即可分房。","at":"scripts/settlement/ui/CivicPages.gd:200.2","n":1}
+{"id":"01-68406b9ba254","old":"自动分配","at":"scripts/settlement/ui/CivicPages.gd:201.1","n":1}
+{"id":"01-391692e52f1e","old":"同一区域内，从家门步行到设施。每格普通路 2 分钟，石板路 1 分钟。名额有限，每日轮换。","at":"scripts/settlement/ui/CivicPages.gd:208.1","n":1}
+{"id":"01-13ac1a4a655a","old":"入住","at":"scripts/settlement/ui/CivicPages.gd:213.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-390d8a984ba5","old":"可接待","at":"scripts/settlement/ui/CivicPages.gd:213.2","n":1}
+{"id":"01-079f4ea92923","old":"食堂停用，暂停营业","at":"scripts/settlement/ui/CivicPages.gd:214.1","n":1}
+{"id":"01-552a059a52e7","old":"　·　雨雪减半","at":"scripts/settlement/ui/CivicPages.gd:215.2","n":1}
+{"id":"01-0915d1c18658","old":"管理","at":"scripts/settlement/ui/CivicPages.gd:218.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-7554499f270f","old":"收纳  %d","at":"scripts/settlement/ui/CivicPages.gd:226.1","n":1,"params":["%d"]}
+{"id":"01-2e6b75dd197c","old":" 等","at":"scripts/settlement/ui/DaySheet.gd:56.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-5a6b90eacad2","old":"晨雨浇了 %d 畦　·　喷灌浇了 %d 畦","at":"scripts/settlement/ui/DaySheet.gd:96.1","n":1,"params":["%d","%d"]}
+{"id":"01-9e8d11b1b508","old":"明日　","at":"scripts/settlement/ui/DaySheet.gd:99.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-f701f5d97739","old":"河湾晨报","at":"scripts/settlement/ui/DaySheet.gd:107.1","n":1}
+{"id":"01-a26a274b95b5","old":"第 %d 期　·　早安，老师","at":"scripts/settlement/ui/DaySheet.gd:107.2","n":1,"params":["%d"]}
+{"id":"01-05f1b1276f99","old":"前 %d 份加价 25%%","at":"scripts/settlement/ui/DaySheet.gd:112.1","n":1,"params":["%d","%%"]}
+{"id":"01-21b240bbd4fd","old":"今日偏好额度已用完","at":"scripts/settlement/ui/DaySheet.gd:112.2","n":1}
+{"id":"01-eb2fb798b6e2","old":"偏好 +25% · 幸福 +10%","at":"scripts/settlement/ui/DaySheet.gd:113.1","n":1}
+{"id":"01-17cc7a408325","old":"幸福加价 10%","at":"scripts/settlement/ui/DaySheet.gd:113.2","n":1}
+{"id":"01-fbcfc0beaded","old":"祭坛偏好","at":"scripts/settlement/ui/DaySheet.gd:114.1","n":1}
+{"id":"01-e0bef98dd108","old":"空畦 %d　·　去选种","at":"scripts/settlement/ui/DaySheet.gd:115.1","n":1,"params":["%d"]}
+{"id":"01-1e373eb25c56","old":"可以收获","at":"scripts/settlement/ui/DaySheet.gd:117.1","n":1}
+{"id":"01-4422f50cab1d","old":"%d 畦","at":"scripts/settlement/ui/DaySheet.gd:117.2","n":2,"params":["%d"]}
+{"id":"01-10ff8e4dbf4e","old":"需要浇水","at":"scripts/settlement/ui/DaySheet.gd:119.1","n":1}
+{"id":"01-aa7e404dd5ec","old":"田间水分","at":"scripts/settlement/ui/DaySheet.gd:119.2","n":1}
+{"id":"01-34d122cad654","old":"无须浇水","at":"scripts/settlement/ui/DaySheet.gd:119.4","n":1}
+{"id":"01-e39ce07d276f","old":"查看水利与喷头","at":"scripts/settlement/ui/DaySheet.gd:119.5","n":1}
+{"id":"01-bde24cfce163","old":"%d / %d 人","at":"scripts/settlement/ui/DaySheet.gd:120.1","n":1,"params":["%d","%d"]}
+{"id":"01-892bdb3f9b8f","old":"今日出勤","at":"scripts/settlement/ui/DaySheet.gd:122.1","n":1}
+{"id":"01-ff433a2184eb","old":"%d 人希望调班","at":"scripts/settlement/ui/DaySheet.gd:122.2","n":1,"params":["%d"]}
+{"id":"01-56318b7576b5","old":"看看今天的轮值","at":"scripts/settlement/ui/DaySheet.gd:122.3","n":1}
+{"id":"01-342386fff373","old":"今天别忘了","at":"scripts/settlement/ui/DaySheet.gd:127.1","n":1}
+{"id":"01-f19d9f37bc9e","old":"有同学停工了，先听听大家的想法。","at":"scripts/settlement/ui/DaySheet.gd:129.3","n":1}
+{"id":"01-bf6f95b023f9","old":"查看安排","at":"scripts/settlement/ui/DaySheet.gd:129.4","n":1}
+{"id":"01-55bec0381662","old":"想换个班次","at":"scripts/settlement/ui/DaySheet.gd:133.2","n":1}
+{"id":"01-9eb53679ec52","old":"调整班表","at":"scripts/settlement/ui/DaySheet.gd:133.4","n":1}
+{"id":"01-18ade10309cb","old":"08:00　码头发船","at":"scripts/settlement/ui/DaySheet.gd:135.2","n":1}
+{"id":"01-5a9f86954ee4","old":"目的地　","at":"scripts/settlement/ui/DaySheet.gd:135.3","n":1}
+{"id":"01-96fe52fe9380","old":"查航次","at":"scripts/settlement/ui/DaySheet.gd:135.4","n":1}
+{"id":"01-2eb79086466a","old":"14:00　河湾开市","at":"scripts/settlement/ui/DaySheet.gd:137.2","n":1}
+{"id":"01-cde0edfdcc31","old":"已摆 %d 摊，今天有新的采购单。","at":"scripts/settlement/ui/DaySheet.gd:137.3","n":1,"params":["%d"]}
+{"id":"01-7d4b6feacd01","old":"看采购单","at":"scripts/settlement/ui/DaySheet.gd:137.4","n":1}
+{"id":"01-f4b1a27628c8","old":"果园有 %d 份可采","at":"scripts/settlement/ui/DaySheet.gd:142.2","n":1,"params":["%d"]}
+{"id":"01-1a45db1c6ef9","old":"滴灌 %d 株　·　缺水 %d 株","at":"scripts/settlement/ui/DaySheet.gd:142.3","n":1,"params":["%d","%d"]}
+{"id":"01-55b90f82f36f","old":"去巡园","at":"scripts/settlement/ui/DaySheet.gd:142.4","n":1}
+{"id":"01-59e10a4a35b4","old":"阶段目标","at":"scripts/settlement/ui/DaySheet.gd:146.4","n":1}
+{"id":"01-c0e0346f7fc8","old":"可以收获了。","at":"scripts/settlement/ui/DaySheet.gd:150.2","n":1}
+{"id":"01-b1e9fada9967","old":"需要在 18 点前浇水。","at":"scripts/settlement/ui/DaySheet.gd:150.3","n":1}
+{"id":"01-590913f566b1","old":"看这畦","at":"scripts/settlement/ui/DaySheet.gd:150.4","n":1}
+{"id":"01-c7f4fc631948","old":"去田边","at":"scripts/settlement/ui/DaySheet.gd:152.1","n":1}
+{"id":"01-44449bc482dd","old":"查看委托","at":"scripts/settlement/ui/DaySheet.gd:153.1","n":1}
+{"id":"01-ea8f86304888","old":"安排班表","at":"scripts/settlement/ui/DaySheet.gd:154.1","n":1}
+{"id":"01-8c9c426006f5","old":"昨天的小镇","at":"scripts/settlement/ui/DaySheet.gd:160.1","n":1}
+{"id":"01-835e1e600855","old":"小镇第一天","at":"scripts/settlement/ui/DaySheet.gd:160.2","n":1}
+{"id":"01-d57faf3652fa","old":"账本","at":"scripts/settlement/ui/DaySheet.gd:161.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-a9f26dfa2d9e","old":"把第一份收获带到星穗祭坛，换回建设小镇的点数。","at":"scripts/settlement/ui/DaySheet.gd:163.1","n":1}
+{"id":"01-0fb6efb986a0","old":"收入","at":"scripts/settlement/ui/DaySheet.gd:168.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-ac3efaec1170","old":"+%d 点","at":"scripts/settlement/ui/DaySheet.gd:168.2","n":1,"params":["%d"]}
+{"id":"01-94c36ccbf9be","old":"点数变化","at":"scripts/settlement/ui/DaySheet.gd:168.3","n":2}
+{"id":"01-7bddcf3e86ae","old":"%+d 点","at":"scripts/settlement/ui/DaySheet.gd:168.4","n":1,"params":["%+d"]}
+{"id":"01-9e014a248741","old":"收成","at":"scripts/settlement/ui/DaySheet.gd:168.5","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-e0277d786987","old":"%d 份","at":"scripts/settlement/ui/DaySheet.gd:168.6","n":1,"params":["%d"]}
+{"id":"01-92be5542a51a","old":"幸福度","at":"scripts/settlement/ui/DaySheet.gd:168.7","n":2}
+{"id":"01-b10cc49b61be","old":"镇务　安居 %d/%d　休闲 %d 人","at":"scripts/settlement/ui/DaySheet.gd:174.1","n":1,"params":["%d","%d","%d"]}
+{"id":"01-0912346f21c5","old":"昨晚有 %d 畦漏浇，生长推迟一天。","at":"scripts/settlement/ui/DaySheet.gd:176.1","n":1,"params":["%d"]}
+{"id":"01-5dba91fe879a","old":"22:00　%d 份委托到期","at":"scripts/settlement/ui/DaySheet.gd:182.2","n":1,"params":["%d"]}
+{"id":"01-14b3c21493ed","old":"等，趁晚饭前看看。","at":"scripts/settlement/ui/DaySheet.gd:182.5","n":1}
+{"id":"01-ef7d4741dc47","old":"，趁晚饭前看看。","at":"scripts/settlement/ui/DaySheet.gd:182.6","n":1}
+{"id":"01-6ffe4a63db09","old":"去交付","at":"scripts/settlement/ui/DaySheet.gd:182.7","n":1}
+{"id":"01-5374ac24d77b","old":"今天是","at":"scripts/settlement/ui/DaySheet.gd:188.1","n":1}
+{"id":"01-75a3badf9fc8","old":"离","at":"scripts/settlement/ui/DaySheet.gd:188.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-2baaaf72b6ec","old":"还有 %d 天","at":"scripts/settlement/ui/DaySheet.gd:188.3","n":1,"params":["%d"]}
+{"id":"01-89b73b18c773","old":"已备好 %d / 3 份展品","at":"scripts/settlement/ui/DaySheet.gd:189.2","n":1,"params":["%d"]}
+{"id":"01-5663a9629b92","old":"看筹备","at":"scripts/settlement/ui/DaySheet.gd:189.3","n":1}
+{"id":"01-fb924fa97875","old":"上季回顾","at":"scripts/settlement/ui/DaySheet.gd:191.2","n":1}
+{"id":"01-85c58983febd","old":"查看回顾","at":"scripts/settlement/ui/DaySheet.gd:191.3","n":1}
+{"id":"01-2e1e8fb1dbae","old":"休息到明早","at":"scripts/settlement/ui/DaySheet.gd:201.1","n":1}
+{"id":"01-8f100bfb78c9","old":"现在  ","at":"scripts/settlement/ui/DaySheet.gd:201.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-2960ff85f650","old":"已排班的同学会继续完成今天余下的工作。","at":"scripts/settlement/ui/DaySheet.gd:207.1","n":1}
+{"id":"01-dc028560eeff","old":"今天还有船期","at":"scripts/settlement/ui/DaySheet.gd:211.2","n":1}
+{"id":"01-13b5677dbcdd","old":"今天返港","at":"scripts/settlement/ui/DaySheet.gd:211.3","n":1}
+{"id":"01-0608e7afbe42","old":"建议先到码头看看。","at":"scripts/settlement/ui/DaySheet.gd:211.4","n":1}
+{"id":"01-7a8dec8c7869","old":"现在休息将直接返港，未完成的采集会错过。","at":"scripts/settlement/ui/DaySheet.gd:211.5","n":1}
+{"id":"01-3abfe8e54eb7","old":"查看船期","at":"scripts/settlement/ui/DaySheet.gd:211.6","n":1}
+{"id":"01-f716742bf301","old":"18:00　田间查水","at":"scripts/settlement/ui/DaySheet.gd:215.1","n":1}
+{"id":"01-f344fc9d883a","old":"作物不缺水。","at":"scripts/settlement/ui/DaySheet.gd:216.1","n":1}
+{"id":"01-0aa2e0fae589","old":"暂时没有在耕的田地。","at":"scripts/settlement/ui/DaySheet.gd:217.1","n":1}
+{"id":"01-c2d47844158b","old":"还有 %d 畦缺水。","at":"scripts/settlement/ui/DaySheet.gd:219.1","n":1,"params":["%d"]}
+{"id":"01-b2be5d7fe155","old":"其中 %d 畦到点仍缺水会少长一天。","at":"scripts/settlement/ui/DaySheet.gd:220.1","n":1,"params":["%d"]}

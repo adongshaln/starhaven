@@ -1,0 +1,110 @@
+{"id":"03-cf3e655a0871","old":"花期","at":"scripts/settlement/Grove.gd:8.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ac7b12c9e4bd","old":"青果","at":"scripts/settlement/Grove.gd:8.12","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2da7de5bb14f","old":"可采摘","at":"scripts/settlement/Grove.gd:8.14","n":1}
+{"id":"03-a095b18f3181","old":"没有这种树苗。","at":"scripts/settlement/Grove.gd:26.1","n":1}
+{"id":"03-2a378459e494","old":"先修好引水井，苗圃就会送来第一批果苗。","at":"scripts/settlement/Grove.gd:27.2","n":1}
+{"id":"03-30ff248e1eb4","old":"先建谷仓，留好秋果的仓位。","at":"scripts/settlement/Grove.gd:28.3","n":1}
+{"id":"03-0559dcceb8a1","old":"第一次出航归来后，海岛苗圃会提供蜜橘。","at":"scripts/settlement/Grove.gd:29.2","n":1}
+{"id":"03-2a79333ca24a","old":"请选择一株果苗。","at":"scripts/settlement/Grove.gd:104.2","n":1}
+{"id":"03-62cdaf7f42b6","old":"栽下","at":"scripts/settlement/Grove.gd:121.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-ddbd6cd4574e","old":"，树龄和收成会跨年保留。","at":"scripts/settlement/Grove.gd:121.3","n":1}
+{"id":"03-e1ff5e19debb","old":"果园有 %d 株缺水，今晚暂停生长。","at":"scripts/settlement/Grove.gd:196.1","n":1,"params":["%d"]}
+{"id":"03-1066334caaae","old":"可采摘　%s ×%d","at":"scripts/settlement/Grove.gd:310.2","n":1,"params":["%s","%d"]}
+{"id":"03-815fd6f47b78","old":"冬眠中　·　春季恢复","at":"scripts/settlement/Grove.gd:311.2","n":1}
+{"id":"03-58a07e28aa85","old":"养树期　·　等待","at":"scripts/settlement/Grove.gd:312.2","n":1}
+{"id":"03-0a87d1ade752","old":"季","at":"scripts/settlement/Grove.gd:312.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-b5cc22509062","old":"已浇水","at":"scripts/settlement/Grove.gd:313.1","n":1}
+{"id":"03-0142dd38d1e0","old":"待浇水","at":"scripts/settlement/Grove.gd:313.2","n":1}
+{"id":"03-ed56f7506aa6","old":"%s　%d / %d 天　·　%s","at":"scripts/settlement/Grove.gd:314.3","n":2,"params":["%s","%d","%d","%s"]}
+{"id":"03-dd53b649441e","old":"先启用","at":"scripts/settlement/Homestead.gd:28.1","n":2}
+{"id":"03-e6fb45d590c2","old":"先完成正式建镇","at":"scripts/settlement/Homestead.gd:33.1","n":1}
+{"id":"03-54b483f9e663","old":"工程正在等待施工","at":"scripts/settlement/Homestead.gd:35.1","n":1}
+{"id":"03-993498a14233","old":"已收纳，可直接放回","at":"scripts/settlement/Homestead.gd:36.1","n":1}
+{"id":"03-9e8123dbd16b","old":"已投入运行","at":"scripts/settlement/Homestead.gd:37.1","n":1}
+{"id":"03-62cd1fee1562","old":"在祭坛放上第一份收成","at":"scripts/settlement/Homestead.gd:42.2","n":1}
+{"id":"03-a830af1e2e39","old":"先建露天食堂","at":"scripts/settlement/Homestead.gd:44.1","n":1}
+{"id":"03-b95006b43939","old":"先建引水井","at":"scripts/settlement/Homestead.gd:46.2","n":1}
+{"id":"03-565dff29510a","old":"在北原开垦一块地","at":"scripts/settlement/Homestead.gd:48.1","n":1}
+{"id":"03-c31514db3381","old":"先完成一份个人心愿","at":"scripts/settlement/Homestead.gd:49.2","n":1}
+{"id":"03-ddb0987f3822","old":"建设 %d / 72","at":"scripts/settlement/Homestead.gd:51.1","n":1,"params":["%d"]}
+{"id":"03-b95b1076e6ff","old":"幸福 %d / 75","at":"scripts/settlement/Homestead.gd:52.1","n":1,"params":["%d"]}
+{"id":"03-24a7245ffcab","old":"完成一项公共委托","at":"scripts/settlement/Homestead.gd:53.1","n":1}
+{"id":"03-ba8d3e9a9b48","old":"先收获一畦作物","at":"scripts/settlement/Homestead.gd:55.1","n":1}
+{"id":"03-718089b77ff1","old":"带回第一车铜矿","at":"scripts/settlement/Homestead.gd:57.2","n":1}
+{"id":"03-34263620cbdb","old":"先建冶炼房","at":"scripts/settlement/Homestead.gd:59.2","n":1}
+{"id":"03-f3ff0815cc9c","old":"先建山风磨坊","at":"scripts/settlement/Homestead.gd:61.2","n":2}
+{"id":"03-8414ce42a5b5","old":"在河湾集市至少成交一轮，并等到收摊","at":"scripts/settlement/Homestead.gd:63.2","n":1}
+{"id":"03-28039dd4159d","old":"先修好引水井，开放果苗铺","at":"scripts/settlement/Homestead.gd:65.2","n":1}
+{"id":"03-bfa9e3651385","old":"采下第一批果实","at":"scripts/settlement/Homestead.gd:66.1","n":1}
+{"id":"03-975e0adf512e","old":"完成一次出航","at":"scripts/settlement/Homestead.gd:70.1","n":1}
+{"id":"03-457b34380a04","old":"没有这张图纸","at":"scripts/settlement/Homestead.gd:71.1","n":1}
+{"id":"03-4d47136e1121","old":"工程已经登记","at":"scripts/settlement/Homestead.gd:75.1","n":1}
+{"id":"03-8a158e241132","old":"%s 立项 · 还需 %d 人班","at":"scripts/settlement/Homestead.gd:82.2","n":1,"params":["%s","%d"]}
+{"id":"03-e1e8e05349ab","old":"图纸与地基不符","at":"scripts/settlement/Homestead.gd:90.3","n":2}
+{"id":"03-398be4dd8b3d","old":"先修好引水井，打开北路","at":"scripts/settlement/Homestead.gd:130.2","n":1}
+{"id":"03-3d3de68280af","old":"没有这片土地","at":"scripts/settlement/Homestead.gd:131.1","n":1}
+{"id":"03-2e02996b6225","old":"这片地已经开垦","at":"scripts/settlement/Homestead.gd:132.1","n":1}
+{"id":"03-9336e04a2f08","old":"请先完成 ","at":"scripts/settlement/Homestead.gd:134.2","n":1}
+{"id":"03-99583aa2cae5","old":"先从南面或相邻田区接路","at":"scripts/settlement/Homestead.gd:137.1","n":1}
+{"id":"03-92c515cf7270","old":"整地 ","at":"scripts/settlement/Homestead.gd:147.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-39ab61d4f2bd","old":"开垦 ","at":"scripts/settlement/Homestead.gd:147.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7807aa124d53","old":"没有这项扩建","at":"scripts/settlement/Homestead.gd:151.1","n":1}
+{"id":"03-72789ec71e33","old":"扩建正在施工","at":"scripts/settlement/Homestead.gd:152.2","n":1}
+{"id":"03-33e568f308d4","old":"先建合住宿舍","at":"scripts/settlement/Homestead.gd:155.2","n":1}
+{"id":"03-eb349c0e17f7","old":"床位已充足","at":"scripts/settlement/Homestead.gd:156.1","n":1}
+{"id":"03-315e8522cb35","old":"先建谷仓","at":"scripts/settlement/Homestead.gd:158.2","n":1}
+{"id":"03-6299cffe332f","old":"先修好码头","at":"scripts/settlement/Homestead.gd:160.2","n":1}
+{"id":"03-d9066a65eb97","old":"船已有安排","at":"scripts/settlement/Homestead.gd:161.1","n":1}
+{"id":"03-e9c9880f72a8","old":"完成近海工程后改装一次","at":"scripts/settlement/Homestead.gd:162.2","n":1}
+{"id":"03-63a9c7204de0","old":"需中海工程、测候台、会堂，限一次","at":"scripts/settlement/Homestead.gd:163.4","n":1}
+{"id":"03-da7c58968ec5","old":"交付第二个家的定居委托","at":"scripts/settlement/Homestead.gd:165.1","n":1}
+{"id":"03-cc302b6c5368","old":"这座岛已经建仓。","at":"scripts/settlement/Homestead.gd:166.1","n":1}
+{"id":"03-1918f1732c09","old":"先从第一座分岛仓成功运回两批货。","at":"scripts/settlement/Homestead.gd:168.1","n":1}
+{"id":"03-43979dc4f893","old":"需要引水井供水","at":"scripts/settlement/Homestead.gd:170.2","n":1}
+{"id":"03-67db1fa816d6","old":"请选择已开垦的田","at":"scripts/settlement/Homestead.gd:171.2","n":1}
+{"id":"03-16e9ba66a5a7","old":"已有支渠","at":"scripts/settlement/Homestead.gd:172.1","n":1}
+{"id":"03-8dc51a0744a1","old":"先接通一条支渠","at":"scripts/settlement/Homestead.gd:174.2","n":1}
+{"id":"03-46a3d85e8f66","old":"水量已经足够","at":"scripts/settlement/Homestead.gd:175.1","n":1}
+{"id":"03-45b754cdc99e","old":"没有需要加固的软地基","at":"scripts/settlement/Homestead.gd:191.1","n":1}
+{"id":"03-80ae51dce635","old":"重型地基需要营造 2 级","at":"scripts/settlement/Homestead.gd:202.2","n":1}
+{"id":"03-1c0971c24cc1","old":"地基加固","at":"scripts/settlement/Homestead.gd:211.2","n":1}
+{"id":"03-10d6f0be12c9","old":"工程不在队列里","at":"scripts/settlement/Homestead.gd:219.1","n":1}
+{"id":"03-da0721d2600c","old":"工程已动工，进度会保留到下次施工","at":"scripts/settlement/Homestead.gd:221.1","n":1}
+{"id":"03-78c0ea1db138","old":"原址已无法放回，","at":"scripts/settlement/Homestead.gd:229.1","n":1}
+{"id":"03-544a427a4e21","old":"保存在收纳里","at":"scripts/settlement/Homestead.gd:229.2","n":1}
+{"id":"03-4096a23b4487","old":"撤销","at":"scripts/settlement/Homestead.gd:235.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-465f3ecebc74","old":"，材料与点数已返还","at":"scripts/settlement/Homestead.gd:235.3","n":1}
+{"id":"03-e304cf378655","old":"没有工程记录","at":"scripts/settlement/Homestead.gd:238.1","n":1}
+{"id":"03-0da247197d9a","old":"施工尚未完成","at":"scripts/settlement/Homestead.gd:240.1","n":1}
+{"id":"03-262b3bc9248f","old":"工地需要清障 · ","at":"scripts/settlement/Homestead.gd:245.1","n":1}
+{"id":"03-2d63901d4cd2","old":" 已整地，可从北原图册自行圈田或种果树。","at":"scripts/settlement/Homestead.gd:263.1","n":1}
+{"id":"03-2cc810dca475","old":"北原开垦　·　筛出泥土 ×%d","at":"scripts/settlement/Homestead.gd:265.1","n":1,"params":["%d"]}
+{"id":"03-08f0062fdfcc","old":"我们在","at":"scripts/settlement/Homestead.gd:269.1","n":1}
+{"id":"03-cfe804f195fe","old":"留了一片空地。","at":"scripts/settlement/Homestead.gd:269.2","n":1}
+{"id":"03-e53563dca9d0","old":"我们把第一排田埂留在了","at":"scripts/settlement/Homestead.gd:269.3","n":1}
+{"id":"03-64195e1c204e","old":"两条北路","at":"scripts/settlement/Homestead.gd:270.2","n":1}
+{"id":"03-9876f5b0afe7","old":"现在能从这里一直看见来时的小路。","at":"scripts/settlement/Homestead.gd:270.3","n":1}
+{"id":"03-b24f46d868bb","old":" 完成","at":"scripts/settlement/Homestead.gd:306.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-fb2eef3f6b48","old":"最后一面彩旗挂上了会堂。清晨，河面把整排屋顶的颜色带到下游。","at":"scripts/settlement/Homestead.gd:309.2","n":1}
+{"id":"03-df04d1f61972","old":"第一天的空格，我总算知道要填什么了。","at":"scripts/settlement/Homestead.gd:310.2","n":1}
+{"id":"03-04d1e6adf579","old":"老师，这是大家一起存下来的进度！","at":"scripts/settlement/Homestead.gd:311.2","n":1}
+{"id":"03-ef8cbfe798cb","old":"第一张驾驶证的复印件上，签着","at":"scripts/settlement/Homestead.gd:312.2","n":1}
+{"id":"03-3a5fe5f0ee35","old":"的名字。","at":"scripts/settlement/Homestead.gd:312.3","n":1}
+{"id":"03-d056e9bd16b5","old":"相框里还有一张从","at":"scripts/settlement/Homestead.gd:313.2","n":1}
+{"id":"03-7a3007e8897b","old":"带回来的海图。","at":"scripts/settlement/Homestead.gd:313.3","n":1}
+{"id":"03-b9669978d270","old":"嗯……那就慢慢吃吧。明天的事，明天再一起想。","at":"scripts/settlement/Homestead.gd:314.2","n":1}
+{"id":"03-cb05daa3a4d6","old":"我们在新世界有了第一座会堂。","at":"scripts/settlement/Homestead.gd:315.2","n":1}
+{"id":"03-0b4e1f7ee8b7","old":"镇上的拖拉机已入库","at":"scripts/settlement/Homestead.gd:319.1","n":1}
+{"id":"03-52e2f8ee2d61","old":"需要能使用的冶炼房","at":"scripts/settlement/Homestead.gd:320.2","n":1}
+{"id":"03-e4734935edce","old":"需要农机棚存放拖拉机","at":"scripts/settlement/Homestead.gd:321.2","n":1}
+{"id":"03-5fbddd3e4159","old":"冶炼房已造好拖拉机，停入农机棚","at":"scripts/settlement/Homestead.gd:330.2","n":1}
+{"id":"03-322a0a04c480","old":"星穗祭坛是固定的镇心","at":"scripts/settlement/Homestead.gd:333.2","n":1}
+{"id":"03-af5c858fe312","old":"设施不存在","at":"scripts/settlement/Homestead.gd:334.1","n":1}
+{"id":"03-a779d438a007","old":"先完成或取消施工","at":"scripts/settlement/Homestead.gd:335.1","n":1}
+{"id":"03-02562d2c90c4","old":"有预约船次，请先取消或等船回港","at":"scripts/settlement/Homestead.gd:336.2","n":1}
+{"id":"03-0cb78489f916","old":"第四个摊位还有货品，请先收回。","at":"scripts/settlement/Homestead.gd:337.3","n":1}
+{"id":"03-e865591e66ec","old":"果坊正在加工，待出炉后再搬迁。可先撤回候做批次。","at":"scripts/settlement/Homestead.gd:338.2","n":1}
+{"id":"03-56ea8ab8c34b","old":"矿车尚未归还","at":"scripts/settlement/Homestead.gd:339.2","n":1}
+{"id":"03-abd5be871075","old":"今天的出勤人数仍需要这些床位","at":"scripts/settlement/Homestead.gd:340.2","n":1}
+{"id":"03-a84c00ce8e53","old":"同学正在果园里工作，收工后才能移栽。","at":"scripts/settlement/Homestead.gd:341.1","n":1}
+{"id":"03-3fff3c5d55d8","old":"借田在恢复自有田后自动归还","at":"scripts/settlement/Homestead.gd:342.2","n":1}

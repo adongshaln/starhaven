@@ -1,0 +1,110 @@
+{"id":"01-d5a016317e32","old":"机械基础课取得两点经验，花 120 点练习。实考三题答对两题通过，补考免费。建好农机棚，在冶炼房花 900 点制造拖拉机。机播和机收都要由持证同学排班。","at":"scripts/settlement/ui/Handbook.gd:47.2","n":1}
+{"id":"01-a63507b018bd","old":"去研修","at":"scripts/settlement/ui/Handbook.gd:47.4","n":1}
+{"id":"01-c066fb935d3c","old":"把农务交给大家","at":"scripts/settlement/ui/Handbook.gd:48.1","n":1}
+{"id":"01-f9b86092d358","old":"完成「谁来接班」后按 K。选田区和同学后看收工推演，点分工核对压力。下午两点后签的是下一期，当晚也可以取消。","at":"scripts/settlement/ui/Handbook.gd:48.2","n":1}
+{"id":"01-d16492428c91","old":"农务簿","at":"scripts/settlement/ui/Handbook.gd:48.4","n":1}
+{"id":"01-d0bfb63d4886","old":"同学想换班","at":"scripts/settlement/ui/Handbook.gd:49.1","n":1}
+{"id":"01-de7c037dc94f","old":"重活连排会增加压力，尤其是没吃上晚饭时。安排同学顶班，或答应休息。集体停工时去长桌谈条件，再落实餐食和休班。","at":"scripts/settlement/ui/Handbook.gd:49.2","n":1}
+{"id":"01-4caacb21263d","old":"看近况","at":"scripts/settlement/ui/Handbook.gd:49.4","n":1}
+{"id":"01-b157452ba208","old":"五级公开课","at":"scripts/settlement/ui/Handbook.gd:50.1","n":1}
+{"id":"01-c95f58068543","old":"按 I 先试课。会堂建成后，由五级同学带一位学员上课。教学委托需要答完两题，再从次日起独立工作一次。机械和航务的主讲人另需持证。","at":"scripts/settlement/ui/Handbook.gd:50.2","n":1}
+{"id":"01-12f0ea7e598e","old":"查看课程","at":"scripts/settlement/ui/Handbook.gd:50.4","n":1}
+{"id":"01-5aaedf999b23","old":"同行与晚间活动","at":"scripts/settlement/ui/Handbook.gd:51.1","n":1}
+{"id":"01-7d905f60f260","old":"按 Y 跟着同学巡田，左右换人，H 隐藏界面。每天 18:00 至 21:20 按 U，邀两至四位同学围桌 35 分钟。随时可以单人试试，也能在活动室预览和摆放家具。","at":"scripts/settlement/ui/Handbook.gd:51.2","n":1}
+{"id":"01-262253e3600f","old":"去活动室","at":"scripts/settlement/ui/Handbook.gd:51.4","n":1}
+{"id":"01-13eb6f6c6ce4","old":"邀请新同学","at":"scripts/settlement/ui/Handbook.gd:52.1","n":1}
+{"id":"01-41c50fea39e9","old":"按 F2 招募，在「待邀请」中邀请新同学。建好食堂可多邀两人。宿舍和正式建镇都能增加出勤名额。","at":"scripts/settlement/ui/Handbook.gd:52.2","n":1}
+{"id":"01-a6700f6f2af7","old":"一起学和一起做","at":"scripts/settlement/ui/Handbook.gd:53.1","n":1}
+{"id":"01-2adc079a3bb5","old":"有机耕经验的同学可以带教。搭档关系达到 60 并完成两种配合后，能一次预排两位同学的互补工作。","at":"scripts/settlement/ui/Handbook.gd:53.2","n":1}
+{"id":"01-a8ee17afd537","old":"实习簿","at":"scripts/settlement/ui/Handbook.gd:53.4","n":1}
+{"id":"01-7501499d5daf","old":"第一次出航","at":"scripts/settlement/ui/Handbook.gd:56.1","n":1}
+{"id":"01-2d4838bc65f0","old":"北原开好一块地就能修旧码头。近海要一名同学、两份同种原粮。远行再找持领航证的人，带足面包。先看天气和留守班。","at":"scripts/settlement/ui/Handbook.gd:56.2","n":1}
+{"id":"01-756eb74b3003","old":"去码头","at":"scripts/settlement/ui/Handbook.gd:56.4","n":1}
+{"id":"01-e590d2a943fc","old":"找不到下一座岛","at":"scripts/settlement/ui/Handbook.gd:57.1","n":1}
+{"id":"01-a66974998e75","old":"每片海先测出三座岛，修复其中一处设施才能看到其余三座。改装船只去更远的海。潮滩会随季节更换。","at":"scripts/settlement/ui/Handbook.gd:57.2","n":1}
+{"id":"01-7a2411818d2b","old":"看记录","at":"scripts/settlement/ui/Handbook.gd:57.4","n":1}
+{"id":"01-dbc577f7351a","old":"把荒岛变成驻点","at":"scripts/settlement/ui/Handbook.gd:58.1","n":1}
+{"id":"01-89de6e44f106","old":"建好会堂，接下「第二个家」，装上物资，亲自到已修复的岛上交割。签约后能开井种田，在当地建分岛仓。","at":"scripts/settlement/ui/Handbook.gd:58.2","n":1}
+{"id":"01-2a50e68f5dfa","old":"公共委托","at":"scripts/settlement/ui/Handbook.gd:58.4","n":1}
+{"id":"01-ece8b9d545b1","old":"哪条船先走","at":"scripts/settlement/ui/Handbook.gd:59.1","n":1}
+{"id":"01-acf3cc7e72c2","old":"建集货站，指定持证的领航员，也可选候补。清晨 6 时先看老师的预约，轮航再按到期先后等同一条船。未达起运量就留仓。","at":"scripts/settlement/ui/Handbook.gd:59.2","n":1}
+{"id":"01-7b23ea613e03","old":"补给设置","at":"scripts/settlement/ui/Handbook.gd:59.4","n":1}
+{"id":"01-e842dd5b3965","old":"第二座岛和群岛灯塔","at":"scripts/settlement/ui/Handbook.gd:60.1","n":1}
+{"id":"01-9d170869547b","old":"从第一座分岛仓运回两批货，即可申请新地契。会堂的海图室能看驻点实况。六种地貌的分岛仓都带回货物，可建灯塔。","at":"scripts/settlement/ui/Handbook.gd:60.2","n":1}
+{"id":"01-1d9975847f70","old":"今天赚了多少点","at":"scripts/settlement/ui/Handbook.gd:63.1","n":1}
+{"id":"01-c261a4b95563","old":"账本记录点数收支、用水和每天的收成。查看「往日」可以对比七天的变化。「数值影响」能查幸福和建设门槛。","at":"scripts/settlement/ui/Handbook.gd:63.2","n":1}
+{"id":"01-2f8feace6978","old":"翻账本","at":"scripts/settlement/ui/Handbook.gd:63.4","n":1}
+{"id":"01-c9c6d8060fcb","old":"每周的小工程","at":"scripts/settlement/ui/Handbook.gd:64.1","n":1}
+{"id":"01-a2fa9971341a","old":"修通东岸便道或建好会堂后，每季第 1、8 日发布周工程。完成后拿到图纸，摆进小镇才会生效。同种设施的收益只算一次。","at":"scripts/settlement/ui/Handbook.gd:64.2","n":1}
+{"id":"01-94106438bea6","old":"周工程","at":"scripts/settlement/ui/Handbook.gd:64.4","n":1}
+{"id":"01-9a9251166d90","old":"按 C 设定最多六步轮作，随手播种会按每一畦的进度选种。推演能对比补水和只靠喷灌降雨的收成。自动派工需在农务簿选按种植历并确认。","at":"scripts/settlement/ui/Handbook.gd:65.2","n":1}
+{"id":"01-1d2a41d55189","old":"看种植历","at":"scripts/settlement/ui/Handbook.gd:65.4","n":1}
+{"id":"01-0362f8e6aa0d","old":"商廊订单","at":"scripts/settlement/ui/Handbook.gd:66.1","n":1}
+{"id":"01-0607246a3272","old":"商廊落成后，赶集日以外每天接一份。开工才按品级取货，预留量保留。收工后逐笔入账，商贸等级和集市声望提高报价。","at":"scripts/settlement/ui/Handbook.gd:66.2","n":1}
+{"id":"01-58bf8d31704f","old":"看订单","at":"scripts/settlement/ui/Handbook.gd:66.4","n":1}
+{"id":"01-5b980cb2980d","old":"每季第 6、13 日开市。按 V 备货。可以亲自去河边接待，或提前给一位同学排下午值摊。未售货物原样退回。","at":"scripts/settlement/ui/Handbook.gd:67.2","n":1}
+{"id":"01-59c09c8b0282","old":"去摆摊","at":"scripts/settlement/ui/Handbook.gd:67.4","n":1}
+{"id":"01-433f6e436bd6","old":"过节之前","at":"scripts/settlement/ui/Handbook.gd:68.1","n":1}
+{"id":"01-f839ec5f98c8","old":"每季第 14 天办展会。留意展品和参与同学，没拿到的图纸明年可以再试。建设达到 50 后能同时承接两项公共工程。","at":"scripts/settlement/ui/Handbook.gd:68.2","n":1}
+{"id":"01-04c87b134f11","old":"日历","at":"scripts/settlement/ui/Handbook.gd:68.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-498242e97719","old":"回到那一天","at":"scripts/settlement/ui/Handbook.gd:69.1","n":1}
+{"id":"01-64d005fb5d91","old":"故事里按 L 回顾前文，按 J 翻镇志。回放不重复结算奖励。按 P 为小镇留影，还可以去实习簿找实作纪念照。","at":"scripts/settlement/ui/Handbook.gd:69.2","n":1}
+{"id":"01-12881585069a","old":"看镇志","at":"scripts/settlement/ui/Handbook.gd:69.4","n":1}
+{"id":"01-5662445a0a96","old":"改造前留一份副本","at":"scripts/settlement/ui/Handbook.gd:70.1","n":1}
+{"id":"01-9845551ee565","old":"按 Esc 打开游戏菜单，可另存副本。标题页也能把上一次的进度或最近三天的每日留档复制成一座独立小镇。","at":"scripts/settlement/ui/Handbook.gd:70.2","n":1}
+{"id":"01-d143448b580b","old":"开副本","at":"scripts/settlement/ui/Handbook.gd:70.4","n":1}
+{"id":"01-bf0f286a2385","old":"看不清或移动太快","at":"scripts/settlement/ui/Handbook.gd:71.1","n":1}
+{"id":"01-5ccdcb0f13ef","old":"调整三维亮度和画质，隐藏雨雪花瓣，或让剧情整句出现。阅读时 A 切换自动播放，遇到选择会停下来等老师。","at":"scripts/settlement/ui/Handbook.gd:71.2","n":1}
+{"id":"01-92286babea8c","old":"画面设置","at":"scripts/settlement/ui/Handbook.gd:71.4","n":1}
+{"id":"01-1ce74cddb234","old":"班表 工作 排班 派工 罢工","at":"scripts/settlement/ui/Handbook.gd:76.2","n":1}
+{"id":"01-2a7ae11149ca","old":"驾照 培训 考试 拖拉机","at":"scripts/settlement/ui/Handbook.gd:76.4","n":1}
+{"id":"01-0f3f6f236d80","old":"委托 公告栏 心愿","at":"scripts/settlement/ui/Handbook.gd:76.6","n":1}
+{"id":"01-040e5661066b","old":"耕种 农田 田畦 水壶","at":"scripts/settlement/ui/Handbook.gd:77.2","n":1}
+{"id":"01-8685e622a059","old":"种植历 农历 轮作 日历 播种 换茬","at":"scripts/settlement/ui/Handbook.gd:77.4","n":1}
+{"id":"01-92b31a2412f4","old":"摆摊 买卖 市场","at":"scripts/settlement/ui/Handbook.gd:77.6","n":1}
+{"id":"01-bf9b164a4f94","old":"祭坛 钱 赚钱 预留 出售 收入","at":"scripts/settlement/ui/Handbook.gd:78.2","n":1}
+{"id":"01-d3ebf8d0399d","old":"料理 做饭 晚饭 饥饿","at":"scripts/settlement/ui/Handbook.gd:78.4","n":1}
+{"id":"01-226ff653084a","old":"场站 实习 课程","at":"scripts/settlement/ui/Handbook.gd:78.6","n":1}
+{"id":"01-8b67535bfec2","old":"地质 搬家 拆除 占地 建设 选址","at":"scripts/settlement/ui/Handbook.gd:79.2","n":1}
+{"id":"01-d1358a1cbad5","old":"自动化 喷灌 喷头 洒水器 浇水","at":"scripts/settlement/ui/Handbook.gd:79.4","n":1}
+{"id":"01-0bcaf1b22d62","old":"采矿 冶炼 矿石 金属","at":"scripts/settlement/ui/Handbook.gd:79.6","n":1}
+{"id":"01-064ec8e219d3","old":"存档 读档 回档 分支 保存","at":"scripts/settlement/ui/Handbook.gd:80.2","n":1}
+{"id":"01-2a94a87cdf77","old":"快捷键 书包","at":"scripts/settlement/ui/Handbook.gd:80.4","n":1}
+{"id":"01-f20480e47443","old":"对话 回顾 回忆 故事","at":"scripts/settlement/ui/Handbook.gd:80.6","n":1}
+{"id":"01-7117ed2d8d59","old":"钱 收入 幸福度 建设值","at":"scripts/settlement/ui/Handbook.gd:80.8","n":1}
+{"id":"01-45e76b39e355","old":"查看 随手 农具 工具 换工具","at":"scripts/settlement/ui/Handbook.gd:81.2","n":1}
+{"id":"01-c1014f77dc9b","old":"节日 日历 换季 预报 时间","at":"scripts/settlement/ui/Handbook.gd:81.4","n":1}
+{"id":"01-b7b92b3b3220","old":"地图 河湾 地名 前往","at":"scripts/settlement/ui/Handbook.gd:81.6","n":1}
+{"id":"01-a4a79f306f08","old":"邀请 招募 图鉴 同学 角色 信任 好感度","at":"scripts/settlement/ui/Handbook.gd:82.2","n":1}
+{"id":"01-db22c165d145","old":"出海 航行 船 码头","at":"scripts/settlement/ui/Handbook.gd:82.4","n":1}
+{"id":"01-33165005b923","old":"社团 桌游 活动室","at":"scripts/settlement/ui/Handbook.gd:82.6","n":1}
+{"id":"01-0a052c6035c1","old":"老师的手册","at":"scripts/settlement/ui/Handbook.gd:118.1","n":1}
+{"id":"01-abcc0937d92a","old":"经营指引　·　F1","at":"scripts/settlement/ui/Handbook.gd:118.2","n":1}
+{"id":"01-9c1f26a37f96","old":"查找所有章节，例如  轮作、驾照、喷头","at":"scripts/settlement/ui/Handbook.gd:126.1","n":1}
+{"id":"01-954686cb1cff","old":"清除","at":"scripts/settlement/ui/Handbook.gd:134.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-7960946313d4","old":"按斜杠键查找","at":"scripts/settlement/ui/Handbook.gd:136.1","n":1}
+{"id":"01-c549c63918d0","old":"查看今日提醒","at":"scripts/settlement/ui/Handbook.gd:140.1","n":1}
+{"id":"01-f0b8f2b095d1","old":"全书 ","at":"scripts/settlement/ui/Handbook.gd:163.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-6e65268fd675","old":"本章 ","at":"scripts/settlement/ui/Handbook.gd:163.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-40447789c16f","old":" 条","at":"scripts/settlement/ui/Handbook.gd:163.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-55e58135ad8b","old":"没有找到相符的条目","at":"scripts/settlement/ui/Handbook.gd:166.1","n":1}
+{"id":"01-4c208fc246fa","old":"可以缩短关键词，或试试「浇水」「班表」「建设」「出海」。","at":"scripts/settlement/ui/Handbook.gd:166.2","n":1}
+{"id":"01-7b6669cb20c1","old":"预留","at":"scripts/settlement/ui/OfferingSheet.gd:48.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-f0c27a917ad8","old":"献上","at":"scripts/settlement/ui/OfferingSheet.gd:48.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-a4d3b4952277","old":"仓内 %d 份　·　已预留 %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:49.1","n":1,"params":["%d","%d"]}
+{"id":"01-4a2d0390c859","old":"正常价偏好  +25%","at":"scripts/settlement/ui/OfferingSheet.gd:56.1","n":1}
+{"id":"01-8228e46870cd","old":"幸福  +10%","at":"scripts/settlement/ui/OfferingSheet.gd:57.1","n":1}
+{"id":"01-fb67ed421aa7","old":"预留的收成会留给食堂和委托。献祭和普通加工会跳过这部分。","at":"scripts/settlement/ui/OfferingSheet.gd:62.1","n":1}
+{"id":"01-702f59ae9ebb","old":"基础价 %d 点　·　今日还能按正常价献上 %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:64.1","n":1,"params":["%d","%d"]}
+{"id":"01-eaee54fa814a","old":"拖动或用方向键调整数量　·　Home 最少，End 最多","at":"scripts/settlement/ui/OfferingSheet.gd:69.1","n":1}
+{"id":"01-edcea2edd8ee","old":"全部","at":"scripts/settlement/ui/OfferingSheet.gd:76.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-db4f22c09155","old":"清空","at":"scripts/settlement/ui/OfferingSheet.gd:78.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"01-d520cecd3d88","old":"留两份","at":"scripts/settlement/ui/OfferingSheet.gd:78.2","n":1}
+{"id":"01-a57cd6f94938","old":"留%d份","at":"scripts/settlement/ui/OfferingSheet.gd:78.3","n":1,"params":["%d"]}
+{"id":"01-3cc407777a1b","old":"库存不够留出 %d 份，可以先返回。","at":"scripts/settlement/ui/OfferingSheet.gd:82.1","n":1,"params":["%d"]}
+{"id":"01-8054818ffc29","old":"每升一档，按基础价多给 20%。超过正常价额度的部分按批量价。","at":"scripts/settlement/ui/OfferingSheet.gd:91.1","n":1}
+{"id":"01-a539476f105b","old":"先不献祭","at":"scripts/settlement/ui/OfferingSheet.gd:93.2","n":1}
+{"id":"01-32198721bb8e","old":"确认","at":"scripts/settlement/ui/OfferingSheet.gd:94.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"01-0079c71cf4eb","old":"%d / %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:109.1","n":1,"params":["%d","%d"]}
+{"id":"01-60225a6163be","old":"预留 %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:112.1","n":1,"params":["%d"]}
+{"id":"01-ffd9efc3b2a7","old":"可自由使用 %d 份","at":"scripts/settlement/ui/OfferingSheet.gd:113.1","n":1,"params":["%d"]}

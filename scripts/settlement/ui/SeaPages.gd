@@ -134,7 +134,7 @@ func locations(args:Dictionary) -> void:
 	if not sea.records.is_empty():h.section("靠港小记")
 	for record:Dictionary in sea.records.slice(0,12):
 		h.inline_item(h.body,C.date(record.day)+"　"+sea.port_name(record),record.report+"\n带回　"+(C.pretty(record.cargo) if not record.cargo.is_empty() else "这次是空船返港。"))
-	h.footer("查看线索",h.visit_ui.bind("history",{"tab":1}),U.SOFT)
+	h.footer("查看见闻",h.visit_ui.bind("history",{"tab":1}),U.SOFT)
 	h.footer("航图",_open_chart.bind(0))
 
 func _open_chart(depth:int) -> void:

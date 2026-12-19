@@ -84,6 +84,10 @@ func total_time() -> float:
 
 func pulse(kind:String,info:Dictionary={}) -> void:
 	rev+=1
+	match kind:
+		"dawn","dusk","built","offered","homecoming","mine_return":
+			if day<=7 or flags.has("week_return") or (kind=="dusk" and flags.has("week_rain")):
+				Stories.Week.settle(self)
 	if flags.has("term"):Terms.check(self)
 	changed.emit(kind,info)
 
@@ -241,7 +245,7 @@ func offer(crop:String,n:int,high:=false) -> Dictionary:
 	ledger.income+=sale.payment
 	if not flags.has("offered"):
 		flags.offered=day
-		book.note("ST02",day,"第一束麦穗","第一次把收成放上祭坛，石台回应了 %d 点。亚子在手账上记下了这个数。"%sale.payment)
+		Stories.Week.offered(self,sale.payment)
 		notify("山脚露出一条矿道。篝火也可以改成食堂了。")
 	return done("offered","%s ×%d　+%d 点"%[C.name_of(crop),n,sale.payment],{"payment":sale.payment,"crop":crop,"n":n,"details":sale.message})
 

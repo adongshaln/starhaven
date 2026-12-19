@@ -141,7 +141,7 @@ func _assignment() -> void:
 	var quiet:=U.button(h.invitation_strip,"×",h._decline_invitation,U.GLASS,36,36,16)
 	quiet.tooltip_text="今晚不再提醒，按 U 仍可聚会"
 	h.invitation_strip.hide()
-	h.alert_button=U.button(h.normal,"",h.visit_ui.bind("updates"),U.SUN,128,39,15)
+	h.alert_button=U.button(h.normal,"",h.open_alert,U.SUN,128,39,15)
 	U.place(h.alert_button,1.,0.,-242,92,130,39)
 	h.alert_button.hide()
 	dim_controls.append(h.objective)
@@ -236,6 +236,11 @@ func _edges() -> void:
 
 func update() -> void:
 	var t=h.t
+	var count:int=t.book.pending_main.size()+t.book.pending_side.size()
+	var legend:Label=plates[h.message_badge]
+	legend.text="镇志" if count==0 else "镇志 "+str(count)
+	legend.add_theme_color_override("font_color",U.SUN if count else U.CLOUD)
+	h.message_badge.tooltip_text=t.book.Week.UI.journal_hint+("\n"+t.book.Week.UI.side_alert%t.book.pending_side.size() if t.book.pending_side else "")
 	hour.text=C.clock(t.minute)
 	calendar.text="第 %d 年   %s  %d 日"%[floori((t.day-1)/56.)+1,C.SEASONS[C.season(t.day)],(t.day-1)%14+1]
 	weather_text.text=C.WEATHER.get(t.weather,"晴朗")

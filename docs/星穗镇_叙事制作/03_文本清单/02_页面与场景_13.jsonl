@@ -1,0 +1,110 @@
+{"id":"02-a5d4e534eca3","old":"%s　·　%d 畦　　%s","at":"scripts/settlement/ui/FieldLens.gd:275.1","n":1,"params":["%s","%d","%s"]}
+{"id":"02-106e79e423d1","old":"林间果坊","at":"scripts/settlement/ui/FruitPages.gd:24.1","n":4}
+{"id":"02-ac12d1d9b67f","old":"%s　·　已完成 %d 批","at":"scripts/settlement/ui/FruitPages.gd:24.2","n":1,"params":["%s","%d"]}
+{"id":"02-a738631d7aa0","old":"选料加工","at":"scripts/settlement/ui/FruitPages.gd:25.1","n":1}
+{"id":"02-c9cb796185ca","old":"在做 %d / %d","at":"scripts/settlement/ui/FruitPages.gd:25.2","n":1,"params":["%d","%d"]}
+{"id":"02-461dced67ba4","old":"每日补做","at":"scripts/settlement/ui/FruitPages.gd:25.3","n":2}
+{"id":"02-500a248c4eef","old":"成品和食谱","at":"scripts/settlement/ui/FruitPages.gd:25.4","n":1}
+{"id":"02-bd3571b7bffe","old":"给果园添一间作坊","at":"scripts/settlement/ui/FruitPages.gd:29.1","n":1}
+{"id":"02-09718731b707","old":"每三份同种水果和一份木料能制成两至三份果品。放在木架上可以跨年留存，随时能拿去做饭。","at":"scripts/settlement/ui/FruitPages.gd:29.2","n":1}
+{"id":"02-2d744d04d1c2","old":"先采下一批果实，就能给果坊选址。果坊需要 9 × 8 格、承载 2 级的平整地面。","at":"scripts/settlement/ui/FruitPages.gd:30.1","n":1}
+{"id":"02-d9855f1071bf","old":"准备材料　","at":"scripts/settlement/ui/FruitPages.gd:31.2","n":1}
+{"id":"02-938302139305","old":"四季果园","at":"scripts/settlement/ui/FruitPages.gd:32.1","n":2}
+{"id":"02-a65648acc53b","old":"看果坊","at":"scripts/settlement/ui/FruitPages.gd:40.1","n":1}
+{"id":"02-8865439f5f55","old":"巡园簿","at":"scripts/settlement/ui/FruitPages.gd:41.1","n":3}
+{"id":"02-4de5d6baa54b","old":"到 ","at":"scripts/settlement/ui/FruitPages.gd:44.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-fe9cc12c8a74","old":"存货 %d","at":"scripts/settlement/ui/FruitPages.gd:68.1","n":1,"params":["%d"]}
+{"id":"02-3a108a7f4fe0","old":" 可用 %d","at":"scripts/settlement/ui/FruitPages.gd:70.1","n":1,"params":["%d"]}
+{"id":"02-2daa77880783","old":"本批用料　","at":"scripts/settlement/ui/FruitPages.gd:80.1","n":1}
+{"id":"02-a498e684a17a","old":"仓内　","at":"scripts/settlement/ui/FruitPages.gd:83.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-058aae3a4cb8","old":"　·　预留 %d","at":"scripts/settlement/ui/FruitPages.gd:83.3","n":1,"params":["%d"]}
+{"id":"02-9cf451b19fc9","old":"普通优先","at":"scripts/settlement/ui/FruitPages.gd:85.1","n":1}
+{"id":"02-3f754b427d80","old":"特优优先","at":"scripts/settlement/ui/FruitPages.gd:86.1","n":1}
+{"id":"02-a799502e78a7","old":" 出炉","at":"scripts/settlement/ui/FruitPages.gd:90.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-87bb8bbcab04","old":"本批　普通 %d　优良 %d　特优 %d","at":"scripts/settlement/ui/FruitPages.gd:91.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-b88d58d9a0ed","old":"品质分 %d / 6　·　","at":"scripts/settlement/ui/FruitPages.gd:92.1","n":1,"params":["%d"]}
+{"id":"02-59feef677936","old":"暂不能投料","at":"scripts/settlement/ui/FruitPages.gd:94.1","n":1}
+{"id":"02-94da2b83b2db","old":"立即投料","at":"scripts/settlement/ui/FruitPages.gd:96.1","n":1}
+{"id":"02-27e50323d453","old":"排入队列","at":"scripts/settlement/ui/FruitPages.gd:96.2","n":1}
+{"id":"02-842e2cfa740a","old":"普通、优良、特优原料分别计 0、1、2 分。三份合计 4 分及以上能装三份，其余装两份。已预留的水果不投料。","at":"scripts/settlement/ui/FruitPages.gd:97.1","n":1}
+{"id":"02-bbdfe516dc53","old":"加工时小镇照常运转，过夜也能完成。按 X 快进会停在出炉或下一个重要时刻。","at":"scripts/settlement/ui/FruitPages.gd:98.1","n":1}
+{"id":"02-f1f0fe9c844c","old":"铜锅空着","at":"scripts/settlement/ui/FruitPages.gd:106.1","n":1}
+{"id":"02-f051c0ee3618","old":"去选三份同种水果，做一批能留到下个季节的果品。","at":"scripts/settlement/ui/FruitPages.gd:106.2","n":1}
+{"id":"02-cfcd95a677fb","old":"等待","at":"scripts/settlement/ui/FruitPages.gd:115.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a81519a51cdd","old":" · 补做","at":"scripts/settlement/ui/FruitPages.gd:116.1","n":1}
+{"id":"02-0a2e2e9fd673","old":"预计 ","at":"scripts/settlement/ui/FruitPages.gd:118.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-caa7ae43ee30","old":"已完成 %d%%","at":"scripts/settlement/ui/FruitPages.gd:121.1","n":1,"params":["%d","%%"]}
+{"id":"02-bdf7b67669c1","old":"提到下一批","at":"scripts/settlement/ui/FruitPages.gd:123.1","n":1}
+{"id":"02-2f241f05ccf5","old":"退料","at":"scripts/settlement/ui/FruitPages.gd:124.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-4bb27656d84c","old":"等待时可原样退料。第一批已经进锅，全部完成后可以搬迁。","at":"scripts/settlement/ui/FruitPages.gd:125.1","n":1}
+{"id":"02-22d005387bd1","old":"继续选料","at":"scripts/settlement/ui/FruitPages.gd:126.1","n":1}
+{"id":"02-8322d8b0a23e","old":"出炉记录","at":"scripts/settlement/ui/FruitPages.gd:128.1","n":1}
+{"id":"02-8bd8af889461","old":"手动选料","at":"scripts/settlement/ui/FruitPages.gd:133.2","n":1}
+{"id":"02-a34bfafc5874","old":"每日补做　%d / 3","at":"scripts/settlement/ui/FruitPages.gd:143.1","n":1,"params":["%d"]}
+{"id":"02-ee87db2089fc","old":"完成三批果品后，解锁清晨检查和自动补做。每个早晨只排一批。","at":"scripts/settlement/ui/FruitPages.gd:143.2","n":1}
+{"id":"02-e0600396dba8","old":"每天 6 时复查，留 %d 份未预留鲜果。","at":"scripts/settlement/ui/FruitPages.gd:148.1","n":1,"params":["%d"]}
+{"id":"02-7ee2a18ea176","old":"补做中　·　","at":"scripts/settlement/ui/FruitPages.gd:150.1","n":1}
+{"id":"02-184d6ffe0ced","old":"停止补做","at":"scripts/settlement/ui/FruitPages.gd:151.1","n":1}
+{"id":"02-3e29dfdbdd74","old":"每次清晨额外留下多少鲜果","at":"scripts/settlement/ui/FruitPages.gd:152.1","n":1}
+{"id":"02-59903ebccea8","old":"当可用","at":"scripts/settlement/ui/FruitPages.gd:156.1","n":1}
+{"id":"02-41f836e06c24","old":"有 %d 份、木料足够且锅有空位时，取 3 份普通优先的鲜果。祭坛预留的果实另算。若清晨不够，等次日复查。","at":"scripts/settlement/ui/FruitPages.gd:156.2","n":1,"params":["%d"]}
+{"id":"02-87e6eeb67bdc","old":"明晨起补做","at":"scripts/settlement/ui/FruitPages.gd:157.1","n":1}
+{"id":"02-853a6f5c3180","old":"果坊成品可以留到来年。做成整锅料理后，按食物柜的保鲜期限计算。","at":"scripts/settlement/ui/FruitPages.gd:166.1","n":1}
+{"id":"02-1bf9418672fb","old":"在库 %d 份　·　累计 %d 份","at":"scripts/settlement/ui/FruitPages.gd:170.1","n":1,"params":["%d","%d"]}
+{"id":"02-fa9e9cb5782a","old":"去小灶","at":"scripts/settlement/ui/FruitPages.gd:180.1","n":1}
+{"id":"02-cac604e88594","old":"放回食堂后可以进小灶。","at":"scripts/settlement/ui/FruitPages.gd:181.2","n":1}
+{"id":"02-2902f88fb18f","old":"两株樱桃同日开花，留意清晨的水。","at":"scripts/settlement/ui/GrovePages.gd:10.1","n":1}
+{"id":"02-a59684b99ef3","old":"暖风过后，粉色花瓣间能看到青果。","at":"scripts/settlement/ui/GrovePages.gd:10.2","n":1}
+{"id":"02-fdf9287ea67d","old":"安排好秋收，多留几格粮仓。","at":"scripts/settlement/ui/GrovePages.gd:10.3","n":1}
+{"id":"02-e15f6bc7d985","old":"冬天仍需浇水，下雪也不例外。","at":"scripts/settlement/ui/GrovePages.gd:10.4","n":1}
+{"id":"02-ec7633e5001d","old":"%s　·　%d 点","at":"scripts/settlement/ui/GrovePages.gd:27.2","n":1,"params":["%s","%d"]}
+{"id":"02-cfc1b016ed56","old":"巡园","at":"scripts/settlement/ui/GrovePages.gd:28.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f725d0bdf539","old":"果苗铺","at":"scripts/settlement/ui/GrovePages.gd:28.2","n":2}
+{"id":"02-064c70cee531","old":"灌溉与养护","at":"scripts/settlement/ui/GrovePages.gd:28.3","n":1}
+{"id":"02-bb857fc04883","old":"收成果册","at":"scripts/settlement/ui/GrovePages.gd:28.4","n":1}
+{"id":"02-9b2b94d276e4","old":"祭坛报价","at":"scripts/settlement/ui/GrovePages.gd:37.1","n":1}
+{"id":"02-ce70d540dc3c","old":"引水井图纸","at":"scripts/settlement/ui/GrovePages.gd:39.2","n":1}
+{"id":"02-34121da3ac08","old":"安排照料","at":"scripts/settlement/ui/GrovePages.gd:41.1","n":1}
+{"id":"02-55b1f714310a","old":"查看田区","at":"scripts/settlement/ui/GrovePages.gd:51.1","n":2}
+{"id":"02-fae95a783c93","old":"‹   上一区","at":"scripts/settlement/ui/GrovePages.gd:54.1","n":1}
+{"id":"02-e214ca8d71cf","old":"所有果树","at":"scripts/settlement/ui/GrovePages.gd:55.1","n":1}
+{"id":"02-847a23bd23b0","old":"下一区   ›","at":"scripts/settlement/ui/GrovePages.gd:57.1","n":1}
+{"id":"02-d6be24f6e3f7","old":"从两株果苗开始","at":"scripts/settlement/ui/GrovePages.gd:63.1","n":1}
+{"id":"02-9756d5718d31","old":"引水井落成后，去果苗铺挑一株。相距 6 米以内的同种果树在同一天开花，两株都浇透就能自然授粉。","at":"scripts/settlement/ui/GrovePages.gd:63.2","n":1}
+{"id":"02-6133b7409c43","old":"果苗可以栽在河湾或开垦后的北原。每株需要天然土层 5 × 5 格。移栽保留树龄，收纳期间暂停生长。","at":"scripts/settlement/ui/GrovePages.gd:64.1","n":1}
+{"id":"02-ef7f498d3c1c","old":"看看果苗","at":"scripts/settlement/ui/GrovePages.gd:65.1","n":1}
+{"id":"02-b3508b7adfbe","old":"放回收纳的果树","at":"scripts/settlement/ui/GrovePages.gd:66.1","n":1}
+{"id":"02-b87ec092d5e8","old":"在园","at":"scripts/settlement/ui/GrovePages.gd:70.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-86340a57207f","old":"开花","at":"scripts/settlement/ui/GrovePages.gd:70.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-20eb71132807","old":"待补水","at":"scripts/settlement/ui/GrovePages.gd:70.3","n":2}
+{"id":"02-cfb13fb59d94","old":"果实可摘","at":"scripts/settlement/ui/GrovePages.gd:70.4","n":1}
+{"id":"02-e72abc496995","old":"空余仓位","at":"scripts/settlement/ui/GrovePages.gd:70.5","n":1}
+{"id":"02-2d8b53ab5f94","old":"先看熟果和缺水的树　·　点「近看」到树下照料","at":"scripts/settlement/ui/GrovePages.gd:84.1","n":1}
+{"id":"02-6fbfda891624","old":"　·　同学照料中","at":"scripts/settlement/ui/GrovePages.gd:94.1","n":1}
+{"id":"02-30db635c0ced","old":" %d 分钟","at":"scripts/settlement/ui/GrovePages.gd:98.1","n":1,"params":["%d"]}
+{"id":"02-f7a268fadbfe","old":"近看","at":"scripts/settlement/ui/GrovePages.gd:99.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-6034e960052d","old":"一次栽下，来年继续结果。需要 5 × 5 格天然土层。每个果季能反复采摘，幼树和果期需水，休眠或养树期可以省水。","at":"scripts/settlement/ui/GrovePages.gd:107.1","n":1}
+{"id":"02-66271551bdad","old":"季结果","at":"scripts/settlement/ui/GrovePages.gd:116.1","n":2}
+{"id":"02-1657c7b42ac7","old":"%d 点 / 株","at":"scripts/settlement/ui/GrovePages.gd:117.1","n":1,"params":["%d"]}
+{"id":"02-a3bd0942a6d9","old":"养根 %d 天　·　每 %d 天一批　·　每批 %d 份　·　基础价 %d 点","at":"scripts/settlement/ui/GrovePages.gd:118.1","n":1,"params":["%d","%d","%d","%d"]}
+{"id":"02-deec2633a1a9","old":"还差 %d 点","at":"scripts/settlement/ui/GrovePages.gd:121.1","n":1,"params":["%d"]}
+{"id":"02-d92a12652a2f","old":"今天栽下，按时浇水最快 ","at":"scripts/settlement/ui/GrovePages.gd:124.1","n":1}
+{"id":"02-5ddc059725f1","old":" 采摘。","at":"scripts/settlement/ui/GrovePages.gd:124.2","n":2}
+{"id":"02-dff39991bf6a","old":"选址栽树","at":"scripts/settlement/ui/GrovePages.gd:126.1","n":1}
+{"id":"02-9ce6dd178c0c","old":"待解锁","at":"scripts/settlement/ui/GrovePages.gd:126.3","n":1}
+{"id":"02-bc58b1e1be87","old":"回到河湾或北原后再来栽树。","at":"scripts/settlement/ui/GrovePages.gd:129.4","n":1}
+{"id":"02-121d94fa511e","old":"从水壶到根滴管","at":"scripts/settlement/ui/GrovePages.gd:137.1","n":1}
+{"id":"02-5c937b715b50","old":"清晨先给田畦和温室供水，余量按离成熟的天数从少到多分配。雨天会浇透露天果园。雪天的蜜橘仍要照管。","at":"scripts/settlement/ui/GrovePages.gd:137.2","n":1}
+{"id":"02-9205e5f8e06b","old":"学到水利 2 级，就能给接通支渠的果树安装根滴管。每株需要 ","at":"scripts/settlement/ui/GrovePages.gd:138.1","n":1}
+{"id":"02-38133b6aec19","old":"，安装次晨投入使用。","at":"scripts/settlement/ui/GrovePages.gd:138.2","n":1}
+{"id":"02-44d65542729f","old":"今天　滴灌 %d 株　·　雨水 %d 株　·　手浇 %d 株","at":"scripts/settlement/ui/GrovePages.gd:140.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-71f5cceb4d9c","old":"　·　%d 株","at":"scripts/settlement/ui/GrovePages.gd:145.1","n":1,"params":["%d"]}
+{"id":"02-ff49be7eff13","old":"已接通","at":"scripts/settlement/ui/GrovePages.gd:146.1","n":1}
+{"id":"02-384f5ae3a18b","old":"未通水","at":"scripts/settlement/ui/GrovePages.gd:146.2","n":1}
+{"id":"02-56d7d6cc119f","old":"%s　·　滴管 %d 套　·　待浇 %d 株","at":"scripts/settlement/ui/GrovePages.gd:147.1","n":1,"params":["%s","%d","%d"]}
+{"id":"02-dcc36f739b23","old":"去巡园","at":"scripts/settlement/ui/GrovePages.gd:148.1","n":1}
+{"id":"02-69fd92f32ab6","old":"看水网","at":"scripts/settlement/ui/GrovePages.gd:149.1","n":1}
+{"id":"02-906ae5cfdbba","old":"养护和收获","at":"scripts/settlement/ui/GrovePages.gd:150.1","n":1}
+{"id":"02-92f522b42f63","old":"同种树相距不超过 6 米，同日开花且都浇过水，可以自然授粉。单株可手工授粉。授粉和追肥各提高一级品质。长成后趁休眠或养树期整枝，以后每批多收一份。","at":"scripts/settlement/ui/GrovePages.gd:151.1","n":1}
+{"id":"02-8c6232204296","old":"季末前尚未成熟，来年重新开花。已经成熟的果子能留到下季。安排同学值班可先摘果再补水，农艺达到 2 级时可在补水的同时授粉。","at":"scripts/settlement/ui/GrovePages.gd:152.1","n":1}
+{"id":"02-43e069b02934","old":"果实与其他收成共用粮仓，可按品质献祭和预留。水果不会被自动用作普通晚餐或出航口粮。","at":"scripts/settlement/ui/GrovePages.gd:155.1","n":1}

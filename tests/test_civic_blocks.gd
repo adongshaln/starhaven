@@ -302,7 +302,7 @@ func construction_cancel_cross_day_and_repeats() -> void:
 	good(t.cancel_project(flw_cancel_id),"cancel flower_shop")
 	check(t.points==before_flw.points and t.items.wood==before_flw.items.wood and t.items.stone==before_flw.items.stone,"flower_shop full refund")
 	check(flw_cancel_id not in t.layout.pieces and flw_cancel_id not in t.projects,"flower_shop cancel cleans piece")
-	# Duplicate same-kind builds + cross-day completion + student schedule targeting + V3 save/load
+	# Duplicate same-kind builds + cross-day completion + student schedule targeting + V4 save/load
 	var bak1_res:=t.build("bakery",road("bakery",42))
 	var bak2_res:=t.build("bakery",road("bakery",53))
 	var fl1_res:=t.build("flower_shop",road("flower_shop",64))
@@ -328,7 +328,7 @@ func construction_cancel_cross_day_and_repeats() -> void:
 	check(rounds.site_for(active_o)==bak1 and rounds.area_for(t.staff.roster[0])==B.NORTH,"builder schedule hits bakery site and north zone")
 	bad(t.cancel_project(bak1),"cannot cancel started bakery")
 	save_load()
-	check(t.save().version==3 and Town.valid(t.save()),"V3 save valid mid-construction")
+	check(t.save().version==4 and Town.valid(t.save()),"V4 save valid mid-construction")
 	check(bak1 in t.projects and t.projects[bak1].held==1 and fl1 in t.projects,"mid-construction projects survive reload")
 	jump(18)
 	check(bak1 in t.projects and t.projects[bak1].remaining==1 and not t.active(bak1),"half-built bakery stays closed")
@@ -375,7 +375,7 @@ func construction_cancel_cross_day_and_repeats() -> void:
 	check(person.mood==55 and person.stress==36,"bakery evening gives +5 mood and -4 stress")
 	check(t.city.visits.get(guest,{}).get("kind","")=="bakery" and t.city.visits[guest].attend,"bakery visit recorded")
 	save_load()
-	check(t.save().version==3 and Town.valid(t.save()),"V3 save valid with bakery visit and flower_shop")
+	check(t.save().version==4 and Town.valid(t.save()),"V4 save valid with bakery visit and flower_shop")
 	var before_repeat:=t.staff.state_of(t.resident(guest))
 	t.city.evening(t)
 	check(t.staff.state_of(t.resident(guest))==before_repeat,"no duplicate bakery visit after load")
@@ -414,13 +414,13 @@ func construction_cancel_cross_day_and_repeats() -> void:
 	check(t.points==pts-22 and t.layout.pieces[bak1].zone==B.HOME,"bakery move fee 22")
 	good(t.move(fl1,home_flw),"move flower_shop to home")
 	check(t.points==pts-40 and t.layout.pieces[fl1].zone==B.HOME,"flower_shop move fee 18")
-	# Store and restore via SiteInventory across V3 save/load
+	# Store and restore via SiteInventory across V4 save/load
 	good(Inventory.restore_or_store(t,[bak1,fl1],false),"pack bakery and flower_shop")
 	check(not t.active(bak1) and not t.active(fl1) and bak1 in t.layout.stored and fl1 in t.layout.stored,"stored sites inactive")
 	check(bak1 not in t.city.plan(t).venues,"stored bakery leaves venues")
 	save_load()
 	var stored_cat:=Inventory.catalog(t,true)
-	check("home/0/"+bak1 in stored_cat.items and "home/0/"+fl1 in stored_cat.items,"stored sites persist in V3 save")
+	check("home/0/"+bak1 in stored_cat.items and "home/0/"+fl1 in stored_cat.items,"stored sites persist in V4 save")
 	var restore_pts:=t.points
 	good(Inventory.restore_or_store(t,[bak1,fl1],true),"restore bakery and flower_shop")
 	check(t.points==restore_pts-40 and t.active(bak1) and t.active(fl1),"restored sites active with exact move fees")

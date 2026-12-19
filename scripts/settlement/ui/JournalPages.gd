@@ -205,26 +205,52 @@ func calendar(args:Dictionary) -> void:
 func ledger(args:Dictionary) -> void:
 	accounts.open(h,args)
 
-func history(args:Dictionary) -> void:
-	var tab:=int(args.get("tab",0))
-	h.panel_page(t.star_name+"镇志" if not t.star_name.ends_with("镇") else t.star_name+"志","收录 %d 篇"%t.book.records.size(),816,659)
-	_tabs("history",tab,["回忆","海岛线索","工作提醒","委托回信"])
-	if tab==0:
-		var past:Array=t.book.records.duplicate()
-		past.reverse()
-		for event:Dictionary in past:
-			var row:=U.row(U.box(h.body,U.SOFT if event.completed else U.MINT,12,12,12),13)
-			var overview:=U.col(row,5,true)
-			U.label(overview,event.title,17,U.IRIS,true)
-			U.label(overview,C.date(event.day)+("   ·   已略过" if event.skipped else ""),14,U.MUTED)
+func _journal_pages(tab:int) -> void:
+	var kind:String={0:"main",4:"side",5:"other"}[tab]
+	var words:Dictionary=t.book.Week.UI
+	if tab==4:h.paragraph(words.side_tip)
+	var waiting:Array=[]
+	var previous:Array=[]
+	for event:Dictionary in t.book.records:
+		if t.book.Week.channel(event)!=kind:continue
+		if event.completed:previous.append(event)
+		else:waiting.append(event)
+	previous.reverse()
+	if waiting.is_empty() and previous.is_empty():
+		h.paragraph(words.side_empty if tab==4 else words.main_empty)
+		return
+	for event:Dictionary in waiting+previous:
+		var accent:Color=U.CUSTARD if tab==4 else U.MINT
+		var row:=U.row(U.box(h.body,U.SOFT if event.completed else accent,12,12,12),13)
+		var overview:=U.col(row,5,true)
+		var heading:=U.row(overview,8)
+		U.label(heading,event.title,17,U.IRIS,true,true)
+		if not event.completed:U.tag(heading,words.new_badge,U.PAPER,U.TIDE)
+		U.label(overview,C.date(event.day)+("   ·   已略过" if event.skipped else ""),14,U.MUTED)
+		# Keep the resolution out of the list before the first read.
+		if event.completed:
+			if event.props.has("payment"):U.tag(heading,"+%d 点"%event.props.payment,U.PAPER,U.TIDE)
 			U.wrap(overview,event.summary,14,U.INK)
 			if event.get("choice_text","")!="":U.wrap(overview,"老师　"+event.choice_text,14,U.CINNAMON)
-			if event.id!="letter":U.button(row,"回放" if event.completed else "继续",h.read_event.bind(event.key),U.IRIS,73)
+		if event.id!="letter":
+			U.button(row,words.read if event.completed else words.resume,h.read_from_journal.bind(event.key,tab),U.IRIS,82)
+
+func history(args:Dictionary) -> void:
+	var tab:=int(args.get("tab",0))
+	var words:Dictionary=t.book.Week.UI
+	h.panel_page(t.star_name+"镇志" if not t.star_name.ends_with("镇") else t.star_name+"志","收录 %d 篇"%t.book.records.size(),872,659)
+	# Keep the old island, work and mail indices for links from other pages.
+	var labels:=[words.main_tab,"海岛见闻","工作提醒","委托回信",words.side_tab,"回忆"]
+	if t.book.pending_main:labels[0]+=" "+str(t.book.pending_main.size())
+	if t.book.pending_side:labels[4]+=" "+str(t.book.pending_side.size())
+	for index in [0,4,5,1,2,3]:h.tab(labels[index],h.visit_ui.bind("history",{"tab":index},false),tab==index)
+	if tab in [0,4,5]:
+		_journal_pages(tab)
 	elif tab==1:
 		for key in t.book.leads:
 			var lead:Dictionary=t.book.leads[key]
 			h.inline_item(h.body,lead.name+"   ·   "+C.date(lead.day),lead.text,"boat",U.MINT,78)
-		if t.book.leads.is_empty():h.paragraph("第一次在外岛完成一项修复后，同行人会带回一条关于祭坛的线索。")
+		if t.book.leads.is_empty():h.paragraph("出海修好设施后，海图上的小见闻会记在这里。")
 	elif tab==2:
 		for detail:Dictionary in t.notes.slice(0,46):
 			var line:=U.row(h.body,8)

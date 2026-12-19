@@ -1,0 +1,110 @@
+{"id":"02-1e300ca7087f","old":"前一天","at":"scripts/settlement/ui/CropPages.gd:237.1","n":1}
+{"id":"02-f00cfb8928a0","old":"无雨假设","at":"scripts/settlement/ui/CropPages.gd:238.2","n":1}
+{"id":"02-c92fad69472e","old":"后一天","at":"scripts/settlement/ui/CropPages.gd:240.1","n":1}
+{"id":"02-cac67fe3477b","old":"播种 %d 畦，收获 %d 份，其中优良 %d 份、特优 %d 份。种子 %d 点，献祭 %d 点。","at":"scripts/settlement/ui/CropPages.gd:241.1","n":1,"params":["%d","%d","%d","%d","%d","%d"]}
+{"id":"02-ccdf6520f164","old":"二采","at":"scripts/settlement/ui/CropPages.gd:247.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-e49b3c9f0761","old":"休耕","at":"scripts/settlement/ui/CropPages.gd:248.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-f54b7bea41d9","old":"等","at":"scripts/settlement/ui/CropPages.gd:249.2","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-22693dab47ea","old":"收","at":"scripts/settlement/ui/CropPages.gd:250.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0e43225eafcb","old":"过渡","at":"scripts/settlement/ui/CropPages.gd:251.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b69a254626a0","old":"播","at":"scripts/settlement/ui/CropPages.gd:251.5","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-b7c7bf234ddc","old":"缺水，暂停生长","at":"scripts/settlement/ui/CropPages.gd:252.2","n":1}
+{"id":"02-94153a165688","old":"照料中","at":"scripts/settlement/ui/CropPages.gd:253.2","n":3}
+{"id":"02-4fdc6a5a6df2","old":"空闲","at":"scripts/settlement/ui/CropPages.gd:253.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-65a7d48f3d6b","old":"%02d   %s　·　肥力 %d","at":"scripts/settlement/ui/CropPages.gd:256.1","n":1,"params":["%02d","%s","%d"]}
+{"id":"02-5bd76499d107","old":"每格显示当天收种后的作物、当晚结算后的肥力。按当前种植顺序推演，实际班表仍由你决定。","at":"scripts/settlement/ui/CropPages.gd:258.1","n":1}
+{"id":"02-94546787451d","old":"返回十四天","at":"scripts/settlement/ui/CropPages.gd:259.1","n":1}
+{"id":"02-e5c24c01411a","old":"还没有登记","at":"scripts/settlement/ui/CropPages.gd:273.1","n":1}
+{"id":"02-a353564bba94","old":"新计划从下一次播种算起。先写好顺序，再确认要应用的田区。","at":"scripts/settlement/ui/CropPages.gd:273.2","n":1}
+{"id":"02-defa2ce2b62a","old":"写种植顺序","at":"scripts/settlement/ui/CropPages.gd:274.1","n":1}
+{"id":"02-8429f14eccb9","old":"循环","at":"scripts/settlement/ui/CropPages.gd:277.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-dfa099a6a7d2","old":"一轮","at":"scripts/settlement/ui/CropPages.gd:277.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-74d2c6b7c712","old":"由老师随手播种，或交给农务簿按历共管。","at":"scripts/settlement/ui/CropPages.gd:279.1","n":1}
+{"id":"02-edad8475e78d","old":"点开一畦可亲自按历播种或照料；整区安排交给同学。","at":"scripts/settlement/ui/CropPages.gd:283.1","n":1}
+{"id":"02-f7016ad12f1b","old":"已完成","at":"scripts/settlement/ui/CropPages.gd:291.1","n":3}
+{"id":"02-5c5260431b95","old":"第 %d 步 · ","at":"scripts/settlement/ui/CropPages.gd:291.3","n":1,"params":["%d"]}
+{"id":"02-d030bdfce2bd","old":"收后接 ","at":"scripts/settlement/ui/CropPages.gd:292.2","n":1}
+{"id":"02-7c9b638728ad","old":"计划已完","at":"scripts/settlement/ui/CropPages.gd:292.4","n":1}
+{"id":"02-bfe92112380d","old":"保留到第二采","at":"scripts/settlement/ui/CropPages.gd:293.1","n":1}
+{"id":"02-e259f032945c","old":"小麦过渡","at":"scripts/settlement/ui/CropPages.gd:295.1","n":1}
+{"id":"02-5b02152abd4f","old":"等待适种","at":"scripts/settlement/ui/CropPages.gd:295.2","n":1}
+{"id":"02-a328bac8099c","old":"同学作业中","at":"scripts/settlement/ui/CropPages.gd:296.1","n":1}
+{"id":"02-4c5ba1e5d2b5","old":"%02d    %s   ·   肥力 %d\n%s","at":"scripts/settlement/ui/CropPages.gd:298.1","n":1,"params":["%02d","%s","%d","%s"]}
+{"id":"02-4d33dea06640","old":"金色表示成熟，浅绿表示土壤湿润。点田块看详情，使用专门的播种工具可临时换种。","at":"scripts/settlement/ui/CropPages.gd:302.1","n":1}
+{"id":"02-87ee69c3b416","old":"解锁共管条件","at":"scripts/settlement/ui/CropPages.gd:310.1","n":1}
+{"id":"02-b7413e098e95","old":"交给农务簿","at":"scripts/settlement/ui/CropPages.gd:312.1","n":1}
+{"id":"02-deb3e3b4f991","old":"种植历需要自有耕地","at":"scripts/settlement/ui/CropPages.gd:332.1","n":1}
+{"id":"02-691d4126cc52","old":"可以先把河湾的田框放回来，或在北原开出一块新田。公田只种临时小麦。","at":"scripts/settlement/ui/CropPages.gd:332.2","n":1}
+{"id":"02-e87f6ebadf27","old":"去建设簿","at":"scripts/settlement/ui/CropPages.gd:333.1","n":2}
+{"id":"02-6af0b1f5f44f","old":"当前草稿　","at":"scripts/settlement/ui/CropPages.gd:335.1","n":1}
+{"id":"02-fcc333c96b34","old":"。勾选田区后统一应用。点「查看」切换到另一个田区，未登记的草稿会放下。","at":"scripts/settlement/ui/CropPages.gd:335.2","n":1}
+{"id":"02-5f1edc81e4c3","old":"已选 %d / %d 处","at":"scripts/settlement/ui/CropPages.gd:337.1","n":1,"params":["%d","%d"]}
+{"id":"02-18d99d10dd6e","old":"全选可用田区","at":"scripts/settlement/ui/CropPages.gd:338.1","n":1}
+{"id":"02-a40492283961","old":"只留当前","at":"scripts/settlement/ui/CropPages.gd:339.1","n":1}
+{"id":"02-ceae21ec4785","old":"已选","at":"scripts/settlement/ui/CropPages.gd:343.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-04f9a582f560","old":"勾选","at":"scripts/settlement/ui/CropPages.gd:343.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-79e1e2f7727e","old":"已收起","at":"scripts/settlement/ui/CropPages.gd:346.3","n":1}
+{"id":"02-ec1375f36282","old":"尚无计划","at":"scripts/settlement/ui/CropPages.gd:347.1","n":1}
+{"id":"02-33e89c7e5180","old":"当前","at":"scripts/settlement/ui/CropPages.gd:348.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-7f4bafbd7437","old":"返回草稿","at":"scripts/settlement/ui/CropPages.gd:350.2","n":1}
+{"id":"02-a48020b5f5c2","old":"查看登记进度","at":"scripts/settlement/ui/CropPages.gd:364.1","n":1}
+{"id":"02-901140e9dced","old":"登记到 %d 处","at":"scripts/settlement/ui/CropPages.gd:366.1","n":1,"params":["%d"]}
+{"id":"02-7e7620f11ffc","old":"取消","at":"scripts/settlement/ui/CropPages.gd:376.1","n":4,"flags":["短词或逻辑值"]}
+{"id":"02-e5eb523507d5","old":"的计划","at":"scripts/settlement/ui/CropPages.gd:376.2","n":1}
+{"id":"02-ec0ce5804bd3","old":"该田区的步骤进度会清除，现有作物保留。正在按种植历共管的同学会改为收获和补浇。","at":"scripts/settlement/ui/CropPages.gd:376.3","n":1}
+{"id":"02-b0e8b2289870","old":"保留计划","at":"scripts/settlement/ui/CropPages.gd:377.1","n":1}
+{"id":"02-82198751b1e9","old":"确认取消","at":"scripts/settlement/ui/CropPages.gd:378.1","n":1}
+{"id":"02-64740266edca","old":"循环执行","at":"scripts/settlement/ui/CropPages.gd:385.1","n":1}
+{"id":"02-958bffc176ab","old":"完成一轮就停止","at":"scripts/settlement/ui/CropPages.gd:385.2","n":1}
+{"id":"02-120763356afb","old":"等到能种时再播","at":"scripts/settlement/ui/CropPages.gd:385.5","n":1}
+{"id":"02-53c9c448c5e7","old":"登记到　","at":"scripts/settlement/ui/CropPages.gd:386.1","n":1}
+{"id":"02-a1c6d60dda65","old":"%d 处原计划会替换成新顺序。这些田区从第一步重新开始，相同计划保留进度。","at":"scripts/settlement/ui/CropPages.gd:387.1","n":1,"params":["%d"]}
+{"id":"02-028b00fb58ca","old":"保留已有作物，下一次播种起生效。随手工具会按计划选种。除非已经开启按历共管，同学不会自动来播种。","at":"scripts/settlement/ui/CropPages.gd:388.1","n":1}
+{"id":"02-18b3e0349360","old":"再调整","at":"scripts/settlement/ui/CropPages.gd:389.1","n":1}
+{"id":"02-ba440ce5fa90","old":"确认登记","at":"scripts/settlement/ui/CropPages.gd:390.1","n":1}
+{"id":"02-915a11daab24","old":"   已暂停，空格继续","at":"scripts/settlement/ui/Desk.gd:178.1","n":1}
+{"id":"02-1a66f80a308a","old":"已保存到本机   ","at":"scripts/settlement/ui/Desk.gd:227.1","n":1}
+{"id":"02-409884800f49","old":"保存失败，请检查磁盘空间和写入权限。","at":"scripts/settlement/ui/Desk.gd:229.1","n":1}
+{"id":"02-9082e62fd66e","old":"点金黄色的麦穗收获　·　右键拖动画面","at":"scripts/settlement/ui/Desk.gd:283.1","n":1}
+{"id":"02-7659d693e9b0","old":"今日记事","at":"scripts/settlement/ui/Desk.gd:308.1","n":1}
+{"id":"02-fb4c82a95f66","old":"河湾值日簿    %d / 5","at":"scripts/settlement/ui/Desk.gd:317.1","n":1,"params":["%d"]}
+{"id":"02-9cf750ba8a28","old":"开工前 · 看轮值建议","at":"scripts/settlement/ui/Desk.gd:318.1","n":1}
+{"id":"02-e173793de3f9","old":"给下午安排值日","at":"scripts/settlement/ui/Desk.gd:318.2","n":1}
+{"id":"02-1258f77b2f2f","old":"今日安排　·　查看值日簿","at":"scripts/settlement/ui/Desk.gd:318.3","n":1}
+{"id":"02-8e4ff6252f10","old":"四季选章　/　","at":"scripts/settlement/ui/Desk.gd:323.1","n":1}
+{"id":"02-28a5914c7200","old":"点击查看玩法，或收起提示。","at":"scripts/settlement/ui/Desk.gd:325.1","n":1}
+{"id":"02-47eb8b85cb2b","old":"已置顶　·　","at":"scripts/settlement/ui/Desk.gd:330.1","n":1}
+{"id":"02-cbc9d6a2b607","old":"取消置顶","at":"scripts/settlement/ui/Desk.gd:334.1","n":3}
+{"id":"02-d0420ac58744","old":"约你玩","at":"scripts/settlement/ui/Desk.gd:341.1","n":1}
+{"id":"02-be86a64bf82d","old":"放学活动   U　·　21:20 前可以开桌","at":"scripts/settlement/ui/Desk.gd:342.1","n":1}
+{"id":"02-4de9bab4c003","old":"长桌会议","at":"scripts/settlement/ui/Desk.gd:346.1","n":1}
+{"id":"02-07b95436ccb3","old":"批阅试卷","at":"scripts/settlement/ui/Desk.gd:346.2","n":1}
+{"id":"02-fdba35ae421e","old":"新剧情","at":"scripts/settlement/ui/Desk.gd:346.3","n":1}
+{"id":"02-4c0045471155","old":"换班请求  %d","at":"scripts/settlement/ui/Desk.gd:346.4","n":1,"params":["%d"]}
+{"id":"02-94e57587c09e","old":"成熟 %d    ·    缺水 %d    ·    ","at":"scripts/settlement/ui/Desk.gd:351.1","n":1,"params":["%d","%d"]}
+{"id":"02-a68cff0106ac","old":"成熟 %d    ·    已过收工时间    ·    ","at":"scripts/settlement/ui/Desk.gd:352.1","n":1,"params":["%d"]}
+{"id":"02-26e37f016515","old":"晚餐 %d / %d 锅","at":"scripts/settlement/ui/Desk.gd:353.1","n":1,"params":["%d","%d"]}
+{"id":"02-5073265c13d6","old":"点一畦作业，批量耕作请排班","at":"scripts/settlement/ui/Desk.gd:353.3","n":2}
+{"id":"02-5b1e8b55a200","old":"8 点的第一班还没开始    ·    点「班表」安排同学","at":"scripts/settlement/ui/Desk.gd:356.1","n":1}
+{"id":"02-156af1ea5644","old":"北原   ·   已开垦 %d / 24   ·   成熟 %d 畦   ·   缺水 %d 畦","at":"scripts/settlement/ui/Desk.gd:364.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-3078132ec196","old":"当前不能这样做","at":"scripts/settlement/ui/Desk.gd:384.2","n":1}
+{"id":"02-eec0ba8f337b","old":"先把矿车开回去","at":"scripts/settlement/ui/Desk.gd:585.2","n":1}
+{"id":"02-c372a92703de","old":"等小船回到码头才能上岸","at":"scripts/settlement/ui/Desk.gd:586.3","n":1}
+{"id":"02-c3a3f6efe99a","old":"修好引水井，才有通向北原的大路","at":"scripts/settlement/ui/Desk.gd:588.1","n":1}
+{"id":"02-a981fd7132ac","old":"北原图册","at":"scripts/settlement/ui/Desk.gd:626.1","n":5}
+{"id":"02-e3e305006b7c","old":"车道预览","at":"scripts/settlement/ui/Desk.gd:627.2","n":3}
+{"id":"02-cc51a1246d76","old":"返回河湾","at":"scripts/settlement/ui/Desk.gd:628.1","n":3}
+{"id":"02-131c3149f073","old":"的邀请 · ","at":"scripts/settlement/ui/Desk.gd:644.1","n":1}
+{"id":"02-2023767588d2","old":"放学活动室  ·  18:00 至 21:20   U","at":"scripts/settlement/ui/Desk.gd:645.1","n":1}
+{"id":"02-d05363b01dc6","old":"建谷仓后开放","at":"scripts/settlement/ui/Desk.gd:651.1","n":1}
+{"id":"02-e001d01f3c29","old":"同学正在照料","at":"scripts/settlement/ui/Desk.gd:652.1","n":1}
+{"id":"02-1f21529fefbe","old":" · 成熟","at":"scripts/settlement/ui/Desk.gd:655.1","n":1}
+{"id":"02-9bfa2bd8939e","old":" · %d 分钟后熟","at":"scripts/settlement/ui/Desk.gd:656.1","n":1,"params":["%d"]}
+{"id":"02-5c7f73623da1","old":" · %d/%d 天","at":"scripts/settlement/ui/Desk.gd:657.2","n":1,"params":["%d","%d"]}
+{"id":"02-b6fabbdf7225","old":"预浇","at":"scripts/settlement/ui/Desk.gd:658.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-9abd6917bab5","old":"堆肥","at":"scripts/settlement/ui/Desk.gd:659.8","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-9a95fba0ae34","old":"种植历 · 播","at":"scripts/settlement/ui/Desk.gd:660.2","n":1}
+{"id":"02-57e6e11ae88a","old":"  ·  在建，余 %d 人班","at":"scripts/settlement/ui/Desk.gd:667.1","n":1,"params":["%d"]}
+{"id":"02-2fb072bb7fc1","old":"  ›  升级为","at":"scripts/settlement/ui/Desk.gd:670.1","n":1}
+{"id":"02-5a180d137e02","old":"  ·  查看土质","at":"scripts/settlement/ui/Desk.gd:672.2","n":1}
+{"id":"02-7fe8b0e0c291","old":"工具 · ","at":"scripts/settlement/ui/Desk.gd:794.1","n":2}

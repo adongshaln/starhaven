@@ -1,0 +1,110 @@
+{"id":"02-85fe4ff9f50b","old":"这座镇已经有了独立存档。随时可以回标题选择另一章。","at":"scripts/settlement/ui/SeasonUI.gd:132.1","n":1}
+{"id":"02-c2654cec567d","old":"四季选章   ·   ","at":"scripts/settlement/ui/SeasonUI.gd:136.1","n":1}
+{"id":"02-81f2a2f0cd16","old":"接下来","at":"scripts/settlement/ui/SeasonUI.gd:138.1","n":1}
+{"id":"02-fb1790075c0c","old":"这份进度单独保存为「","at":"scripts/settlement/ui/SeasonUI.gd:140.1","n":1}
+{"id":"02-174a37ca4eda","old":"」。完成后可以继续经营，收起提示不会丢失进度。","at":"scripts/settlement/ui/SeasonUI.gd:140.2","n":1}
+{"id":"02-eeeb630b7eeb","old":"收起提示","at":"scripts/settlement/ui/SeasonUI.gd:141.1","n":1}
+{"id":"02-f525bcd03c1d","old":"先去看看","at":"scripts/settlement/ui/SeasonUI.gd:142.1","n":1}
+{"id":"02-0db92195817a","old":"另存一座小镇","at":"scripts/settlement/ui/SeasonUI.gd:164.1","n":1}
+{"id":"02-fdbcfb11199e","old":"%d 点　幸福 %d　建设 %d","at":"scripts/settlement/ui/SeasonUI.gd:167.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-e7fdf1f1846c","old":"副本会保留现在的田地、班表、剧情选择和岛屿。你仍留在原来的小镇，日后可从标题页选择副本。","at":"scripts/settlement/ui/SeasonUI.gd:168.1","n":1}
+{"id":"02-2d916d3f04f3","old":"·副本","at":"scripts/settlement/ui/SeasonUI.gd:171.1","n":1}
+{"id":"02-643a55bdce4b","old":"给副本起个名字","at":"scripts/settlement/ui/SeasonUI.gd:172.1","n":1}
+{"id":"02-9621f1c20cdd","old":"保存独立副本","at":"scripts/settlement/ui/SeasonUI.gd:185.1","n":1}
+{"id":"02-ef4784ca4ce1","old":"给副本起个名字吧。","at":"scripts/settlement/ui/SeasonUI.gd:189.2","n":1}
+{"id":"02-d00abe8f6555","old":"未能保存，请检查磁盘空间和写入权限。","at":"scripts/settlement/ui/SeasonUI.gd:192.1","n":1}
+{"id":"02-ea213f4ea5f7","old":"已另存「","at":"scripts/settlement/ui/SeasonUI.gd:195.1","n":1}
+{"id":"02-af211e8039be","old":"」　·　仍在原镇经营","at":"scripts/settlement/ui/SeasonUI.gd:195.2","n":1}
+{"id":"02-4ec2a790f910","old":"背景音乐","at":"scripts/settlement/ui/SoundPages.gd:4.2","n":1}
+{"id":"02-f424fefc0806","old":"环境声","at":"scripts/settlement/ui/SoundPages.gd:4.4","n":1}
+{"id":"02-b58d77f02c5c","old":"动作音效","at":"scripts/settlement/ui/SoundPages.gd:4.6","n":1}
+{"id":"02-cac9b53502c9","old":"菜单提示","at":"scripts/settlement/ui/SoundPages.gd:4.8","n":1}
+{"id":"02-a6d92d3f7970","old":"放学后的活动室","at":"scripts/settlement/ui/SoundPages.gd:5.2","n":1}
+{"id":"02-98cc487cc578","old":"休息室的钢琴","at":"scripts/settlement/ui/SoundPages.gd:5.4","n":1}
+{"id":"02-ef48dca1a3a5","old":"离港与登岛","at":"scripts/settlement/ui/SoundPages.gd:5.6","n":1}
+{"id":"02-12a541f7b86b","old":"夏季田野","at":"scripts/settlement/ui/SoundPages.gd:5.8","n":1}
+{"id":"02-a0b843d0446f","old":"秋收","at":"scripts/settlement/ui/SoundPages.gd:5.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-ffa3e82541ab","old":"冬日雪景","at":"scripts/settlement/ui/SoundPages.gd:6.2","n":1}
+{"id":"02-4bea422ac0ad","old":"本机设置","at":"scripts/settlement/ui/SoundPages.gd:15.2","n":1}
+{"id":"02-14a9b80d70a9","old":"音量","at":"scripts/settlement/ui/SoundPages.gd:16.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-1ef76e6dbe1b","old":"唱片架","at":"scripts/settlement/ui/SoundPages.gd:17.1","n":1}
+{"id":"02-b6e51a5db267","old":"取消静音","at":"scripts/settlement/ui/SoundPages.gd:25.1","n":1}
+{"id":"02-b32641f73a1e","old":"静音","at":"scripts/settlement/ui/SoundPages.gd:25.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-db6237e4d403","old":"调整音量","at":"scripts/settlement/ui/SoundPages.gd:28.1","n":1}
+{"id":"02-dfd17156e80a","old":"总音量","at":"scripts/settlement/ui/SoundPages.gd:29.2","n":1}
+{"id":"02-180fe8721b7d","old":"总音量和静音适用于整个游戏。设置自动保存在本机。","at":"scripts/settlement/ui/SoundPages.gd:31.1","n":1}
+{"id":"02-3848d5458dad","old":"试听浇水","at":"scripts/settlement/ui/SoundPages.gd:32.1","n":1}
+{"id":"02-1e627611c6d2","old":"点播四季篇中的原创音乐。离开唱片架后会恢复当前场景的曲目。","at":"scripts/settlement/ui/SoundPages.gd:35.1","n":1}
+{"id":"02-526d70fc3bc3","old":"结束试听","at":"scripts/settlement/ui/SoundPages.gd:40.1","n":1}
+{"id":"02-449919fed6d2","old":"试听","at":"scripts/settlement/ui/SoundPages.gd:40.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-a382e786abf4","old":"静音中","at":"scripts/settlement/ui/SoundPages.gd:76.1","n":1}
+{"id":"02-7accf9abb0a2","old":"唱片试听","at":"scripts/settlement/ui/SoundPages.gd:76.2","n":1}
+{"id":"02-a793c19136a5","old":"随场景播放","at":"scripts/settlement/ui/SoundPages.gd:76.4","n":1}
+{"id":"02-d471c53463fe","old":"声音设置已应用，这次没能写入文件。","at":"scripts/settlement/ui/SoundPages.gd:79.1","n":1}
+{"id":"02-c4971918b5ee","old":"木石建材","at":"scripts/settlement/ui/Storeroom.gd:15.1","n":1}
+{"id":"02-71931c0ac193","old":"矿物金属","at":"scripts/settlement/ui/Storeroom.gd:15.2","n":1}
+{"id":"02-11237a5bf59b","old":"加工补给","at":"scripts/settlement/ui/Storeroom.gd:15.3","n":1}
+{"id":"02-6f66bb55c004","old":"星穗祭坛","at":"scripts/settlement/ui/Storeroom.gd:38.2","n":1}
+{"id":"02-fb28bc87292d","old":"小镇点数 %d　·　农产 %d / %d","at":"scripts/settlement/ui/Storeroom.gd:38.3","n":1,"params":["%d","%d","%d"]}
+{"id":"02-c383eae10400","old":"收成与献祭","at":"scripts/settlement/ui/Storeroom.gd:39.1","n":1}
+{"id":"02-007404d3d84d","old":"木石与加工品","at":"scripts/settlement/ui/Storeroom.gd:40.1","n":1}
+{"id":"02-dce4f3fb71fd","old":"仓库里还没有收成。去田间找找金色的麦穗吧。","at":"scripts/settlement/ui/Storeroom.gd:62.1","n":1}
+{"id":"02-7a4e0abcb781","old":"看看田地","at":"scripts/settlement/ui/Storeroom.gd:63.1","n":1}
+{"id":"02-f1f89dc44ea0","old":"下矿采集","at":"scripts/settlement/ui/Storeroom.gd:66.1","n":1}
+{"id":"02-14335fa225d3","old":"恢复田地或借田","at":"scripts/settlement/ui/Storeroom.gd:70.1","n":1}
+{"id":"02-dbfb5abafd1b","old":"查看账本","at":"scripts/settlement/ui/Storeroom.gd:71.1","n":1}
+{"id":"02-8e2f1d269098","old":"准备晚餐","at":"scripts/settlement/ui/Storeroom.gd:72.1","n":2}
+{"id":"02-3b675f9408e6","old":"今日偏好　","at":"scripts/settlement/ui/Storeroom.gd:76.1","n":1}
+{"id":"02-79d6c62744ea","old":"幸福 +10%","at":"scripts/settlement/ui/Storeroom.gd:77.1","n":1}
+{"id":"02-6a9d33acc34d","old":"应急箱 ","at":"scripts/settlement/ui/Storeroom.gd:79.1","n":1}
+{"id":"02-23bd70b2952f","old":" 份，腾出空间后可恢复自动收获","at":"scripts/settlement/ui/Storeroom.gd:79.2","n":1}
+{"id":"02-331fa1881bb6","old":"各前 12 份享正常价和偏好，超出按批量价。","at":"scripts/settlement/ui/Storeroom.gd:81.1","n":1}
+{"id":"02-8d5c0664dd23","old":"仓容 %d / %d","at":"scripts/settlement/ui/Storeroom.gd:83.1","n":1,"params":["%d","%d"]}
+{"id":"02-0e3ef42428e3","old":"看全部","at":"scripts/settlement/ui/Storeroom.gd:84.1","n":1}
+{"id":"02-0b56b2ad7c83","old":"只看已有","at":"scripts/settlement/ui/Storeroom.gd:84.2","n":1}
+{"id":"02-4f5a1d982db2","old":"预留 %d 份","at":"scripts/settlement/ui/Storeroom.gd:115.1","n":1,"params":["%d"]}
+{"id":"02-b5cad4681ee7","old":"%d 点 / 份","at":"scripts/settlement/ui/Storeroom.gd:115.2","n":2,"params":["%d"]}
+{"id":"02-69f3773e095b","old":"　·　现有 %d 份，可献 %d 份","at":"scripts/settlement/ui/Storeroom.gd:117.1","n":1,"params":["%d","%d"]}
+{"id":"02-6b9108a2bdf3","old":"今天的篮子还空着。按「看全部」可以查看所有作物的价格。","at":"scripts/settlement/ui/Storeroom.gd:118.1","n":1}
+{"id":"02-08d7ce6749a3","old":"派人采石","at":"scripts/settlement/ui/Storeroom.gd:133.10","n":1}
+{"id":"02-86fd0d86fcdf","old":"建设堆肥设施","at":"scripts/settlement/ui/Storeroom.gd:134.2","n":1}
+{"id":"02-d2491461c99e","old":"田况与施肥","at":"scripts/settlement/ui/Storeroom.gd:134.7","n":1}
+{"id":"02-d2d0a52f5858","old":"供水与喷灌","at":"scripts/settlement/ui/Storeroom.gd:135.2","n":2}
+{"id":"02-16cb478e6784","old":"安排磨面","at":"scripts/settlement/ui/Storeroom.gd:136.2","n":2}
+{"id":"02-09e742663867","old":"安排烘焙","at":"scripts/settlement/ui/Storeroom.gd:136.7","n":2}
+{"id":"02-ffe4ff61d7d0","old":"去看矿务","at":"scripts/settlement/ui/Storeroom.gd:137.3","n":1}
+{"id":"02-1006f110d09b","old":"可献 %d 份\n已预留 %d 份","at":"scripts/settlement/ui/Storeroom.gd:153.1","n":1,"params":["%d","%d"]}
+{"id":"02-378b5934b9ba","old":"预留","at":"scripts/settlement/ui/Storeroom.gd:154.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-12a70a292299","old":"献祭   +%d 点","at":"scripts/settlement/ui/Storeroom.gd:155.1","n":1,"params":["%d"]}
+{"id":"02-49bd7b592d7f","old":"全部收成都已预留","at":"scripts/settlement/ui/Storeroom.gd:157.1","n":1}
+{"id":"02-cdb5f56adc54","old":"打开确认单，调整份数和品质","at":"scripts/settlement/ui/Storeroom.gd:157.2","n":1}
+{"id":"02-86d8e59e7bcc","old":"还没有收成。成熟后在田里或果园采收，就会送到这里。","at":"scripts/settlement/ui/Storeroom.gd:159.1","n":1}
+{"id":"02-b1cbcdd9ae10","old":"查看种子","at":"scripts/settlement/ui/Storeroom.gd:160.1","n":1}
+{"id":"02-bb353f6532bb","old":"去果园","at":"scripts/settlement/ui/Storeroom.gd:161.1","n":1}
+{"id":"02-0f2b6e130d1f","old":"回顾","at":"scripts/settlement/ui/StoryReader.gd:79.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-d9513f81f67c","old":"查看这段对话    L","at":"scripts/settlement/ui/StoryReader.gd:80.1","n":1}
+{"id":"02-6dd9d0804435","old":"自动","at":"scripts/settlement/ui/StoryReader.gd:81.1","n":3,"flags":["短词或逻辑值"]}
+{"id":"02-a6da190f66e9","old":"自动播放    A","at":"scripts/settlement/ui/StoryReader.gd:82.1","n":1}
+{"id":"02-f389a1388035","old":"隐藏","at":"scripts/settlement/ui/StoryReader.gd:83.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-f634b82290a5","old":"仅看场景    H","at":"scripts/settlement/ui/StoryReader.gd:83.2","n":1}
+{"id":"02-47c7add59ee4","old":"跳过","at":"scripts/settlement/ui/StoryReader.gd:84.1","n":2,"flags":["短词或逻辑值"]}
+{"id":"02-e2d38059a00e","old":"离开这段剧情    Esc","at":"scripts/settlement/ui/StoryReader.gd:85.1","n":1}
+{"id":"02-b5d4c8142801","old":"刚才的对话","at":"scripts/settlement/ui/StoryReader.gd:104.1","n":1}
+{"id":"02-d826f3bc868a","old":"继续阅读","at":"scripts/settlement/ui/StoryReader.gd:105.1","n":1}
+{"id":"02-b66a0f3d7512","old":"老师","at":"scripts/settlement/ui/StoryReader.gd:127.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-5b7bab4cd5dd","old":"河谷手记","at":"scripts/settlement/ui/StoryReader.gd:127.4","n":1}
+{"id":"02-5d081d138a1c","old":"回信","at":"scripts/settlement/ui/StoryReader.gd:127.8","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b5bb03e5418b","old":"静听","at":"scripts/settlement/ui/StoryReader.gd:127.10","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-b3b06dea6724","old":"读到这里","at":"scripts/settlement/ui/StoryReader.gd:178.1","n":1}
+{"id":"02-4009d2056733","old":"风吹过田埂，大家安静了片刻。","at":"scripts/settlement/ui/StoryReader.gd:181.1","n":1}
+{"id":"02-ff077ff2cc76","old":"镇志回放　·　","at":"scripts/settlement/ui/StoryReader.gd:202.1","n":1}
+{"id":"02-24b0f7348467","old":"结束","at":"scripts/settlement/ui/StoryReader.gd:206.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-0a34bc4b7919","old":"手动","at":"scripts/settlement/ui/StoryReader.gd:220.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"02-bddb1286333e","old":"点击或按空格继续","at":"scripts/settlement/ui/StoryReader.gd:285.1","n":1}
+{"id":"02-a9165654c3ba","old":"今晚吃什么","at":"scripts/settlement/ui/SupperTable.gd:42.1","n":1}
+{"id":"02-d8ccb296c905","old":"22:00 开饭　·　每锅四人","at":"scripts/settlement/ui/SupperTable.gd:42.2","n":1}
+{"id":"02-5493fa531d42","old":"已备 %d / %d 锅　·　本岛出勤 %d 人","at":"scripts/settlement/ui/SupperTable.gd:48.1","n":1,"params":["%d","%d","%d"]}
+{"id":"02-a271056eaadc","old":"还没人排班　·　已备 %d 锅","at":"scripts/settlement/ui/SupperTable.gd:50.1","n":1,"params":["%d"]}
+{"id":"02-a439e74aa08f","old":"吃饱幸福 +3，缺餐 −2。出海的同学自带口粮。","at":"scripts/settlement/ui/SupperTable.gd:52.1","n":1}
+{"id":"02-68c42c19ff48","old":"食堂已收起，篝火旁还可以煮普通餐。","at":"scripts/settlement/ui/SupperTable.gd:53.1","n":1}
+{"id":"02-a81a8d7c79db","old":"可以先备一锅，等安排好今天的班次再入席。","at":"scripts/settlement/ui/SupperTable.gd:54.1","n":1}

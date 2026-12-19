@@ -1,0 +1,110 @@
+{"id":"03-c02d9b263f00","old":"这位同学已持证","at":"scripts/settlement/School.gd:226.1","n":1}
+{"id":"03-e22a02aa02a2","old":"先完成两班机械基础课","at":"scripts/settlement/School.gd:227.3","n":1}
+{"id":"03-5e133b4d4645","old":"已完成模拟练习，可以报名实考","at":"scripts/settlement/School.gd:228.2","n":1}
+{"id":"03-162022b06288","old":"先完成模拟练习","at":"scripts/settlement/School.gd:229.3","n":1}
+{"id":"03-17066ab70cf9","old":"有一张考卷等待批阅","at":"scripts/settlement/School.gd:230.2","n":1}
+{"id":"03-f1d750a60d7e","old":"先修复旧码头","at":"scripts/settlement/School.gd:231.5","n":1}
+{"id":"03-174684381e76","old":"需要航务 2 级","at":"scripts/settlement/School.gd:232.3","n":1}
+{"id":"03-3b8488b17666","old":"请在码头设置补给线","at":"scripts/settlement/School.gd:233.2","n":1}
+{"id":"03-64a016f9f9ab","old":"本人已有领航证","at":"scripts/settlement/School.gd:234.2","n":1}
+{"id":"03-c57b25df5c13","old":"基础两课已上完，接下来练习手浇","at":"scripts/settlement/School.gd:235.3","n":1}
+{"id":"03-1af39e7378a1","old":"已经做好铜长嘴壶","at":"scripts/settlement/School.gd:236.2","n":1}
+{"id":"03-0d19dae9d0e0","old":"需要冶炼房","at":"scripts/settlement/School.gd:237.8","n":1}
+{"id":"03-2a3a8396504d","old":"先建烘焙炉坊","at":"scripts/settlement/School.gd:239.3","n":1}
+{"id":"03-1c915caa75a0","old":"本人的料理等级还不够一次备这么多锅。","at":"scripts/settlement/School.gd:244.3","n":1}
+{"id":"03-824d71a86585","old":"本人需要矿务 2 级","at":"scripts/settlement/School.gd:248.3","n":1}
+{"id":"03-939caa9f21a9","old":"本人水利需达到 %d 级","at":"scripts/settlement/School.gd:251.2","n":1,"params":["%d"]}
+{"id":"03-26ea1e86b1f8","old":"镇上需有人达到机械 %d 级","at":"scripts/settlement/School.gd:252.2","n":1,"params":["%d"]}
+{"id":"03-aba1040b9953","old":"需要完成首航","at":"scripts/settlement/School.gd:253.1","n":1}
+{"id":"03-d9b1dcc31cca","old":"没有可照料的目标田","at":"scripts/settlement/School.gd:255.3","n":1}
+{"id":"03-178c0b6c9d29","old":"请选择北原实习站","at":"scripts/settlement/School.gd:257.2","n":1}
+{"id":"03-48eeb46b8d38","old":"实习按单班登记，不进行每日重复。","at":"scripts/settlement/School.gd:258.2","n":1}
+{"id":"03-4a646baa0873","old":"请选择有果树的田区。","at":"scripts/settlement/School.gd:269.1","n":1}
+{"id":"03-85e25a39d46b","old":"先在建设簿立项","at":"scripts/settlement/School.gd:270.4","n":1}
+{"id":"03-03a36617d6fd","old":"请从码头报名","at":"scripts/settlement/School.gd:271.2","n":1}
+{"id":"03-b591337c734c","old":"学生未到场","at":"scripts/settlement/School.gd:275.1","n":1}
+{"id":"03-88c804096fc2","old":"精力不足，先歇一班","at":"scripts/settlement/School.gd:276.1","n":1}
+{"id":"03-80ac82bccb95","old":"心情不好，想暂时休养","at":"scripts/settlement/School.gd:277.1","n":1}
+{"id":"03-45b20737c7f7","old":"想先谈一谈，再决定要不要去","at":"scripts/settlement/School.gd:278.1","n":1}
+{"id":"03-b191fc070cb3","old":"复工期间暂不接重活","at":"scripts/settlement/School.gd:279.2","n":1}
+{"id":"03-57978a504307","old":"已撤下可能过劳的重复班","at":"scripts/settlement/School.gd:283.1","n":1}
+{"id":"03-d763280d58b9","old":"只能预排四天以内的工作","at":"scripts/settlement/School.gd:287.1","n":1}
+{"id":"03-bf0577404de9","old":"本班已开始，请选择下一个空班","at":"scripts/settlement/School.gd:289.1","n":1}
+{"id":"03-a3f7b72a0a80","old":"请先邀请这位同学","at":"scripts/settlement/School.gd:290.1","n":1}
+{"id":"03-dbecb57e1152","old":"该班次已被锁定","at":"scripts/settlement/School.gd:292.5","n":1}
+{"id":"03-80692c5c9a15","old":"这班是两人公开课，请先去公开课撤课。","at":"scripts/settlement/School.gd:294.1","n":1}
+{"id":"03-96d340513ceb","old":"已同意她休班，请保留这个空档。","at":"scripts/settlement/School.gd:295.2","n":1}
+{"id":"03-37ae9f1d4dd9","old":"同一时段已经有安排","at":"scripts/settlement/School.gd:296.1","n":1}
+{"id":"03-399c493702f5","old":"当天出勤人数已满，先扩建宿舍","at":"scripts/settlement/School.gd:303.2","n":1}
+{"id":"03-991f6eb6ed2a","old":"同一田区已有安装班，请换个时段。","at":"scripts/settlement/School.gd:306.7","n":1}
+{"id":"03-4106ce40d166","old":"这辆拖拉机已安排给","at":"scripts/settlement/School.gd:307.1","n":1}
+{"id":"03-528596c1f60b","old":"本班冶炼炉已占用","at":"scripts/settlement/School.gd:308.7","n":1}
+{"id":"03-3989206c877f","old":"该班已有同学在这座站点实习","at":"scripts/settlement/School.gd:309.4","n":1}
+{"id":"03-87b7e42cfc58","old":"下午已经有人值摊。","at":"scripts/settlement/School.gd:310.3","n":1}
+{"id":"03-625cabb4a49f","old":"本班灶台已有同学值厨","at":"scripts/settlement/School.gd:311.3","n":1}
+{"id":"03-2c789aa8379f","old":"本班的加工间已占用","at":"scripts/settlement/School.gd:312.3","n":1}
+{"id":"03-b6f69a6703d3","old":"请选择另一位同学","at":"scripts/settlement/School.gd:326.1","n":1}
+{"id":"03-071e9d3eb30e","old":"原班次已锁定或无需接替","at":"scripts/settlement/School.gd:328.3","n":1}
+{"id":"03-6a621a4fd782","old":"个人课程不能转让，可以改为休息","at":"scripts/settlement/School.gd:329.2","n":1}
+{"id":"03-e638bee66a0e","old":"对方还没来镇上","at":"scripts/settlement/School.gd:330.1","n":1}
+{"id":"03-72689f257cf6","old":"对方这一班已有安排","at":"scripts/settlement/School.gd:331.1","n":1}
+{"id":"03-b98755fe5c51","old":"接替后可能停工，请另选一位同学","at":"scripts/settlement/School.gd:346.1","n":1}
+{"id":"03-2f166a724fed","old":"%s接过%s的%s班。","at":"scripts/settlement/School.gd:347.1","n":1,"params":["%s","%s","%s"]}
+{"id":"03-c8edd401abdf","old":"原班留空。","at":"scripts/settlement/School.gd:354.2","n":1}
+{"id":"03-1b64e5ecc19e","old":"学员没有开课，这班留作休息","at":"scripts/settlement/School.gd:383.1","n":1}
+{"id":"03-a5c07b6679d3","old":"想换个班。检查接下来两天的工作量。","at":"scripts/settlement/School.gd:396.1","n":1}
+{"id":"03-11cf530dadb7","old":"出航同学需要休养，补给与货物已退回。","at":"scripts/settlement/School.gd:414.1","n":1}
+{"id":"03-aad75ea89274","old":"暂停接班，需要休息与一顿饭。","at":"scripts/settlement/School.gd:415.1","n":1}
+{"id":"03-3a914689317c","old":"我提出了休班请求。想把手上的活儿先放一放。","at":"scripts/settlement/School.gd:416.1","n":1}
+{"id":"03-d6396297e274","old":"暂停新的航班，船上的补给和货物全数退回。","at":"scripts/settlement/School.gd:433.1","n":1}
+{"id":"03-ab08e2422f99","old":"大家放下了工作。请到长桌边听听诉求。","at":"scripts/settlement/School.gd:435.1","n":1}
+{"id":"03-fd335c439065","old":"先返航，再到长桌边听取诉求。","at":"scripts/settlement/School.gd:445.2","n":1}
+{"id":"03-f9ac43d6c1a3","old":"目前没有集体诉求","at":"scripts/settlement/School.gd:446.1","n":1}
+{"id":"03-932546dbb93c","old":"休整方案已经确认","at":"scripts/settlement/School.gd:447.1","n":1}
+{"id":"03-b976c1ac06ca","old":"我们和老师商量好，先歇两班再接力。","at":"scripts/settlement/School.gd:454.1","n":1}
+{"id":"03-49a0f19b2958","old":"已留下两班休息和恢复餐。复工后先接轻活。","at":"scripts/settlement/School.gd:455.2","n":1}
+{"id":"03-0d8973fe8d2d","old":"同学代表已经安排了休整和临时餐。","at":"scripts/settlement/School.gd:460.1","n":1}
+{"id":"03-594e69a5e8d1","old":"大家准备好复工了。头两班先不做重活。","at":"scripts/settlement/School.gd:476.1","n":1}
+{"id":"03-f20d7b5861ff","old":"可以重新排班了","at":"scripts/settlement/School.gd:484.1","n":1}
+{"id":"03-dd11124b4ddb","old":"替","at":"scripts/settlement/School.gd:515.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-2e6850ada843","old":"接班 · ","at":"scripts/settlement/School.gd:515.2","n":1}
+{"id":"03-0b33008ba1df","old":"替我接过了","at":"scripts/settlement/School.gd:517.1","n":1}
+{"id":"03-ba751ff450bc","old":"的工作","at":"scripts/settlement/School.gd:517.2","n":1}
+{"id":"03-5c5cb0a423fc","old":"老师把答应我的空班留了下来","at":"scripts/settlement/School.gd:533.1","n":1}
+{"id":"03-e62420866dee","old":"出勤后缺餐","at":"scripts/settlement/School.gd:565.2","n":1}
+{"id":"03-70c927dd9eeb","old":"随船口粮","at":"scripts/settlement/School.gd:566.1","n":1}
+{"id":"03-e3989a8a20e7","old":"恢复餐","at":"scripts/settlement/School.gd:567.1","n":1}
+{"id":"03-2c9526c5b5c3","old":"生活餐","at":"scripts/settlement/School.gd:568.1","n":1}
+{"id":"03-7c252118ee49","old":"安居夜休","at":"scripts/settlement/School.gd:589.2","n":1}
+{"id":"03-3cf4821a4e85","old":"完整夜休","at":"scripts/settlement/School.gd:589.4","n":1}
+{"id":"03-a69ceb893dc9","old":"暂时没有换班请求","at":"scripts/settlement/School.gd:596.1","n":1}
+{"id":"03-665d43e15168","old":"请重新选择工程","at":"scripts/settlement/School.gd:668.1","n":1}
+{"id":"03-a6dec29e885b","old":"还需排 %d 人班","at":"scripts/settlement/School.gd:669.1","n":1,"params":["%d"]}
+{"id":"03-df10eaa3d324","old":"排班已足","at":"scripts/settlement/School.gd:670.1","n":1}
+{"id":"03-cdee65cbf8cc","old":"今天","at":"scripts/settlement/School.gd:672.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-c0299298b4ab","old":"明天","at":"scripts/settlement/School.gd:672.2","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-7f4da1ad701b","old":"日","at":"scripts/settlement/School.gd:672.3","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-f2fbc7b5d180","old":"预计","at":"scripts/settlement/School.gd:673.1","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-000f2b9bd48f","old":" 完工","at":"scripts/settlement/School.gd:673.4","n":1,"flags":["短词或逻辑值"]}
+{"id":"03-eb61da754b26","old":"，多排 %d 班","at":"scripts/settlement/School.gd:674.1","n":1,"params":["%d"]}
+{"id":"03-e182e0f8ac83","old":"没有需要填入的空班","at":"scripts/settlement/School.gd:765.1","n":1}
+{"id":"03-297ae8070cb2","old":"已安排 %d 个空班，保留了原有班表","at":"scripts/settlement/School.gd:772.2","n":1,"params":["%d"]}
+{"id":"03-0ccdf4e481ef","old":"雨燕浅滩","at":"scripts/settlement/Seaways.gd:5.1","n":1}
+{"id":"03-d62a3d94bc57","old":"春潮沙洲","at":"scripts/settlement/Seaways.gd:5.2","n":1}
+{"id":"03-8b40765df80c","old":"琉璃沙嘴","at":"scripts/settlement/Seaways.gd:5.3","n":1}
+{"id":"03-515a714bfa35","old":"星波浅濑","at":"scripts/settlement/Seaways.gd:5.4","n":1}
+{"id":"03-5ea75442fa52","old":"晚枫砂堤","at":"scripts/settlement/Seaways.gd:5.5","n":1}
+{"id":"03-695fcaafdbc8","old":"潮汐小岬","at":"scripts/settlement/Seaways.gd:5.6","n":1}
+{"id":"03-d576e2a96e5a","old":"薄冰沙洲","at":"scripts/settlement/Seaways.gd:5.7","n":1}
+{"id":"03-fcbe1a1e20ed","old":"雪间浅滩","at":"scripts/settlement/Seaways.gd:5.8","n":1}
+{"id":"03-cb1b3ca91bfd","old":"双层货格","at":"scripts/settlement/Seaways.gd:7.3","n":1}
+{"id":"03-717a67903f1b","old":"往返和补给船的额定载货量都增加 6 件。","at":"scripts/settlement/Seaways.gd:7.8","n":1}
+{"id":"03-017d4be4cdfb","old":"观潮镜","at":"scripts/settlement/Seaways.gd:8.3","n":1}
+{"id":"03-1e6944a7209e","old":"勘察每处营地小径都能节省 10 分钟。","at":"scripts/settlement/Seaways.gd:8.8","n":1}
+{"id":"03-0b63c4efb873","old":"过去的潮滩","at":"scripts/settlement/Seaways.gd:18.5","n":1}
+{"id":"03-18ca4ab8a5fb","old":"没有该图纸","at":"scripts/settlement/Seaways.gd:47.1","n":1}
+{"id":"03-f8f45eaadf79","old":"需要码头","at":"scripts/settlement/Seaways.gd:49.2","n":1}
+{"id":"03-db5470654f8f","old":"已完成改装","at":"scripts/settlement/Seaways.gd:50.1","n":1}
+{"id":"03-ff7b21e789bb","old":"已有船期，返港后再改装","at":"scripts/settlement/Seaways.gd:51.1","n":1}
+{"id":"03-736b28af2ff0","old":"已经装船","at":"scripts/settlement/Seaways.gd:57.2","n":1}
+{"id":"03-019fd4ec7eb6","old":"请先登岛","at":"scripts/settlement/Seaways.gd:84.4","n":1}
